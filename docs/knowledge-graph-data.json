@@ -12,10 +12,10 @@
         "1919",
         "魏玛"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "founding",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1919 年包豪斯在魏玛设立。本书以此标记「设计」概念在现代主义框架中获得形成契机的时点。",
       "path": "events/bauhaus-founded-1919.md",
@@ -28,6 +28,10 @@
       "topic_memberships": [
         {
           "topic": "topics/a2-1-bauhaus-collective-and-closure.md",
+          "role": "evidence_event"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
           "role": "evidence_event"
         }
       ],
@@ -202,6 +206,40 @@
       "hierarchy_scope_note": "不作 C（设计史）节点：它是单次策展事件，不是产业阶段。"
     },
     {
+      "id": "events:weissenhof-estate-1927",
+      "title": "魏森霍夫住宅展（1927）",
+      "name_en": "Weissenhof Estate Exhibition",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "魏森霍夫",
+        "1927",
+        "斯图加特",
+        "国际主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1927 年由德意志工作同盟在斯图加特近郊魏森霍夫举办的现代建筑展，密斯任艺术指导，集中展示二战前现代建筑的成就。",
+      "path": "events/weissenhof-estate-1927.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "只记录 1927 年斯图加特展的策划、参展与形式特征。"
+    },
+    {
       "id": "institutions:bauhaus",
       "title": "包豪斯（Bauhaus）",
       "name_en": "Bauhaus",
@@ -213,10 +251,10 @@
         "现代主义",
         "设计教育"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "school",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1919 年成立于魏玛、1933 年因纳粹政权关闭的德国设计学院。本书把它视为「设计」概念得以形成的关键契机，而不是单一风格的来源。",
       "path": "institutions/bauhaus.md",
@@ -229,6 +267,10 @@
       "topic_memberships": [
         {
           "topic": "topics/a2-1-bauhaus-collective-and-closure.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
           "role": "key_institution"
         }
       ],
@@ -247,10 +289,10 @@
         "标准化",
         "德国"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "design_organization",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1907 年在慕尼黑成立的德国工业、商业与设计界联合组织，目标是提高德国工业产品的质量与国际竞争力。",
       "path": "institutions/deutscher-werkbund.md",
@@ -263,6 +305,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-4-arts-and-crafts-art-nouveau.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
           "role": "key_institution"
         }
       ],
@@ -472,6 +518,40 @@
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
     },
     {
+      "id": "institutions:vkhutemas",
+      "title": "佛库特玛斯",
+      "name_en": "Vkhutemas",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "佛库特玛斯",
+        "俄国",
+        "设计教育",
+        "构成主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "school",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920 年成立于莫斯科的高级艺术技术学院（Vkhutemas），俄国构成主义、理性主义与至上主义三个前卫运动的中心，办学方式与包豪斯高度相似。",
+      "path": "institutions/vkhutemas.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "只取 1920–1930 年办学事实。"
+    },
+    {
       "id": "institutions:yoshuku",
       "title": "雅叙苑",
       "name_en": "Yoshuku",
@@ -539,6 +619,40 @@
       "hierarchy_scope_note": "只取海报与字体设计的事实。"
     },
     {
+      "id": "persons:adolf-loos",
+      "title": "阿道夫·卢斯",
+      "name_en": "Adolf Loos",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "卢斯",
+        "装饰即罪恶",
+        "奥地利",
+        "现代建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect_theorist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥地利建筑师（1870–1933），生于奥匈帝国布尔诺（今捷克），奥地利现代建筑的奠基人之一；以《装饰与罪恶》一书确立反装饰的理论立场。",
+      "path": "persons/adolf-loos.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取反装饰理论与其建筑立场。"
+    },
+    {
       "id": "persons:alfred-sloan",
       "title": "阿尔弗雷德·斯隆",
       "name_en": "Alfred Sloan",
@@ -570,6 +684,40 @@
         }
       ],
       "hierarchy_scope_note": "只在第一章的概念论证中使用，不作生平考据。"
+    },
+    {
+      "id": "persons:alvar-aalto",
+      "title": "阿尔瓦·阿尔托",
+      "name_en": "Alvar Aalto",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "阿尔托",
+        "芬兰",
+        "有机功能主义",
+        "蒸汽弯木"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芬兰建筑师与设计师（1898–1976），被称为「北欧的现代建筑之父」，以有机形态、自然材料与对人的心理感受的关注，代表与国际主义不同的现代建筑方向。",
+      "path": "persons/alvar-aalto.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取 1927–1941 年建筑与家具。"
     },
     {
       "id": "persons:antoni-gaudi",
@@ -840,6 +988,40 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:gerrit-rietveld",
+      "title": "盖里·里特维德",
+      "name_en": "Gerrit Rietveld",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "里特维德",
+        "红蓝椅",
+        "施罗德住宅",
+        "风格派"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "荷兰建筑师与家具设计师（1888–1965），风格派中与建筑、设计关系最密切的人物，以红蓝椅与施罗德住宅把运动的几何原则落在可用的物件与空间上。",
+      "path": "persons/gerrit-rietveld.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取红蓝椅、施罗德住宅与后期作品。"
+    },
+    {
       "id": "persons:henry-cole",
       "title": "亨利·科尔",
       "name_en": "Henry Cole",
@@ -886,10 +1068,10 @@
         "魏玛",
         "新艺术"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "designer",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "比利时设计师、建筑师（1863–1957），新艺术运动代表人物，也是包豪斯前身魏玛工艺学校的奠基者之一。",
       "path": "persons/henry-van-de-velde.md",
@@ -903,9 +1085,47 @@
         {
           "topic": "topics/c1-4-arts-and-crafts-art-nouveau.md",
           "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
         }
       ],
       "hierarchy_scope_note": "只取与设计教育、整体艺术有关的事实。"
+    },
+    {
+      "id": "persons:hermann-muthesius",
+      "title": "赫尔曼·穆特修斯",
+      "name_en": "Hermann Muthesius",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "穆特修斯",
+        "工作同盟",
+        "标准化",
+        "功能主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect_theorist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国建筑师、作者、外交官（1861–1927），德意志工作同盟的奠基人与精神领袖，主张以标准化、批量化把设计变成可量化的技术过程。",
+      "path": "persons/hermann-muthesius.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取工作同盟与标准化辩论的事实。"
     },
     {
       "id": "persons:ichimura-tsugio",
@@ -1004,6 +1224,40 @@
         }
       ],
       "hierarchy_scope_note": "只取 1925 年展与家具设计的事实。"
+    },
+    {
+      "id": "persons:johannes-itten",
+      "title": "约翰尼斯·伊顿",
+      "name_en": "Johannes Itten",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "伊顿",
+        "包豪斯",
+        "基础课",
+        "色彩理论"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "teacher_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞士画家（1888–1967），包豪斯最早的三位全职教员之一，现代设计教育基础课（Vorkurs）的首创者。",
+      "path": "persons/johannes-itten.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取魏玛时期基础课与离职。"
     },
     {
       "id": "persons:john-ruskin",
@@ -1372,6 +1626,74 @@
       "hierarchy_scope_note": "主导航 A.2；其在芝加哥办学的线索仅作说明。"
     },
     {
+      "id": "persons:le-corbusier",
+      "title": "勒·柯布西耶",
+      "name_en": "Le Corbusier",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "柯布西耶",
+        "走向新建筑",
+        "机械美学",
+        "萨沃伊住宅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect_theorist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞士出生的法国建筑师（1887–1965），现代建筑与城市规划的奠基人之一，以机械美学、「房屋是居住的机器」和现代建筑六原则影响战后两代建筑师。",
+      "path": "persons/le-corbusier.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取《走向新建筑》、六原则与 1920 年代作品。"
+    },
+    {
+      "id": "persons:marcel-breuer",
+      "title": "马谢·布鲁尔",
+      "name_en": "Marcel Breuer",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "布鲁尔",
+        "钢管家具",
+        "瓦西里椅",
+        "包豪斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer_architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "匈牙利设计师与建筑师（1902–1981），包豪斯第一批研究生之一，1925 年留校主持家具部，首创世界上第一套钢管家具。",
+      "path": "persons/marcel-breuer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取包豪斯时期与钢管家具谱系。"
+    },
+    {
       "id": "persons:masahiko-sato",
       "title": "佐藤雅彦（Masahiko Sato）",
       "name_en": "Masahiko Sato",
@@ -1502,6 +1824,40 @@
         }
       ],
       "hierarchy_scope_note": "书中译名作「迈克·桑纳」，此处统一为「迈克尔·桑纳」并保留原名。"
+    },
+    {
+      "id": "persons:mies-van-der-rohe",
+      "title": "密斯·凡·德·洛",
+      "name_en": "Ludwig Mies van der Rohe",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "密斯",
+        "少就是多",
+        "巴塞罗那馆",
+        "包豪斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国建筑师（1886–1969），现代主义建筑最著名的大师之一，以「少就是多」「上帝在细节中」确立明确的现代主义建筑风格，并把这套原则通过教学传给几代设计师。",
+      "path": "persons/mies-van-der-rohe.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取书中建筑与教学事实，不展开美国时期作品。"
     },
     {
       "id": "persons:nakazawa-shinichi",
@@ -1653,10 +2009,10 @@
         "企业识别",
         "德国工业同盟"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "designer",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "德国建筑师、设计师（1868–1940），1907 年任 AEG 艺术顾问，被视为最早的企业识别系统实践者。",
       "path": "persons/peter-behrens.md",
@@ -1669,6 +2025,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-4-arts-and-crafts-art-nouveau.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
           "role": "key_person"
         }
       ],
@@ -1937,6 +2297,40 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:theo-van-doesburg",
+      "title": "西奥·凡·杜斯伯格",
+      "name_en": "Theo van Doesburg",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "杜斯伯格",
+        "风格派",
+        "风格杂志",
+        "国际主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist_theorist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "荷兰艺术家与理论家（1883–1931），风格派的组织者、《风格》杂志编辑，把荷兰的几何抽象试验带入德国包豪斯，后期成为国际主义设计的精神奠基人之一。",
+      "path": "persons/theo-van-doesburg.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取风格派组织、《风格》杂志与包豪斯往来。"
+    },
+    {
       "id": "persons:tsutsumi-seiji",
       "title": "堤清二",
       "name_en": "Seiji Tsutsumi",
@@ -2003,6 +2397,40 @@
       "hierarchy_scope_note": "只取塔塞尔住宅等与新艺术有关的事实。"
     },
     {
+      "id": "persons:vladimir-tatlin",
+      "title": "佛拉基米尔·塔特林",
+      "name_en": "Vladimir Tatlin",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "塔特林",
+        "第三国际塔",
+        "构成主义",
+        "俄国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist_architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "俄国艺术家与建筑师（1885–1953），构成主义的代表人物，1920 年设计的「第三国际」纪念塔是革命后最早、最具象征性的构成主义设计。",
+      "path": "persons/vladimir-tatlin.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取第三国际纪念塔与因库克成员身份。"
+    },
+    {
       "id": "persons:walter-gropius",
       "title": "沃尔特·格罗比乌斯（Walter Gropius）",
       "name_en": "Walter Gropius",
@@ -2014,10 +2442,10 @@
         "现代主义",
         "建筑"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "architect",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "德国建筑师、包豪斯设计学院首任校长。本书以他为例说明包豪斯的组织主张：把各种艺术形式综合起来。",
       "path": "persons/walter-gropius.md",
@@ -2035,6 +2463,10 @@
         {
           "topic": "topics/c1-1-postmodern-and-style-mechanism.md",
           "role": "historical_context"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
         }
       ],
       "hierarchy_scope_note": "主导航在 A.2；战后流亡线索仅作辅助归属。"
@@ -2480,6 +2912,74 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:constructivism",
+      "title": "构成主义",
+      "name_en": "Constructivism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "构成主义",
+        "俄国",
+        "结构",
+        "政治服务"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "发生于俄国十月革命前后的前卫艺术与设计运动，由一小批知识分子发动，把结构当作建筑与设计的起点和表现中心。",
+      "path": "terms/constructivism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只作运动总条目，机构与人物另立条目。"
+    },
+    {
+      "id": "terms:de-stijl",
+      "title": "风格派",
+      "name_en": "De Stijl",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "风格派",
+        "荷兰",
+        "几何抽象",
+        "杜斯伯格"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1917 年出现于荷兰、1928 年基本终结的松散艺术与设计团体，以杜斯伯格与他编辑的《风格》杂志为核心，用最基本的几何单体重新组织建筑、家具、产品、绘画与雕塑。",
+      "path": "terms/de-stijl.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只作运动总条目，个人与作品另立条目。"
     },
     {
       "id": "terms:design-as-communication",
@@ -3007,6 +3507,40 @@
       "hierarchy_scope_note": "只按书中德国部分的叙述界定，不并入奥地利分离派。"
     },
     {
+      "id": "terms:machine-aesthetics",
+      "title": "机械美学",
+      "name_en": "Machine Aesthetics",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "机械美学",
+        "柯布西耶",
+        "机器",
+        "住宅是机器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "principle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "勒·柯布西耶在《新精神》与《走向新建筑》中提出的理论：机器是时代的代表，建筑与设计应向前看，以机械的美取代传统装饰。",
+      "path": "terms/machine-aesthetics.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_term",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_term"
+        }
+      ],
+      "hierarchy_scope_note": "只取柯布西耶在《走向新建筑》中的主张。"
+    },
+    {
       "id": "terms:management-of-constraints",
       "title": "限度的管理",
       "name_en": "the management of constraints",
@@ -3082,10 +3616,10 @@
         "现代主义",
         "设计观念"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "movement",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "本书使用的现代主义有两层含义：其一是包豪斯所处的历史框架，其二是被后现代主义反复引用的设计基准。作者的核心判断是现代主义「至今也没有走到尽头」。",
       "path": "terms/modernism.md",
@@ -3098,6 +3632,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-1-postmodern-and-style-mechanism.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
           "role": "term_anchor"
         }
       ],
@@ -3135,6 +3673,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:organic-functionalism",
+      "title": "有机功能主义",
+      "name_en": "Organic Functionalism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "有机功能主义",
+        "阿尔托",
+        "木材",
+        "人情化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "principle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "评论界用来概括阿尔瓦·阿尔托设计路线的术语：在坚持功能、民主与工业材料的同时，用有机形态与自然材料回应人的心理感受。",
+      "path": "terms/organic-functionalism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_term",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_term"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖阿尔托及其北欧语境。"
     },
     {
       "id": "terms:pictorial-modernism",
@@ -3745,6 +4317,74 @@
       "hierarchy_scope_note": "作品本身不承载历史分期；只在 A.3 内作为方法样本。"
     },
     {
+      "id": "works:barcelona-pavilion",
+      "title": "巴塞罗那德国馆",
+      "name_en": "German Pavilion, Barcelona",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "巴塞罗那馆",
+        "密斯",
+        "1929",
+        "巴塞罗那椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architecture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "密斯 1929 年为巴塞罗那世界博览会设计的德国馆，是他战前最重要的建筑，也是现代主义建筑的重要里程碑。",
+      "path": "works/barcelona-pavilion.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1929 年展馆的描述记录。"
+    },
+    {
+      "id": "works:bauhaus-dessau-building",
+      "title": "德绍包豪斯校舍",
+      "name_en": "Bauhaus Building, Dessau",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "德绍包豪斯",
+        "格罗皮乌斯",
+        "玻璃幕墙",
+        "预制件"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architecture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "格罗皮乌斯 1925 年起设计、1926 年建成的包豪斯新校舍，是 1920 年代现代主义设计的杰作，也是「建筑可以改变人的行为」这一原则的首个示范。",
+      "path": "works/bauhaus-dessau-building.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1925–1926 年校舍的描述记录。"
+    },
+    {
       "id": "works:crystal-palace",
       "title": "水晶宫",
       "name_en": "The Crystal Palace",
@@ -3778,6 +4418,40 @@
         }
       ],
       "hierarchy_scope_note": "只按书中对结构、材料与建造方式的叙述记录。"
+    },
+    {
+      "id": "works:fagus-factory",
+      "title": "法格斯工厂",
+      "name_en": "Fagus Factory",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "法格斯工厂",
+        "格罗皮乌斯",
+        "玻璃幕墙",
+        "1911"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architecture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "格罗皮乌斯与阿道夫·梅耶 1911 年合作设计的鞋楦厂厂房，位于德国莱因河畔的阿尔费尔德，是欧洲第一座完全采用钢筋混凝土结构与玻璃幕墙的工业建筑。",
+      "path": "works/fagus-factory.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1911 年厂房的描述记录。"
     },
     {
       "id": "works:fukasawa-tea-bag",
@@ -4019,6 +4693,40 @@
       "hierarchy_scope_note": "作为「材料先行」的方法样本，不作赛事设计史评价。"
     },
     {
+      "id": "works:red-blue-chair",
+      "title": "红蓝椅",
+      "name_en": "Red and Blue Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "红蓝椅",
+        "里特维德",
+        "风格派",
+        "模数"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "盖里·里特维德 1918 年（一说 1917）设计的椅子，用方形木条与木板按模数组合，红蓝两色鲜亮夺目，是风格派美学最著名的实物之一。",
+      "path": "works/red-blue-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1917/1918 年椅子的描述记录。"
+    },
+    {
       "id": "works:red-house",
       "title": "红屋",
       "name_en": "Red House",
@@ -4251,9 +4959,122 @@
         }
       ],
       "hierarchy_scope_note": "作品作为方法样本，不作市场成败判断。"
+    },
+    {
+      "id": "works:villa-savoye",
+      "title": "萨沃伊住宅",
+      "name_en": "Villa Savoye",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "萨沃伊住宅",
+        "柯布西耶",
+        "六原则",
+        "1929"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architecture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "勒·柯布西耶 1929–1930 年在法国布瓦西设计的住宅，把现代建筑六条基本原则体现得淋漓尽致，被视为机械美学的宣言与纪念碑。",
+      "path": "works/villa-savoye.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1929–1930 年住宅的描述记录。"
+    },
+    {
+      "id": "works:wassily-chair",
+      "title": "瓦西里椅",
+      "name_en": "Wassily Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "瓦西里椅",
+        "布鲁尔",
+        "钢管",
+        "1925"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马谢·布鲁尔 1925 年在包豪斯设计的钢管椅，是世界第一套钢管家具中的第一件，因纪念他与康定斯基的友谊而得名。",
+      "path": "works/wassily-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-6-modernism-begins.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1925 年椅子的描述记录。"
     }
   ],
   "links": [
+    {
+      "source": "persons:gerrit-rietveld",
+      "target": "works:red-blue-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hermann-muthesius",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:le-corbusier",
+      "target": "works:villa-savoye",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcel-breuer",
+      "target": "works:wassily-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:mies-van-der-rohe",
+      "target": "works:barcelona-pavilion",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
     {
       "source": "persons:peter-behrens",
       "target": "institutions:deutscher-werkbund",
@@ -4363,6 +5184,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:constructivism",
+      "target": "institutions:vkhutemas",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:de-stijl",
+      "target": "persons:theo-van-doesburg",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:de-stijl",
+      "target": "works:red-blue-chair",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:good-design-ten-principles",
       "target": "persons:dieter-rams",
       "relation_type": "introduced_by",
@@ -4377,6 +5225,15 @@
       "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:organic-functionalism",
+      "target": "persons:alvar-aalto",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -4413,6 +5270,42 @@
       "relation_type": "hosted_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:red-blue-chair",
+      "target": "persons:gerrit-rietveld",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:villa-savoye",
+      "target": "persons:le-corbusier",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:wassily-chair",
+      "target": "persons:marcel-breuer",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:barcelona-pavilion",
+      "target": "persons:mies-van-der-rohe",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -4516,6 +5409,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:red-blue-chair",
+      "target": "terms:de-stijl",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:dieter-rams",
       "target": "terms:good-design-ten-principles",
       "relation_type": "introducer_of",
@@ -4528,6 +5430,15 @@
       "source": "persons:dino-dini",
       "target": "terms:management-of-constraints",
       "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:alvar-aalto",
+      "target": "terms:organic-functionalism",
+      "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5015,6 +5926,21 @@
         "path": "topics/c1-5-art-deco.md"
       },
       {
+        "id": "c1-6-modernism-begins",
+        "code": "c1-6-modernism-begins",
+        "title": "现代主义设计运动如何萌起？",
+        "name_en": "How Modernist Design Arose",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/c1-6-modernism-begins.md"
+      },
+      {
         "id": "c2-1-edge-culture-and-shadow",
         "code": "c2-1-edge-culture-and-shadow",
         "title": "边缘位置与「阴翳」如何塑造日本审美？",
@@ -5095,31 +6021,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 127,
-    "total_links": 35,
-    "relation_index_total": 424,
-    "skipped_non_unit_relations": 389,
+    "total_nodes": 149,
+    "total_links": 50,
+    "relation_index_total": 518,
+    "skipped_non_unit_relations": 468,
     "by_type": {
-      "person": 48,
-      "institution": 9,
+      "person": 58,
+      "institution": 10,
       "place": 0,
-      "work": 16,
+      "work": 22,
       "publication": 3,
-      "term": 44,
+      "term": 48,
       "procedure": 1,
-      "event": 6
+      "event": 7
     },
     "hierarchy": {
-      "domain_assigned": 127,
-      "dimension_assigned": 127,
-      "theme_assigned": 127,
-      "topic_assigned": 127
+      "domain_assigned": 149,
+      "dimension_assigned": 149,
+      "theme_assigned": 149,
+      "topic_assigned": 149
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 22
+      "topics": 23
     }
   }
 }

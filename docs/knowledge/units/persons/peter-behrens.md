@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch03"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p150 贝伦斯"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch05"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "企业识别与工业设计的先行者。"
+  - topic: topics/c1-6-modernism-begins.md
+    role: key_person
+    primary: false
+    scope_note: "本章补其三位弟子与 AEG 的师承作用。"
 hierarchy_scope_note: "只取 AEG 与德国工业同盟两条线。"
 tags: [贝伦斯, AEG, 企业识别, 德国工业同盟]
 relations:

@@ -14,14 +14,21 @@ sources:
       source_file: "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md"
       chapter_id: "ch01"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p144–p155 现代主义"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch05"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -33,6 +40,10 @@ topic_memberships:
     role: term_anchor
     primary: true
     scope_note: "作为被后现代主义与流行反复引用的基准框架，是本 Topic 的参照轴。"
+  - topic: topics/c1-6-modernism-begins.md
+    role: term_anchor
+    primary: false
+    scope_note: "本章补现代主义的意识形态定义与形式特征六条。"
 hierarchy_scope_note: "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
 tags: [现代主义, 设计观念]
 ---

@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch03"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p145–p148 工作同盟"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch05"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "德国工业与设计结盟的组织。"
+  - topic: topics/c1-6-modernism-begins.md
+    role: key_institution
+    primary: false
+    scope_note: "本章补 1907 年成立、宣言六条与标准化辩论。"
 hierarchy_scope_note: "只覆盖 1907 年成立及与贝伦斯的关系。"
 tags: [德国工业同盟, 1907, 标准化, 德国]
 ---

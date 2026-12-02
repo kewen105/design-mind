@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md"
       chapter_id: "ch01"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p150–p153 格罗皮乌斯"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch05"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -39,6 +46,10 @@ topic_memberships:
     role: historical_context
     primary: false
     scope_note: "战后赴美任教，是美国设计承接欧洲现代主义的一环。"
+  - topic: topics/c1-6-modernism-begins.md
+    role: key_person
+    primary: false
+    scope_note: "本章补法格斯工厂、科隆大楼与教育思想。"
 hierarchy_scope_note: "主导航在 A.2；战后流亡线索仅作辅助归属。"
 tags: [包豪斯, 现代主义, 建筑]
 ---

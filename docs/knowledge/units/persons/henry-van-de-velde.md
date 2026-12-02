@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch03"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p149–p150 威尔德"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch05"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "比利时新艺术到德国现代主义的桥梁。"
+  - topic: topics/c1-6-modernism-begins.md
+    role: key_person
+    primary: false
+    scope_note: "本章补魏玛工艺学校与标准化辩论立场。"
 hierarchy_scope_note: "只取与设计教育、整体艺术有关的事实。"
 tags: [威尔德, 比利时, 魏玛, 新艺术]
 ---

@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md"
       chapter_id: "ch01"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p162–p183 包豪斯"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch05"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "作为机构承载「造型元素整顿」的方法与「设计」概念的形成契机。"
+  - topic: topics/c1-6-modernism-begins.md
+    role: key_institution
+    primary: false
+    scope_note: "本章补齐三阶段、课程与关闭经过。"
 hierarchy_scope_note: "主导航 A.2；其在日本、美国的传播线索归入 C.1。"
 tags: [包豪斯, 现代主义, 设计教育]
 ---
