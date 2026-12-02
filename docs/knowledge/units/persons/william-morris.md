@@ -41,6 +41,7 @@ topic_memberships:
     role: historical_context
     primary: true
     scope_note: "与拉斯金共同构成现代设计起源的思想前史。"
+  
   - topic: topics/c1-4-arts-and-crafts-art-nouveau.md
     role: key_person
     primary: false

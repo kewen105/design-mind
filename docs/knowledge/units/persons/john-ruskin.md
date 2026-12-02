@@ -41,6 +41,7 @@ topic_memberships:
     role: historical_context
     primary: true
     scope_note: "作为现代设计的思想播种者，解释设计概念为何在十九世纪中期英国出现。"
+  
   - topic: topics/c1-4-arts-and-crafts-art-nouveau.md
     role: key_person
     primary: false

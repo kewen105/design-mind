@@ -34,6 +34,7 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "以茶包三方案示范：把下意识领域的可能性设计进物品。"
+  
   - topic: topics/a3-2-object-critique-and-affordance.md
     role: key_person
     primary: false

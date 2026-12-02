@@ -34,6 +34,7 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "A.4 的主体机构。"
+  
   - topic: topics/a4-2-emptiness-and-horizon.md
     role: key_institution
     primary: false

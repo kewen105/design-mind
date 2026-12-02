@@ -40,6 +40,7 @@ topic_memberships:
     role: term_anchor
     primary: true
     scope_note: "十九世纪中期的英国运动，本书视为现代设计的思想起点。"
+  
   - topic: topics/c1-4-arts-and-crafts-art-nouveau.md
     role: term_anchor
     primary: false

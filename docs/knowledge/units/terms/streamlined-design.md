@@ -14,14 +14,21 @@ sources:
       source_file: "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md"
       chapter_id: "ch01"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p120–p125 汽车与流线型"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch04"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-02
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -32,7 +39,11 @@ topic_memberships:
   - topic: topics/c1-1-postmodern-and-style-mechanism.md
     role: term_anchor
     primary: true
-    scope_note: "作为「风格作为市场手段」的典型例证。"
+    scope_note: "作为「风格作为市场手段」的典型例证。"  
+  - topic: topics/c1-5-art-deco.md
+    role: term_anchor
+    primary: false
+    scope_note: "本章把它作为装饰艺术在美国的延伸与对照。"
 hierarchy_scope_note: "形态描述属 B 维度，本 KU 只记录其产业机制含义。"
 tags: [流线型, 美国设计, 风格机制]
 ---

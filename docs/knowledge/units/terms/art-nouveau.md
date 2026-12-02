@@ -40,6 +40,7 @@ topic_memberships:
     role: term_anchor
     primary: true
     scope_note: "作为十九世纪末至二十世纪初的过渡流派，说明风格谱系的接力关系。"
+  
   - topic: topics/c1-4-arts-and-crafts-art-nouveau.md
     role: term_anchor
     primary: false

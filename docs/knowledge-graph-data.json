@@ -67,6 +67,40 @@
       "hierarchy_scope_note": "事件作为证据节点，不作历史分期。"
     },
     {
+      "id": "events:exposition-1925-paris",
+      "title": "1925年巴黎国际现代装饰和工业艺术展",
+      "name_en": "Exposition Internationale des Arts Decoratifs et Industriels Modernes",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "1925",
+        "巴黎",
+        "装饰艺术",
+        "博览会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exposition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年在巴黎举办的国际装饰与工业艺术展，是「装饰艺术」名称的来源，也是这场运动的第一个高潮。",
+      "path": "events/exposition-1925-paris.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "只记录与设计史有关的展馆、参展与影响。"
+    },
+    {
       "id": "events:great-exhibition-1851",
       "title": "1851年伦敦万国工业博览会",
       "name_en": "The Great Exhibition of the Works of Industry of All Nations",
@@ -471,6 +505,40 @@
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
     },
     {
+      "id": "persons:a-m-cassandre",
+      "title": "A.M.卡桑德拉",
+      "name_en": "A. M. Cassandre",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "卡桑德拉",
+        "海报",
+        "字体",
+        "立体主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国平面设计师（1901–1968），图画现代主义的代表，以象征性立体主义海报与装饰性现代字体著称。",
+      "path": "persons/a-m-cassandre.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取海报与字体设计的事实。"
+    },
+    {
       "id": "persons:alfred-sloan",
       "title": "阿尔弗雷德·斯隆",
       "name_en": "Alfred Sloan",
@@ -671,6 +739,74 @@
       "hierarchy_scope_note": "只在第一章的概念论证中使用，不作生平考据。"
     },
     {
+      "id": "persons:donald-deskey",
+      "title": "唐纳德·德斯基",
+      "name_en": "Donald Deskey",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "德斯基",
+        "美国",
+        "工业设计",
+        "装饰艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国工业设计师（1894–1989），装饰艺术风格在美国产品与室内领域的代表人物。",
+      "path": "persons/donald-deskey.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取 1925 年展、无线电城与包装设计。"
+    },
+    {
+      "id": "persons:eileen-gray",
+      "title": "艾琳·格雷",
+      "name_en": "Eileen Gray",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "格雷",
+        "爱尔兰",
+        "漆艺",
+        "现代建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer_architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "爱尔兰设计师与建筑师（1878–1976），职业生涯主要在法国，以漆艺、家具与早期现代建筑著称。",
+      "path": "persons/eileen-gray.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取必比登椅、E-1027 住宅等事实。"
+    },
+    {
       "id": "persons:fujii-tamotsu",
       "title": "藤井保",
       "name_en": "Tamotsu Fujii",
@@ -834,6 +970,40 @@
         }
       ],
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
+    },
+    {
+      "id": "persons:jacques-emile-ruhlmann",
+      "title": "雅克-埃米尔·鲁赫曼",
+      "name_en": "Jacques-Emile Ruhlmann",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "鲁赫曼",
+        "法国",
+        "家具",
+        "装饰艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国室内与家具设计师（1879–1933），欧洲最有影响力的装饰艺术风格设计师。",
+      "path": "persons/jacques-emile-ruhlmann.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取 1925 年展与家具设计的事实。"
     },
     {
       "id": "persons:john-ruskin",
@@ -1538,6 +1708,40 @@
       "hierarchy_scope_note": "主导航 A.3；其灾后临时住宅可另归 D（人因与伦理），本包未展开。"
     },
     {
+      "id": "persons:sonia-delaunay",
+      "title": "索尼亚·德劳内",
+      "name_en": "Sonia Delaunay",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "德劳内",
+        "同时主义",
+        "纺织品",
+        "时装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国艺术家与设计师（1885–1979），把立体主义的色块与几何转入时装、纺织品与室内。",
+      "path": "persons/sonia-delaunay.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取「同时」品牌与 1925 年展。"
+    },
+    {
       "id": "persons:tajima-takeo",
       "title": "田岛健夫",
       "name_en": "Takeo Tajima",
@@ -1836,6 +2040,40 @@
       "hierarchy_scope_note": "主导航在 A.2；战后流亡线索仅作辅助归属。"
     },
     {
+      "id": "persons:william-addison-dwiggins",
+      "title": "威廉·德威金斯",
+      "name_en": "William Addison Dwiggins",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "德威金斯",
+        "平面设计",
+        "书籍设计",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国平面设计师（1880–1956），1922 年首次用「平面设计」（graphic design）一词涵括书籍装帧、插图、印刷与字体。",
+      "path": "persons/william-addison-dwiggins.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取术语提出、书籍设计与字体三条线。"
+    },
+    {
       "id": "persons:william-morris",
       "title": "威廉·莫里斯（William Morris）",
       "name_en": "William Morris",
@@ -2036,6 +2274,40 @@
         }
       ],
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
+    },
+    {
+      "id": "terms:art-deco",
+      "title": "装饰艺术运动",
+      "name_en": "Art Deco",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "装饰艺术",
+        "1920年代",
+        "几何装饰",
+        "奢华"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920 年代至 1930 年代的国际设计运动，名称来自 1925 年巴黎「国际现代装饰和工业艺术展」。它承认机器与新材料，用几何化的装饰给工业产品一套现代语汇。",
+      "path": "terms/art-deco.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "作为运动与风格的总条目，国别分支见各国设计师条目。"
     },
     {
       "id": "terms:art-nouveau",
@@ -2865,6 +3137,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:pictorial-modernism",
+      "title": "图画现代主义",
+      "name_en": "Pictorial Modernism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "图画现代主义",
+        "海报",
+        "立体主义",
+        "平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪初以海报为中心的平面设计运动，综合立体主义等现代艺术语汇，画面简洁、形象鲜明、平涂原色。",
+      "path": "terms/pictorial-modernism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖 1905 年至二战前的海报与字体。"
+    },
+    {
       "id": "terms:planned-obsolescence",
       "title": "有计划废止制",
       "name_en": "planned obsolescence",
@@ -3176,10 +3482,10 @@
         "美国设计",
         "风格机制"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "style",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "二十世纪三十年代在美国兴起的造型风格。本书称其为「典型的美国式设计」，并用它说明设计如何作为经营资源、通过不断改变风格维持市场份额。",
       "path": "terms/streamlined-design.md",
@@ -3192,6 +3498,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-1-postmodern-and-style-mechanism.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-5-art-deco.md",
           "role": "term_anchor"
         }
       ],
@@ -3809,6 +4119,39 @@
       "hierarchy_scope_note": "作品作为方法样本，不作市场成败判断。"
     },
     {
+      "id": "works:skyscraper-furniture",
+      "title": "摩天大楼家具",
+      "name_en": "Skyscraper Furniture",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "摩天大楼家具",
+        "佛兰克尔",
+        "阶梯造型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "保罗·佛兰克尔 1926 年设计的家具系列，把摩天楼的阶梯式轮廓转化为柜体与书架的造型。",
+      "path": "works/skyscraper-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-5-art-deco.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只按书中对 1926 年系列的描述记录。"
+    },
+    {
       "id": "works:thonet-chair-no-14",
       "title": "桑纳14号椅",
       "name_en": "Thonet Chair No. 14 (Konsumstuhl Nr. 14)",
@@ -4011,6 +4354,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:art-deco",
+      "target": "works:skyscraper-furniture",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:good-design-ten-principles",
       "target": "persons:dieter-rams",
       "relation_type": "introduced_by",
@@ -4023,6 +4375,15 @@
       "source": "terms:management-of-constraints",
       "target": "persons:dino-dini",
       "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pictorial-modernism",
+      "target": "persons:a-m-cassandre",
+      "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
@@ -4146,6 +4507,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:skyscraper-furniture",
+      "target": "terms:art-deco",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:dieter-rams",
       "target": "terms:good-design-ten-principles",
       "relation_type": "introducer_of",
@@ -4158,6 +4528,15 @@
       "source": "persons:dino-dini",
       "target": "terms:management-of-constraints",
       "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-m-cassandre",
+      "target": "terms:pictorial-modernism",
+      "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -4621,6 +5000,21 @@
         "path": "topics/c1-4-arts-and-crafts-art-nouveau.md"
       },
       {
+        "id": "c1-5-art-deco",
+        "code": "c1-5-art-deco",
+        "title": "装饰艺术：如何把机器美学变成奢华装饰？",
+        "name_en": "Art Deco: Machine Aesthetics as Luxury Ornament",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/c1-5-art-deco.md"
+      },
+      {
         "id": "c2-1-edge-culture-and-shadow",
         "code": "c2-1-edge-culture-and-shadow",
         "title": "边缘位置与「阴翳」如何塑造日本审美？",
@@ -4701,31 +5095,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 117,
-    "total_links": 31,
-    "relation_index_total": 381,
-    "skipped_non_unit_relations": 350,
+    "total_nodes": 127,
+    "total_links": 35,
+    "relation_index_total": 424,
+    "skipped_non_unit_relations": 389,
     "by_type": {
-      "person": 42,
+      "person": 48,
       "institution": 9,
       "place": 0,
-      "work": 15,
+      "work": 16,
       "publication": 3,
-      "term": 42,
+      "term": 44,
       "procedure": 1,
-      "event": 5
+      "event": 6
     },
     "hierarchy": {
-      "domain_assigned": 117,
-      "dimension_assigned": 117,
-      "theme_assigned": 117,
-      "topic_assigned": 117
+      "domain_assigned": 127,
+      "dimension_assigned": 127,
+      "theme_assigned": 127,
+      "topic_assigned": 127
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 21
+      "topics": 22
     }
   }
 }

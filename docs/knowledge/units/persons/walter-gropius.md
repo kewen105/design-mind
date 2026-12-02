@@ -34,6 +34,7 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "以首任校长身份解释包豪斯「综合各种艺术形式」的组织主张。"
+  
   - topic: topics/c1-1-postmodern-and-style-mechanism.md
     role: historical_context
     primary: false

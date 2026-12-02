@@ -42,6 +42,7 @@ topic_memberships:
     role: representative_work
     primary: true
     scope_note: "把「参照系」设计进一件约定俗成的物品，是给予性的直接演示。"
+  
   - topic: topics/a3-2-object-critique-and-affordance.md
     role: evidence_work
     primary: false

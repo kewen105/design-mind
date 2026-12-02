@@ -42,6 +42,7 @@ topic_memberships:
     role: representative_work
     primary: true
     scope_note: "「不便即信息」的样本：阻力被当作节能信号使用。"
+  
   - topic: topics/a3-2-object-critique-and-affordance.md
     role: boundary_case
     primary: false
