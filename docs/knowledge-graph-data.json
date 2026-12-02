@@ -105,6 +105,41 @@
       "hierarchy_scope_note": "只记录与设计史有关的展馆、参展与影响。"
     },
     {
+      "id": "events:futurama-1939",
+      "title": "未来世界展厅（1939）",
+      "name_en": "Futurama, General Motors Pavilion",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "Futurama",
+        "1939",
+        "纽约世博会",
+        "通用汽车",
+        "高速公路"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1939 年纽约世界博览会通用汽车馆的核心展项，由诺尔曼·贝尔·盖迪斯设计，用 552 个旋转座位与 3000 多平方米未来城市模型展示高速公路系统，是设计、技术与产业游说结合的最著名案例。",
+      "path": "events/futurama-1939.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "只记录 1939 年纽约世博会通用馆的展示内容与政治经济作用。"
+    },
+    {
       "id": "events:great-exhibition-1851",
       "title": "1851年伦敦万国工业博览会",
       "name_en": "The Great Exhibition of the Works of Industry of All Nations",
@@ -315,6 +350,74 @@
       "hierarchy_scope_note": "只覆盖 1907 年成立及与贝伦斯的关系。"
     },
     {
+      "id": "institutions:general-motors",
+      "title": "通用汽车公司",
+      "name_en": "General Motors",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "通用汽车",
+        "斯隆",
+        "厄尔",
+        "造型部"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1918 年由几家独立汽车厂商合并成立的美国汽车公司，在斯隆与厄尔手里建立驻厂造型部门、五品牌价格分层与逐年改型机制，成为「式样化」与「有计划废止制」的源头企业。",
+      "path": "institutions/general-motors.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖造型部、品牌分层与废止制。"
+    },
+    {
+      "id": "institutions:herman-miller",
+      "title": "赫尔曼·米勒公司",
+      "name_en": "Herman Miller",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "赫尔曼·米勒",
+        "罗德",
+        "尼尔森",
+        "办公家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "总部密歇根兹兰德的美国现代家具制造商，世界上最早生产现代家具的企业之一；1930 年代起连续聘用现代主义设计师，把欧洲现代家具转成可量产的美国办公家具产业。",
+      "path": "institutions/herman-miller.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖公司沿革、罗德与尼尔森两任设计主任。"
+    },
+    {
       "id": "institutions:hfg-ulm",
       "title": "乌尔姆设计学院（HfG Ulm）",
       "name_en": "Hochschule für Gestaltung Ulm",
@@ -346,6 +449,74 @@
         }
       ],
       "hierarchy_scope_note": "主导航 A.2；其课程与「布朗」产品的产业线索可另归 C.1。"
+    },
+    {
+      "id": "institutions:idsa",
+      "title": "美国工业设计师协会",
+      "name_en": "Industrial Designers Society of America",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "IDSA",
+        "职业化",
+        "工业设计师",
+        "协会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "professional_association",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1965 年由 ASID、IDI、IDEA 三个协会合并而成的美国工业设计师协会（IDSA），它的成立标志着美国工业设计师正式成为专业化职业。",
+      "path": "institutions/idsa.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖协会谱系与规模，不展开今日运营。"
+    },
+    {
+      "id": "institutions:knoll",
+      "title": "诺尔公司",
+      "name_en": "Knoll",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "诺尔",
+        "包豪斯",
+        "设计师分红",
+        "办公空间"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1938 年由德国移民汉斯·诺尔在纽约创办的现代家具公司，以包豪斯原则、设计师分红制与室内规划部门，成为美国现代办公空间的标准供应商。",
+      "path": "institutions/knoll.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖公司成立、设计授权与弗洛伦斯的室内部门。"
     },
     {
       "id": "institutions:kobushido",
@@ -664,12 +835,12 @@
         "通用汽车",
         "消费主义"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "entrepreneur",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "通用汽车第二任总裁，1927 年提出「有计划废止制」，把外形更替变成销售引擎。",
+      "description": "通用汽车第二任总裁（1875–1966），把「分散经营、协调控制」、五品牌价格分层与逐年改型做成制度，被视为「有计划废止制」的企业化推行者。",
       "path": "persons/alfred-sloan.md",
       "primary_domain": "industrial-design-theory-and-practice",
       "secondary_domains": [],
@@ -681,9 +852,13 @@
         {
           "topic": "topics/a1-2-definition-and-evaluation.md",
           "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "只在第一章的概念论证中使用，不作生平考据。"
+      "hierarchy_scope_note": "既是第一章概念论证的案例，也是第六章美国汽车设计制度的组织者；不作生平考据。"
     },
     {
       "id": "persons:alvar-aalto",
@@ -752,6 +927,74 @@
         }
       ],
       "hierarchy_scope_note": "只取书中列出的巴塞罗那作品。"
+    },
+    {
+      "id": "persons:belle-kogan",
+      "title": "贝莉·科根",
+      "name_en": "Belle Kogan",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "科根",
+        "女性设计师",
+        "银器",
+        "塑料"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国第一位女性注册工业设计师（1902–2000），行业奠基人之一，以银器、塑料日用品与「嘎嘎」闹钟闻名，活到近一个世纪，见证美国工业设计从诞生到成熟。",
+      "path": "persons/belle-kogan.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖其职业路径与代表作品。"
+    },
+    {
+      "id": "persons:brooks-stevens",
+      "title": "布鲁克斯·史蒂文斯",
+      "name_en": "Brooks Stevens",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "史蒂文斯",
+        "知更鸟蛋蓝",
+        "剪草机",
+        "有计划废止制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国工业设计师（1911–1995），设计范围横跨家电、汽车、农机与平面，1944 年与罗维等创建美国工业设计师协会，是「有计划废止制」最坦率的辩护者。",
+      "path": "persons/brooks-stevens.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖其设计范围与废止制立场。"
     },
     {
       "id": "persons:charles-rennie-mackintosh",
@@ -955,6 +1198,40 @@
       "hierarchy_scope_note": "只取必比登椅、E-1027 住宅等事实。"
     },
     {
+      "id": "persons:florence-knoll",
+      "title": "弗洛伦斯·诺尔",
+      "name_en": "Florence Knoll",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "诺尔",
+        "室内设计",
+        "全面设计",
+        "办公空间"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "interior_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国室内设计师与企业家（1917–2019），诺尔公司共同经营者，以「全面设计」（total design）概念把现代建筑语汇转译为办公空间与家具，很大程度上改变了美国传统办公室的面貌。",
+      "path": "persons/florence-knoll.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖室内规划部门、家具与公司经营。"
+    },
+    {
       "id": "persons:fujii-tamotsu",
       "title": "藤井保",
       "name_en": "Tamotsu Fujii",
@@ -1022,6 +1299,74 @@
       "hierarchy_scope_note": "只取红蓝椅、施罗德住宅与后期作品。"
     },
     {
+      "id": "persons:gilbert-rohde",
+      "title": "吉尔伯特·罗德",
+      "name_en": "Gilbert Rohde",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "罗德",
+        "赫尔曼·米勒",
+        "模数化",
+        "办公家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两次大战之间美国最有影响的家具设计师之一（1894–1944），把欧洲现代主义与美式流线型结合，提出「模数化」办公家具概念，为现代办公室立下基本标准。",
+      "path": "persons/gilbert-rohde.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖与赫尔曼·米勒的合作及 EOG 系列。"
+    },
+    {
+      "id": "persons:harley-earl",
+      "title": "哈利·厄尔",
+      "name_en": "Harley Earl",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "厄尔",
+        "通用汽车",
+        "概念车",
+        "尾鳍"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_stylist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国第一位升任全国性大企业高级主管的设计师（1893–1969），通用汽车造型部主管与副总裁，把黏土模型、概念车与年度改型变成汽车工业的标准工具。",
+      "path": "persons/harley-earl.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖通用造型部与概念车方法。"
+    },
+    {
       "id": "persons:henry-cole",
       "title": "亨利·科尔",
       "name_en": "Henry Cole",
@@ -1054,6 +1399,40 @@
         }
       ],
       "hierarchy_scope_note": "只取与设计教育、博览会有关的制度事实。"
+    },
+    {
+      "id": "persons:henry-dreyfuss",
+      "title": "亨利·德雷夫斯",
+      "name_en": "Henry Dreyfuss",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "德雷夫斯",
+        "贝尔电话",
+        "人体工程学",
+        "从内到外"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国工业设计师（1904–1972），与贝尔电话公司长期合作，以「从内到外」的设计原则和 1961 年《人体度量》把人体工程学系统引入工业设计。",
+      "path": "persons/henry-dreyfuss.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖电话设计与《人体度量》。"
     },
     {
       "id": "persons:henry-van-de-velde",
@@ -1964,6 +2343,40 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:norman-bel-geddes",
+      "title": "诺尔曼·贝尔·盖迪斯",
+      "name_en": "Norman Bel Geddes",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "盖迪斯",
+        "未来世界",
+        "流线型",
+        "未来主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国工业设计师（1893–1958），自学成才的多面手，从舞台布景到整座城市都设计；1939 年纽约世博会通用汽车馆「未来世界」是他最著名的作品，也是流线型运动的主要推动者。",
+      "path": "persons/norman-bel-geddes.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖舞台背景、Futurama 与《地平线》。"
+    },
+    {
       "id": "persons:ohnuki-takuya",
       "title": "大贯卓也",
       "name_en": "Takuya Ohnuki",
@@ -2033,6 +2446,74 @@
         }
       ],
       "hierarchy_scope_note": "只取 AEG 与德国工业同盟两条线。"
+    },
+    {
+      "id": "persons:raymond-loewy",
+      "title": "雷蒙德·罗维",
+      "name_en": "Raymond Loewy",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "罗维",
+        "冷点冰箱",
+        "流线型",
+        "商业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国工业设计最重要的代表人物（1893–1988），法国出生、美国执业，以「最美的曲线是销售上涨的曲线」的彻底商业化立场，把工业设计做成可经营、可复制的商业服务。",
+      "path": "persons/raymond-loewy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取书中生涯、方法与代表作，不作完整作品年表考据。"
+    },
+    {
+      "id": "persons:russel-wright",
+      "title": "罗素·莱特",
+      "name_en": "Russel Wright",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "莱特",
+        "美国现代",
+        "餐具",
+        "轻松生活"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国设计师（1902–1976），美国工业设计师协会发起人之一，原为画家、做过舞台设计；以「美国现代」（American Modern）系列家具与餐具，把轻松消闲的生活方式做成可批量购买的商品。",
+      "path": "persons/russel-wright.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖「美国现代」系列家具与餐具。"
     },
     {
       "id": "persons:shigeru-ban",
@@ -2470,6 +2951,40 @@
         }
       ],
       "hierarchy_scope_note": "主导航在 A.2；战后流亡线索仅作辅助归属。"
+    },
+    {
+      "id": "persons:walter-teague",
+      "title": "沃尔特·提格",
+      "name_en": "Walter Dorwin Teague",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "提格",
+        "工业设计事务所",
+        "柯达",
+        "德士古"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国第一代工业设计师（1883–1960），1927 年开设美国第一家工业设计事务所，美国工业设计师协会发起人与首任主席，以「设计从厨房、厕所、车库走进美国家庭」的平民立场著称。",
+      "path": "persons/walter-teague.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "只取书中事务所、柯达与德士古相关事实。"
     },
     {
       "id": "persons:william-addison-dwiggins",
@@ -2946,6 +3461,40 @@
         }
       ],
       "hierarchy_scope_note": "只作运动总条目，机构与人物另立条目。"
+    },
+    {
+      "id": "terms:consumerism",
+      "title": "消费主义",
+      "name_en": "Consumerism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "消费主义",
+        "消费社会",
+        "中产阶级",
+        "式样意识"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "social_phenomenon",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "书中用来解释美国工业设计为何兴起的的社会条件：当批量生产使绝大多数社会成员都能买到质优价廉的商品，购买行为从「需要」转向「想要」，消费就从实用行为变成一套社会价值观与文化。",
+      "path": "terms/consumerism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不是经济学意义上的消费理论，只是书中给定的社会背景判断。"
     },
     {
       "id": "terms:de-stijl",
@@ -3754,12 +4303,12 @@
         "消费主义",
         "形式主义"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "industry_strategy",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "通用汽车总裁 Sloan 于 1927 年提出的汽车业策略：通过着重改变外形刺激销售，成为形式主义至上的「设计哲学」。",
+      "description": "通过设计使产品在使用一定年限后显得过时、陈旧，或有意设计有限的使用寿命，过期即需报废更新，从而促使消费者产生新的购买需求与消费欲望的企业策略。",
       "path": "terms/planned-obsolescence.md",
       "primary_domain": "industrial-design-theory-and-practice",
       "secondary_domains": [],
@@ -3771,9 +4320,13 @@
         {
           "topic": "topics/a1-2-definition-and-evaluation.md",
           "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
+      "hierarchy_scope_note": "既是第一章的概念界定，也是第六章的产业机制史；不作设计学一般理论的定论。"
     },
     {
       "id": "terms:postmodernism",
@@ -4057,7 +4610,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "style",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "二十世纪三十年代在美国兴起的造型风格。本书称其为「典型的美国式设计」，并用它说明设计如何作为经营资源、通过不断改变风格维持市场份额。",
       "path": "terms/streamlined-design.md",
@@ -4075,9 +4628,47 @@
         {
           "topic": "topics/c1-5-art-deco.md",
           "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "term_anchor"
         }
       ],
       "hierarchy_scope_note": "形态描述属 B 维度，本 KU 只记录其产业机制含义。"
+    },
+    {
+      "id": "terms:styling",
+      "title": "式样化",
+      "name_en": "Styling",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "式样化",
+        "汽车设计",
+        "改型",
+        "通用汽车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industry_strategy",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国汽车业对「只改外形」这一工作的称呼。书中明确区分设计与式样化：**设计（design）包括问题解决与形式创造两部分，式样化（styling）仅仅是提供不同形式**。",
+      "path": "terms/styling.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_term",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_term"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖美国汽车业的用法，不扩展到一般造型活动。"
     },
     {
       "id": "terms:victorian-style",
@@ -4385,6 +4976,40 @@
       "hierarchy_scope_note": "只按书中对 1925–1926 年校舍的描述记录。"
     },
     {
+      "id": "works:coldspot-refrigerator",
+      "title": "冷点冰箱",
+      "name_en": "Coldspot Refrigerator",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "冷点冰箱",
+        "罗维",
+        "西尔斯",
+        "家电"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "罗维 1935 年为西尔斯百货公司设计的电冰箱，把冷凝器收进箱体、统一为白色整体造型，奠定现代电冰箱的基本形态，也是「有计划废止制」在家电业的应用范例。",
+      "path": "works/coldspot-refrigerator.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖 1935 年西尔斯款的结构与销售。"
+    },
+    {
       "id": "works:crystal-palace",
       "title": "水晶宫",
       "name_en": "The Crystal Palace",
@@ -4452,6 +5077,40 @@
         }
       ],
       "hierarchy_scope_note": "只按书中对 1911 年厂房的描述记录。"
+    },
+    {
+      "id": "works:ford-model-t",
+      "title": "福特 T 型车",
+      "name_en": "Ford Model T",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "福特T型车",
+        "流水线",
+        "大众汽车",
+        "1908"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1908–1927 年福特生产的廉价汽车，第一辆成品车 1908 年 9 月 27 日诞生；它把汽车从权贵玩物变成实用工具，是流水线、标准化与高薪酬管理制度的综合产物。",
+      "path": "works/ford-model-t.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖生产体制、价格与停产原因。"
     },
     {
       "id": "works:fukasawa-tea-bag",
@@ -5031,9 +5690,72 @@
   ],
   "links": [
     {
+      "source": "persons:alfred-sloan",
+      "target": "institutions:general-motors",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:belle-kogan",
+      "target": "institutions:idsa",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:brooks-stevens",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:florence-knoll",
+      "target": "institutions:knoll",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:gerrit-rietveld",
       "target": "works:red-blue-chair",
       "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gilbert-rohde",
+      "target": "institutions:herman-miller",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:harley-earl",
+      "target": "institutions:general-motors",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-dreyfuss",
+      "target": "institutions:idsa",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5076,11 +5798,101 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:norman-bel-geddes",
+      "target": "events:futurama-1939",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:norman-bel-geddes",
+      "target": "institutions:general-motors",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:peter-behrens",
       "target": "institutions:deutscher-werkbund",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:raymond-loewy",
+      "target": "works:coldspot-refrigerator",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:russel-wright",
+      "target": "terms:consumerism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:walter-teague",
+      "target": "institutions:idsa",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:general-motors",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:general-motors",
+      "target": "persons:harley-earl",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:herman-miller",
+      "target": "persons:gilbert-rohde",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:idsa",
+      "target": "persons:henry-dreyfuss",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:knoll",
+      "target": "persons:florence-knoll",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -5103,11 +5915,38 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:coldspot-refrigerator",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:coldspot-refrigerator",
+      "target": "persons:raymond-loewy",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:crystal-palace",
       "target": "persons:joseph-paxton",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ford-model-t",
+      "target": "terms:styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -5193,6 +6032,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:consumerism",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:de-stijl",
       "target": "persons:theo-van-doesburg",
       "relation_type": "associated_institution",
@@ -5251,7 +6099,16 @@
       "target": "persons:alfred-sloan",
       "relation_type": "introduced_by",
       "relation_source": "explicit",
-      "review_status": "evidence_backed_relation",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:planned-obsolescence",
+      "target": "terms:styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -5261,6 +6118,42 @@
       "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:styling",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:styling",
+      "target": "works:coldspot-refrigerator",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:futurama-1939",
+      "target": "persons:norman-bel-geddes",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:futurama-1939",
+      "target": "institutions:general-motors",
+      "relation_type": "hosted_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -5466,6 +6359,24 @@
       "source": "persons:josiah-wedgwood",
       "target": "terms:royal-patronage",
       "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:coldspot-refrigerator",
+      "target": "terms:styling",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:general-motors",
+      "target": "events:futurama-1939",
+      "relation_type": "host_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5941,6 +6852,22 @@
         "path": "topics/c1-6-modernism-begins.md"
       },
       {
+        "id": "c1-7-us-industrial-design",
+        "code": "c1-7-us-industrial-design",
+        "title": "工业设计如何在美国成为一门职业？",
+        "name_en": "How Industrial Design Became a Profession in America",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "A",
+          "D"
+        ],
+        "summary": "",
+        "path": "topics/c1-7-us-industrial-design.md"
+      },
+      {
         "id": "c2-1-edge-culture-and-shadow",
         "code": "c2-1-edge-culture-and-shadow",
         "title": "边缘位置与「阴翳」如何塑造日本审美？",
@@ -6021,31 +6948,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 149,
-    "total_links": 50,
-    "relation_index_total": 518,
-    "skipped_non_unit_relations": 468,
+    "total_nodes": 168,
+    "total_links": 78,
+    "relation_index_total": 621,
+    "skipped_non_unit_relations": 543,
     "by_type": {
-      "person": 58,
-      "institution": 10,
+      "person": 68,
+      "institution": 14,
       "place": 0,
-      "work": 22,
+      "work": 24,
       "publication": 3,
-      "term": 48,
+      "term": 50,
       "procedure": 1,
-      "event": 7
+      "event": 8
     },
     "hierarchy": {
-      "domain_assigned": 149,
-      "dimension_assigned": 149,
-      "theme_assigned": 149,
-      "topic_assigned": 149
+      "domain_assigned": 168,
+      "dimension_assigned": 168,
+      "theme_assigned": 168,
+      "topic_assigned": 168
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 23
+      "topics": 24
     }
   }
 }

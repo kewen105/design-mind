@@ -21,14 +21,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch04"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p198–p199 流线型运动"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch06"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-022026-12-02
 confidence: high
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -44,6 +51,10 @@ topic_memberships:
     role: term_anchor
     primary: false
     scope_note: "本章把它作为装饰艺术在美国的延伸与对照。"
+  - topic: topics/c1-7-us-industrial-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "本章把它作为 1930 年代美国的流行风格运动来叙述，补空气动力学前史与六条特征。"
 hierarchy_scope_note: "形态描述属 B 维度，本 KU 只记录其产业机制含义。"
 tags: [流线型, 美国设计, 风格机制]
 ---
@@ -69,6 +80,15 @@ tags: [流线型, 美国设计, 风格机制]
 - 汽车、音像制品、照明器材、家具、生活百货、包装等工业产品，都通过不断自主改变造型来强调存在价值，并由此掌控和左右消费者的企盼。
 - 该造型「时至今日依然在世界范围内发挥着影响」。
 
+### 王受之《世界现代设计史》的补充
+
+- **空气动力学前史**：1900 年前后已有「泪珠」形交通工具探索；1914 年意大利设计师里克提设计 F.A.40/60HP 原型车；1921 年奥地利飞机设计师伦普勒尝试流线型飞机；同年德国齐柏林工厂的匈牙利裔设计师亚雷主持风洞试验，首次为流线型外观对速度的影响提供科学依据。最早进行流线型研究的不是美国人，但欧洲研究基本限于功能，没有进入促销的流行风格阶段。
+- **从功能到风格**：1933 年波音 247 是第一架采用流线型式样的飞机，1935 年道格拉斯 DC-3 使其广为传播；1934 年克莱斯勒「气流」轿车、1932 年巴德公司奇菲尔高速火车都是节点，但设计主角仍是工程师。
+- **商业转化**：企业家与设计师发现空气动力学外形可承载速度与力量的精神内涵，本身能成为装饰风格，1936 年钱尼夫妇称它「被从飞机上『借』了过来」。
+- **六条特征**：水平方向视觉效果、表面平整素净少装饰；外形简洁、轮廓圆顺少棱角；建筑用玻璃砖、窗作船舷窗；连续直线或曲线装饰；金属硬件多镀铬；大量采用铝材、酚醛塑料（电木）等新材料。
+- **泛滥**：冰箱、炉台、吸尘器、订书机乃至棺材都被做成流线型，1936 年赫赤基斯牌订书机是完全形式主义的例子。
+- **欧洲的另一种走法**：更重经济性与耐看造型而非不断改型促销，如捷克塔特拉 87（1936）、平尼法里纳 1947 年西西塔利亚 202GT。
+
 ## 在层级体系中的位置
 
 - primary_domain: industrial-design-theory-and-practice
@@ -87,8 +107,8 @@ tags: [流线型, 美国设计, 风格机制]
 
 - evidence_status: source_backed
 - last_verified: 2026-12-02
-- no-data: 代表产品与设计师名单、具体年代区间
-- limits: 单一来源；「三十年代兴起」依书中写法，未做外部核对
+- no-data: 各厂家采用流线型的产量与市场数据
+- limits: 三源合并；风格起止年份与代表作品依两部书叙述，未与第三方史学来源核对
 
 ## 参考文献
 
