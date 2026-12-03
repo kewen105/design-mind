@@ -7717,6 +7717,39 @@
       "hierarchy_scope_note": "本书只给程序不给参数；与 E（工艺制造）在「实样制作」一步相接。"
     },
     {
+      "id": "publications:bosoni-antonelli-italian-design-2008",
+      "title": "《意大利设计》（MoMA）",
+      "name_en": "Italian Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "MoMA",
+        "意大利设计",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Giampiero Bosoni 与 Paola Antonelli 合著，纽约现代艺术博物馆 2008 年出版，书末参考书目意大利部分第 5 条（p462）。",
+      "path": "publications/bosoni-antonelli-italian-design-2008.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "publications:design-of-design",
       "title": "《设计中的设计》（Design of Design）",
       "name_en": "Design of Design",
@@ -7769,6 +7802,39 @@
       "evidence_status": "source_backed",
       "description": "1928 年由庞蒂创办的意大利建筑与设计杂志，书说它战后「成为设计发展的重要支撑力量」，也是意大利设计评论界成形的标志。",
       "path": "publications/domus-magazine.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:fiell-scandinavian-design-2002",
+      "title": "《斯堪的纳维亚设计》",
+      "name_en": "Scandinavian Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "北欧设计",
+        "Taschen",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Charlotte 与 Peter Fiell 合著，Taschen 2002 年出版，书末参考书目北欧部分第 1 条（p462）。",
+      "path": "publications/fiell-scandinavian-design-2002.md",
       "primary_domain": "industrial-design-theory-and-practice",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -7848,6 +7914,276 @@
         }
       ],
       "hierarchy_scope_note": "作为本书引用的文本，不作内容摘要以外的判断。"
+    },
+    {
+      "id": "publications:jidpo-good-design-japan-2007",
+      "title": "《Good Design Japan：G-mark 50 年》",
+      "name_en": "Good Design Japan: 50 Years of Design with the Good Design Awards",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "G-mark",
+        "JIDPO",
+        "柳宗理",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本产业设计振兴会（JIDPO）编，Stone Bridge Press 2007 年出版，书末参考书目日本部分第 8 条（p462）。对应本章柳宗理建立 G-mark 评选制度一节（p425）。",
+      "path": "publications/jidpo-good-design-japan-2007.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:kunkel-digital-dreams-1999",
+      "title": "《数字梦想：索尼设计中心》",
+      "name_en": "Digital Dreams: The Work of the Sony Design Center",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "索尼",
+        "设计中心",
+        "随身听",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Paul Kunkel 著，Universe 1999 年出版，书末参考书目日本部分第 2 条（p462）。对应本章「索尼设计中心 250 名设计师、3000 多样产品」一节（p429）。",
+      "path": "publications/kunkel-digital-dreams-1999.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:made-in-italy-2014",
+      "title": "《意大利制造》",
+      "name_en": "Made in Italy",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "意大利制造",
+        "国家品牌",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Grace Lees-Maffei 与 Kjetil Fallan 合编，Bloomsbury Academic 2014 年出版，书末参考书目意大利部分第 3 条（p462）。",
+      "path": "publications/made-in-italy-2014.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:mayeda-time-space-2006",
+      "title": "《时间、空间与伦理：和辻哲郎、九鬼周造与海德格尔》",
+      "name_en": "Time, Space and Ethics in the Philosophy of Watsuji Tetsurō, Kuki Shūzō and Martin Heidegger",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "九鬼周造",
+        "粹",
+        "日本美学",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Graham Mayeda 著，Routledge 2006 年出版，书末参考书目日本部分第 1 条（p462）。本章讲「粹」时依据的九鬼周造《「粹」的结构》，其哲学脉络由该书处理。",
+      "path": "publications/mayeda-time-space-2006.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:ponti-complete-work-1990",
+      "title": "《庞蒂作品全集 1923–1978》",
+      "name_en": "Gio Ponti: The Complete Work 1923–1978",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "庞蒂",
+        "作品全集",
+        "MIT Press",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Lisa Licitra Ponti 编，MIT Press 1990 年出版，书末参考书目意大利部分第 2 条（p462）。编者 Lisa Licitra Ponti 是庞蒂之女，《多姆斯》长期编辑。",
+      "path": "publications/ponti-complete-work-1990.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:sommar-scandinavian-style-2003",
+      "title": "《北欧风格》",
+      "name_en": "Scandinavian Style",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "北欧风格",
+        "参考书目",
+        "证据强度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Ingrid Sommar 著，Carlton 2003 年出版，书末参考书目北欧部分第 2 条（p462）。",
+      "path": "publications/sommar-scandinavian-style-2003.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:sparke-italian-design-1988",
+      "title": "《意大利设计》",
+      "name_en": "Italian Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "意大利设计",
+        "Sparke",
+        "参考书目",
+        "史学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Penny Sparke 著，Thames & Hudson 1988 年出版，书末参考书目意大利部分第 1 条（p462）。本章开篇「设计是一种意识形态」的判断即引自该书开篇所引翁贝托·埃可之语（p408）。",
+      "path": "publications/sparke-italian-design-1988.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:wa-essence-japanese-design-2014",
+      "title": "《WA：日本设计的精髓》",
+      "name_en": "Wa: The Essence of Japanese Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "和",
+        "日本设计",
+        "Phaidon",
+        "参考书目"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Stefania Piotti 与 Rossella Menegazzo 合著，Phaidon Press 2014 年出版，书末参考书目日本部分第 3 条（p462）。",
+      "path": "publications/wa-essence-japanese-design-2014.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:affordance",
@@ -17032,6 +17368,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:bosoni-antonelli-italian-design-2008",
+      "target": "events:italy-new-domestic-landscape-1972",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:bosoni-antonelli-italian-design-2008",
+      "target": "works:pratone",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:domus-magazine",
       "target": "persons:gio-ponti",
       "relation_type": "associated_person",
@@ -17052,6 +17406,159 @@
     {
       "source": "publications:domus-magazine",
       "target": "terms:italian-neo-rationalism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:fiell-scandinavian-design-2002",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:fiell-scandinavian-design-2002",
+      "target": "terms:danish-modern",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:jidpo-good-design-japan-2007",
+      "target": "persons:sori-yanagi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:jidpo-good-design-japan-2007",
+      "target": "terms:japanese-modernism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:kunkel-digital-dreams-1999",
+      "target": "institutions:sony",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:kunkel-digital-dreams-1999",
+      "target": "institutions:gk-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:made-in-italy-2014",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:mayeda-time-space-2006",
+      "target": "terms:iki",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:mayeda-time-space-2006",
+      "target": "terms:wabi-sabi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:ponti-complete-work-1990",
+      "target": "persons:gio-ponti",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:ponti-complete-work-1990",
+      "target": "publications:domus-magazine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:sommar-scandinavian-style-2003",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:sommar-scandinavian-style-2003",
+      "target": "institutions:ikea",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:sparke-italian-design-1988",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:sparke-italian-design-1988",
+      "target": "persons:gio-ponti",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:wa-essence-japanese-design-2014",
+      "target": "terms:japanese-modernism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:wa-essence-japanese-design-2014",
+      "target": "terms:wabi-sabi",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -19756,25 +20263,25 @@
     ]
   },
   "stats": {
-    "total_nodes": 394,
-    "total_links": 631,
-    "relation_index_total": 2044,
-    "skipped_non_unit_relations": 1413,
+    "total_nodes": 404,
+    "total_links": 650,
+    "relation_index_total": 2083,
+    "skipped_non_unit_relations": 1433,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
       "work": 70,
-      "publication": 4,
+      "publication": 14,
       "term": 94,
       "procedure": 1,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 394,
-      "dimension_assigned": 394,
-      "theme_assigned": 394,
-      "topic_assigned": 394
+      "domain_assigned": 404,
+      "dimension_assigned": 404,
+      "theme_assigned": 404,
+      "topic_assigned": 404
     },
     "structure_nodes": {
       "domains": 1,

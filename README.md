@@ -22,7 +22,7 @@
 ## 在线知识库
 
 - docs/index.html —— 知识库首页（图谱入口、知识元索引、层级总览）
-- docs/knowledge/index.md —— 394 个知识元的分类索引
+- docs/knowledge/index.md —— 404 个知识元的分类索引
 - docs/knowledge-graph.html —— 交互式知识图谱（需本地浏览器或 GitHub Pages）
 
 > 仓库为公开；知识元与笔记可直接在 GitHub 网页阅读，HTML 图谱需 Pages 或下载到本地打开。
