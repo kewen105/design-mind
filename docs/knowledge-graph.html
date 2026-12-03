@@ -893,12 +893,16 @@ h3 {
 .node:focus circle { stroke-width: 4px; }
 
 .node text {
-  fill: #4b5563;
+  fill: #374151;
   font-family: var(--font-ui);
   font-size: 9px;
-  font-weight: 600;
+  font-weight: 650;
   text-anchor: middle;
   pointer-events: none;
+  paint-order: stroke;
+  stroke: rgba(255, 255, 255, 0.92);
+  stroke-width: 2.6px;
+  stroke-linejoin: round;
 }
 
 .link {
@@ -1711,11 +1715,14 @@ function renderGraph(nodes, links) {
     .attr("r", radiusFor)
     .attr("fill", (item) => TYPE_COLORS[item.type] || "#94A3B8");
 
-  if (renderNodes.length < 170) {
-    node.append("text")
-      .text((item) => item.title.length > 12 ? `${item.title.slice(0, 12)}…` : item.title)
-      .attr("dy", (item) => radiusFor(item) + 12);
-  }
+  const showLabels = renderNodes.length <= 260
+    ? () => true
+    : renderNodes.length <= 520
+      ? (item) => (degree.get(item.id) || 0) >= 4
+      : (item) => (degree.get(item.id) || 0) >= 9;
+  node.filter(showLabels).append("text")
+    .text((item) => item.title.length > 14 ? `${item.title.slice(0, 14)}…` : item.title)
+    .attr("dy", (item) => radiusFor(item) + 11);
 
   renderedLinkSelection = link;
   renderedNodeSelection = node;
