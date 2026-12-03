@@ -72,6 +72,40 @@
       "hierarchy_scope_note": "BA 椅在此成为明星展品。"
     },
     {
+      "id": "events:design-in-scandinavia-1954",
+      "title": "斯堪的纳维亚设计巡回展",
+      "name_en": "Design in Scandinavia 1954–1957",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "Design in Scandinavia",
+        "1954",
+        "北美巡展",
+        "北欧设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "北欧各国设计组织战后合作组织的「斯堪的纳维亚设计」（Design in Scandinavia）展览，在美国艺术基金会赞助下 1954–1957 年在北美 22 个城市巡回展出，单在洛杉矶就吸引 10 万观众。",
+      "path": "events/design-in-scandinavia-1954.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "events:expo-2005-aichi",
       "title": "2005 年爱知世博会",
       "name_en": "Expo 2005 Aichi",
@@ -310,6 +344,40 @@
       "hierarchy_scope_note": "只记录书中与设计史有关的动因与后果。"
     },
     {
+      "id": "events:home-exhibition-1917",
+      "title": "斯德哥尔摩居家展览",
+      "name_en": "Hemutställningen 1917",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "Hemutstallningen",
+        "1917",
+        "瑞典设计",
+        "民主设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1917 年斯德哥尔摩「居家展览」（Hemutställningen），书称其为瑞典设计的转折点：展出年轻建筑师阿斯普兰德、玛姆斯腾（Carl Malmsten，1888–1972）的室内与家具，简单朴素，既有传统痕迹又能大规模工业化生产。",
+      "path": "events/home-exhibition-1917.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "events:icograda-2003",
       "title": "2003 世界平面设计师大会（名古屋）",
       "name_en": "Icograda Congress 2003",
@@ -410,6 +478,40 @@
       "hierarchy_scope_note": "在介绍主流设计的同时，重点介绍激进设计师与作品。"
     },
     {
+      "id": "events:milan-triennale",
+      "title": "米兰三年展",
+      "name_en": "Milan Triennale",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "米兰三年展",
+        "Triennale",
+        "金罗盘",
+        "意大利设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "米兰三年展（Triennale di Milano）是意大利最重要的设计展览机构。书把它当作意大利设计「评论—展览—产业」三角的核心：1947 年第八届以「家居」为题打「反理性主义」旗；1951 年第九届展示从装饰艺术向现代工业设计的转变；1954 年第十届更趋向艺术。",
+      "path": "events/milan-triennale.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "events:munich-olympics-1972",
       "title": "慕尼黑奥运会（1972）",
       "name_en": "Munich Olympics 1972",
@@ -442,6 +544,40 @@
         }
       ],
       "hierarchy_scope_note": "也是「设计作为国家形象工程」的典型案例。"
+    },
+    {
+      "id": "events:new-york-worlds-fair-1939",
+      "title": "1939 年纽约世界博览会",
+      "name_en": "New York World's Fair 1939",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "纽约世博会",
+        "1939",
+        "瑞典现代",
+        "阿尔托"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1939 年纽约国际博览会。书说它「确立『瑞典现代风格』作为国际性概念的地位」；阿尔托设计的芬兰馆被誉为「木头交响乐」。",
+      "path": "events/new-york-worlds-fair-1939.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "events:oil-crisis-1973",
@@ -545,6 +681,40 @@
       "hierarchy_scope_note": "不作 C（设计史）节点：它是单次策展事件，不是产业阶段。"
     },
     {
+      "id": "events:stockholm-exhibition-1930",
+      "title": "1930 年斯德哥尔摩展览",
+      "name_en": "Stockholm Exhibition 1930",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "斯德哥尔摩展览",
+        "1930",
+        "功能主义",
+        "瑞典形式"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1930 年由「瑞典形式」协会主办的斯德哥尔摩展览。书说它展出为低收入家庭提供的现代公寓住宅、为学校医院等公共建筑设计的明亮洁净室内环境，「不仅是瑞典社会民主的政治性宣示，也成为瑞典现代设计的分水岭」。",
+      "path": "events/stockholm-exhibition-1930.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "events:symbol-signs-1974",
       "title": "美国交通标志符号系统（1974）",
       "name_en": "Symbol Signs / AIGA-DOT Transportation Symbols",
@@ -582,6 +752,40 @@
         }
       ],
       "hierarchy_scope_note": "不覆盖 34 项符号的逐项图形。"
+    },
+    {
+      "id": "events:tokyo-olympics-1964",
+      "title": "1964 年东京奥运会",
+      "name_en": "Tokyo Olympics 1964",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "东京奥运",
+        "1964",
+        "龟仓雄策",
+        "日本平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1964 年东京奥运会。书说「1964 年东京奥运会让日本平面设计师向世界展示能力，从此日本自己的现代平面设计运动蓬勃发展」。",
+      "path": "events/tokyo-olympics-1964.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "events:weissenhof-estate-1927",
@@ -716,6 +920,40 @@
         }
       ],
       "hierarchy_scope_note": "与青蛙设计、艾佛两代设计师共同构成苹果的语汇史。"
+    },
+    {
+      "id": "institutions:bang-olufsen",
+      "title": "B&O",
+      "name_en": "Bang & Olufsen",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "B&O",
+        "Bang & Olufsen",
+        "詹森",
+        "丹麦音响"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦音响企业，1925 年成立。书说它「几十年如一日精致到极致的设计与一丝不苟的高质量加工」，从一开始就采用聘请名家设计的方式，定位高端市场。",
+      "path": "institutions/bang-olufsen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "institutions:bauhaus",
@@ -931,6 +1169,40 @@
       "hierarchy_scope_note": "不覆盖其 1990 年代以后被吉列收购等产权变动（书中未涉及）。"
     },
     {
+      "id": "institutions:cassina",
+      "title": "卡西那",
+      "name_en": "Cassina",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "卡西那",
+        "Cassina",
+        "意大利家具",
+        "超级光椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利家具公司，书说它是最早从传统转现代的家具公司。转折点是意大利海军 1947–1952 年的大批订单——为装备战舰必须改变流程与加工技术，转向纯粹功能主义的现代家具，随后打入国际市场。",
+      "path": "institutions/cassina.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "institutions:chrysler",
       "title": "克莱斯勒集团",
       "name_en": "Chrysler Group",
@@ -1071,6 +1343,74 @@
       "hierarchy_scope_note": "只覆盖 1907 年成立及与贝伦斯的关系。"
     },
     {
+      "id": "institutions:ergonomi-design-gruppen",
+      "title": "人体工学设计集团",
+      "name_en": "Ergonomi Design Gruppen",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "人体工学设计集团",
+        "Ergonomi",
+        "瑞典",
+        "帕帕纳克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞典设计团体，1979 年成立（与 1968 年成立的 A&E 设计并列）。书说两者「以自己的设计回应帕帕纳克呼吁，专注开发为残疾人设计的创意产品，为真实需求做真诚设计，获国际社会热烈回应与赞赏」。",
+      "path": "institutions/ergonomi-design-gruppen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "institutions:fiat",
+      "title": "菲亚特",
+      "name_en": "Fiat",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "菲亚特",
+        "Fiat",
+        "都灵",
+        "国民车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1899 年由阿涅利（Giovanni Agnelli）等人在都灵创办的汽车公司，书说「真正让意大利变成汽车国度的是都灵的菲亚特」。1912 年开始批量生产「菲亚特零型」，意大利汽车工业才真正成形。",
+      "path": "institutions/fiat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "institutions:ford-motor-company",
       "title": "福特汽车公司",
       "name_en": "Ford Motor Company",
@@ -1103,6 +1443,40 @@
         }
       ],
       "hierarchy_scope_note": "其设计部门长期高度保密，产品由母公司设计师开发。"
+    },
+    {
+      "id": "institutions:fritz-hansen",
+      "title": "弗里茨·汉森",
+      "name_en": "Fritz Hansen",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "弗里茨·汉森",
+        "Fritz Hansen",
+        "胶合板",
+        "丹麦家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦家具公司。书说它「推出多款热压成型胶合板家具相当成功」，是北欧把美国空军装备的热压胶合板技术转为民用家具的主要厂家。",
+      "path": "institutions/fritz-hansen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "institutions:frog-design",
@@ -1175,6 +1549,40 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖造型部、品牌分层与废止制。"
+    },
+    {
+      "id": "institutions:gk-design",
+      "title": "GK 设计集团",
+      "name_en": "GK Design Group",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "GK 设计",
+        "荣久庵宪司",
+        "导识系统",
+        "大阪世博会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本独立产品设计公司，战后在东京成立，初建不到 10 名员工，30 年后成长为横跨工业产品、环境设计、科技研发、平面设计、重型摩托车设计的大型企业，五个行业各自独立公司，由「GK 设计机构」整合资源统筹管理。",
+      "path": "institutions/gk-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "institutions:habitat",
@@ -1395,6 +1803,40 @@
       "hierarchy_scope_note": "iF 奖与红点并列为世界最重要工业设计奖。"
     },
     {
+      "id": "institutions:ikea",
+      "title": "宜家",
+      "name_en": "IKEA",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "宜家",
+        "IKEA",
+        "平板包装",
+        "民主设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞典家居零售企业，书说它是「令瑞典当代设计在国际上声名大振的最有力推手」：不只卖价格优惠、经济实用的家庭用品，还向世人展示「设计是一种生活方式」这一瑞典概念。",
+      "path": "institutions/ikea.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "institutions:italdesign",
       "title": "意大利设计公司",
       "name_en": "Italdesign",
@@ -1427,6 +1869,40 @@
         }
       ],
       "hierarchy_scope_note": "它的结局说明独立事务所最终被车厂吸收。"
+    },
+    {
+      "id": "institutions:kartell",
+      "title": "卡特尔",
+      "name_en": "Kartell",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "卡特尔",
+        "Kartell",
+        "塑料",
+        "科伦比尼"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利塑料制品公司。1949 年由科伦比尼（Gino Colombini，1915– ）主持产品设计，专产榨果汁器、塑料提篮、洗碗架、扫帚、垃圾斗等家用塑料件。",
+      "path": "institutions/kartell.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "institutions:knoll",
@@ -1532,6 +2008,74 @@
         }
       ],
       "hierarchy_scope_note": "其历史是「设计极强、经营极弱」的极端案例。"
+    },
+    {
+      "id": "institutions:lego",
+      "title": "乐高",
+      "name_en": "LEGO",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "乐高",
+        "LEGO",
+        "模块化",
+        "丹麦"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦积木玩具公司。名称来自丹麦语「leg godt」，意为「play well」，巧合的是拉丁语中也有「拼到一起」之意。创始人木匠克里斯蒂安森（Ole Kirk Christiansen，1891–1958），公司从制作木制玩具起家。",
+      "path": "institutions/lego.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "institutions:marimekko",
+      "title": "玛丽美歌",
+      "name_en": "Marimekko",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "玛丽美歌",
+        "Marimekko",
+        "芬兰纺织",
+        "伊索拉"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芬兰服装与纺织品公司。书说对欧美消费者而言，「玛利米可服装织品」与乔治·杰生手表、B&O 音响一样，一直是文化品位与经济实力的象征。",
+      "path": "institutions/marimekko.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "institutions:memphis-group",
@@ -1705,6 +2249,74 @@
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
     },
     {
+      "id": "institutions:nokia",
+      "title": "诺基亚",
+      "name_en": "Nokia",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "诺基亚",
+        "Nokia",
+        "芬兰",
+        "手机设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芬兰通信设备企业。书说 1980 年代到 21 世纪初，伊莱克斯、爱立信、诺基亚曾称雄国际电子与手机行业，「其中诺基亚设计最突出，长期引领个人移动通信工具时尚风潮」。",
+      "path": "institutions/nokia.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "institutions:olivetti",
+      "title": "奥利维蒂",
+      "name_en": "Olivetti",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "奥利维蒂",
+        "Olivetti",
+        "打字机",
+        "伊夫雷亚"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1908 年由卡密罗·奥利维蒂（Camillo Olivetti，1868–1943）在伊夫雷亚创办的打字机公司，1911 年推出自研 M1 型打字机。书说它是最早施行「形式追随功能」的企业，也是意大利办公设备设计的世界引领者。",
+      "path": "institutions/olivetti.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "institutions:pininfarina",
       "title": "平尼法里纳",
       "name_en": "Pininfarina",
@@ -1771,6 +2383,40 @@
         }
       ],
       "hierarchy_scope_note": "与 iF、乌尔姆共同构成战后德国设计的制度三角。"
+    },
+    {
+      "id": "institutions:sony",
+      "title": "索尼",
+      "name_en": "Sony",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "索尼",
+        "Sony",
+        "随身听",
+        "设计中心"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本电子企业。书用索尼串起日本设计三个阶段：1950 年 G 型带式录音机「相当臃肿粗糙，要两个成年人才能搬动」；1970 年代随身听开创「把音乐随身携带」的新生活方式；2011 年一次获四项 iF 设计大奖金奖。",
+      "path": "institutions/sony.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "institutions:toyota",
@@ -2248,6 +2894,40 @@
       "hierarchy_scope_note": "只取书中列出的巴塞罗那作品。"
     },
     {
+      "id": "persons:arne-jacobsen",
+      "title": "阿纳·雅各布森",
+      "name_en": "Arne Jacobsen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "雅各布森",
+        "Arne Jacobsen",
+        "蛋椅",
+        "SAS 皇家旅馆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1902 年出生，1971 年去世，1927 年毕业于哥本哈根皇家艺术学院建筑系。丹麦建筑师、家具与日用品设计师，把「整体设计」推到建筑、家具、灯具、餐具、纺织品的全链条。",
+      "path": "persons/arne-jacobsen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:belle-kogan",
       "title": "贝莉·科根",
       "name_en": "Belle Kogan",
@@ -2316,6 +2996,40 @@
       "hierarchy_scope_note": "与克利、努塔尔合并成 IDEO，是「设计」转向「交互」的关键人物。"
     },
     {
+      "id": "persons:borge-mogensen",
+      "title": "博杰·摩根森",
+      "name_en": "Børge Mogensen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "摩根森",
+        "Borge Mogensen",
+        "西班牙椅",
+        "FDB"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1914 年出生，1972 年去世。丹麦家具设计师，以「为普通人做买得起的家具」为纲领，是丹麦现代设计中「民主」一侧的代表。",
+      "path": "persons/borge-mogensen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:brooks-stevens",
       "title": "布鲁克斯·史蒂文斯",
       "name_en": "Brooks Stevens",
@@ -2348,6 +3062,40 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖其设计范围与废止制立场。"
+    },
+    {
+      "id": "persons:carlo-mollino",
+      "title": "卡罗·莫利诺",
+      "name_en": "Carlo Mollino",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "卡罗·莫利诺",
+        "Carlo Mollino",
+        "都灵巴洛克",
+        "流线型超现实"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1905 年生于都灵，1973 年去世。建筑师、家具设计师，1940 年代后期意大利「流线型超现实」设计的代表人物。",
+      "path": "persons/carlo-mollino.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:charles-eames",
@@ -2660,6 +3408,40 @@
       "hierarchy_scope_note": "其案例说明大厂的设计权如何被组织成跨国网络。"
     },
     {
+      "id": "persons:eero-aarnio",
+      "title": "艾洛·阿尼奥",
+      "name_en": "Eero Aarnio",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "阿尼奥",
+        "Eero Aarnio",
+        "球椅",
+        "Puppy"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1932 年出生。芬兰设计师，以玻璃纤维与塑料的整体成型家具著称，1960 年代波普设计的北欧代表。",
+      "path": "persons/eero-aarnio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:eero-saarinen",
       "title": "埃罗·沙里宁",
       "name_en": "Eero Saarinen",
@@ -2726,6 +3508,40 @@
         }
       ],
       "hierarchy_scope_note": "只取必比登椅、E-1027 住宅等事实。"
+    },
+    {
+      "id": "persons:erik-magnussen",
+      "title": "艾瑞克·玛格努森",
+      "name_en": "Erik Magnussen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "玛格努森",
+        "Erik Magnussen",
+        "Stelton",
+        "宾果椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1940 年出生。丹麦设计师，以「形式追随功能、但要有幽默」著称，代表作是 1981 年的「宾果」系列与不锈钢真空壶。",
+      "path": "persons/erik-magnussen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:ernest-race",
@@ -2795,6 +3611,40 @@
       "hierarchy_scope_note": "「反设计」的自我定位与奥利维蒂的经典产品在他身上并存。"
     },
     {
+      "id": "persons:finn-juhl",
+      "title": "芬·祖尔",
+      "name_en": "Finn Juhl",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "芬·祖尔",
+        "Finn Juhl",
+        "45 号椅",
+        "联合国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1912 年出生，1989 年去世。丹麦建筑师、家具设计师，以「雕塑化的家具」与「分离式承重结构」著称，也是最早把丹麦家具带进美国市场的人之一。",
+      "path": "persons/finn-juhl.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:florence-knoll",
       "title": "弗洛伦斯·诺尔",
       "name_en": "Florence Knoll",
@@ -2827,6 +3677,40 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖室内规划部门、家具与公司经营。"
+    },
+    {
+      "id": "persons:franco-albini",
+      "title": "佛朗哥·阿比尼",
+      "name_en": "Franco Albini",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "佛朗哥·阿比尼",
+        "Franco Albini",
+        "新理性主义",
+        "金罗盘"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1905 年出生，1977 年去世，1929 年毕业于米兰理工大学。建筑师、家具与展示设计师，意大利「新理性主义」设计运动的主要人物。",
+      "path": "persons/franco-albini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:fujii-tamotsu",
@@ -2965,6 +3849,40 @@
       "hierarchy_scope_note": "只覆盖与赫尔曼·米勒的合作及 EOG 系列。"
     },
     {
+      "id": "persons:gio-ponti",
+      "title": "吉奥·庞蒂",
+      "name_en": "Gio Ponti",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "吉奥·庞蒂",
+        "Gio Ponti",
+        "多姆斯",
+        "超级光椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1891 年生于米兰，1921 年毕业于米兰理工学院建筑系，1979 年去世。建筑师、产品设计师、家具设计师，同时是艺术家与出版人，意大利现代设计的奠基人之一。",
+      "path": "persons/gio-ponti.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:giorgetto-giugiaro",
       "title": "乔吉托·乔治亚罗",
       "name_en": "Giorgetto Giugiaro",
@@ -3064,6 +3982,40 @@
         }
       ],
       "hierarchy_scope_note": "不覆盖其建筑与预制房屋作品的细节。"
+    },
+    {
+      "id": "persons:hans-wegner",
+      "title": "汉斯·华格纳",
+      "name_en": "Hans Wegner",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "华格纳",
+        "Hans Wegner",
+        "圆椅",
+        "中国椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1914 年出生，2007 年去世，1938 年毕业于哥本哈根工艺学校（后为丹麦设计学院）。家具设计师，丹麦现代家具「以椅子立国」形象的主要建立者。",
+      "path": "persons/hans-wegner.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:harley-earl",
@@ -3380,6 +4332,74 @@
         }
       ],
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
+    },
+    {
+      "id": "persons:ingvar-kamprad",
+      "title": "英格瓦·坎普拉德",
+      "name_en": "Ingvar Kamprad",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "坎普拉德",
+        "Ingvar Kamprad",
+        "宜家",
+        "平板包装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1926 年出生，2018 年去世。宜家（IKEA）创始人，把「平板包装 + 自选仓库 + 郊外大店」做成全球零售模式，使北欧民主设计成为大众商品。",
+      "path": "persons/ingvar-kamprad.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "persons:isamu-kenmochi",
+      "title": "剑持勇",
+      "name_en": "Isamu Kenmochi",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "剑持勇",
+        "Isamu Kenmochi",
+        "藤凳",
+        "日本设计委员会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1912 年出生，1971 年去世，1932 年毕业于东京高等工业学校。日本现代设计先驱、日本工业设计师协会首任会长，以「不追随西方、深入日本传统」的方法著称。",
+      "path": "persons/isamu-kenmochi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:isamu-noguchi",
@@ -3956,6 +4976,40 @@
       "hierarchy_scope_note": "主导航 A.3；其建筑作品只作背景，不单独建 work。"
     },
     {
+      "id": "persons:kenji-ekuan",
+      "title": "荣久庵宪司",
+      "name_en": "Kenji Ekuan",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "荣久庵宪司",
+        "Kenji Ekuan",
+        "GK 设计",
+        "龟甲万"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1929 年出生，2015 年去世。日本产品设计师，GK 设计集团创始人，龟甲万酱油瓶的设计者。与剑持勇（Isamu Kenmochi）为不同人物，书中两人分见于工业设计与 GK 两节。",
+      "path": "persons/kenji-ekuan.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:kenya-hara",
       "title": "原研哉（Kenya Hara）",
       "name_en": "Kenya Hara",
@@ -3987,6 +5041,40 @@
         }
       ],
       "hierarchy_scope_note": "以作者身份进入 A.1；其具体项目方法（RE-DESIGN、信息建筑）属后续章节，本包未覆盖。"
+    },
+    {
+      "id": "persons:koichi-sato",
+      "title": "佐藤晃一",
+      "name_en": "Koichi Sato",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "佐藤晃一",
+        "Koichi Sato",
+        "禅",
+        "日本平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1944 年出生的日本平面设计师。书用他解释日本平面设计「不大采用文字说明」的原因——可能与日本禅宗重意会有关；他对禅宗非常感兴趣，努力传达清静无为、朴实无华、强调自我修养、重视精神境界纯净的禅的精神。",
+      "path": "persons/koichi-sato.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:koike-kazuko",
@@ -4155,6 +5243,40 @@
       "hierarchy_scope_note": "只取《走向新建筑》、六原则与 1920 年代作品。"
     },
     {
+      "id": "persons:maija-isola",
+      "title": "迈亚·伊索拉",
+      "name_en": "Maija Isola",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "伊索拉",
+        "Maija Isola",
+        "玛丽美歌",
+        "罂粟花"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1927 年出生，2001 年去世。芬兰纺织品设计师，玛丽美歌（Marimekko）最重要的图案设计者，以大幅、饱和、手绘感的印花著称。",
+      "path": "persons/maija-isola.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:marc-harrison",
       "title": "马克·哈里森",
       "name_en": "Marc Harrison",
@@ -4255,6 +5377,108 @@
         }
       ],
       "hierarchy_scope_note": "他把「结构、装配、机械性能」当作造型依据，而非潮流风格。"
+    },
+    {
+      "id": "persons:marcello-nizzoli",
+      "title": "马赛罗·尼佐里",
+      "name_en": "Marcello Nizzoli",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "马赛罗·尼佐里",
+        "Marcello Nizzoli",
+        "奥利维蒂",
+        "Lexicon 80"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1887 年出生，1969 年去世，1913 年毕业于帕尔玛艺术学院。画家、平面设计师出身，后成为奥利维蒂设计总监，任该职 20 多年。",
+      "path": "persons/marcello-nizzoli.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "persons:marco-zanuso",
+      "title": "玛柯·扎努索",
+      "name_en": "Marco Zanuso",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "玛柯·扎努索",
+        "Marco Zanuso",
+        "女士椅子",
+        "Brionvega"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1916 年出生，2001 年去世，1939 年毕业于米兰理工大学。建筑师出身的产品设计师，战后意大利工业设计「建筑师进入企业」模式的典型。",
+      "path": "persons/marco-zanuso.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "persons:mario-bellini",
+      "title": "玛利奥·贝里尼",
+      "name_en": "Mario Bellini",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "玛利奥·贝里尼",
+        "Mario Bellini",
+        "卡西那",
+        "Kar-a-sutra"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1935 年出生的意大利建筑师、设计师。书把他列在卡西那的设计师名单里，并以他 1972 年的概念车「卡拉苏特拉」作为 1972 年 MoMA 展上「颠覆传统概念」的例子。",
+      "path": "persons/mario-bellini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:mary-quant",
@@ -4903,6 +6127,40 @@
       "hierarchy_scope_note": "同一个人先后站在国际主义与后现代两个阵营，是本章叙述的关键转折。"
     },
     {
+      "id": "persons:poul-henningsen",
+      "title": "保罗·海宁森",
+      "name_en": "Poul Henningsen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "海宁森",
+        "Poul Henningsen",
+        "PH 灯",
+        "路易斯·保罗森"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1894 年出生，1967 年去世。丹麦作家、建筑师、灯具设计师，以「三层灯罩系统」奠定现代灯具设计的基本方法。",
+      "path": "persons/poul-henningsen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:ralph-gilles",
       "title": "拉尔夫·吉勒斯",
       "name_en": "Ralph Gilles",
@@ -5003,6 +6261,40 @@
       "hierarchy_scope_note": "只取书中生涯、方法与代表作，不作完整作品年表考据。"
     },
     {
+      "id": "persons:rei-kawakubo",
+      "title": "川久保玲",
+      "name_en": "Rei Kawakubo",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "川久保玲",
+        "Rei Kawakubo",
+        "反时装",
+        "解构"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942 年出生的日本时装设计师，与山本耀司并列为 1980 年代日本时装进入国际体系的核心人物。",
+      "path": "persons/rei-kawakubo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:renzo-piano",
       "title": "伦佐·皮埃诺",
       "name_en": "Renzo Piano",
@@ -5101,6 +6393,40 @@
         }
       ],
       "hierarchy_scope_note": "与福斯特共同奠定高科技派的建筑模式。"
+    },
+    {
+      "id": "persons:riki-watanabe",
+      "title": "渡边力",
+      "name_en": "Riki Watanabe",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "渡边力",
+        "Riki Watanabe",
+        "日本设计委员会",
+        "铁丝网椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1911 年出生，1936 年毕业于东京高等工业学校（今东京工业大学）。日本现代工业设计的先驱之一，以「用普通材料做更好的日常用品」为信条。",
+      "path": "persons/riki-watanabe.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:robert-venturi",
@@ -5272,6 +6598,40 @@
       "hierarchy_scope_note": "不覆盖其全部企业形象项目。"
     },
     {
+      "id": "persons:shigeo-fukuda",
+      "title": "福田繁雄",
+      "name_en": "Shigeo Fukuda",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "福田繁雄",
+        "Shigeo Fukuda",
+        "错视",
+        "日本平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1932 年出生，2009 年去世，1956 年毕业于东京艺术大学。日本平面设计「视觉游戏」路线的代表，以错视、正负形与幽默著称。",
+      "path": "persons/shigeo-fukuda.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:shigeru-ban",
       "title": "坂茂（Shigeru Ban）",
       "name_en": "Shigeru Ban",
@@ -5405,6 +6765,40 @@
       "hierarchy_scope_note": "只取「同时」品牌与 1925 年展。"
     },
     {
+      "id": "persons:sori-yanagi",
+      "title": "柳宗理",
+      "name_en": "Sōri Yanagi",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "柳宗理",
+        "Sori Yanagi",
+        "民艺",
+        "G-mark"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1915 年出生，2011 年去世。柳宗悦之子，日本战后工业设计承上启下的人物：把父亲发起的民艺运动审美转化为现代产品，1977 年起任日本民艺馆馆长。",
+      "path": "persons/sori-yanagi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:stefan-wewerka",
       "title": "斯蒂凡·维维卡",
       "name_en": "Stefan Wewerka",
@@ -5436,6 +6830,74 @@
         }
       ],
       "hierarchy_scope_note": "他的挑战发生在包豪斯的故乡，因此被视为对德国理性主义传统的冲击。"
+    },
+    {
+      "id": "persons:stefano-giovannoni",
+      "title": "斯蒂凡诺·吉奥凡诺尼",
+      "name_en": "Stefano Giovannoni",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "吉奥凡诺尼",
+        "Stefano Giovannoni",
+        "阿列西",
+        "Yuyu"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1954 年生于意大利西北部港口城市斯塔西亚（La Spezia）。1978 年毕业于佛罗伦萨建筑学院，先后任教于佛罗伦萨建筑学院、多姆斯设计学院与雷焦艾米利亚设计学院。",
+      "path": "persons/stefano-giovannoni.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "persons:tadanori-yokoo",
+      "title": "横尾忠则",
+      "name_en": "Tadanori Yokoo",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "横尾忠则",
+        "Tadanori Yokoo",
+        "浮世绘",
+        "拼贴"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年出生的日本平面设计师。书说他是「最早把日本民俗艺术与现代艺术结合应用到平面设计」的人，对浮世绘木刻与欧洲超现实主义、达达主义同等感兴趣。",
+      "path": "persons/tadanori-yokoo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:tajima-takeo",
@@ -5772,6 +7234,40 @@
       "hierarchy_scope_note": "代表英国「颠覆」一支：不循主流风格，以材料与手工制造差异。"
     },
     {
+      "id": "persons:toshiyuki-kita",
+      "title": "喜多俊之",
+      "name_en": "Toshiyuki Kita",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "喜多俊之",
+        "Toshiyuki Kita",
+        "Wink",
+        "米兰"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942 年生于大阪，1964 年毕业于浪速艺术大学。日本产品设计师，以「把日本感性带进意大利工业体系」著称，长期在米兰工作。",
+      "path": "persons/toshiyuki-kita.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "persons:tsutsumi-seiji",
       "title": "堤清二",
       "name_en": "Seiji Tsutsumi",
@@ -5802,6 +7298,40 @@
         }
       ],
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
+    },
+    {
+      "id": "persons:verner-panton",
+      "title": "维纳·潘顿",
+      "name_en": "Verner Panton",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "潘顿",
+        "Verner Panton",
+        "潘顿椅",
+        "Vitra"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1926 年出生，1998 年去世，1951 年毕业于哥本哈根皇家艺术学院。丹麦设计师，以塑料、色彩与未来感著称，是 1960 年代波普设计在北欧的代表。",
+      "path": "persons/verner-panton.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "persons:victor-horta",
@@ -6120,6 +7650,40 @@
       "hierarchy_scope_note": "只作起源脉络使用；其工艺实践细节本书未展开。"
     },
     {
+      "id": "persons:yohji-yamamoto",
+      "title": "山本耀司",
+      "name_en": "Yohji Yamamoto",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "山本耀司",
+        "Yohji Yamamoto",
+        "反时装",
+        "日本时装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1943 年出生的日本时装设计师。书说 1970 年代一批 30 岁左右的时装设计师异军突起、震撼世界时装界，到 1980 年代日本现代时装设计运动成形并迅速建立国际声望，他是其中代表。",
+      "path": "persons/yohji-yamamoto.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "procedures:re-design-method",
       "title": "再设计方法（把日用品陌生化的操作程序）",
       "name_en": "Re-design Method",
@@ -6184,6 +7748,40 @@
         }
       ],
       "hierarchy_scope_note": "作为来源出版物挂在 A.1；其八章内容分属不同 Theme，逐章摄入后再逐一挂载。"
+    },
+    {
+      "id": "publications:domus-magazine",
+      "title": "《多姆斯》",
+      "name_en": "Domus",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "多姆斯",
+        "Domus",
+        "庞蒂",
+        "设计杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "magazine",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928 年由庞蒂创办的意大利建筑与设计杂志，书说它战后「成为设计发展的重要支撑力量」，也是意大利设计评论界成形的标志。",
+      "path": "publications/domus-magazine.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_source",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "publications:honzo-zusetsu",
@@ -6316,6 +7914,40 @@
         }
       ],
       "hierarchy_scope_note": "不是一个有组织的运动名，而是对一类态度的概括。"
+    },
+    {
+      "id": "terms:anti-fashion",
+      "title": "反时装",
+      "name_en": "Anti-fashion",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "反时装",
+        "Anti-fashion",
+        "日本时装",
+        "解构"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1980 年代由山本耀司与川久保玲带动的时装潮流：颜色非常单纯、带解构味道的简朴服装，以宽松的日本和服为依据，强调纺织肌理与雕塑感，宣扬一种新的时尚理念。",
+      "path": "terms/anti-fashion.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:art-deco",
@@ -6490,6 +8122,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:bel-design",
+      "title": "美丽设计",
+      "name_en": "Bel Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美丽设计",
+        "Bel Design",
+        "意大利家具",
+        "孟菲斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利家具行业在 1960、1970 年代打出的旗号，字面意思是「美丽的设计」，以别致的款式称雄国际市场。书把索扎斯 1981 年为孟菲斯设计的书架当作这一旗号走到极端的标志性作品。",
+      "path": "terms/bel-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:city-car",
@@ -6798,6 +8464,40 @@
         }
       ],
       "hierarchy_scope_note": "后现代建筑理论反对批量生产建筑的主要依据之一。"
+    },
+    {
+      "id": "terms:danish-modern",
+      "title": "丹麦现代",
+      "name_en": "Danish Modern",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "丹麦现代",
+        "Danish Modern",
+        "丹麦设计",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "指二战期间因德国占领、边境关闭而形成的一种「纯正」丹麦设计风格：灯具、家具、玩具、家庭用品呈现自由轻松的感觉，是战前丹麦设计中没有的。书引芬·祖尔的话：「因为战争，我们才发展出纯正的丹麦设计来了。」",
+      "path": "terms/danish-modern.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:de-stijl",
@@ -7540,6 +9240,40 @@
       "hierarchy_scope_note": "技术成熟与成本高企之间的落差，决定它能否成为核心产品。"
     },
     {
+      "id": "terms:iki",
+      "title": "粹",
+      "name_en": "Iki",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "粹",
+        "iki",
+        "九鬼周造",
+        "日本美学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "aesthetic_principle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本的一种世俗审美观，日文读 iki。九鬼周造在《「粹」的结构》中从哲学高度解析，认为它包含三个本质要素：「媚态」「自尊」「达观」。",
+      "path": "terms/iki.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:industrial-design",
       "title": "工业设计",
       "name_en": "industrial design",
@@ -7677,6 +9411,108 @@
       "hierarchy_scope_note": "与「现代主义」是谱系关系：形式同源，社会目的被形式目的取代。"
     },
     {
+      "id": "terms:italian-neo-rationalism",
+      "title": "意大利新理性主义",
+      "name_en": "Italian Neo-Rationalism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "新理性主义",
+        "Neo-Rationalism",
+        "意大利设计",
+        "意识形态"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利战后用来接续 1926 年「理性主义」的设计主张，1946 年由罗杰斯撰文提出。它在别国是学术讨论，在意大利却是意识形态问题：因为法西斯政府曾支持理性主义，战后推动现代设计很容易被贴上「法西斯设计」的标签。",
+      "path": "terms/italian-neo-rationalism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:japanese-modernism",
+      "title": "日本现代设计的基本特色",
+      "name_en": "Japanese Modern Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本现代设计",
+        "基本特色",
+        "芸道",
+        "企业设计部"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "书对日本现代设计的总结：把「与日本地理、人文、社会条件相适应」的审美特征，与传统审美原则、对手工艺膜拜的「芸道」、设计组织上的「序破急」结合，形成日本现代设计的基本特色。",
+      "path": "terms/japanese-modernism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:jo-ha-kyu",
+      "title": "序破急",
+      "name_en": "Jo-ha-kyū",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "序破急",
+        "jo-ha-kyu",
+        "日本美学",
+        "结构"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "aesthetic_principle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "原用来描写日本音乐结构的创作架构，类似中国的「起承转合」，分序言、破题、急就三部分。书指出这一格局沿用到日本艺术与设计的各个方面，在建筑、规划、工业产品、平面、电影、动漫画、文学、诗歌、音乐、戏剧中不断出现。",
+      "path": "terms/jo-ha-kyu.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:jugendstil",
       "title": "青年风格",
       "name_en": "Jugendstil",
@@ -7709,6 +9545,40 @@
         }
       ],
       "hierarchy_scope_note": "只按书中德国部分的叙述界定，不并入奥地利分离派。"
+    },
+    {
+      "id": "terms:linea-italiana",
+      "title": "意大利路线",
+      "name_en": "Linea Italiana",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利路线",
+        "Linea Italiana",
+        "意大利设计",
+        "1950 年代"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1950 年代用来概括意大利产品共同面貌的说法：造型独特、色彩强烈、概念与众不同，通常具有明显的有机形式、雕塑感强，但不附加装饰细节、讲究功能。书把它当作意大利设计在国际上被认作「好的设计」典范的标签，并指出 1990 年代以后它已被「国际系」（Linea Internazionale）取代。",
+      "path": "terms/linea-italiana.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:machine-aesthetics",
@@ -7886,6 +9756,40 @@
         }
       ],
       "hierarchy_scope_note": "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
+    },
+    {
+      "id": "terms:mono-no-aware",
+      "title": "物哀",
+      "name_en": "Mono no aware",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "物哀",
+        "mono no aware",
+        "日本美学",
+        "平安时代"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "aesthetic_principle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本平安时代重要的文学审美理念，相当于中文的「触景生情」。「物」是认识感知的对象，「哀」是认识感知的主体、感情的主体；二者互相吻合时产生的和谐美感，优雅、细腻、沉静、直观。",
+      "path": "terms/mono-no-aware.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:mpv",
@@ -8544,6 +10448,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:scandinavian-design",
+      "title": "斯堪的纳维亚设计",
+      "name_en": "Scandinavian Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斯堪的纳维亚设计",
+        "Scandinavian Design",
+        "北欧设计",
+        "民主设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以斯堪的纳维亚半岛为中心、主要指芬兰、丹麦、瑞典、挪威四国的设计。书把它概括为三条的结合：现代主义的纯粹功能主义、有机形态与自然材料的广泛应用、设计上的民主思想方向。",
+      "path": "terms/scandinavian-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:second-empire-style",
       "title": "第二帝国风格",
       "name_en": "Second Empire Style",
@@ -8576,6 +10514,40 @@
         }
       ],
       "hierarchy_scope_note": "只按书中 1855–1880 的流行区间界定。"
+    },
+    {
+      "id": "terms:shibumi",
+      "title": "涩",
+      "name_en": "Shibumi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "涩",
+        "shibumi",
+        "柳宗悦",
+        "民艺运动"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "aesthetic_principle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日文汉字写作「渋」，指苦涩之中的美，主要指不完整的美；形容词 shibui，名词 shibumi。日本设计精神境界的高度在于朴实、寂静、不完美、纯粹、涩中品味、苦尽甘来。",
+      "path": "terms/shibumi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:skeleton-infill",
@@ -8988,6 +10960,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:wabi-sabi",
+      "title": "侘寂",
+      "name_en": "Wabi-sabi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "侘寂",
+        "wabi-sabi",
+        "日本美学",
+        "无常"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以接受短暂与不完美为核心的日式美学观念。日本艺术与设计审美中贯穿着侘寂之美：不完美、无常、不圆满、残缺；也可延伸指朴素、寂静、谦逊、自然。",
+      "path": "terms/wabi-sabi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:whiplash-curve",
       "title": "鞭痕曲线",
       "name_en": "Whiplash Curve",
@@ -9223,6 +11229,40 @@
       "hierarchy_scope_note": "石头幕墙、三角山墙、古典拱券入口是它的识别符号。"
     },
     {
+      "id": "works:ball-chair",
+      "title": "球椅",
+      "name_en": "Ball Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "球椅",
+        "Ball Chair",
+        "阿尼奥",
+        "玻璃纤维"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "艾洛·阿尼奥 1963 年设计的玻璃纤维球体扶手椅，开口朝前，内置软垫，被视为「把房间装进椅子」的尝试，是芬兰波普设计的代表。",
+      "path": "works/ball-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:ban-toilet-paper-roll",
       "title": "四角形卷筒卫生纸",
       "name_en": "Toilet Paper Roll with a Square Core",
@@ -9396,6 +11436,40 @@
         }
       ],
       "hierarchy_scope_note": "它的意义不在车本身，而在把「未来」变成可展示、可讨论的实物。"
+    },
+    {
+      "id": "works:butterfly-stool",
+      "title": "蝴蝶凳",
+      "name_en": "Butterfly Stool",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "蝴蝶凳",
+        "Butterfly Stool",
+        "柳宗理",
+        "金罗盘"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "柳宗理 1954 年设计的两片式胶合板凳。书说它「座位下用螺丝和铜棒把两片弯曲定型纤维板反向对称连接，造型像一对扇动的蝴蝶翅膀」，源自日本传统建筑构造，可从神道教拱门看出渊源。",
+      "path": "works/butterfly-stool.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "works:carlton-bookcase",
@@ -9703,6 +11777,40 @@
       "hierarchy_scope_note": "书中未给型号与尺寸。"
     },
     {
+      "id": "works:egg-chair",
+      "title": "蛋椅",
+      "name_en": "Egg Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "蛋椅",
+        "Egg Chair",
+        "雅各布森",
+        "SAS"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿纳·雅各布森 1958 年为哥本哈根 SAS 皇家旅馆大堂设计的扶手椅，发泡聚氨酯成型、织物包覆，是丹麦现代家具雕塑化的代表。",
+      "path": "works/egg-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:fagus-factory",
       "title": "法格斯工厂",
       "name_en": "Fagus Factory",
@@ -9735,6 +11843,40 @@
         }
       ],
       "hierarchy_scope_note": "只按书中对 1911 年厂房的描述记录。"
+    },
+    {
+      "id": "works:fiat-500",
+      "title": "菲亚特 500",
+      "name_en": "Fiat 500",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "菲亚特 500",
+        "Fiat 500",
+        "吉阿科萨",
+        "国民车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "菲亚特的微型汽车，由但丁·吉阿科萨（Dante Giacosa）设计。书内两处记述数字不同：p413 说 1936 年推出、到 1954 年售出 50 万辆；p416 说售价 8900 里拉、到 1948 年已售出 15 万辆。两说并存，本条目照录不改。",
+      "path": "works/fiat-500.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "works:ford-model-t",
@@ -9946,6 +12088,74 @@
       "hierarchy_scope_note": "作品作为方法样本，不作市场成败判断。"
     },
     {
+      "id": "works:how-high-the-moon",
+      "title": "月亮有多高",
+      "name_en": "How High the Moon",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "月亮有多高",
+        "How High the Moon",
+        "仓俣史朗",
+        "钢丝网"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "仓俣史朗 1986 年为 Cassina 设计的金属网扶手椅，用镀镍钢丝网塑造「无形之形」，是日本设计「透明感」的代表作。",
+      "path": "works/how-high-the-moon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:kikkoman-soy-sauce-bottle",
+      "title": "龟甲万酱油瓶",
+      "name_en": "Kikkoman Soy Sauce Bottle",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "龟甲万",
+        "酱油瓶",
+        "荣久庵宪司",
+        "MoMA"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "荣久庵宪司 1961 年为龟甲万设计的玻璃酱油瓶。书把它当作日本产品设计「功能 + 文化符号」的典范，并被 MoMA 列为永久藏品。",
+      "path": "works/kikkoman-soy-sauce-bottle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:kuma-cockroach-tube",
       "title": "管状捕蟑盒",
       "name_en": "Cockroach Trap as an Adhesive Tube",
@@ -9978,6 +12188,40 @@
         }
       ],
       "hierarchy_scope_note": "与 B（形式语言）相邻：管道形是形式选择，但理由来自使用场景。"
+    },
+    {
+      "id": "works:lady-chair",
+      "title": "女士椅子",
+      "name_en": "Lady Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "女士椅子",
+        "Lady Chair",
+        "扎努索",
+        "发泡橡胶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "玛柯·扎努索 1951 年为皮列里（Pirelli）设计的扶手椅，用公司新产品发泡橡胶「Gommapiuma」做软垫，钢架结构，是意大利战后「新材料家具」的开端之一。",
+      "path": "works/lady-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "works:lamborghini-countach",
@@ -10046,6 +12290,40 @@
         }
       ],
       "hierarchy_scope_note": "它把中置引擎、后驱、低车身固定为超级车的默认配置。"
+    },
+    {
+      "id": "works:lexicon-80",
+      "title": "列克辛康 80 型打字机",
+      "name_en": "Lexicon 80 Typewriter",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Lexicon 80",
+        "尼佐里",
+        "奥利维蒂",
+        "MoMA"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马赛罗·尼佐里 1948 年为奥利维蒂设计的打字机。MoMA 称它是「最美的奥利维蒂打字机」，并将其列入永久藏品。",
+      "path": "works/lexicon-80.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "works:matsuya-ginza-rebrand",
@@ -10150,6 +12428,40 @@
       "hierarchy_scope_note": "3 米车身装下四人与行李，前驱横置发动机成为行业默认方案。"
     },
     {
+      "id": "works:moka-express",
+      "title": "摩卡咖啡壶",
+      "name_en": "Moka Express",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "摩卡壶",
+        "Moka Express",
+        "比阿列提",
+        "意大利家居"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "比亚列提（Alfonso Bialetti，1888–1970）据德·庞蒂（Luigi De Ponti）专利设计的八角形铝制蒸汽咖啡壶，1933 年首次推出。书把它列为意大利最成功的产品设计之一，迄今仍在生产并在世界各国销售。",
+      "path": "works/moka-express.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:nagano-olympics-program",
       "title": "长野冬季奥运会节目册",
       "name_en": "Nagano Winter Olympics Programme",
@@ -10217,6 +12529,74 @@
       "hierarchy_scope_note": "书中未给尺寸与材料牌号。"
     },
     {
+      "id": "works:panton-chair",
+      "title": "潘顿椅",
+      "name_en": "Panton Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "潘顿椅",
+        "Panton Chair",
+        "Vitra",
+        "玻璃纤维"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "维纳·潘顿 1960 年设计、1967 年由 Vitra 量产的单体悬臂椅，世界第一件用单一材料一次成型的椅子。",
+      "path": "works/panton-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:ph-lamp",
+      "title": "PH 灯",
+      "name_en": "PH Lamp",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "PH 灯",
+        "PH 5",
+        "海宁森",
+        "路易斯·保罗森"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "保罗·海宁森 1925 年起与路易斯·保罗森合作开发的多层灯罩灯具系列，用同心灯罩把直射光转为柔和漫射，消除眩光。",
+      "path": "works/ph-lamp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:polypropylene-chair",
       "title": "聚丙烯椅",
       "name_en": "Polypropylene Chair",
@@ -10282,6 +12662,40 @@
         }
       ],
       "hierarchy_scope_note": "书中把它作为后现代建筑传达历史内容的典型。"
+    },
+    {
+      "id": "works:pratone",
+      "title": "普拉通椅",
+      "name_en": "Pratone",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "普拉通",
+        "Pratone",
+        "反设计",
+        "MoMA 1972"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1971 年由切雷蒂、德罗西、罗索（Ceretti、Derossi、Rosso）设计的大型泡沫「草地」座椅，1972 年在 MoMA「意大利：崭新的国内风光」展展出，是反设计（Anti-design）的象征物。",
+      "path": "works/pratone.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "works:proust-chair",
@@ -10551,6 +12965,74 @@
       "hierarchy_scope_note": "它是「品牌运营逻辑生成车型」的样本，也是哈耶克电动车目标落空的证据。"
     },
     {
+      "id": "works:superleggera-chair",
+      "title": "超级光椅",
+      "name_en": "Superleggera Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "超级光椅",
+        "Superleggera",
+        "庞蒂",
+        "卡西那"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "吉奥·庞蒂 1957 年设计的椅子，意大利语 superleggera 意为「超轻」。以极细的木框与藤编座面把传统「轻椅」推到结构极限，被 MoMA 收藏，是意大利路线的代表作。",
+      "path": "works/superleggera-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:the-round-chair",
+      "title": "圆椅",
+      "name_en": "The Round Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "圆椅",
+        "The Round Chair",
+        "华格纳",
+        "总统椅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "汉斯·华格纳 1949 年设计的扶手椅，靠背与扶手由一根连续木条弯成，1960 年肯尼迪与尼克松电视辩论使用后被称为「世界上最美的椅子」。",
+      "path": "works/the-round-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:thonet-chair-no-14",
       "title": "桑纳14号椅",
       "name_en": "Thonet Chair No. 14 (Konsumstuhl Nr. 14)",
@@ -10751,6 +13233,40 @@
         }
       ],
       "hierarchy_scope_note": "以历史符号的戏谑使用区别于现代主义住宅。"
+    },
+    {
+      "id": "works:vespa-scooter",
+      "title": "伟士牌小摩托车",
+      "name_en": "Vespa Scooter",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "伟士牌",
+        "Vespa",
+        "皮亚吉奥",
+        "踏板车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "皮亚吉奥（Piaggio）生产的踏板摩托车，工程师达斯卡尼奥（Corradino D'Ascanio，1891–1981）设计。书把它当作意大利「简洁、整体的流线型」的典型例子，也是战后重建期最具国际影响的产品之一。",
+      "path": "works/vespa-scooter.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "works:villa-savoye",
@@ -10979,6 +13495,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:arne-jacobsen",
+      "target": "works:egg-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:arne-jacobsen",
+      "target": "works:the-round-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:arne-jacobsen",
+      "target": "persons:hans-wegner",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:arne-jacobsen",
+      "target": "institutions:fritz-hansen",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:belle-kogan",
       "target": "institutions:idsa",
       "relation_type": "related_to",
@@ -11006,8 +13558,44 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:borge-mogensen",
+      "target": "terms:danish-modern",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:borge-mogensen",
+      "target": "persons:hans-wegner",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:brooks-stevens",
       "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:carlo-mollino",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:carlo-mollino",
+      "target": "terms:organic-functionalism",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -11087,6 +13675,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:eero-aarnio",
+      "target": "works:ball-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:eero-aarnio",
+      "target": "persons:verner-panton",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:eero-saarinen",
       "target": "institutions:knoll",
       "relation_type": "associated_institution",
@@ -11116,6 +13722,24 @@
     {
       "source": "persons:eero-saarinen",
       "target": "terms:international-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:erik-magnussen",
+      "target": "persons:arne-jacobsen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:erik-magnussen",
+      "target": "institutions:bang-olufsen",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -11168,7 +13792,52 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:finn-juhl",
+      "target": "terms:danish-modern",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:finn-juhl",
+      "target": "persons:arne-jacobsen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:florence-knoll",
+      "target": "institutions:knoll",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:franco-albini",
+      "target": "terms:italian-neo-rationalism",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:franco-albini",
+      "target": "institutions:cassina",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:franco-albini",
       "target": "institutions:knoll",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
@@ -11224,6 +13893,33 @@
     {
       "source": "persons:gilbert-rohde",
       "target": "institutions:herman-miller",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gio-ponti",
+      "target": "publications:domus-magazine",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gio-ponti",
+      "target": "works:superleggera-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gio-ponti",
+      "target": "institutions:cassina",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -11288,6 +13984,33 @@
       "source": "persons:hans-gugelot",
       "target": "terms:system-design",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-wegner",
+      "target": "works:the-round-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-wegner",
+      "target": "persons:arne-jacobsen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-wegner",
+      "target": "persons:borge-mogensen",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11377,6 +14100,51 @@
     {
       "source": "persons:ian-callum",
       "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ingvar-kamprad",
+      "target": "institutions:ikea",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ingvar-kamprad",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:isamu-kenmochi",
+      "target": "persons:riki-watanabe",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:isamu-kenmochi",
+      "target": "persons:isamu-noguchi",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:isamu-kenmochi",
+      "target": "terms:japanese-modernism",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -11519,6 +14287,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:kenji-ekuan",
+      "target": "institutions:gk-design",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:kenji-ekuan",
+      "target": "works:kikkoman-soy-sauce-bottle",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:kenji-ekuan",
+      "target": "terms:japanese-modernism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:koichi-sato",
+      "target": "terms:mono-no-aware",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:koichi-sato",
+      "target": "persons:kenya-hara",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:konstantin-grcic",
       "target": "works:chair-one",
       "relation_type": "creator_of",
@@ -11540,6 +14353,24 @@
       "source": "persons:le-corbusier",
       "target": "works:villa-savoye",
       "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:maija-isola",
+      "target": "institutions:marimekko",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:maija-isola",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11594,6 +14425,78 @@
       "source": "persons:marcello-gandini",
       "target": "institutions:bertone",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-nizzoli",
+      "target": "institutions:olivetti",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-nizzoli",
+      "target": "works:lexicon-80",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-nizzoli",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marco-zanuso",
+      "target": "works:lady-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marco-zanuso",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marco-zanuso",
+      "target": "events:italy-new-domestic-landscape-1972",
+      "relation_type": "relates_to_event",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:mario-bellini",
+      "target": "institutions:cassina",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:mario-bellini",
+      "target": "events:italy-new-domestic-landscape-1972",
+      "relation_type": "relates_to_event",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11762,6 +14665,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:poul-henningsen",
+      "target": "works:ph-lamp",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:poul-henningsen",
+      "target": "institutions:bang-olufsen",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:ralph-gilles",
       "target": "institutions:chrysler",
       "relation_type": "associated_institution",
@@ -11798,6 +14719,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:rei-kawakubo",
+      "target": "persons:yohji-yamamoto",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:rei-kawakubo",
+      "target": "terms:anti-fashion",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:renzo-piano",
       "target": "terms:high-tech-style",
       "relation_type": "associated_person",
@@ -11828,6 +14767,24 @@
       "source": "persons:richard-rogers",
       "target": "terms:high-tech-style",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:riki-watanabe",
+      "target": "persons:isamu-kenmochi",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:riki-watanabe",
+      "target": "works:butterfly-stool",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11906,6 +14863,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:shigeo-fukuda",
+      "target": "persons:kamekura-yusaku",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:shigeo-fukuda",
+      "target": "persons:tadanori-yokoo",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:shiro-kuramata",
       "target": "institutions:memphis-group",
       "relation_type": "associated_institution",
@@ -11933,9 +14908,81 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:sori-yanagi",
+      "target": "terms:mingei-movement",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:sori-yanagi",
+      "target": "works:butterfly-stool",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:sori-yanagi",
+      "target": "terms:shibumi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:stefan-wewerka",
       "target": "terms:new-german-design",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:stefano-giovannoni",
+      "target": "institutions:alessi",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:stefano-giovannoni",
+      "target": "terms:pop-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:stefano-giovannoni",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:tadanori-yokoo",
+      "target": "persons:shigeo-fukuda",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:tadanori-yokoo",
+      "target": "persons:kamekura-yusaku",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11996,6 +15043,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:toshiyuki-kita",
+      "target": "institutions:cassina",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:toshiyuki-kita",
+      "target": "persons:shiro-kuramata",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:verner-panton",
+      "target": "works:panton-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:verner-panton",
+      "target": "terms:pop-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:victor-papanek",
       "target": "terms:critical-design-theory",
       "relation_type": "related_to",
@@ -12044,6 +15127,24 @@
       "source": "persons:walter-teague",
       "target": "institutions:idsa",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:yohji-yamamoto",
+      "target": "persons:rei-kawakubo",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:yohji-yamamoto",
+      "target": "terms:anti-fashion",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12107,6 +15208,33 @@
       "source": "institutions:apple-inc",
       "target": "institutions:frog-design",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bang-olufsen",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bang-olufsen",
+      "target": "persons:poul-henningsen",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bang-olufsen",
+      "target": "institutions:ikea",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12221,6 +15349,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:cassina",
+      "target": "works:superleggera-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:cassina",
+      "target": "persons:gio-ponti",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:cassina",
+      "target": "persons:franco-albini",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:chrysler",
       "target": "institutions:general-motors",
       "relation_type": "related_to",
@@ -12275,6 +15430,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:ergonomi-design-gruppen",
+      "target": "persons:victor-papanek",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ergonomi-design-gruppen",
+      "target": "terms:ergonomics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ergonomi-design-gruppen",
+      "target": "institutions:ikea",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:fiat",
+      "target": "works:fiat-500",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:fiat",
+      "target": "persons:giorgetto-giugiaro",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:fiat",
+      "target": "institutions:bertone",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:ford-motor-company",
       "target": "works:ford-model-t",
       "relation_type": "related_to",
@@ -12287,6 +15496,33 @@
       "source": "institutions:ford-motor-company",
       "target": "works:ford-mustang",
       "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:fritz-hansen",
+      "target": "works:egg-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:fritz-hansen",
+      "target": "works:the-round-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:fritz-hansen",
+      "target": "persons:arne-jacobsen",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12332,6 +15568,33 @@
       "source": "institutions:general-motors",
       "target": "persons:harley-earl",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:gk-design",
+      "target": "persons:kenji-ekuan",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:gk-design",
+      "target": "works:kikkoman-soy-sauce-bottle",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:gk-design",
+      "target": "works:butterfly-stool",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12401,6 +15664,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:ikea",
+      "target": "persons:ingvar-kamprad",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ikea",
+      "target": "terms:scandinavian-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ikea",
+      "target": "institutions:bang-olufsen",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ikea",
+      "target": "persons:victor-papanek",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:italdesign",
       "target": "persons:giorgetto-giugiaro",
       "relation_type": "associated_person",
@@ -12412,6 +15711,24 @@
     {
       "source": "institutions:italdesign",
       "target": "institutions:pininfarina",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:kartell",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:kartell",
+      "target": "persons:stefano-giovannoni",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -12440,6 +15757,51 @@
       "source": "institutions:lamborghini",
       "target": "works:lamborghini-countach",
       "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:lego",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:lego",
+      "target": "institutions:ikea",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:marimekko",
+      "target": "persons:maija-isola",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:marimekko",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:marimekko",
+      "target": "institutions:ikea",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12491,6 +15853,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:nokia",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:nokia",
+      "target": "institutions:sony",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:olivetti",
+      "target": "persons:marcello-nizzoli",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:olivetti",
+      "target": "works:lexicon-80",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:olivetti",
+      "target": "persons:ettore-sottsass",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:pininfarina",
       "target": "institutions:italdesign",
       "relation_type": "related_to",
@@ -12512,6 +15919,33 @@
       "source": "institutions:rat-fur-formgebung",
       "target": "institutions:if-design-forum",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:sony",
+      "target": "terms:japanese-modernism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:sony",
+      "target": "works:toyota-prius",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:sony",
+      "target": "institutions:nokia",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12653,6 +16087,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:ball-chair",
+      "target": "persons:eero-aarnio",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ball-chair",
+      "target": "works:panton-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ball-chair",
+      "target": "terms:pop-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:ban-toilet-paper-roll",
       "target": "persons:shigeru-ban",
       "relation_type": "created_by",
@@ -12710,6 +16171,33 @@
       "source": "works:buick-y-job",
       "target": "terms:concept-car",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:butterfly-stool",
+      "target": "persons:sori-yanagi",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:butterfly-stool",
+      "target": "institutions:gk-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:butterfly-stool",
+      "target": "terms:mingei-movement",
+      "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12869,6 +16357,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:egg-chair",
+      "target": "persons:arne-jacobsen",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:egg-chair",
+      "target": "institutions:fritz-hansen",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:egg-chair",
+      "target": "works:the-round-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:fiat-500",
+      "target": "persons:giorgetto-giugiaro",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:fiat-500",
+      "target": "works:vespa-scooter",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:fiat-500",
+      "target": "institutions:fiat",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:ford-model-t",
       "target": "terms:styling",
       "relation_type": "related_to",
@@ -12932,6 +16474,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:how-high-the-moon",
+      "target": "persons:shiro-kuramata",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:how-high-the-moon",
+      "target": "institutions:cassina",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:how-high-the-moon",
+      "target": "terms:wabi-sabi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:kikkoman-soy-sauce-bottle",
+      "target": "persons:kenji-ekuan",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:kikkoman-soy-sauce-bottle",
+      "target": "institutions:gk-design",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:kikkoman-soy-sauce-bottle",
+      "target": "works:lexicon-80",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:kuma-cockroach-tube",
       "target": "persons:kengo-kuma",
       "relation_type": "created_by",
@@ -12941,6 +16537,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:lady-chair",
+      "target": "persons:marco-zanuso",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lady-chair",
+      "target": "terms:linea-italiana",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:lamborghini-countach",
       "target": "persons:marcello-gandini",
       "relation_type": "created_by",
@@ -12971,6 +16585,33 @@
       "source": "works:lamborghini-miura",
       "target": "institutions:lamborghini",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lexicon-80",
+      "target": "persons:marcello-nizzoli",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lexicon-80",
+      "target": "institutions:olivetti",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lexicon-80",
+      "target": "works:kikkoman-soy-sauce-bottle",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13004,6 +16645,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:moka-express",
+      "target": "terms:linea-italiana",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:moka-express",
+      "target": "institutions:fiat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:noguchi-coffee-table",
       "target": "persons:isamu-noguchi",
       "relation_type": "created_by",
@@ -13016,6 +16675,51 @@
       "source": "works:noguchi-coffee-table",
       "target": "institutions:herman-miller",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:panton-chair",
+      "target": "persons:verner-panton",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:panton-chair",
+      "target": "works:ball-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:panton-chair",
+      "target": "terms:pop-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ph-lamp",
+      "target": "persons:poul-henningsen",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ph-lamp",
+      "target": "terms:scandinavian-design",
+      "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13043,6 +16747,33 @@
       "source": "works:portland-building",
       "target": "persons:michael-graves",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:pratone",
+      "target": "terms:radical-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:pratone",
+      "target": "events:italy-new-domestic-landscape-1972",
+      "relation_type": "relates_to_event",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:pratone",
+      "target": "terms:bel-design",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13088,6 +16819,60 @@
       "source": "works:smart-fortwo",
       "target": "institutions:mercedes-benz",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:superleggera-chair",
+      "target": "persons:gio-ponti",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:superleggera-chair",
+      "target": "institutions:cassina",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:superleggera-chair",
+      "target": "terms:linea-italiana",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:the-round-chair",
+      "target": "persons:hans-wegner",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:the-round-chair",
+      "target": "institutions:fritz-hansen",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:the-round-chair",
+      "target": "works:egg-chair",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13157,6 +16942,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:vespa-scooter",
+      "target": "works:fiat-500",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:vespa-scooter",
+      "target": "terms:streamlined-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:vespa-scooter",
+      "target": "institutions:fiat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:vitra-design-museum",
       "target": "institutions:vitra",
       "relation_type": "associated_work",
@@ -13220,6 +17032,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:domus-magazine",
+      "target": "persons:gio-ponti",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:domus-magazine",
+      "target": "events:milan-triennale",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:domus-magazine",
+      "target": "terms:italian-neo-rationalism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:anti-design",
       "target": "persons:ettore-sottsass",
       "relation_type": "associated_person",
@@ -13232,6 +17071,24 @@
       "source": "terms:anti-design",
       "target": "works:carlton-bookcase",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anti-fashion",
+      "target": "persons:yohji-yamamoto",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anti-fashion",
+      "target": "persons:rei-kawakubo",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13258,6 +17115,24 @@
     {
       "source": "terms:automotive-styling",
       "target": "terms:family-sedan",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bel-design",
+      "target": "institutions:memphis-group",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bel-design",
+      "target": "terms:radical-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -13358,6 +17233,33 @@
       "source": "terms:critical-regionalism",
       "target": "terms:postmodern-design",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:danish-modern",
+      "target": "persons:borge-mogensen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:danish-modern",
+      "target": "persons:hans-wegner",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:danish-modern",
+      "target": "persons:finn-juhl",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13544,6 +17446,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:iki",
+      "target": "terms:wabi-sabi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:iki",
+      "target": "terms:pop-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:international-style",
       "target": "terms:modernism",
       "relation_type": "related_to",
@@ -13562,6 +17482,96 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:italian-neo-rationalism",
+      "target": "persons:franco-albini",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:italian-neo-rationalism",
+      "target": "terms:anti-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:japanese-modernism",
+      "target": "terms:wabi-sabi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:japanese-modernism",
+      "target": "terms:jo-ha-kyu",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:japanese-modernism",
+      "target": "institutions:gk-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:japanese-modernism",
+      "target": "institutions:sony",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:jo-ha-kyu",
+      "target": "terms:wabi-sabi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:linea-italiana",
+      "target": "terms:organic-functionalism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:linea-italiana",
+      "target": "works:superleggera-chair",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:linea-italiana",
+      "target": "persons:gio-ponti",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:management-of-constraints",
       "target": "persons:dino-dini",
       "relation_type": "introduced_by",
@@ -13574,6 +17584,24 @@
       "source": "terms:marketing-mix",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mono-no-aware",
+      "target": "terms:wabi-sabi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mono-no-aware",
+      "target": "persons:koichi-sato",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -13814,6 +17842,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:scandinavian-design",
+      "target": "terms:danish-modern",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:scandinavian-design",
+      "target": "persons:alvar-aalto",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:scandinavian-design",
+      "target": "institutions:ikea",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:shibumi",
+      "target": "persons:sori-yanagi",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:shibumi",
+      "target": "terms:mingei-movement",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:styling",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
@@ -13931,6 +18004,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:wabi-sabi",
+      "target": "terms:shibumi",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wabi-sabi",
+      "target": "terms:emptiness",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:britain-can-make-it-1946",
       "target": "persons:ernest-race",
       "relation_type": "associated_person",
@@ -13943,6 +18034,24 @@
       "source": "events:britain-can-make-it-1946",
       "target": "institutions:design-council-uk",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:design-in-scandinavia-1954",
+      "target": "terms:scandinavian-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:design-in-scandinavia-1954",
+      "target": "persons:maija-isola",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -14030,6 +18139,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:home-exhibition-1917",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:home-exhibition-1917",
+      "target": "events:stockholm-exhibition-1930",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:interstate-highway-act-1956",
       "target": "terms:automotive-styling",
       "relation_type": "related_to",
@@ -14057,6 +18184,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:milan-triennale",
+      "target": "publications:domus-magazine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:milan-triennale",
+      "target": "persons:gio-ponti",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:milan-triennale",
+      "target": "works:butterfly-stool",
+      "relation_type": "relates_to_event",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:milan-triennale",
+      "target": "terms:bel-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:munich-olympics-1972",
       "target": "persons:otl-aicher",
       "relation_type": "associated_person",
@@ -14069,6 +18232,33 @@
       "source": "events:munich-olympics-1972",
       "target": "events:symbol-signs-1974",
       "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:new-york-worlds-fair-1939",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:new-york-worlds-fair-1939",
+      "target": "persons:alvar-aalto",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:new-york-worlds-fair-1939",
+      "target": "events:stockholm-exhibition-1930",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -14102,6 +18292,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:stockholm-exhibition-1930",
+      "target": "events:home-exhibition-1917",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:stockholm-exhibition-1930",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:symbol-signs-1974",
       "target": "institutions:bcg",
       "relation_type": "hosted_by",
@@ -14113,6 +18321,33 @@
     {
       "source": "events:symbol-signs-1974",
       "target": "terms:new-york-school",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:tokyo-olympics-1964",
+      "target": "persons:kamekura-yusaku",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:tokyo-olympics-1964",
+      "target": "persons:tanaka-ikko",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:tokyo-olympics-1964",
+      "target": "terms:japanese-modernism",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -14282,6 +18517,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:scandinavian-design",
+      "target": "institutions:ikea",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:alchimia-studio",
       "target": "institutions:memphis-group",
       "relation_type": "successor_of",
@@ -14294,6 +18538,24 @@
       "source": "persons:william-morris",
       "target": "institutions:morris-and-company",
       "relation_type": "operates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:eero-aarnio",
+      "target": "works:ball-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
+      "target": "works:ball-chair",
+      "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -14336,6 +18598,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:sori-yanagi",
+      "target": "works:butterfly-stool",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mingei-movement",
+      "target": "works:butterfly-stool",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:joseph-paxton",
       "target": "works:crystal-palace",
       "relation_type": "creator_of",
@@ -14372,6 +18652,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:arne-jacobsen",
+      "target": "works:egg-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:naoto-fukasawa",
       "target": "works:fukasawa-tea-bag",
       "relation_type": "creator_of",
@@ -14390,8 +18679,53 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:shiro-kuramata",
+      "target": "works:how-high-the-moon",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:kenji-ekuan",
+      "target": "works:kikkoman-soy-sauce-bottle",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:kengo-kuma",
       "target": "works:kuma-cockroach-tube",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marco-zanuso",
+      "target": "works:lady-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:linea-italiana",
+      "target": "works:lady-chair",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-nizzoli",
+      "target": "works:lexicon-80",
       "relation_type": "creator_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -14417,8 +18751,80 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:verner-panton",
+      "target": "works:panton-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
+      "target": "works:panton-chair",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:poul-henningsen",
+      "target": "works:ph-lamp",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:scandinavian-design",
+      "target": "works:ph-lamp",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:radical-design",
+      "target": "works:pratone",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:masahiko-sato",
       "target": "works:sato-passport-stamp",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gio-ponti",
+      "target": "works:superleggera-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:linea-italiana",
+      "target": "works:superleggera-chair",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-wegner",
+      "target": "works:the-round-chair",
       "relation_type": "creator_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -14447,6 +18853,15 @@
       "source": "institutions:knoll",
       "target": "works:tulip-chair",
       "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:streamlined-design",
+      "target": "works:vespa-scooter",
+      "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -14534,6 +18949,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:gk-design",
+      "target": "terms:japanese-modernism",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:sony",
+      "target": "terms:japanese-modernism",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:superleggera-chair",
+      "target": "terms:linea-italiana",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:dino-dini",
       "target": "terms:management-of-constraints",
       "relation_type": "introducer_of",
@@ -14606,6 +19048,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:ikea",
+      "target": "terms:scandinavian-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:coldspot-refrigerator",
       "target": "terms:styling",
       "relation_type": "instantiates",
@@ -14617,6 +19068,15 @@
     {
       "source": "works:cuisinart-food-processor",
       "target": "terms:universal-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:scandinavian-design",
+      "target": "events:design-in-scandinavia-1954",
       "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -15077,6 +19537,22 @@
         "path": "topics/c1-11-national-design-histories.md"
       },
       {
+        "id": "c1-12-italy-japan-nordic",
+        "code": "c1-12-italy-japan-nordic",
+        "title": "意大利、日本、北欧为何各自走出不同的现代设计道路？",
+        "name_en": "Why Did Italy, Japan and the Nordic Countries Take Different Paths into Modern Design?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "D",
+          "B"
+        ],
+        "summary": "",
+        "path": "topics/c1-12-italy-japan-nordic.md"
+      },
+      {
         "id": "c1-2-postwar-japan-industry-and-mingei",
         "code": "c1-2-postwar-japan-industry-and-mingei",
         "title": "战后日本的设计为何分裂为「生活文化」与「经济」两条路线？",
@@ -15280,31 +19756,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 320,
-    "total_links": 415,
-    "relation_index_total": 1566,
-    "skipped_non_unit_relations": 1151,
+    "total_nodes": 394,
+    "total_links": 631,
+    "relation_index_total": 2044,
+    "skipped_non_unit_relations": 1413,
     "by_type": {
-      "person": 122,
-      "institution": 39,
+      "person": 149,
+      "institution": 52,
       "place": 0,
-      "work": 55,
-      "publication": 3,
-      "term": 82,
+      "work": 70,
+      "publication": 4,
+      "term": 94,
       "procedure": 1,
-      "event": 18
+      "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 320,
-      "dimension_assigned": 320,
-      "theme_assigned": 320,
-      "topic_assigned": 320
+      "domain_assigned": 394,
+      "dimension_assigned": 394,
+      "theme_assigned": 394,
+      "topic_assigned": 394
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 28
+      "topics": 29
     }
   }
 }
