@@ -28,14 +28,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch07"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p324、p327–p328 款式设计与年度改型"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch09"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-03
 confidence: high
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -55,6 +62,10 @@ topic_memberships:
     role: term_anchor
     primary: false
     scope_note: "第七章补拉姆斯「设计的罪恶」之评、纳德对 Corvair 的揭露与召回制度。"
+  - topic: topics/c1-10-automotive-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "第九章补汽车业的具体机制：造型分工、厄尔与斯隆的制度化、反对方的证据。"
 hierarchy_scope_note: "既是第一章的概念界定，也是第六章的产业机制史；不作设计学一般理论的定论。"
 tags: [汽车设计, 消费主义, 形式主义]
 relations:
@@ -70,7 +81,7 @@ relations:
     relation_type: related_to
     claim_id: c-styling-vs-design
     note: "式样化是废止制的技术手段"
-    confidence: medium
+    confidence: high
     relation_source: explicit
 ---
 ## 描述
@@ -92,6 +103,14 @@ relations:
 - **设计伦理的靶子**：拉姆斯 1970 年代即指美国式「有计划废止制」是「设计的罪恶」，并提倡「可持续设计」；这是德国理性传统与美国商业逻辑的正面冲突。
 - **安全代价**：拉尔夫·纳德《任何速度都不安全》（1965）以通用 Corvair（1960–1963）为案例，用数据证明其设计缺陷导致翻车，称其为「20 世纪工业生产中最严重的不负责任行为」。
 - **制度后果**：1966 年美国设国家公路交通安全管理局、颁布《国家交通及机动车安全法》，建立汽车召回制度；这是美国联邦政府第一次以法规直接影响汽车公司的设计投入方向。
+
+### 王受之《世界现代设计史》第九章的补充
+
+- **分工前提**：汽车设计只针对车身造型与内饰，美国称 styling，设计师称 stylist；底盘、动力与安全结构不在其职权内。
+- **制度化过程**：哈利·厄尔 1920 年代任通用设计副总裁，1927 年设计 LaSalle；斯隆随即委任其统管通用旗下品牌，并把「每年改型」写入公司制度。
+- **具体手法**：年度换型、尾鳍加长、镀铬增加、色彩更新，使旧车在心理上而非物理上过时；1955 年 Eldorado Brougham 是这一逻辑的极致。
+- **反对方的证据**：大众 1959 年在美广告以「我们不为改变而改变」为卖点；帕卡德 1960 年《浪费的制造者》系统批评该制度，并引尼尔森「设计是通过改变做出贡献」。
+- **退潮**：1970 年代石油危机后大而长的车型失势，年度改型的物质基础被削弱，家庭轿车转向节能与实用。
 
 ## 在层级体系中的位置
 

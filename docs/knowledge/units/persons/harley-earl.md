@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch06"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p327–p331 厄尔与通用造型部"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch09"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "汽车造型部门与概念车的开创者。"
+  - topic: topics/c1-10-automotive-design.md
+    role: key_person
+    primary: false
+    scope_note: "第九章补其在汽车业的制度性角色：概念车、镀镍保险杠与年度改型。"
 hierarchy_scope_note: "只覆盖通用造型部与概念车方法。"
 tags: [厄尔, 通用汽车, 概念车, 尾鳍]
 relations:
@@ -58,6 +69,14 @@ relations:
 - **作品**：1953 年雪佛兰克尔维特跑车（迄今仍被视为「最佳美国跑车」）、别克 Y-Job、雪佛兰 Nomad、凯迪拉克 Eldorado Brougham、1950 年代几乎所有别克车。
 - **创新**：回绕式车窗雨刷、硬顶轿车、双色油漆车身、四个一组的车头灯系统、尾鳍设计。
 - **信念**：汽车外形是吸引消费者重要因素，汽车既要好用也要好看。
+
+### 王受之《世界现代设计史》第九章的补充
+
+- **职位**：1920 年代出任通用汽车设计副总裁，是第一位进入企业高层的造型师，把造型从附属工序提升为独立部门职能。
+- **LaSalle**：1927 年设计 LaSalle，把欧洲轿跑车的比例带入中价车，成为通用造型制度的起点。
+- **概念车**：1938/1939 年设计 Buick Y-Job，被公认为全球第一款概念车。
+- **镀镍保险杠**：1948 年起在凯迪拉克上使用厚重镀镍保险杠，把军事工业的金属感引入民用造型。
+- **晚期作品**：1955 年 Eldorado Brougham 以尾鳍、镀镍与宽内舱把「款式设计」推向极致。
 
 ## 在层级体系中的位置
 

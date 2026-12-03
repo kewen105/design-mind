@@ -241,6 +241,40 @@
       "hierarchy_scope_note": "事件作为证据节点，不作历史分期。"
     },
     {
+      "id": "events:interstate-highway-act-1956",
+      "title": "州际与国防公路法案（1956）",
+      "name_en": "Interstate and Defense Highways Act",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "州际公路",
+        "1956",
+        "郊区化",
+        "高速公路"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "policy_event",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1956 年艾森豪威尔签署的「州际与国防公路法案」，把高速公路网铺向全美，是战后美国汽车造型与社会空间结构的前提。",
+      "path": "events/interstate-highway-act-1956.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "它把「大而长」的造型偏好变成有基础设施支撑的必然。"
+    },
+    {
       "id": "events:italy-new-domestic-landscape-1972",
       "title": "「意大利：新的国内景观」大展（1972）",
       "name_en": "Italy: The New Domestic Landscape",
@@ -272,6 +306,40 @@
         }
       ],
       "hierarchy_scope_note": "在介绍主流设计的同时，重点介绍激进设计师与作品。"
+    },
+    {
+      "id": "events:oil-crisis-1973",
+      "title": "1970 年代石油危机",
+      "name_en": "1970s Oil Crisis",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "石油危机",
+        "1973",
+        "节能",
+        "分界线"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "economic_event",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1970 年代石油危机，本书作为汽车设计的分界线：此前虚张声势的豪车退场，实用紧凑车与日本车登台（具体年份书中只称 1970 年代，此处取通行的 1973 年）。",
+      "path": "events/oil-crisis-1973.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "它不是单一事件，而是一段持续影响造型与动力选择的价格冲击。"
     },
     {
       "id": "events:pritt-igoe-demolition-1972",
@@ -548,6 +616,108 @@
       "hierarchy_scope_note": "不覆盖其全部客户名单。"
     },
     {
+      "id": "institutions:bertone",
+      "title": "博通集团",
+      "name_en": "Bertone",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "博通",
+        "Bertone",
+        "都灵",
+        "BAT"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_studio",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "博通集团（Groupe Bertone），1912 年由乔万尼·博通创办于都灵，意大利三家最著名的汽车设计公司之一，2010 年代破产。",
+      "path": "institutions/bertone.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "它以「家族基因」见长，也因家族经营而终止。"
+    },
+    {
+      "id": "institutions:bmc",
+      "title": "英国汽车公司（BMC）",
+      "name_en": "British Motor Corporation",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "BMC",
+        "英国汽车公司",
+        "奥斯汀",
+        "Mini"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国汽车公司（British Motor Corporation，BMC），1952 年由奥斯汀与诺菲尔德车厂合并组成，总部设长桥，Mini 的生产者。",
+      "path": "institutions/bmc.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "它的历史几乎就是英国汽车工业从领先到失守的缩影。"
+    },
+    {
+      "id": "institutions:bmw",
+      "title": "宝马汽车公司",
+      "name_en": "BMW",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "宝马",
+        "BMW",
+        "Isetta",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "巴伐利亚发动机制造厂（Bayerische Motoren Werke AG），1916 年成立，创办人弗朗茨·约瑟夫·珀普。",
+      "path": "institutions/bmw.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "其设计史是「工程品牌如何学会造型语言」的样本。"
+    },
+    {
       "id": "institutions:braun",
       "title": "布劳恩公司",
       "name_en": "Braun GmbH",
@@ -581,6 +751,40 @@
         }
       ],
       "hierarchy_scope_note": "不覆盖其 1990 年代以后被吉列收购等产权变动（书中未涉及）。"
+    },
+    {
+      "id": "institutions:chrysler",
+      "title": "克莱斯勒集团",
+      "name_en": "Chrysler Group",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "克莱斯勒",
+        "Chrysler",
+        "道奇",
+        "普利茅斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克莱斯勒集团，1925 年由沃尔特·克莱斯勒创办，曾与福特、通用并称美国汽车工业三大巨头，现属菲亚特集团。",
+      "path": "institutions/chrysler.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "其兴衰把「造型创新」「制度成本」「全球化并购」三件事串在一起。"
     },
     {
       "id": "institutions:deutscher-werkbund",
@@ -621,6 +825,40 @@
       "hierarchy_scope_note": "只覆盖 1907 年成立及与贝伦斯的关系。"
     },
     {
+      "id": "institutions:ford-motor-company",
+      "title": "福特汽车公司",
+      "name_en": "Ford Motor Company",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "福特",
+        "Ford",
+        "T 型车",
+        "流水线"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国三大车厂之一，以 T 型车与流水线确立 20 世纪汽车工业范式，其设计部门长期高度保密。",
+      "path": "institutions/ford-motor-company.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "其设计部门长期高度保密，产品由母公司设计师开发。"
+    },
+    {
       "id": "institutions:general-motors",
       "title": "通用汽车公司",
       "name_en": "General Motors",
@@ -633,10 +871,10 @@
         "厄尔",
         "造型部"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "company",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1918 年由几家独立汽车厂商合并成立的美国汽车公司，在斯隆与厄尔手里建立驻厂造型部门、五品牌价格分层与逐年改型机制，成为「式样化」与「有计划废止制」的源头企业。",
       "path": "institutions/general-motors.md",
@@ -649,6 +887,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-10-automotive-design.md",
           "role": "key_institution"
         }
       ],
@@ -797,6 +1039,40 @@
       "hierarchy_scope_note": "只覆盖协会谱系与规模，不展开今日运营。"
     },
     {
+      "id": "institutions:italdesign",
+      "title": "意大利设计公司",
+      "name_en": "Italdesign",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "Italdesign",
+        "意大利设计",
+        "乔治亚罗",
+        "Golf"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_studio",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Italdesign-Giugiaro S.p.A.（简称「意大利设计」），1968 年成立于都灵市郊，意大利独立设计与工程公司。",
+      "path": "institutions/italdesign.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "它的结局说明独立事务所最终被车厂吸收。"
+    },
+    {
       "id": "institutions:knoll",
       "title": "诺尔公司",
       "name_en": "Knoll",
@@ -868,6 +1144,40 @@
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
     },
     {
+      "id": "institutions:lamborghini",
+      "title": "兰博基尼汽车公司",
+      "name_en": "Automobili Lamborghini",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "兰博基尼",
+        "Lamborghini",
+        "超级车",
+        "费鲁西欧"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "兰博基尼汽车公司（Automobili Lamborghini S.p.A.），1963 年由费鲁西欧·兰博基尼创办于圣亚加塔·波隆尼，现为大众集团旗下奥迪子公司。",
+      "path": "institutions/lamborghini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "其历史是「设计极强、经营极弱」的极端案例。"
+    },
+    {
       "id": "institutions:memphis-group",
       "title": "孟菲斯集团",
       "name_en": "The Memphis Group",
@@ -899,6 +1209,40 @@
         }
       ],
       "hierarchy_scope_note": "1988 年宣告结束；成员横跨建筑、产品、平面。"
+    },
+    {
+      "id": "institutions:mercedes-benz",
+      "title": "梅赛德斯-奔驰",
+      "name_en": "Mercedes-Benz",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "奔驰",
+        "Mercedes-Benz",
+        "安全车身",
+        "感性的单纯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "梅赛德斯-奔驰，德国豪华品牌；1960 年代以安全车身与赛事建立声望，1990 年代并购克莱斯勒，2000 年代主导 Smart 合资。",
+      "path": "institutions/mercedes-benz.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "其在本书中出现三次：安全、Smart 合资、设计语言转型。"
     },
     {
       "id": "institutions:morris-and-company",
@@ -1005,6 +1349,74 @@
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
     },
     {
+      "id": "institutions:pininfarina",
+      "title": "平尼法里纳",
+      "name_en": "Pininfarina",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "平尼法里纳",
+        "Pininfarina",
+        "独立设计事务所",
+        "风洞"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_studio",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "平尼法里纳（Pininfarina S.p.A.），1930 年创办于意大利坎比亚诺，意大利独立汽车设计公司，2011 年停止制造汽车、专注设计业务。",
+      "path": "institutions/pininfarina.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "家族三代经营与「技术投入」是它的两条主线，也是它失稳的原因。"
+    },
+    {
+      "id": "institutions:toyota",
+      "title": "丰田汽车公司",
+      "name_en": "Toyota Motor Corporation",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "丰田",
+        "Toyota",
+        "丰田喜一郎",
+        "Lexus"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丰田汽车公司，1937 年成立，隶属三井财团，创办人丰田喜一郎（1894–1952）。",
+      "path": "institutions/toyota.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "其路径是「先学福特的生产管理，再自建高端品牌与技术路线」。"
+    },
+    {
       "id": "institutions:umeda-hospital",
       "title": "梅田医院",
       "name_en": "Umeda Hospital",
@@ -1070,6 +1482,40 @@
         }
       ],
       "hierarchy_scope_note": "只取 1920–1930 年办学事实。"
+    },
+    {
+      "id": "institutions:volkswagen",
+      "title": "大众汽车",
+      "name_en": "Volkswagen",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "大众",
+        "Volkswagen",
+        "甲壳虫",
+        "Golf"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automaker",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大众汽车，国民车计划的产物，战后由英占当局恢复生产甲壳虫，1970 年代以 Golf 完成前驱水冷转型。",
+      "path": "institutions/volkswagen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "它同时是「制度性反废止」与「委托外部设计」两种姿态的持有者。"
     },
     {
       "id": "institutions:yoshuku",
@@ -1171,6 +1617,39 @@
         }
       ],
       "hierarchy_scope_note": "只取反装饰理论与其建筑立场。"
+    },
+    {
+      "id": "persons:alec-issigonis",
+      "title": "亚历克·伊西格尼斯",
+      "name_en": "Alec Issigonis",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "伊西格尼斯",
+        "Mini",
+        "前轮驱动"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国汽车设计师（1906–1988，生卒年据通行资料），Mini 的作者；1956 年苏伊士运河危机后受 BMC 委托主持微型车研发。",
+      "path": "persons/alec-issigonis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其方法（前驱＋横置发动机＋四轮推至四角）成为此后所有小型车的默认布局。"
     },
     {
       "id": "persons:alessandro-mendini",
@@ -1482,6 +1961,39 @@
       "hierarchy_scope_note": "只取格拉斯哥时期的建筑与室内。"
     },
     {
+      "id": "persons:chris-bangle",
+      "title": "克里斯·班戈",
+      "name_en": "Chris Bangle",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "克里斯·班戈",
+        "宝马",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国汽车设计师（1956–），1992 年成为 BMW 集团首位美国籍设计总监，被视为新一代设计师走上主舞台的转折点。",
+      "path": "persons/chris-bangle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其争议本身说明造型评价与工程、市场判断的错位。"
+    },
+    {
       "id": "persons:christopher-dresser",
       "title": "克里斯托弗·德莱赛",
       "name_en": "Christopher Dresser",
@@ -1617,6 +2129,39 @@
         }
       ],
       "hierarchy_scope_note": "只取 1925 年展、无线电城与包装设计。"
+    },
+    {
+      "id": "persons:edward-welburn",
+      "title": "小爱德华·维尔本",
+      "name_en": "Edward T. Welburn Jr.",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "小爱德华·维尔本",
+        "通用汽车",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "小爱德华·维尔本（1950–），2005 年起任通用汽车国际设计部副总监，是通用史上第六位设计总监。",
+      "path": "persons/edward-welburn.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其案例说明大厂的设计权如何被组织成跨国网络。"
     },
     {
       "id": "persons:eero-saarinen",
@@ -1890,6 +2435,72 @@
       "hierarchy_scope_note": "只覆盖与赫尔曼·米勒的合作及 EOG 系列。"
     },
     {
+      "id": "persons:giorgetto-giugiaro",
+      "title": "乔吉托·乔治亚罗",
+      "name_en": "Giorgetto Giugiaro",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "乔治亚罗",
+        "Italdesign",
+        "世纪汽车设计师"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利汽车设计师（1938–），Italdesign 创始人之一，1999 年被「全球汽车遴选基金会」命名为「世纪汽车设计师」。",
+      "path": "persons/giorgetto-giugiaro.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其路径说明独立事务所如何同时服务高档跑车与低价日用车。"
+    },
+    {
+      "id": "persons:gorden-wagner",
+      "title": "哥顿·华格纳",
+      "name_en": "Gorden Wagener",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "哥顿·华格纳",
+        "奔驰",
+        "感性的单纯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "梅赛德斯-奔驰设计总监（2008 年起，1968–），历任中最年轻的一位，提出「感性的单纯」（Sensual Purity）设计语言。",
+      "path": "persons/gorden-wagner.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其方法是把「简洁」从风格口号转为品牌转型的执行语言。"
+    },
+    {
       "id": "persons:hans-gugelot",
       "title": "汉斯·古格洛特",
       "name_en": "Hans Gugelot",
@@ -1937,10 +2548,10 @@
         "概念车",
         "尾鳍"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "automotive_stylist",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "美国第一位升任全国性大企业高级主管的设计师（1893–1969），通用汽车造型部主管与副总裁，把黏土模型、概念车与年度改型变成汽车工业的标准工具。",
       "path": "persons/harley-earl.md",
@@ -1953,6 +2564,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-10-automotive-design.md",
           "role": "key_person"
         }
       ],
@@ -2134,6 +2749,39 @@
       "hierarchy_scope_note": "只取工作同盟与标准化辩论的事实。"
     },
     {
+      "id": "persons:ian-callum",
+      "title": "伊安·卡伦",
+      "name_en": "Ian Callum",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "伊安·卡伦",
+        "捷豹",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "捷豹汽车设计总监（1999 年起，1954–），英国汽车设计师。",
+      "path": "persons/ian-callum.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其主张「不做中庸的车」，是英国车厂在失去所有权后仍保留设计个性的例证。"
+    },
+    {
       "id": "persons:ichimura-tsugio",
       "title": "市村次夫",
       "name_en": "Tsugio Ichimura",
@@ -2231,6 +2879,39 @@
         }
       ],
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
+    },
+    {
+      "id": "persons:j-mays",
+      "title": "J. 梅斯",
+      "name_en": "J Mays",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "J. 梅斯",
+        "福特",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "福特汽车设计总监（1954–），毕业于帕萨迪纳艺术中心设计学院（ACCD），曾在奥迪与大众任职。",
+      "path": "persons/j-mays.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其价值在组织能力：把八个品牌的设计语言重新排布。"
     },
     {
       "id": "persons:jacques-emile-ruhlmann",
@@ -2770,6 +3451,40 @@
       "hierarchy_scope_note": "只取包豪斯时期与钢管家具谱系。"
     },
     {
+      "id": "persons:marcello-gandini",
+      "title": "马赛罗·甘蒂尼",
+      "name_en": "Marcello Gandini",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "马赛罗·甘蒂尼",
+        "博通",
+        "Miura",
+        "Countach"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利汽车设计师（1938–），1965–1980 年在博通工作 14 年并任首席设计师，兰博基尼 Miura、Countach 等车型的作者。",
+      "path": "persons/marcello-gandini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "他把「结构、装配、机械性能」当作造型依据，而非潮流风格。"
+    },
+    {
       "id": "persons:mary-quant",
       "title": "玛丽·匡特",
       "name_en": "Mary Quant",
@@ -3077,6 +3792,39 @@
       "hierarchy_scope_note": "主导航 A.3；与 B（形式语言）相关，但本书谈的是行为而非造型。"
     },
     {
+      "id": "persons:nicolas-hayek",
+      "title": "尼古拉斯·哈耶克",
+      "name_en": "Nicolas Hayek",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "哈耶克",
+        "斯沃琪",
+        "Smart"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "entrepreneur",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞士 SMH（斯沃琪）公司首席执行官（1928–2010），Smart 城市车的构想者与推动者。",
+      "path": "persons/nicolas-hayek.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其案例说明「品牌运营逻辑」可以直接生成一个汽车品类。"
+    },
+    {
       "id": "persons:nishiyama-umezo",
       "title": "西山卯三",
       "name_en": "Umezo Nishiyama",
@@ -3347,6 +4095,39 @@
         }
       ],
       "hierarchy_scope_note": "同一个人先后站在国际主义与后现代两个阵营，是本章叙述的关键转折。"
+    },
+    {
+      "id": "persons:ralph-gilles",
+      "title": "拉尔夫·吉勒斯",
+      "name_en": "Ralph Gilles",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "拉尔夫·吉勒斯",
+        "克莱斯勒",
+        "Chrysler 300"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "拉尔夫·吉勒斯（1970–），克莱斯勒资深副总裁兼产品设计部主任，美国设计界少壮派代表。",
+      "path": "persons/ralph-gilles.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "以一款后驱大轿车把克莱斯勒的品牌形象重新立住。"
     },
     {
       "id": "persons:ray-eames",
@@ -3681,6 +4462,39 @@
         }
       ],
       "hierarchy_scope_note": "以透明丙烯树脂与铁网把工业材料处理得很诗意。"
+    },
+    {
+      "id": "persons:shiro-nakamura",
+      "title": "中村史郎",
+      "name_en": "Shiro Nakamura",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "中村史郎",
+        "日产",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日产汽车设计总监（1950–），主管 Nissan、Infiniti、Datsun 品牌设计，公司内绰号「手指」。",
+      "path": "persons/shiro-nakamura.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其作品以日本传统美学为造型依据，是「全球化中的地方性」样本。"
     },
     {
       "id": "persons:sonia-delaunay",
@@ -4181,6 +4995,39 @@
       "hierarchy_scope_note": "只取第三国际纪念塔与因库克成员身份。"
     },
     {
+      "id": "persons:walter-de-silva",
+      "title": "沃尔特·德·席尔瓦",
+      "name_en": "Walter de Silva",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "沃尔特·德·席尔瓦",
+        "大众集团",
+        "设计总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automotive_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利汽车设计师（1959–），1986 年起在菲亚特旗下阿尔法·罗密欧任设计主任，后历任 SEAT、奥迪/兰博基尼与大众集团设计主管。",
+      "path": "persons/walter-de-silva.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "其履历覆盖意大利、西班牙、德国三条设计传统。"
+    },
+    {
       "id": "persons:walter-gropius",
       "title": "沃尔特·格罗比乌斯（Walter Gropius）",
       "name_en": "Walter Gropius",
@@ -4632,6 +5479,40 @@
       "hierarchy_scope_note": "主导航 A.1；日本民艺运动的类比线索归入 C.1.2。"
     },
     {
+      "id": "terms:automotive-styling",
+      "title": "汽车款式设计",
+      "name_en": "Automotive Styling",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "汽车设计",
+        "款式设计",
+        "styling",
+        "造型分工"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_practice",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "汽车工业中对车身造型与内饰的专门分工，美国习惯称 styling，设计师称 stylist。它把整车工程与可见形式切开，只对可见、可触的表面负责。",
+      "path": "terms/automotive-styling.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「有计划废止制」构成一对：前者是分工，后者是该分工被制度化后的产物。"
+    },
+    {
       "id": "terms:beauty-of-information",
       "title": "信息之美",
       "name_en": "beauty of information",
@@ -4663,6 +5544,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:city-car",
+      "title": "城市车",
+      "name_en": "City Car",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "城市车",
+        "city car",
+        "微型车",
+        "可持续"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product_category",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "21 世纪随可持续议程与新都市主义复兴而起的微型代步车类别：多为双座、排量 1000cc 以下（三缸甚至两缸）、时速通常 150 公里以下。",
+      "path": "terms/city-car.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "它与 SUV／跨界车构成同一时期的两个相反方向：更小更省 vs 更大更高。"
     },
     {
       "id": "terms:classic-revival",
@@ -4729,6 +5644,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:concept-car",
+      "title": "概念车",
+      "name_en": "Concept Car",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "概念车",
+        "concept car",
+        "原型车",
+        "车展"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_practice",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "不进入量产、用于测试造型语汇与技术路线并试探公众反应的原型车，是车厂设计部门的「公开草稿」与车展注意力入口。",
+      "path": "terms/concept-car.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "概念车与量产车的距离，是判断一家车厂技术胆量的刻度。"
     },
     {
       "id": "terms:constructivism",
@@ -5100,6 +6049,41 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:electric-vehicle",
+      "title": "电动车",
+      "name_en": "Electric Vehicle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "电动车",
+        "EV",
+        "BEV",
+        "PHEV",
+        "增程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "technology",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "纯电驱动车（EV）的总称，按能量来源与驱动结构分四类：纯电动 BEV、插电式 PHEV、增程式 EREV、燃料电池 FCEV。",
+      "path": "terms/electric-vehicle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "书中判断：技术会改变 21 世纪汽车设计方向，但成本与氢储运仍未解。"
+    },
+    {
       "id": "terms:emptiness",
       "title": "虚无（EMPTINESS）",
       "name_en": "EMPTINESS",
@@ -5198,6 +6182,40 @@
         }
       ],
       "hierarchy_scope_note": "不是设计方法论的全部；书中把它作为设计必须引入的外部学科。"
+    },
+    {
+      "id": "terms:family-sedan",
+      "title": "家庭轿车",
+      "name_en": "Family Sedan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家庭轿车",
+        "family sedan",
+        "四门轿车",
+        "车型品类"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product_category",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1970–1990 年代被各车厂正式命名的「家庭轿车」品类，通常指四门轿车，是市场需求最盛的基本车型，其下再分出 MPV、SUV、轿跑与紧凑型车。",
+      "path": "terms/family-sedan.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "其下再分出 MPV、SUV、轿跑车与紧凑型车，构成战后车型谱系的主干。"
     },
     {
       "id": "terms:five-senses",
@@ -5402,6 +6420,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:hatchback",
+      "title": "掀背车",
+      "name_en": "Hatchback",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "掀背车",
+        "hatchback",
+        "五门经济车",
+        "hot hatch"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "body_type",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把行李厢并入车厢的掀背式车身（hatchback，意为「驼背」），有三门与五门，打破三段式车身划分，主要用在经济型家庭车与小型车。",
+      "path": "terms/hatchback.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "它打破三段式车身划分，是「用包装换空间」的低成本解法。"
+    },
+    {
       "id": "terms:high-tech-style",
       "title": "高科技风格",
       "name_en": "High Tech",
@@ -5433,6 +6485,41 @@
         }
       ],
       "hierarchy_scope_note": "「高」指高品位而非技术含量，因此是非民主化的。"
+    },
+    {
+      "id": "terms:hybrid-electric-vehicle",
+      "title": "油电混合动力车",
+      "name_en": "Hybrid Electric Vehicle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "油电混合",
+        "HEV",
+        "并联",
+        "串联",
+        "串并联"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "technology",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "油电混合动力车（HEV），内燃机与电动马达并用；按电池与传动的连接方式分并联、串联、串并联三类。",
+      "path": "terms/hybrid-electric-vehicle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "技术成熟与成本高企之间的落差，决定它能否成为核心产品。"
     },
     {
       "id": "terms:industrial-design",
@@ -5783,6 +6870,41 @@
       "hierarchy_scope_note": "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
     },
     {
+      "id": "terms:mpv",
+      "title": "多用途车与跨界车",
+      "name_en": "MPV / SUV / Crossover",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "多用途车",
+        "MPV",
+        "SUV",
+        "跨界车",
+        "Crossover"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product_category",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1980 年代兴起的多用途车（Multi-purpose Vehicles），车身高大、多人乘坐、行李空间大；其细分 SUV 马力更大、车身更高、适应坏路况；21 世纪再分出跨界车。",
+      "path": "terms/mpv.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与城市车同处 21 世纪，代表相反的市场判断。"
+    },
+    {
       "id": "terms:mukayu-no-sato",
       "title": "无何有之乡",
       "name_en": "無何有の郷",
@@ -5814,6 +6936,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:muscle-car",
+      "title": "肌肉车与马驹车",
+      "name_en": "Muscle Car / Pony Car",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "肌肉车",
+        "Pony Car",
+        "马驹车",
+        "大功率"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product_category",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1960 年代美国以中大排量、直线加速与低价为卖点的双门车；Pony Car（马驹子车）是其车身更紧凑、价格更低的轻型分支。",
+      "path": "terms/muscle-car.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "它是「款式设计＋大功率」组合的极端形态，石油危机后随大车退潮。"
     },
     {
       "id": "terms:new-german-design",
@@ -5965,7 +7121,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "industry_strategy",
-      "source_count": "3",
+      "source_count": "4",
       "evidence_status": "source_backed",
       "description": "通过设计使产品在使用一定年限后显得过时、陈旧，或有意设计有限的使用寿命，过期即需报废更新，从而促使消费者产生新的购买需求与消费欲望的企业策略。",
       "path": "terms/planned-obsolescence.md",
@@ -5986,6 +7142,10 @@
         },
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-10-automotive-design.md",
           "role": "term_anchor"
         }
       ],
@@ -6914,6 +8074,40 @@
       "hierarchy_scope_note": "书中未给产量与售价，本库不补外部数据。"
     },
     {
+      "id": "works:buick-y-job",
+      "title": "别克 Y-Job",
+      "name_en": "Buick Y-Job",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Y-Job",
+        "概念车",
+        "厄尔",
+        "别克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_car",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "别克 Y-Job，厄尔设计，1938/1939 年完成，被公认为全球第一款概念车。",
+      "path": "works/buick-y-job.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "它的意义不在车本身，而在把「未来」变成可展示、可讨论的实物。"
+    },
+    {
       "id": "works:carlton-bookcase",
       "title": "卡尔顿书架",
       "name_en": "Carlton Bookcase",
@@ -6945,6 +8139,39 @@
         }
       ],
       "hierarchy_scope_note": "潜台词是「为什么一定要功能呢？」"
+    },
+    {
+      "id": "works:citroen-2cv",
+      "title": "雪铁龙 2CV",
+      "name_en": "Citroën 2CV",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "雪铁龙 2CV",
+        "国民车",
+        "极简结构"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "雪铁龙 2CV，1935 年立项、1948 年巴黎车展上市，以极简结构与可拆卸车身满足「买得起、修得起」的国民车目标。",
+      "path": "works/citroen-2cv.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "它是「形式服从成本」的极端样本。"
     },
     {
       "id": "works:coldspot-refrigerator",
@@ -7130,10 +8357,10 @@
         "大众汽车",
         "1908"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "product",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1908–1927 年福特生产的廉价汽车，第一辆成品车 1908 年 9 月 27 日诞生；它把汽车从权贵玩物变成实用工具，是流水线、标准化与高薪酬管理制度的综合产物。",
       "path": "works/ford-model-t.md",
@@ -7147,9 +8374,47 @@
         {
           "topic": "topics/c1-7-us-industrial-design.md",
           "role": "representative_work"
+        },
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
         }
       ],
       "hierarchy_scope_note": "只覆盖生产体制、价格与停产原因。"
+    },
+    {
+      "id": "works:ford-mustang",
+      "title": "福特野马",
+      "name_en": "Ford Mustang",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "野马",
+        "Mustang",
+        "Pony Car",
+        "福特"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "福特野马，1964 年推出，John Najjar 参与提出 Pony Car 品类，首年约 40 万辆、20 个月销售额破 1 亿美元。",
+      "path": "works/ford-mustang.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "以「基本架构＋多配置」把个性化做成可量产的商品逻辑。"
     },
     {
       "id": "works:fukasawa-tea-bag",
@@ -7323,6 +8588,74 @@
       "hierarchy_scope_note": "与 B（形式语言）相邻：管道形是形式选择，但理由来自使用场景。"
     },
     {
+      "id": "works:lamborghini-countach",
+      "title": "兰博基尼 Countach",
+      "name_en": "Lamborghini Countach",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Countach",
+        "兰博基尼",
+        "鸥翼门",
+        "楔形"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "兰博基尼 Countach，1974 年推出，甘蒂尼设计，以楔形车身、航空铝材与鸥翼门成为 1970–1980 年代超级车的形象标杆。",
+      "path": "works/lamborghini-countach.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "生产 16 年，是「造型压过人体工学」仍能成立的少数案例。"
+    },
+    {
+      "id": "works:lamborghini-miura",
+      "title": "兰博基尼 Miura",
+      "name_en": "Lamborghini Miura",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Miura",
+        "兰博基尼",
+        "甘蒂尼",
+        "中置引擎"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "兰博基尼 Miura，1965 年甘蒂尼在博通完成的第一个项目，1965 年 10 月都灵车展亮相，被视为超级跑车的原型。",
+      "path": "works/lamborghini-miura.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "它把中置引擎、后驱、低车身固定为超级车的默认配置。"
+    },
+    {
       "id": "works:matsuya-ginza-rebrand",
       "title": "松屋银座二次设计（白色松屋）",
       "name_en": "Matsuya Ginza Rebranding",
@@ -7389,6 +8722,40 @@
         }
       ],
       "hierarchy_scope_note": "与 D（可持续）相接：小树枝是回收物；与 C 无关。"
+    },
+    {
+      "id": "works:mini",
+      "title": "Mini",
+      "name_en": "Mini",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Mini",
+        "伊西格尼斯",
+        "前轮驱动",
+        "横置发动机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Mini，亚历克·伊西格尼斯设计、BMC 生产，1959 年上市；1999 年被《纽约时报》评为 20 世纪最有影响力汽车第二名。",
+      "path": "works/mini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "3 米车身装下四人与行李，前驱横置发动机成为行业默认方案。"
     },
     {
       "id": "works:nagano-olympics-program",
@@ -7724,6 +9091,40 @@
       "hierarchy_scope_note": "只按书中对 1926 年系列的描述记录。"
     },
     {
+      "id": "works:smart-fortwo",
+      "title": "Smart Fortwo",
+      "name_en": "Smart Fortwo",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Smart",
+        "Fortwo",
+        "城市车",
+        "MCC"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Smart Fortwo，Smart 城市车最初型号，双座硬顶小车，1998 年在欧洲 9 国上市。",
+      "path": "works/smart-fortwo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "它是「品牌运营逻辑生成车型」的样本，也是哈耶克电动车目标落空的证据。"
+    },
+    {
       "id": "works:thonet-chair-no-14",
       "title": "桑纳14号椅",
       "name_en": "Thonet Chair No. 14 (Konsumstuhl Nr. 14)",
@@ -7756,6 +9157,40 @@
         }
       ],
       "hierarchy_scope_note": "只按书中叙述记录形式、产量与获奖，不评估收藏价值。"
+    },
+    {
+      "id": "works:toyota-prius",
+      "title": "丰田普锐斯",
+      "name_en": "Toyota Prius",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "普锐斯",
+        "Prius",
+        "混合动力",
+        "丰田"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丰田普锐斯，1997 年推出的四门轿车，世界第一款批量生产的油电混合动力车。",
+      "path": "works/toyota-prius.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "其意义在系统集成，而非造型。"
     },
     {
       "id": "works:tsumura-adult-diaper",
@@ -7926,6 +9361,74 @@
       "hierarchy_scope_note": "只按书中对 1929–1930 年住宅的描述记录。"
     },
     {
+      "id": "works:volkswagen-beetle",
+      "title": "大众甲壳虫（Type 1）",
+      "name_en": "Volkswagen Beetle",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "甲壳虫",
+        "Type 1",
+        "大众",
+        "国民车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大众甲壳虫（Type 1），希特勒国民车计划的产物、费迪南德·波舍尔设计，以单款车型计产量为历史最高。",
+      "path": "works/volkswagen-beetle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "与福特 T 型车、雪铁龙 2CV 构成「国民车」三种解法。"
+    },
+    {
+      "id": "works:volkswagen-golf",
+      "title": "大众高尔夫",
+      "name_en": "Volkswagen Golf",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "高尔夫",
+        "Golf",
+        "掀背车",
+        "Giugiaro"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "automobile",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大众高尔夫，1975 年作为甲壳虫的继任者推出，由 Italdesign 的 Giugiaro 设计，是第一个广获成功的前轮驱动掀背车。",
+      "path": "works/volkswagen-golf.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-10-automotive-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "它把「掀背」从车身技巧变成品类标准。"
+    },
+    {
       "id": "works:wassily-chair",
       "title": "瓦西里椅",
       "name_en": "Wassily Chair",
@@ -7961,6 +9464,24 @@
     }
   ],
   "links": [
+    {
+      "source": "persons:alec-issigonis",
+      "target": "works:mini",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:alec-issigonis",
+      "target": "institutions:bmc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
     {
       "source": "persons:alessandro-mendini",
       "target": "institutions:alchimia-studio",
@@ -8046,6 +9567,24 @@
       "source": "persons:charles-eames",
       "target": "persons:eero-saarinen",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:chris-bangle",
+      "target": "institutions:bmw",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:edward-welburn",
+      "target": "institutions:general-motors",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8178,6 +9717,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:giorgetto-giugiaro",
+      "target": "works:volkswagen-golf",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:giorgetto-giugiaro",
+      "target": "institutions:italdesign",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gorden-wagner",
+      "target": "institutions:mercedes-benz",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:hans-gugelot",
       "target": "institutions:hfg-ulm",
       "relation_type": "associated_institution",
@@ -8268,6 +9834,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:ian-callum",
+      "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:isamu-noguchi",
       "target": "institutions:herman-miller",
       "relation_type": "associated_institution",
@@ -8289,6 +9864,15 @@
       "source": "persons:isamu-noguchi",
       "target": "persons:george-nelson",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:j-mays",
+      "target": "institutions:ford-motor-company",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8325,6 +9909,33 @@
       "source": "persons:marcel-breuer",
       "target": "works:wassily-chair",
       "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-gandini",
+      "target": "works:lamborghini-miura",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-gandini",
+      "target": "works:lamborghini-countach",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marcello-gandini",
+      "target": "institutions:bertone",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8370,6 +9981,24 @@
       "source": "persons:mies-van-der-rohe",
       "target": "works:barcelona-pavilion",
       "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:nicolas-hayek",
+      "target": "works:smart-fortwo",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:nicolas-hayek",
+      "target": "institutions:mercedes-benz",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8451,6 +10080,15 @@
       "source": "persons:philip-johnson",
       "target": "terms:international-style",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ralph-gilles",
+      "target": "institutions:chrysler",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8574,6 +10212,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:shiro-nakamura",
+      "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:stefan-wewerka",
       "target": "terms:new-german-design",
       "relation_type": "associated_person",
@@ -8631,6 +10278,15 @@
       "source": "persons:victor-papanek",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:walter-de-silva",
+      "target": "institutions:volkswagen",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8700,6 +10356,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:bertone",
+      "target": "persons:marcello-gandini",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bertone",
+      "target": "institutions:lamborghini",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bmc",
+      "target": "works:mini",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bmc",
+      "target": "persons:alec-issigonis",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bmw",
+      "target": "persons:chris-bangle",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bmw",
+      "target": "works:mini",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:braun",
       "target": "institutions:hfg-ulm",
       "relation_type": "associated_institution",
@@ -8729,6 +10439,42 @@
     {
       "source": "institutions:braun",
       "target": "works:braun-sk4",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:chrysler",
+      "target": "institutions:general-motors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:chrysler",
+      "target": "persons:ralph-gilles",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ford-motor-company",
+      "target": "works:ford-model-t",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ford-motor-company",
+      "target": "works:ford-mustang",
       "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -8781,9 +10527,45 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:italdesign",
+      "target": "persons:giorgetto-giugiaro",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:italdesign",
+      "target": "institutions:pininfarina",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:knoll",
       "target": "persons:florence-knoll",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:lamborghini",
+      "target": "works:lamborghini-miura",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:lamborghini",
+      "target": "works:lamborghini-countach",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8808,11 +10590,74 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:mercedes-benz",
+      "target": "works:smart-fortwo",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:mercedes-benz",
+      "target": "persons:gorden-wagner",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:morris-and-company",
       "target": "persons:william-morris",
       "relation_type": "operated_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:pininfarina",
+      "target": "institutions:italdesign",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:toyota",
+      "target": "works:toyota-prius",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:volkswagen",
+      "target": "works:volkswagen-beetle",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:volkswagen",
+      "target": "works:volkswagen-golf",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:volkswagen",
+      "target": "persons:walter-de-silva",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -8871,6 +10716,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:buick-y-job",
+      "target": "persons:harley-earl",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:buick-y-job",
+      "target": "terms:concept-car",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:carlton-bookcase",
       "target": "persons:ettore-sottsass",
       "relation_type": "created_by",
@@ -8883,6 +10746,15 @@
       "source": "works:carlton-bookcase",
       "target": "institutions:memphis-group",
       "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:citroen-2cv",
+      "target": "works:volkswagen-beetle",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8970,6 +10842,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:ford-mustang",
+      "target": "terms:muscle-car",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ford-mustang",
+      "target": "institutions:ford-motor-company",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:fukasawa-tea-bag",
       "target": "persons:naoto-fukasawa",
       "relation_type": "created_by",
@@ -9015,11 +10905,65 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:lamborghini-countach",
+      "target": "persons:marcello-gandini",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lamborghini-countach",
+      "target": "institutions:lamborghini",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lamborghini-miura",
+      "target": "persons:marcello-gandini",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:lamborghini-miura",
+      "target": "institutions:lamborghini",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:mende-anniversary-match",
       "target": "persons:kaoru-mende",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:mini",
+      "target": "persons:alec-issigonis",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:mini",
+      "target": "institutions:bmc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -9078,11 +11022,47 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:smart-fortwo",
+      "target": "terms:city-car",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:smart-fortwo",
+      "target": "institutions:mercedes-benz",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:thonet-chair-no-14",
       "target": "persons:michael-thonet",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:toyota-prius",
+      "target": "institutions:toyota",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:toyota-prius",
+      "target": "terms:hybrid-electric-vehicle",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -9123,6 +11103,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:volkswagen-beetle",
+      "target": "works:ford-model-t",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:volkswagen-beetle",
+      "target": "institutions:volkswagen",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:volkswagen-golf",
+      "target": "persons:giorgetto-giugiaro",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:volkswagen-golf",
+      "target": "institutions:volkswagen",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:volkswagen-golf",
+      "target": "works:volkswagen-beetle",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:anti-design",
       "target": "persons:ettore-sottsass",
       "relation_type": "associated_person",
@@ -9146,6 +11171,51 @@
       "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:automotive-styling",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:automotive-styling",
+      "target": "terms:family-sedan",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:city-car",
+      "target": "works:smart-fortwo",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:concept-car",
+      "target": "works:buick-y-job",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:concept-car",
+      "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -9240,6 +11310,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:electric-vehicle",
+      "target": "terms:hybrid-electric-vehicle",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:electric-vehicle",
+      "target": "events:oil-crisis-1973",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:ergonomics",
       "target": "works:braun-sk4",
       "relation_type": "exemplified_by",
@@ -9252,6 +11340,24 @@
       "source": "terms:ergonomics",
       "target": "persons:henry-dreyfuss",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:family-sedan",
+      "target": "terms:hatchback",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:family-sedan",
+      "target": "terms:mpv",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9272,6 +11378,15 @@
       "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:hatchback",
+      "target": "works:volkswagen-golf",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -9297,6 +11412,24 @@
       "source": "terms:high-tech-style",
       "target": "persons:norman-foster",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:hybrid-electric-vehicle",
+      "target": "works:toyota-prius",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:hybrid-electric-vehicle",
+      "target": "terms:electric-vehicle",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9333,6 +11466,33 @@
       "source": "terms:marketing-mix",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mpv",
+      "target": "terms:family-sedan",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mpv",
+      "target": "terms:city-car",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:muscle-car",
+      "target": "works:ford-mustang",
+      "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9416,7 +11576,7 @@
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -9636,8 +11796,44 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:interstate-highway-act-1956",
+      "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:interstate-highway-act-1956",
+      "target": "institutions:ford-motor-company",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:italy-new-domestic-landscape-1972",
       "target": "terms:radical-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:oil-crisis-1973",
+      "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:oil-crisis-1973",
+      "target": "terms:electric-vehicle",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -9789,6 +11985,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:harley-earl",
+      "target": "works:buick-y-job",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:joseph-paxton",
       "target": "works:crystal-palace",
       "relation_type": "creator_of",
@@ -9915,6 +12120,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:smart-fortwo",
+      "target": "terms:city-car",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:buick-y-job",
+      "target": "terms:concept-car",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:red-blue-chair",
       "target": "terms:de-stijl",
       "relation_type": "instantiates",
@@ -9942,9 +12165,36 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:volkswagen-golf",
+      "target": "terms:hatchback",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:toyota-prius",
+      "target": "terms:hybrid-electric-vehicle",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:dino-dini",
       "target": "terms:management-of-constraints",
       "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ford-mustang",
+      "target": "terms:muscle-car",
+      "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10426,6 +12676,22 @@
         "path": "topics/c1-1-postmodern-and-style-mechanism.md"
       },
       {
+        "id": "c1-10-automotive-design",
+        "code": "c1-10-automotive-design",
+        "title": "汽车设计如何成为独立的造型工业？",
+        "name_en": "How Automotive Design Became an Independent Styling Industry",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "D",
+          "B"
+        ],
+        "summary": "",
+        "path": "topics/c1-10-automotive-design.md"
+      },
+      {
         "id": "c1-2-postwar-japan-industry-and-mingei",
         "code": "c1-2-postwar-japan-industry-and-mingei",
         "title": "战后日本的设计为何分裂为「生活文化」与「经济」两条路线？",
@@ -10629,31 +12895,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 234,
-    "total_links": 231,
-    "relation_index_total": 1080,
-    "skipped_non_unit_relations": 849,
+    "total_nodes": 278,
+    "total_links": 314,
+    "relation_index_total": 1315,
+    "skipped_non_unit_relations": 1001,
     "by_type": {
-      "person": 95,
-      "institution": 20,
+      "person": 107,
+      "institution": 31,
       "place": 0,
-      "work": 36,
+      "work": 46,
       "publication": 3,
-      "term": 67,
+      "term": 76,
       "procedure": 1,
-      "event": 12
+      "event": 14
     },
     "hierarchy": {
-      "domain_assigned": 234,
-      "dimension_assigned": 234,
-      "theme_assigned": 234,
-      "topic_assigned": 234
+      "domain_assigned": 278,
+      "dimension_assigned": 278,
+      "theme_assigned": 278,
+      "topic_assigned": 278
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 26
+      "topics": 27
     }
   }
 }

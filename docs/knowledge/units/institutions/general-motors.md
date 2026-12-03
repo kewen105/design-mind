@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch06"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p327–p328、p346 通用与设计组织"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch09"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "驻厂设计部门与品牌分层管理的发源地。"
+  - topic: topics/c1-10-automotive-design.md
+    role: key_institution
+    primary: false
+    scope_note: "第九章补通用造型部的制度化过程与全球设计网络。"
 hierarchy_scope_note: "只覆盖造型部、品牌分层与废止制。"
 tags: [通用汽车, 斯隆, 厄尔, 造型部]
 relations:
@@ -64,6 +75,14 @@ relations:
 - **并购**：1919 年兼并佛里吉达尔冰箱——横向兼并与人员大规模流动是美国工业设计迅速发展的重要因素。
 - **改型机制**：斯隆提出有计划地逐年更改外形，最少每两年小变、每 3–4 年大变，让消费者产生「式样老化」心理而追逐潮流。
 - **代价**：1960–1970 年代美国汽车成为外形华贵、性能低下的产品，1972 年前后能源危机中被日本汽车击倒，1980 年日本取代美国成为世界汽车生产第一大国。
+
+### 王受之《世界现代设计史》第九章的补充
+
+- **凯迪拉克并入**：1909 年凯迪拉克并入通用，成为厄尔的造型试验场。
+- **年度改型**：斯隆把「每年改型」写入公司制度，使设计第一次被系统性用于制造人为过时。
+- **设计总监的稀缺**：通用自 1927 年起前后只雇用过 6 位设计总监，小爱德华·维尔本是第六位。
+- **全球网络**：维尔本主持设立覆盖 7 国 10 个设计中心的创意设计网，雇用超过 1800 名设计师。
+- **产品**：Chevrolet Volt（2011）、Malibu（2008）、Camaro（2010）、Cadillac CTS 等。
 
 ## 在层级体系中的位置
 

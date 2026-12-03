@@ -14,14 +14,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch06"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p327–p328 T 型车与流水线"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch09"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -33,6 +40,10 @@ topic_memberships:
     role: representative_work
     primary: true
     scope_note: "把汽车变成大众消费品的产品。"
+  - topic: topics/c1-10-automotive-design.md
+    role: representative_work
+    primary: false
+    scope_note: "第九章补其生产体系与「国民车」参照系的位置。"
 hierarchy_scope_note: "只覆盖生产体制、价格与停产原因。"
 tags: [福特T型车, 流水线, 大众汽车, 1908]
 relations:
@@ -57,6 +68,13 @@ relations:
 - **设计取向**：造型历久不变——除降成本，新旧车型完全一样以避免「过时」，强调标准化，真正影响设计改革的是工程师而非设计师。
 - **停产**：这些成功因素最终成为停产原因。随着越来越多家庭拥有第二辆车，汽车不再只是代步工具，消费者对舒适、美观要求提高，外形成为竞争利器；通用 1927 年设造型部推出新车型，迫使福特关闭 1908 年以来一直生产的 T 型线，1928 年成立设计部、推出 A 型车。
 - **对照意义**：T 型车证明「只靠功能与低价」在消费社会会被「式样」打败，是判断设计与式样化分野的关键案例。
+
+### 王受之《世界现代设计史》第九章的补充
+
+- **诞生**：1908 年第一辆成品 T 型车在底特律皮科特（Piquette）工厂下线。
+- **生产体系**：标准化零件、流水线装配、科学管理（泰勒制）、分期付款与高于同业的日薪共同构成它的生产体系。
+- **规模**：累计销售约 1500 万辆，把汽车从富人玩具变成大众交通工具。
+- **范式意义**：确立「以低价换规模」的逻辑，成为此后所有国民车设计的参照系；Mini 在 1999 年被《纽约时报》评为 20 世纪最有影响力汽车第二名，仅次于 T 型车。
 
 ## 在层级体系中的位置
 
