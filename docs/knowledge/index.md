@@ -4,6 +4,7 @@
 
 - [层级总览](hierarchy/index.md) —— Domain → Dimension → Theme → Topic → KU 的落盘明细
 - [图谱页面](knowledge-graph.html) —— 仅在 GitHub Pages 或本地浏览器中可交互
+- [人物页码索引](person-index.html) —— 书末人名索引转成的检索表（工具，不建元）
 - [Topic 目录](topics/) —— 每个 Topic 的可回答问题、材料构成、已有结论
 
 ## 知识元
