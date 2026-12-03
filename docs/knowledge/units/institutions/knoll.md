@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch06"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p254–p258 诺尔公司"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch07"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "设计师分红制与现代办公空间的样板企业。"
+  - topic: topics/c1-8-consumption-era-design.md
+    role: key_institution
+    primary: false
+    scope_note: "第七章补诺尔的设计师名单、MoMA 收藏数量与展览赞助。"
 hierarchy_scope_note: "只覆盖公司成立、设计授权与弗洛伦斯的室内部门。"
 tags: [诺尔, 包豪斯, 设计师分红, 办公空间]
 relations:
@@ -59,6 +70,12 @@ relations:
 - **弗洛伦斯**：1943 年弗洛伦斯·斯却斯特加入，开辟室内设计部门（The Knoll Planning Unit），1946 年与汉斯结婚、公司改名诺尔联营公司。
 - **代表作**：沙里宁「草蜢椅」「子宫椅」、中岛胜寿 N10/N11 咖啡桌、野口勇 9 号台灯、费拉里—哈多依椅、密斯巴塞罗那椅批量上市、杜普里 130 号堆叠椅；瑞士平面设计师马特设计公司标志、产品目录与广告。
 - **延续**：1955 年汉斯车祸去世，弗洛伦斯挑起重任至 1960 年，此后以顾问身份工作到 1965 年；今天超过 40 件家具被纽约现代艺术博物馆永久收藏。
+
+### 王受之《世界现代设计史》第七章的补充
+
+- **设计师名单**：密斯·凡·德·洛、马谢·布鲁尔、哈里·别尔托亚、弗洛伦斯·诺尔、埃罗·沙里宁、弗兰克·盖利等。
+- **收藏与品牌**：生产家具中 40 多件成为纽约现代艺术博物馆（MoMA）永久收藏；公司持续赞助设计展览、提供研究资金与奖学金。
+- **第七章产品**：别尔托亚的钻石椅、沙里宁的子宫椅与郁金香椅，均由诺尔生产。
 
 ## 在层级体系中的位置
 

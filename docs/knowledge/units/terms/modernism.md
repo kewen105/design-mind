@@ -21,14 +21,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch05"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p268–p269 国际主义风格"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch07"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 confidence: high
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -44,6 +51,10 @@ topic_memberships:
     role: term_anchor
     primary: false
     scope_note: "本章补现代主义的意识形态定义与形式特征六条。"
+  - topic: topics/c1-8-consumption-era-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "第七章补其战后形态「国际主义风格」：形式成为目的、社会理想被抽空。"
 hierarchy_scope_note: "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
 tags: [现代主义, 设计观念]
 ---
@@ -68,6 +79,12 @@ tags: [现代主义, 设计观念]
 2. 现代主义之后，设计被有效组织进经济发展过程；设计师个性在产业设计中受到极大抑制。
 3. 后现代主义不过是现代主义设计师走向「老化」的象征，不是设计史上的历史转折点。
 4. 现代主义至今没有走到尽头；「形式与机能的研究」这种理想主义基因使设计在经济动力下仍保持求道者的一面。
+
+### 王受之《世界现代设计史》第七章的补充
+
+- **战后的变形**：现代主义到美国后成为「国际主义风格」（International Style）。形式与战前接近，但社会目的被抽空：「少即是多」成了权力与实力的象征，为了形式可以让功能屈就。
+- **技术母题**：钢筋混凝土预制件（政府项目）与玻璃幕墙（企业大楼）组合成标准面貌；密斯纽约西格莱姆大厦、庞蒂米兰皮瑞利大厦是节点。
+- **后果**：1960 年代末世界大都会千城一面，使用者心理需求被漠视，青年一代的不满成为该风格 1980 年代衰退的主因。
 
 ## 在层级体系中的位置
 

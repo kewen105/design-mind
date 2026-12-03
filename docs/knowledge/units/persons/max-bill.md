@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md"
       chapter_id: "ch01"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p250–p252 马克斯·比尔"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch07"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "以「外界环境形成」概念把设计从物件扩展到环境。"
+  - topic: topics/c1-8-consumption-era-design.md
+    role: key_person
+    primary: false
+    scope_note: "第七章补其乌尔姆首任院长任内、平面方法四特点与晚期任教。"
 hierarchy_scope_note: "主导航 A.2；乌尔姆线索独立成为 Topic。"
 tags: [乌尔姆, 包豪斯, 环境]
 ---
@@ -52,6 +63,14 @@ tags: [乌尔姆, 包豪斯, 环境]
 - **contribution_scope**: 包豪斯最后一届学生，乌尔姆设计学院校长；提出「外界环境形成」概念，使设计被看作与环境有关的思想。
 - **representative_works**: 书中未列举
 - **authority_sources**: 仅本书
+
+### 王受之《世界现代设计史》第七章的补充
+
+- **包豪斯与瑞士**：1927–1929 年在包豪斯学习，师从格罗皮乌斯、康定斯基、莫霍利—纳吉、拜耶、阿尔帕斯；战后瑞士中立，他在苏黎世发展出高度秩序化、理性化、功能化的平面编排风格。
+- **平面方法**：常用无饰线体（Akzidenz Grotesk），版面左边工整、右边有意粗糙形成对比；照片以菱形植入方格网，大量留白造成简明强烈的效果；强调一切平面因素必须统一风格。
+- **四特点**：以纵横线划分功能区；以方格网作基本模数；用数学与几何比例编排；强调排列与顺序（permutation and sequences）。
+- **乌尔姆**：1953 年参与组建 HFG 并任首任院长，主张设计中艺术仍不可忽视，与艾舍、古格洛特、齐斯切格立场接近；因不适应学院急剧科学化转型而辞职，由马尔多纳多接任。
+- **晚期**：离开 HFG 后任汉堡美术学院环境设计系主任，并为布鲁塞尔皇家佛拉芒科学—文学—艺术学院、柏林艺术学会成员。
 
 ## 在层级体系中的位置
 

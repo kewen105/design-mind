@@ -14,14 +14,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch06"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p236–p241 丰裕社会"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch07"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -33,6 +40,10 @@ topic_memberships:
     role: term_anchor
     primary: true
     scope_note: "作为美国工业设计的社会条件，只覆盖消费社会与式样意识。"
+  - topic: topics/c1-8-consumption-era-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "第七章补「丰裕社会」概念、青少年与妇权两个新消费层、可口可乐殖民主义。"
 hierarchy_scope_note: "不是经济学意义上的消费理论，只是书中给定的社会背景判断。"
 tags: [消费主义, 消费社会, 中产阶级, 式样意识]
 relations:
@@ -56,6 +67,13 @@ relations:
 - **符号化**：日用品经设计被附上标志意义，成为个人身份、地位、个性的象征，消费带上炫耀色彩。
 - **式样意识**（style conscious）：消费者对风格的要求日益明显。过去重视持续性，消费社会讲求多变性；在式样意识影响下「流行式样」应运而生，成为厂家改型促销的心理基础。
 - **中产阶级**：1930 年代新政与福利国家体制缓解大萧条，造就庞大中产阶级，形成以他们为中心的巨大消费市场；企业为此全力发展新技术、开发合金与塑料等新材料。
+
+### 王受之《世界现代设计史》第七章的补充
+
+- **丰裕社会**：1950 年代中期后西方进入加尔布雷斯（John Kenneth Galbraith）描述的「丰裕社会」（Affluent Society，1958 年著作名），特征是「私富公贫」——私人部门富裕、公共部门贫弱，收入悬殊造成社会问题。
+- **美国文化的扩散**：独立事务所模式与大众文化两条渠道影响欧洲；可口可乐、口香糖、香烟、麦片与《生活》《时代》把「美国生活方式」带到全球，被称为「可口可乐殖民主义」（Coca colonization），连「有计划废止制」的式样设计方式也被照收。
+- **青少年市场**：战后婴儿潮使 13–19 岁人口比例大增，1950–1960 年代成为重要消费层，推动摇滚乐、成衣、摩托车、半导体收音机、高保真音响等新产品与新设计。
+- **妇权运动**：妇女战后经济独立，形成新的消费力量，对节省时间的家庭用品、工作用品、服装与化妆品产生大量需求。
 
 ## 在层级体系中的位置
 

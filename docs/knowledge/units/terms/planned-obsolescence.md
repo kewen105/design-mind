@@ -21,14 +21,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch06"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p253–p254、p261–p263"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch07"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 confidence: high
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -44,6 +51,10 @@ topic_memberships:
     role: term_anchor
     primary: false
     scope_note: "第六章给出机制史：四种废止、伯纳德·伦敦与斯隆的逐年改型。"
+  - topic: topics/c1-8-consumption-era-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "第七章补拉姆斯「设计的罪恶」之评、纳德对 Corvair 的揭露与召回制度。"
 hierarchy_scope_note: "既是第一章的概念界定，也是第六章的产业机制史；不作设计学一般理论的定论。"
 tags: [汽车设计, 消费主义, 形式主义]
 relations:
@@ -52,7 +63,7 @@ relations:
     relation_type: introduced_by
     claim_id: c-sloan-planned-obsolescence
     note: "Sloan 于 1923 年任通用总裁后推行逐年改型，被视为废止制的企业化推行者"
-    confidence: medium
+    confidence: high
     relation_source: explicit
   - target: terms/styling.md
     target_type: term
@@ -75,6 +86,12 @@ relations:
 - **定义普及**：1954 年史蒂文斯把它定义为「刺激消费者早一点拥有更新潮、更优秀，但未必更需要的产品的意愿」；1950 年代成为美国消费品与汽车设计的主导原则。
 - **代价**：单纯强调式样改变，使 1960–1970 年代美国汽车成为外形华贵、性能低下的产品，1972 年前后能源危机中被外形简单、性能优秀的日本汽车击倒；1980 年日本取代美国成为世界汽车生产第一大国。
 - **今天的位置**：随着社会进步与环保意识增强，因加大资源消耗与环境影响的批评越来越严厉；也是消费时代设计批评的核心靶子。
+
+### 王受之《世界现代设计史》第七章的补充
+
+- **设计伦理的靶子**：拉姆斯 1970 年代即指美国式「有计划废止制」是「设计的罪恶」，并提倡「可持续设计」；这是德国理性传统与美国商业逻辑的正面冲突。
+- **安全代价**：拉尔夫·纳德《任何速度都不安全》（1965）以通用 Corvair（1960–1963）为案例，用数据证明其设计缺陷导致翻车，称其为「20 世纪工业生产中最严重的不负责任行为」。
+- **制度后果**：1966 年美国设国家公路交通安全管理局、颁布《国家交通及机动车安全法》，建立汽车召回制度；这是美国联邦政府第一次以法规直接影响汽车公司的设计投入方向。
 
 ## 在层级体系中的位置
 

@@ -105,6 +105,40 @@
       "hierarchy_scope_note": "只记录与设计史有关的展馆、参展与影响。"
     },
     {
+      "id": "events:federal-design-improvement-program-1974",
+      "title": "联邦设计改进计划（1974）",
+      "name_en": "The Federal Design Improvement Program",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "联邦设计改进计划",
+        "政府设计",
+        "约翰·玛赛",
+        "劳工部"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_policy",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1974 年美国联邦政府开展的「联邦设计改进计划」（the Federal Design Improvement Program），目的是促进全国对设计的意识与关注、提高政府部门整体设计水平；同时配合国家艺术基金会的「美国建筑和环境艺术计划」（后改称「设计艺术项目」）。",
+      "path": "events/federal-design-improvement-program-1974.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖各联邦机构的逐项设计成果。"
+    },
+    {
       "id": "events:futurama-1939",
       "title": "未来世界展厅（1939）",
       "name_en": "Futurama, General Motors Pavilion",
@@ -241,6 +275,41 @@
       "hierarchy_scope_note": "不作 C（设计史）节点：它是单次策展事件，不是产业阶段。"
     },
     {
+      "id": "events:symbol-signs-1974",
+      "title": "美国交通标志符号系统（1974）",
+      "name_en": "Symbol Signs / AIGA-DOT Transportation Symbols",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "交通标志",
+        "符号系统",
+        "AIGA",
+        "交通部",
+        "盖斯玛"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_project",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1974 年美国联邦政府交通部委托美国平面设计委员会（AIGA）组织设计的图形化交通标志系统，供机场、车站等公共交通场所通用。",
+      "path": "events/symbol-signs-1974.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖 34 项符号的逐项图形。"
+    },
+    {
       "id": "events:weissenhof-estate-1927",
       "title": "魏森霍夫住宅展（1927）",
       "name_en": "Weissenhof Estate Exhibition",
@@ -310,6 +379,76 @@
         }
       ],
       "hierarchy_scope_note": "主导航 A.2；其在日本、美国的传播线索归入 C.1。"
+    },
+    {
+      "id": "institutions:bcg",
+      "title": "谢玛耶夫—盖斯玛设计事务所",
+      "name_en": "Chermayeff & Geismar & Haviv (BCG)",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "BCG",
+        "C&G",
+        "谢玛耶夫",
+        "盖斯玛",
+        "企业标志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_firm",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1957 年由罗伯特·布朗约翰、伊万·谢玛耶夫与托马斯·盖斯玛在纽约创办的品牌与平面设计事务所，初名 Brownjohn & Chermayeff & Geismar（BCG）。3 年后布朗约翰退出，更名 Chermayeff & Geismar（C&G）；2007 年萨吉·哈维佛加入成为第三位合伙人，更名 Chermayeff & Geismar & Haviv，仍简称 BCG。",
+      "path": "institutions/bcg.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其全部客户名单。"
+    },
+    {
+      "id": "institutions:braun",
+      "title": "布劳恩公司",
+      "name_en": "Braun GmbH",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "布劳恩",
+        "乌尔姆",
+        "拉姆斯",
+        "古格洛特",
+        "家电设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1921 年由德国工程师马克斯·布劳恩在法兰克福创建，起初生产收音机零件，1929 年生产整机收音机，战后成为德国最著名的家电与音响企业之一。设计哲学「纯粹到极致」（Strength of pure）：简练几何外形、单纯色调、摒弃外加装饰，以高度理性化的外观与良好功能著称。",
+      "path": "institutions/braun.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其 1990 年代以后被吉列收购等产权变动（书中未涉及）。"
     },
     {
       "id": "institutions:deutscher-werkbund",
@@ -396,10 +535,10 @@
         "尼尔森",
         "办公家具"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "company",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "总部密歇根兹兰德的美国现代家具制造商，世界上最早生产现代家具的企业之一；1930 年代起连续聘用现代主义设计师，把欧洲现代家具转成可量产的美国办公家具产业。",
       "path": "institutions/herman-miller.md",
@@ -412,6 +551,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "key_institution"
         }
       ],
@@ -429,10 +572,10 @@
         "设计教育",
         "德国"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "school",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "德国的设计学院，本书称其为包豪斯的继承者。其课程设置被用来论证设计教育从工艺美术扩展为跨学科的综合造型科学。",
       "path": "institutions/hfg-ulm.md",
@@ -445,6 +588,10 @@
       "topic_memberships": [
         {
           "topic": "topics/a2-2-ulm-inheritance-and-environment.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "key_institution"
         }
       ],
@@ -497,10 +644,10 @@
         "设计师分红",
         "办公空间"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "company",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1938 年由德国移民汉斯·诺尔在纽约创办的现代家具公司，以包豪斯原则、设计师分红制与室内规划部门，成为美国现代办公空间的标准供应商。",
       "path": "institutions/knoll.md",
@@ -513,6 +660,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "key_institution"
         }
       ],
@@ -824,6 +975,40 @@
       "hierarchy_scope_note": "只取反装饰理论与其建筑立场。"
     },
     {
+      "id": "persons:alexander-steinweiss",
+      "title": "阿列克斯·斯坦维斯",
+      "name_en": "Alexander Steinweiss",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "斯坦维斯",
+        "唱片封套",
+        "哥伦比亚唱片",
+        "视觉语言"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1917–2011。美国哥伦比亚唱片公司设计指导，「纽约平面设计派」重要成员，1998 年入选美国艺术主管俱乐部名人堂。",
+      "path": "persons/alexander-steinweiss.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其全部唱片封套目录。"
+    },
+    {
       "id": "persons:alfred-sloan",
       "title": "阿尔弗雷德·斯隆",
       "name_en": "Alfred Sloan",
@@ -997,6 +1182,41 @@
       "hierarchy_scope_note": "只覆盖其设计范围与废止制立场。"
     },
     {
+      "id": "persons:charles-eames",
+      "title": "查尔斯·伊姆斯",
+      "name_en": "Charles Eames",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "伊姆斯",
+        "米勒",
+        "夹板家具",
+        "案例研究住宅",
+        "十的威力"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1907–1978。美国世纪中叶设计最具代表性的设计师之一。圣路易华盛顿大学建筑系大二退学，1930 年在圣路易开业；1938 年受埃里尔·沙里宁邀请到克朗布鲁克艺术学院任教并主持工业设计专业，同时继续在建筑系深造。",
+      "path": "persons/charles-eames.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与雷·伊姆斯长期合作，本条以查尔斯为主线，雷的独立贡献另见 ray-eames。"
+    },
+    {
       "id": "persons:charles-rennie-mackintosh",
       "title": "查尔斯·雷尼·马金托什",
       "name_en": "Charles Rennie Mackintosh",
@@ -1076,10 +1296,10 @@
         "好设计",
         "德国"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "industrial_designer",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "德国当代设计师，好设计十原则的提出者；本书以他作为功能与审美统一的评价标杆。",
       "path": "persons/dieter-rams.md",
@@ -1092,6 +1312,10 @@
       "topic_memberships": [
         {
           "topic": "topics/a1-2-definition-and-evaluation.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "key_person"
         }
       ],
@@ -1162,6 +1386,40 @@
         }
       ],
       "hierarchy_scope_note": "只取 1925 年展、无线电城与包装设计。"
+    },
+    {
+      "id": "persons:eero-saarinen",
+      "title": "埃罗·沙里宁",
+      "name_en": "Eero Saarinen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "沙里宁",
+        "有机功能主义",
+        "郁金香椅",
+        "环球航空候机楼"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1910–1961。生于芬兰克科努米，父亲埃里尔·沙里宁是「分离派」现代建筑奠基人之一。1923 年全家移民美国；先在克朗布鲁克艺术学院学雕塑与家具，后到巴黎学雕塑，最后在耶鲁学建筑。1950 年父亲去世后自设事务所，1961 年因手术失败去世，年仅 51 岁。",
+      "path": "persons/eero-saarinen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其全部建筑作品的技术细节。"
     },
     {
       "id": "persons:eileen-gray",
@@ -1265,6 +1523,41 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:george-nelson",
+      "title": "乔治·尼尔森",
+      "name_en": "George Nelson",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "尼尔森",
+        "米勒",
+        "设计总监",
+        "球挂钟",
+        "工业设计杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1908–1986。美国现代设计的关键组织者：1945 年起任赫尔曼·米勒公司设计总监 40 余年，同时经营自己的设计事务所，靠「选人」与「定方向」把米勒做成现代家具的标杆。",
+      "path": "persons/george-nelson.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其事务所全部项目。"
+    },
+    {
       "id": "persons:gerrit-rietveld",
       "title": "盖里·里特维德",
       "name_en": "Gerrit Rietveld",
@@ -1333,6 +1626,41 @@
       "hierarchy_scope_note": "只覆盖与赫尔曼·米勒的合作及 EOG 系列。"
     },
     {
+      "id": "persons:hans-gugelot",
+      "title": "汉斯·古格洛特",
+      "name_en": "Hans Gugelot",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "古格洛特",
+        "乌尔姆",
+        "布劳恩",
+        "系统设计",
+        "模数"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920–1965。生于印度尼西亚的荷兰人家庭，1934 年移民瑞士，在苏黎世联邦理工（ETH Zurich）学工程与建筑，1946 年毕业后在马克斯·比尔事务所工作多年，1950 年开设自己的事务所。1954 年加入乌尔姆设计学院，后成为工业设计专业负责人，是把「系统设计」写进德国设计实践的关键人物。",
+      "path": "persons/hans-gugelot.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其建筑与预制房屋作品的细节。"
+    },
+    {
       "id": "persons:harley-earl",
       "title": "哈利·厄尔",
       "name_en": "Harley Earl",
@@ -1365,6 +1693,41 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖通用造型部与概念车方法。"
+    },
+    {
+      "id": "persons:harry-bertoia",
+      "title": "哈里·别尔托亚",
+      "name_en": "Harry Bertoia",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "别尔托亚",
+        "钻石椅",
+        "诺尔",
+        "金属网",
+        "雕塑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1915–1978。意大利移民，1930 年移居美国，先学艺术、设计与首饰加工，1938 年入底特律工艺美术学校（今创意研究大学）学产品设计，后到克朗布鲁克艺术学院，结识格罗皮乌斯、伊姆斯夫妇与爱德蒙·培根。",
+      "path": "persons/harry-bertoia.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其大型公共雕塑的完整目录。"
     },
     {
       "id": "persons:henry-cole",
@@ -1539,6 +1902,41 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:isamu-noguchi",
+      "title": "野口勇",
+      "name_en": "Isamu Noguchi",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "野口勇",
+        "雕塑",
+        "咖啡桌",
+        "阿卡利灯",
+        "米勒"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "sculptor_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1904–1988。生于洛杉矶，父亲是日本诗人野口米次郎，母亲是美国作家里奥妮·吉尔摩。1922 年入哥伦比亚大学，同时在列昂纳德·达·芬奇艺术学校学雕塑，入学三个月即办首次个展，随后辍学专事雕塑。",
+      "path": "persons/isamu-noguchi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其园林与舞台设计的完整目录。"
+    },
+    {
       "id": "persons:ishii-ikuko",
       "title": "石冈瑛子",
       "name_en": "Ikuko Ishii",
@@ -1674,6 +2072,41 @@
         }
       ],
       "hierarchy_scope_note": "只在「概念起源」脉络中使用；本书未讨论其著作细节。"
+    },
+    {
+      "id": "persons:josef-muller-brockmann",
+      "title": "约瑟夫·穆勒—布鲁克曼",
+      "name_en": "Josef Müller-Brockmann",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "穆勒—布鲁克曼",
+        "瑞士风格",
+        "方格网",
+        "苏黎世机场",
+        "视觉传达史"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1914–1996。瑞士最重要的平面设计家与设计教育家，被称为「瑞士平面设计之父」。先学建筑，后研修艺术史，毕业于苏黎世大学与苏黎世艺术学院；1936 年开设事务所，做平面与展览设计，兼摄影。",
+      "path": "persons/josef-muller-brockmann.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其海报作品的完整目录。"
     },
     {
       "id": "persons:joseph-paxton",
@@ -2117,10 +2550,10 @@
         "包豪斯",
         "环境"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "designer",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "瑞士设计师，包豪斯最后一届学生，乌尔姆设计学院校长。本书以他提出的「外界环境形成」概念，说明设计开始被理解为与环境有关的思想。",
       "path": "persons/max-bill.md",
@@ -2133,6 +2566,10 @@
       "topic_memberships": [
         {
           "topic": "topics/a2-2-ulm-inheritance-and-environment.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "key_person"
         }
       ],
@@ -2410,6 +2847,41 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:paul-rand",
+      "title": "保罗·兰德",
+      "name_en": "Paul Rand",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "保罗·兰德",
+        "IBM",
+        "企业形象",
+        "纽约平面设计派",
+        "关于设计的思考"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1914–1996。生于纽约，美国最重要的平面设计师之一，「纽约平面设计派」的奠基人。1929–1932 年在普拉特学院夜校学习，后就读帕森斯设计学院与纽约艺术学生联盟；通过欧洲设计刊物接触卡桑德拉、莫霍利—纳吉。",
+      "path": "persons/paul-rand.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其全部标志作品的图形分析。"
+    },
+    {
       "id": "persons:peter-behrens",
       "title": "彼得·贝伦斯",
       "name_en": "Peter Behrens",
@@ -2446,6 +2918,39 @@
         }
       ],
       "hierarchy_scope_note": "只取 AEG 与德国工业同盟两条线。"
+    },
+    {
+      "id": "persons:ray-eames",
+      "title": "雷·伊姆斯",
+      "name_en": "Ray Eames",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "雷·伊姆斯",
+        "纺织品",
+        "伊姆斯夫妇"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1912–1988。原名雷·凯瑟（Ray Kaiser），克朗布鲁克艺术学院同事，1941 年与查尔斯·伊姆斯结婚后迁往洛杉矶，成为伊姆斯设计工作的共同作者。",
+      "path": "persons/ray-eames.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "书中对雷的独立作品着墨很少，本条不作扩写。"
     },
     {
       "id": "persons:raymond-loewy",
@@ -2514,6 +3019,41 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖「美国现代」系列家具与餐具。"
+    },
+    {
+      "id": "persons:saul-bass",
+      "title": "索尔·巴斯",
+      "name_en": "Saul Bass",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "索尔·巴斯",
+        "电影片头",
+        "金臂之人",
+        "迷魂记",
+        "企业形象"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920–1996。美国 20 世纪最重要的平面设计大师之一，也是公认的电影片头设计元老。曾在纽约艺术学生联盟与布鲁克林学院学习，师从吉奥基·基伯斯，了解包豪斯与俄国构成主义。",
+      "path": "persons/saul-bass.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其全部企业形象项目。"
     },
     {
       "id": "persons:shigeru-ban",
@@ -2812,6 +3352,40 @@
       "hierarchy_scope_note": "只取风格派组织、《风格》杂志与包豪斯往来。"
     },
     {
+      "id": "persons:thomas-maldonado",
+      "title": "托马斯·马尔多纳多",
+      "name_en": "Thomas Maldonado",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "马尔多纳多",
+        "乌尔姆模式",
+        "设计科学化",
+        "设计教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_theorist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1922 年生于阿根廷布宜诺斯艾利斯，画家、设计家、设计理论家与设计教育家。1954–1967 年任乌尔姆设计学院院长，把学院从「艺术与手工艺的延续」彻底推向科学化、技术化的道路。",
+      "path": "persons/thomas-maldonado.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其阿根廷时期的艺术活动与意大利晚期思想全貌。"
+    },
+    {
       "id": "persons:tsutsumi-seiji",
       "title": "堤清二",
       "name_en": "Seiji Tsutsumi",
@@ -2876,6 +3450,41 @@
         }
       ],
       "hierarchy_scope_note": "只取塔塞尔住宅等与新艺术有关的事实。"
+    },
+    {
+      "id": "persons:victor-papanek",
+      "title": "维克多·帕帕纳克",
+      "name_en": "Victor Papanek",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "帕帕纳克",
+        "为真实世界的设计",
+        "设计伦理",
+        "第三世界",
+        "残疾人设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_theorist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1923–1998。美国设计理论家。1960 年代末出版《为真实世界的设计：人类生态和社会变化》，在消费主义高潮中提出设计目的性的另一种排序，被视为批判设计理论的起点。",
+      "path": "persons/victor-papanek.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "不覆盖其后期在欧美各校的教学项目细节。"
     },
     {
       "id": "persons:vladimir-tatlin",
@@ -3475,10 +4084,10 @@
         "中产阶级",
         "式样意识"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "social_phenomenon",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "书中用来解释美国工业设计为何兴起的的社会条件：当批量生产使绝大多数社会成员都能买到质优价廉的商品，购买行为从「需要」转向「想要」，消费就从实用行为变成一套社会价值观与文化。",
       "path": "terms/consumerism.md",
@@ -3492,9 +4101,82 @@
         {
           "topic": "topics/c1-7-us-industrial-design.md",
           "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
         }
       ],
       "hierarchy_scope_note": "不是经济学意义上的消费理论，只是书中给定的社会背景判断。"
+    },
+    {
+      "id": "terms:corporate-identity",
+      "title": "企业形象",
+      "name_en": "Corporate Identity",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "企业形象",
+        "CI",
+        "VI",
+        "标志",
+        "标准手册"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "management_system",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "企业为树立可识别的整体形象而建立的设计与管理系统：以标志、标准字体、标准色彩及其使用规范为核心（视觉识别系统 VI），并延伸到员工行为规范与企业发展观念。",
+      "path": "terms/corporate-identity.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不等同于单一标志设计；书中把它视为设计制度化的产物。"
+    },
+    {
+      "id": "terms:critical-design-theory",
+      "title": "批判设计理论",
+      "name_en": "Critical Design Theory",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "批判设计",
+        "设计伦理",
+        "帕帕纳克",
+        "环境保护"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "theory",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1960 年代末在消费主义泛滥背景下形成的一组设计批评立场：质疑设计只为富裕市场与销售服务，要求把第三世界、残疾人、有限资源与产品安全纳入设计目的。",
+      "path": "terms/critical-design-theory.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不是某一学派的方法论，而是一组以设计目的与社会后果为对象的批评文献。"
     },
     {
       "id": "terms:de-stijl",
@@ -3758,6 +4440,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:ergonomics",
+      "title": "人体工程学",
+      "name_en": "Ergonomics / Human Factors",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人体工程学",
+        "人机工程",
+        "人因",
+        "IEA"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "discipline",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "研究人类与系统内其他因素相互关系的综合性学科，目的是把研究所得的理论、原则、数据与方法应用到设计中去，优化人的行为与系统的总体表现。中文也译「人机工程学」。",
+      "path": "terms/ergonomics.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不是设计方法论的全部；书中把它作为设计必须引入的外部学科。"
+    },
+    {
       "id": "terms:five-senses",
       "title": "五感",
       "name_en": "five senses",
@@ -3836,10 +4552,10 @@
         "评价标准",
         "极简"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "design_principle",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "Dieter Rams 提出的十条好设计标准，被本书当作当代设计评价的通用框架。",
       "path": "terms/good-design-ten-principles.md",
@@ -3852,6 +4568,10 @@
       "topic_memberships": [
         {
           "topic": "topics/a1-2-definition-and-evaluation.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "term_anchor"
         }
       ],
@@ -4022,6 +4742,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:international-style",
+      "title": "国际主义风格",
+      "name_en": "International Style",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "国际主义风格",
+        "密斯",
+        "玻璃幕墙",
+        "形式主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "二战前欧洲的「现代主义」设计在美国发展成的战后主导风格。形式与战前现代主义接近，但社会理想被抽空，形式本身成为追求目的，1960–1970 年代成为垄断性的国际风格。",
+      "path": "terms/international-style.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「现代主义」是谱系关系：形式同源，社会目的被形式目的取代。"
+    },
+    {
       "id": "terms:jugendstil",
       "title": "青年风格",
       "name_en": "Jugendstil",
@@ -4122,6 +4876,40 @@
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
     },
     {
+      "id": "terms:marketing-mix",
+      "title": "市场组合",
+      "name_en": "Marketing Mix",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "市场组合",
+        "营销",
+        "设计制度化",
+        "促销"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "business_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "书中用来定位工业设计的企业活动框架：从计划研发产品开始，经设计、测试、生产、质量控制、价格拟定、包装、促销（广告、人员、销售）、市场反馈，再通过批发与零售渠道把商品送到顾客手中，设计处在这个程序的关键环节。",
+      "path": "terms/marketing-mix.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不是营销学教材意义上的 4P 理论复述，只记书中用来定位设计的一组环节。"
+    },
+    {
       "id": "terms:mingei-movement",
       "title": "民艺运动（Mingei Movement）",
       "name_en": "Mingei Movement",
@@ -4168,7 +4956,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "movement",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "本书使用的现代主义有两层含义：其一是包豪斯所处的历史框架，其二是被后现代主义反复引用的设计基准。作者的核心判断是现代主义「至今也没有走到尽头」。",
       "path": "terms/modernism.md",
@@ -4185,6 +4973,10 @@
         },
         {
           "topic": "topics/c1-6-modernism-begins.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "term_anchor"
         }
       ],
@@ -4222,6 +5014,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:new-york-school",
+      "title": "纽约平面设计派",
+      "name_en": "The New York School",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "纽约平面设计派",
+        "美国平面设计",
+        "保罗·兰德",
+        "索尔·巴斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战后纽约一批平面设计师各自探索形成的风格群体。它标志着美国平面设计真正形成独立系统，与欧洲的现代主义、国际主义平面设计互补，共同构成 1950、1960 年代的国际设计运动。",
+      "path": "terms/new-york-school.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不是严密组织，而是一批设计师各自探索形成的风格倾向。"
     },
     {
       "id": "terms:organic-functionalism",
@@ -4306,7 +5132,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "industry_strategy",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "通过设计使产品在使用一定年限后显得过时、陈旧，或有意设计有限的使用寿命，过期即需报废更新，从而促使消费者产生新的购买需求与消费欲望的企业策略。",
       "path": "terms/planned-obsolescence.md",
@@ -4323,6 +5149,10 @@
         },
         {
           "topic": "topics/c1-7-us-industrial-design.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
           "role": "term_anchor"
         }
       ],
@@ -4671,6 +5501,74 @@
       "hierarchy_scope_note": "只覆盖美国汽车业的用法，不扩展到一般造型活动。"
     },
     {
+      "id": "terms:swiss-style",
+      "title": "瑞士国际主义平面设计风格",
+      "name_en": "Swiss Style / International Typographic Style",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞士风格",
+        "国际主义平面设计",
+        "方格网",
+        "无饰线体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1950 年代在瑞士（尤其苏黎世与巴塞尔）形成的平面设计风格，因简洁易读、传达功能强、重视版式与字体而迅速国际化，亦称「国际主义平面设计风格」（the International Typographic Style）。",
+      "path": "terms/swiss-style.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与建筑上的「国际主义风格」共享「国际主义」之名，但不是同一运动。"
+    },
+    {
+      "id": "terms:system-design",
+      "title": "系统设计",
+      "name_en": "System Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "系统设计",
+        "模数化",
+        "乌尔姆",
+        "布劳恩"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "乌尔姆设计学院与布劳恩公司共同实践的设计方法：设计构思在一个系统中进行，具体执行时把大而复杂的系统分解为相互配合、相互衔接、有固定模数关系的单体，以便用最简单加工、最低成本生产，用最便宜材料、最方便拆卸的方式包装，并保证产品在不同空间与状况下的弹性使用。",
+      "path": "terms/system-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不等同于系统工程；书中强调的是「全局系统化、细节精确化」的设计方法。"
+    },
+    {
       "id": "terms:victorian-style",
       "title": "维多利亚风格",
       "name_en": "Victorian Style",
@@ -4976,6 +5874,41 @@
       "hierarchy_scope_note": "只按书中对 1925–1926 年校舍的描述记录。"
     },
     {
+      "id": "works:braun-sk4",
+      "title": "布劳恩 SK4 收音机/电唱机组合",
+      "name_en": "Braun SK4",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "SK4",
+        "布劳恩",
+        "古格洛特",
+        "拉姆斯",
+        "系统设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1956 年由汉斯·古格洛特与迪特·拉姆斯合作设计的收音机/电唱机组合，是布劳恩与乌尔姆合作后第一批全新产品中最著名的一件。",
+      "path": "works/braun-sk4.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "书中未给产量与售价，本库不补外部数据。"
+    },
+    {
       "id": "works:coldspot-refrigerator",
       "title": "冷点冰箱",
       "name_en": "Coldspot Refrigerator",
@@ -5043,6 +5976,74 @@
         }
       ],
       "hierarchy_scope_note": "只按书中对结构、材料与建造方式的叙述记录。"
+    },
+    {
+      "id": "works:diamond-chair",
+      "title": "钻石椅",
+      "name_en": "Diamond Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "钻石椅",
+        "别尔托亚",
+        "金属网",
+        "诺尔"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "哈里·别尔托亚 1950 年代为诺尔公司设计的金属网椅。以模具热压焊接钢丝网构成一个近似菱形、向上开口的壳体，坐下时网面因体重产生弹性变形。",
+      "path": "works/diamond-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "书中未给型号与尺寸，本库不补。"
+    },
+    {
+      "id": "works:eames-lounge-chair",
+      "title": "伊姆斯躺椅与脚凳",
+      "name_en": "Eames Lounge Chair and Ottoman",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "伊姆斯躺椅",
+        "米勒",
+        "夹板",
+        "常青产品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "查尔斯与雷·伊姆斯 1956 年为赫尔曼·米勒公司设计的躺椅与配套脚凳，是米勒历久不衰的常青产品之一。",
+      "path": "works/eames-lounge-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "书中未给型号与尺寸。"
     },
     {
       "id": "works:fagus-factory",
@@ -5352,6 +6353,40 @@
       "hierarchy_scope_note": "作为「材料先行」的方法样本，不作赛事设计史评价。"
     },
     {
+      "id": "works:noguchi-coffee-table",
+      "title": "野口勇咖啡桌",
+      "name_en": "Noguchi Coffee Table",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "野口勇咖啡桌",
+        "米勒",
+        "有机造型",
+        "玻璃桌面"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "野口勇 1940 年代为赫尔曼·米勒公司设计的咖啡桌，1948 年米勒目录中与伊姆斯、尼尔森作品并列，奠定其设计界地位。",
+      "path": "works/noguchi-coffee-table.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "书中未给尺寸与材料牌号。"
+    },
+    {
       "id": "works:red-blue-chair",
       "title": "红蓝椅",
       "name_en": "Red and Blue Chair",
@@ -5587,6 +6622,40 @@
       "hierarchy_scope_note": "与 D（人因伦理）最近的案例；本书把它放在 A.3，本包从书。"
     },
     {
+      "id": "works:tulip-chair",
+      "title": "郁金香椅子",
+      "name_en": "Tulip Chair / Pedestal Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "郁金香椅",
+        "沙里宁",
+        "诺尔",
+        "单腿基座"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "埃罗·沙里宁为诺尔公司设计的单腿基座椅系列（Pedestal collection），1950 年代发表，「郁金香椅子」是其中最有名的单椅。",
+      "path": "works/tulip-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "书中未给型号与材料细节，本库不补。"
+    },
+    {
       "id": "works:umeda-hospital-signage",
       "title": "梅田医院标识系统",
       "name_en": "Umeda Hospital Signage",
@@ -5690,6 +6759,15 @@
   ],
   "links": [
     {
+      "source": "persons:alexander-steinweiss",
+      "target": "terms:new-york-school",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:alfred-sloan",
       "target": "institutions:general-motors",
       "relation_type": "associated_institution",
@@ -5717,9 +6795,117 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:charles-eames",
+      "target": "institutions:herman-miller",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:charles-eames",
+      "target": "works:eames-lounge-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:charles-eames",
+      "target": "persons:ray-eames",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:charles-eames",
+      "target": "persons:eero-saarinen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:eero-saarinen",
+      "target": "institutions:knoll",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:eero-saarinen",
+      "target": "works:tulip-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:eero-saarinen",
+      "target": "persons:charles-eames",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:eero-saarinen",
+      "target": "terms:international-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:florence-knoll",
       "target": "institutions:knoll",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:george-nelson",
+      "target": "institutions:herman-miller",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:george-nelson",
+      "target": "persons:charles-eames",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:george-nelson",
+      "target": "persons:isamu-noguchi",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:george-nelson",
+      "target": "works:eames-lounge-chair",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5744,9 +6930,72 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:hans-gugelot",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-gugelot",
+      "target": "institutions:braun",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-gugelot",
+      "target": "works:braun-sk4",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hans-gugelot",
+      "target": "terms:system-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:harley-earl",
       "target": "institutions:general-motors",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:harry-bertoia",
+      "target": "institutions:knoll",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:harry-bertoia",
+      "target": "works:diamond-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:harry-bertoia",
+      "target": "persons:florence-knoll",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5764,6 +7013,51 @@
     {
       "source": "persons:hermann-muthesius",
       "target": "institutions:deutscher-werkbund",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:isamu-noguchi",
+      "target": "institutions:herman-miller",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:isamu-noguchi",
+      "target": "works:noguchi-coffee-table",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:isamu-noguchi",
+      "target": "persons:george-nelson",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:josef-muller-brockmann",
+      "target": "terms:swiss-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:josef-muller-brockmann",
+      "target": "institutions:hfg-ulm",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -5816,11 +7110,47 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:paul-rand",
+      "target": "terms:new-york-school",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:paul-rand",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:peter-behrens",
       "target": "institutions:deutscher-werkbund",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ray-eames",
+      "target": "persons:charles-eames",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ray-eames",
+      "target": "works:eames-lounge-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -5843,9 +7173,126 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:saul-bass",
+      "target": "terms:new-york-school",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:saul-bass",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:thomas-maldonado",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:thomas-maldonado",
+      "target": "persons:max-bill",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:thomas-maldonado",
+      "target": "terms:system-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:victor-papanek",
+      "target": "terms:critical-design-theory",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:victor-papanek",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:walter-teague",
       "target": "institutions:idsa",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bcg",
+      "target": "terms:new-york-school",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bcg",
+      "target": "events:symbol-signs-1974",
+      "relation_type": "hosted_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:braun",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:braun",
+      "target": "persons:hans-gugelot",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:braun",
+      "target": "persons:dieter-rams",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:braun",
+      "target": "works:braun-sk4",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5915,6 +7362,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:braun-sk4",
+      "target": "institutions:braun",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:braun-sk4",
+      "target": "persons:hans-gugelot",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:braun-sk4",
+      "target": "persons:dieter-rams",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:braun-sk4",
+      "target": "terms:system-design",
+      "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:coldspot-refrigerator",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
@@ -5938,6 +7421,51 @@
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:diamond-chair",
+      "target": "persons:harry-bertoia",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:diamond-chair",
+      "target": "institutions:knoll",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:eames-lounge-chair",
+      "target": "persons:charles-eames",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:eames-lounge-chair",
+      "target": "persons:ray-eames",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:eames-lounge-chair",
+      "target": "institutions:herman-miller",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -5987,6 +7515,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:noguchi-coffee-table",
+      "target": "persons:isamu-noguchi",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:noguchi-coffee-table",
+      "target": "institutions:herman-miller",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:sato-passport-stamp",
       "target": "persons:masahiko-sato",
       "relation_type": "created_by",
@@ -6010,6 +7556,24 @@
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:tulip-chair",
+      "target": "persons:eero-saarinen",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:tulip-chair",
+      "target": "institutions:knoll",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -6041,6 +7605,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:corporate-identity",
+      "target": "terms:marketing-mix",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:corporate-identity",
+      "target": "persons:paul-rand",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:critical-design-theory",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:critical-design-theory",
+      "target": "persons:victor-papanek",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:de-stijl",
       "target": "persons:theo-van-doesburg",
       "relation_type": "associated_institution",
@@ -6059,6 +7659,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ergonomics",
+      "target": "works:braun-sk4",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomics",
+      "target": "persons:henry-dreyfuss",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:good-design-ten-principles",
       "target": "persons:dieter-rams",
       "relation_type": "introduced_by",
@@ -6068,11 +7686,65 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:international-style",
+      "target": "terms:modernism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:international-style",
+      "target": "terms:swiss-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:management-of-constraints",
       "target": "persons:dino-dini",
       "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:marketing-mix",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:new-york-school",
+      "target": "terms:swiss-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:new-york-school",
+      "target": "persons:paul-rand",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:new-york-school",
+      "target": "institutions:bcg",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -6100,7 +7772,7 @@
       "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -6140,6 +7812,69 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:swiss-style",
+      "target": "terms:international-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:swiss-style",
+      "target": "persons:josef-muller-brockmann",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:system-design",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:system-design",
+      "target": "institutions:braun",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:system-design",
+      "target": "works:braun-sk4",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:federal-design-improvement-program-1974",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:federal-design-improvement-program-1974",
+      "target": "events:symbol-signs-1974",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:futurama-1939",
       "target": "persons:norman-bel-geddes",
       "relation_type": "created_by",
@@ -6163,6 +7898,24 @@
       "relation_type": "hosted_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:symbol-signs-1974",
+      "target": "institutions:bcg",
+      "relation_type": "hosted_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:symbol-signs-1974",
+      "target": "terms:new-york-school",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -6203,6 +7956,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:max-bill",
+      "target": "persons:thomas-maldonado",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:symbol-signs-1974",
+      "target": "institutions:bcg",
+      "relation_type": "host_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:william-morris",
       "target": "institutions:morris-and-company",
       "relation_type": "operates",
@@ -6221,8 +7992,44 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:braun",
+      "target": "works:braun-sk4",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:dieter-rams",
+      "target": "works:braun-sk4",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:joseph-paxton",
       "target": "works:crystal-palace",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:knoll",
+      "target": "works:diamond-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:herman-miller",
+      "target": "works:eames-lounge-chair",
       "relation_type": "creator_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -6266,6 +8073,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:herman-miller",
+      "target": "works:noguchi-coffee-table",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:masahiko-sato",
       "target": "works:sato-passport-stamp",
       "relation_type": "creator_of",
@@ -6293,6 +8109,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:knoll",
+      "target": "works:tulip-chair",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:skyscraper-furniture",
       "target": "terms:art-deco",
       "relation_type": "instantiates",
@@ -6304,6 +8129,15 @@
     {
       "source": "works:red-blue-chair",
       "target": "terms:de-stijl",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:braun-sk4",
+      "target": "terms:ergonomics",
       "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -6352,7 +8186,7 @@
       "relation_type": "introducer_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -6374,6 +8208,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:symbol-signs-1974",
+      "target": "events:federal-design-improvement-program-1974",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:general-motors",
       "target": "events:futurama-1939",
       "relation_type": "host_of",
@@ -6385,6 +8228,15 @@
     {
       "source": "works:crystal-palace",
       "target": "events:great-exhibition-1851",
+      "relation_type": "host_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bcg",
+      "target": "events:symbol-signs-1974",
       "relation_type": "host_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -6868,6 +8720,22 @@
         "path": "topics/c1-7-us-industrial-design.md"
       },
       {
+        "id": "c1-8-consumption-era-design",
+        "code": "c1-8-consumption-era-design",
+        "title": "消费时代的设计如何被制度化？",
+        "name_en": "How Design Was Institutionalised in the Consumer Era",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "A",
+          "D"
+        ],
+        "summary": "",
+        "path": "topics/c1-8-consumption-era-design.md"
+      },
+      {
         "id": "c2-1-edge-culture-and-shadow",
         "code": "c2-1-edge-culture-and-shadow",
         "title": "边缘位置与「阴翳」如何塑造日本审美？",
@@ -6948,31 +8816,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 168,
-    "total_links": 78,
-    "relation_index_total": 621,
-    "skipped_non_unit_relations": 543,
+    "total_nodes": 198,
+    "total_links": 165,
+    "relation_index_total": 859,
+    "skipped_non_unit_relations": 694,
     "by_type": {
-      "person": 68,
-      "institution": 14,
+      "person": 81,
+      "institution": 16,
       "place": 0,
-      "work": 24,
+      "work": 29,
       "publication": 3,
-      "term": 50,
+      "term": 58,
       "procedure": 1,
-      "event": 8
+      "event": 10
     },
     "hierarchy": {
-      "domain_assigned": 168,
-      "dimension_assigned": 168,
-      "theme_assigned": 168,
-      "topic_assigned": 168
+      "domain_assigned": 198,
+      "dimension_assigned": 198,
+      "theme_assigned": 198,
+      "topic_assigned": 198
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 24
+      "topics": 25
     }
   }
 }
