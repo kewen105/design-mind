@@ -22,14 +22,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch07"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p380–p388 拉姆斯与德国设计共识"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch10"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-03
 confidence: high
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -45,6 +52,10 @@ topic_memberships:
     role: key_person
     primary: false
     scope_note: "第七章补其布劳恩设计部主任任期、维特斯 606 书架、设计三特点、好设计十原则与可持续主张。"
+  - topic: topics/c1-11-national-design-histories.md
+    role: key_person
+    primary: false
+    scope_note: "第十章补其「快乐的工程风格」与国家设计共识的地位。"
 hierarchy_scope_note: "只在第一章的概念论证中使用，不作生平考据。"
 tags: [工业设计, 好设计, 德国]
 relations:
@@ -67,6 +78,13 @@ relations:
 - **设计三特点**：功能主义（耐用、结实、朴素、环保）；系统设计与模数化；「少，就是好」（Weniger, aber besser / Less, but better）的极限主义审美。
 - **设计伦理**：1970 年代即公开指美国式「有计划废止制」是「设计的罪恶」，提倡「可持续设计」（sustainable development）。
 - **影响**：其十原则经乌尔姆教学扩散，苹果的乔布斯与艾佛是信徒，苹果设计明显受其影响。
+
+### 王受之《世界现代设计史》第十章的补充
+
+- **名言**：书引「一件产品必须能够改善世界」。
+- **两种提法**：他倡导「快乐的工程风格」（cheerful engineering style）与「好设计的十项原则」，二者成为德国设计的基本共识，贯穿战后德国现代设计进程。
+- **代际终点**：1990 年代拉姆斯与乌尔姆培养的一代相继退休，书判断「德国设计史结束了一个篇章」，现代主义之后的时代开始。
+- **影响外溢**：约纳森·艾佛在苹果的设计明确遵循其「好的设计」十项原则与减少主义手法。
 
 ## 在层级体系中的位置
 

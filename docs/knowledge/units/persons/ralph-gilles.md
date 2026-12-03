@@ -64,7 +64,7 @@ relations:
 
 ## 相关知识元
 
-- [克莱斯勒集团](institutions/chrysler.md)
+- [克莱斯勒集团](../institutions/chrysler.md)
 
 ## 验证状态
 

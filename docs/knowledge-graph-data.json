@@ -38,6 +38,40 @@
       "hierarchy_scope_note": "事件落在 A.2；1933 年关闭同属该 Topic，不单列事件以防碎片化。"
     },
     {
+      "id": "events:britain-can-make-it-1946",
+      "title": "英国能做到展览（1946）",
+      "name_en": "Britain Can Make It",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "英国能做到",
+        "1946",
+        "设计展览",
+        "英国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1946 年英国政府在战争尚未完全结束时举办的展览，展示家具、陶瓷、玻璃、纺织品、厨具、餐具与清洁用具；展品以不同社会阶层为目标市场，不只服务上层。",
+      "path": "events/britain-can-make-it-1946.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "BA 椅在此成为明星展品。"
+    },
+    {
       "id": "events:expo-2005-aichi",
       "title": "2005 年爱知世博会",
       "name_en": "Expo 2005 Aichi",
@@ -139,6 +173,40 @@
       "hierarchy_scope_note": "不覆盖各联邦机构的逐项设计成果。"
     },
     {
+      "id": "events:festival-of-britain-1951",
+      "title": "不列颠节（1951）",
+      "name_en": "Festival of Britain",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "不列颠节",
+        "1951",
+        "英国设计",
+        "现代主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "cultural_event",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1951 年在英国举办的全国性展览与文化活动，总体设计与具体活动安排对连接英国传统与现代起重要作用；罗宾·戴的家具与露茜安·戴的纺织品在「居家与花园」馆展出。",
+      "path": "events/festival-of-britain-1951.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "它的平面设计与展馆成为英国现代设计的分水岭。"
+    },
+    {
       "id": "events:futurama-1939",
       "title": "未来世界展厅（1939）",
       "name_en": "Futurama, General Motors Pavilion",
@@ -172,6 +240,40 @@
         }
       ],
       "hierarchy_scope_note": "只记录 1939 年纽约世博会通用馆的展示内容与政治经济作用。"
+    },
+    {
+      "id": "events:german-reunification-1990",
+      "title": "两德统一（1990）",
+      "name_en": "German Reunification",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "两德统一",
+        "1990",
+        "德国设计",
+        "设计制度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "political_event",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1990 年 10 月 3 日东德并入西德；此前 3 月 18 日东德首次民主选举，两德与美英法苏达成《最终解决德国问题条约》，统一后的德国完全独立自主。",
+      "path": "events/german-reunification-1990.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "书把它当作德国设计史的分段点之一。"
     },
     {
       "id": "events:great-exhibition-1851",
@@ -308,6 +410,40 @@
       "hierarchy_scope_note": "在介绍主流设计的同时，重点介绍激进设计师与作品。"
     },
     {
+      "id": "events:munich-olympics-1972",
+      "title": "慕尼黑奥运会（1972）",
+      "name_en": "Munich Olympics 1972",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "慕尼黑奥运",
+        "1972",
+        "奥托·艾舍",
+        "视觉系统"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "sports_event",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1972 年在联邦德国慕尼黑举办；德国政府与民众视之为「国际大家庭重新接纳德国」，以奥托·艾舍为首的设计团队在开幕前近五年做视觉系统、场馆、制服与吉祥物。",
+      "path": "events/munich-olympics-1972.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "也是「设计作为国家形象工程」的典型案例。"
+    },
+    {
       "id": "events:oil-crisis-1973",
       "title": "1970 年代石油危机",
       "name_en": "1970s Oil Crisis",
@@ -422,10 +558,10 @@
         "交通部",
         "盖斯玛"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "design_project",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1974 年美国联邦政府交通部委托美国平面设计委员会（AIGA）组织设计的图形化交通标志系统，供机场、车站等公共交通场所通用。",
       "path": "events/symbol-signs-1974.md",
@@ -438,6 +574,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "evidence_event"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "evidence_event"
         }
       ],
@@ -542,6 +682,40 @@
         }
       ],
       "hierarchy_scope_note": "把后现代设计师的限量作品转化为可生产、可收藏的商品。"
+    },
+    {
+      "id": "institutions:apple-inc",
+      "title": "苹果公司",
+      "name_en": "Apple Inc.",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "苹果",
+        "Apple",
+        "工业设计团队",
+        "消费电子"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1976 年由乔布斯与沃兹尼亚克创办，第一家成功的个人电脑公司；1977 年 Apple II、1984 年 Macintosh、1998 年 iMac、2001 年 iPod、2007 年 iPhone、2010 年 iPad。",
+      "path": "institutions/apple-inc.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "与青蛙设计、艾佛两代设计师共同构成苹果的语汇史。"
     },
     {
       "id": "institutions:bauhaus",
@@ -731,10 +905,10 @@
         "古格洛特",
         "家电设计"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "company",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1921 年由德国工程师马克斯·布劳恩在法兰克福创建，起初生产收音机零件，1929 年生产整机收音机，战后成为德国最著名的家电与音响企业之一。设计哲学「纯粹到极致」（Strength of pure）：简练几何外形、单纯色调、摒弃外加装饰，以高度理性化的外观与良好功能著称。",
       "path": "institutions/braun.md",
@@ -747,6 +921,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "key_institution"
         }
       ],
@@ -785,6 +963,74 @@
         }
       ],
       "hierarchy_scope_note": "其兴衰把「造型创新」「制度成本」「全球化并购」三件事串在一起。"
+    },
+    {
+      "id": "institutions:design-council-uk",
+      "title": "英国设计委员会",
+      "name_en": "Design Council",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "英国设计委员会",
+        "Design Council",
+        "设计政策",
+        "英国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "public_body",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1944 年成立的英国国家级设计机构，资助展览与活动、办设计教育、做统计调查；2000 年从 4000 多件产品中选出 1012 件「千禧年产品」。",
+      "path": "institutions/design-council-uk.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "与 1946 年「英国能做到」、1951 年英国节构成战后设计制度链。"
+    },
+    {
+      "id": "institutions:design-research-unit",
+      "title": "设计研究部",
+      "name_en": "Design Research Unit",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "设计研究部",
+        "DRU",
+        "英国设计",
+        "跨界设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_firm",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942 年由道格拉斯·斯科特与杰克·霍维聚集建筑师、工业设计师、平面设计师创办；战后在工业与传播界强调跨界设计，1970 年代成为欧洲最大的集理论研究、设计研发、教育普及于一身的设计单位。",
+      "path": "institutions/design-research-unit.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "1970 年代成为欧洲最大的同类单位。"
     },
     {
       "id": "institutions:deutscher-werkbund",
@@ -859,6 +1105,40 @@
       "hierarchy_scope_note": "其设计部门长期高度保密，产品由母公司设计师开发。"
     },
     {
+      "id": "institutions:frog-design",
+      "title": "青蛙设计",
+      "name_en": "Frog Design",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "青蛙设计",
+        "Frog Design",
+        "艾斯林格",
+        "苹果"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_firm",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1969 年由哈特穆德·艾斯林格在德国穆塔兰根创办，后迁美国加州，总部旧金山，600 多名员工；业务涵盖人体工程、机械、电力、软件工程、工业设计、互动设计。",
+      "path": "institutions/frog-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "名称来自「德意志联邦共和国」缩写，后成为全球设计公司。"
+    },
+    {
       "id": "institutions:general-motors",
       "title": "通用汽车公司",
       "name_en": "General Motors",
@@ -908,10 +1188,10 @@
         "科兰",
         "波普家具"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "company",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "1964 年由英国设计师、零售商、作家特伦斯·科兰创办的家具零售店，以青少年为目标市场，是英国波普家具的主要推广渠道。",
       "path": "institutions/habitat.md",
@@ -924,6 +1204,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "key_institution"
         }
       ],
@@ -982,7 +1266,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "school",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "德国的设计学院，本书称其为包豪斯的继承者。其课程设置被用来论证设计教育从工艺美术扩展为跨学科的综合造型科学。",
       "path": "institutions/hfg-ulm.md",
@@ -1000,9 +1284,47 @@
         {
           "topic": "topics/c1-8-consumption-era-design.md",
           "role": "key_institution"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
         }
       ],
       "hierarchy_scope_note": "主导航 A.2；其课程与「布朗」产品的产业线索可另归 C.1。"
+    },
+    {
+      "id": "institutions:ideo",
+      "title": "IDEO",
+      "name_en": "IDEO",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "IDEO",
+        "设计咨询",
+        "体验设计",
+        "跨学科"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_firm",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1991 年成立于加州帕罗奥托的综合设计事务所，在旧金山、芝加哥、纽约、波士顿、伦敦、慕尼黑、上海设分公司，550 多名员工，业务从产品到品牌、服务与组织。",
+      "path": "institutions/ideo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "与单一产品事务所相对，代表美国设计服务的买方市场转向。"
     },
     {
       "id": "institutions:idsa",
@@ -1037,6 +1359,40 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖协会谱系与规模，不展开今日运营。"
+    },
+    {
+      "id": "institutions:if-design-forum",
+      "title": "iF 工业设计论坛",
+      "name_en": "iF Industrie Forum Design",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "iF",
+        "工业设计论坛",
+        "汉诺威",
+        "设计奖"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_organization",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1953 年在汉诺威成立的工业设计机构，当年开办「优良工业设计作品特别年展」并颁 iF 设计大奖；1959 年更名「优秀工业设计展」，1990 年改名「iF 工业设计论坛展」。",
+      "path": "institutions/if-design-forum.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "iF 奖与红点并列为世界最重要工业设计奖。"
     },
     {
       "id": "institutions:italdesign",
@@ -1383,6 +1739,40 @@
       "hierarchy_scope_note": "家族三代经营与「技术投入」是它的两条主线，也是它失稳的原因。"
     },
     {
+      "id": "institutions:rat-fur-formgebung",
+      "title": "德国设计委员会",
+      "name_en": "Rat für Formgebung",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "德国设计委员会",
+        "Rat für Formgebung",
+        "设计政策",
+        "德国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "public_body",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1953 年由德国议会决定成立的国家级设计委员会，以保证德国产品设计达到最佳品质；德国工作同盟积极支持其目标。",
+      "path": "institutions/rat-fur-formgebung.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "与 iF、乌尔姆共同构成战后德国设计的制度三角。"
+    },
+    {
       "id": "institutions:toyota",
       "title": "丰田汽车公司",
       "name_en": "Toyota Motor Corporation",
@@ -1448,6 +1838,40 @@
         }
       ],
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
+    },
+    {
+      "id": "institutions:vitra",
+      "title": "维特拉",
+      "name_en": "Vitra",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "维特拉",
+        "Vitra",
+        "家具",
+        "设计博物馆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1950 年在德国莱茵河畔威尔成立的家具制造公司，由罗尔夫·费赫尔巴姆主持；生产伊姆斯、尼尔森等经典，1989 年建维特拉设计博物馆。",
+      "path": "institutions/vitra.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "证明企业可以用收藏与建筑投资塑造设计话语权。"
     },
     {
       "id": "institutions:vkhutemas",
@@ -1858,6 +2282,40 @@
       "hierarchy_scope_note": "只覆盖其职业路径与代表作品。"
     },
     {
+      "id": "persons:bill-moggridge",
+      "title": "比尔·莫格里奇",
+      "name_en": "Bill Moggridge",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "比尔·莫格里奇",
+        "Bill Moggridge",
+        "IDEO",
+        "互动设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1943–2012，英国工业设计师、互动设计先驱；1979 年到帕罗奥托成立 IDT，参与 Grid Compass 手提电脑设计，后并入 IDEO。",
+      "path": "persons/bill-moggridge.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与克利、努塔尔合并成 IDEO，是「设计」转向「交互」的关键人物。"
+    },
+    {
       "id": "persons:brooks-stevens",
       "title": "布鲁克斯·史蒂文斯",
       "name_en": "Brooks Stevens",
@@ -2028,6 +2486,40 @@
       "hierarchy_scope_note": "只取与工业产品设计有关的作品与著作。"
     },
     {
+      "id": "persons:david-kelley",
+      "title": "戴维·克利",
+      "name_en": "David Kelley",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "戴维·克利",
+        "David Kelley",
+        "IDEO",
+        "设计咨询"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1949 年生，美国工业设计师；斯坦福设计学院院长，曾在 NCR、波音任电机工程师，1977 年成立 David Kelley Design，1991 年合并成立 IDEO，任 CEO 至 2000 年。",
+      "path": "persons/david-kelley.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "体验设计方法的组织者，而非单一产品作者。"
+    },
+    {
       "id": "persons:dieter-rams",
       "title": "迪特·拉姆斯",
       "name_en": "Dieter Rams",
@@ -2042,7 +2534,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "industrial_designer",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "德国当代设计师，好设计十原则的提出者；本书以他作为功能与审美统一的评价标杆。",
       "path": "persons/dieter-rams.md",
@@ -2059,6 +2551,10 @@
         },
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "key_person"
         }
       ],
@@ -2230,6 +2726,40 @@
         }
       ],
       "hierarchy_scope_note": "只取必比登椅、E-1027 住宅等事实。"
+    },
+    {
+      "id": "persons:ernest-race",
+      "title": "恩奈斯特·莱斯",
+      "name_en": "Ernest Race",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "恩奈斯特·莱斯",
+        "Ernest Race",
+        "BA 椅",
+        "英国现代家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1913–1964，英国家具与纺织品设计师、制造商、零售商；BA 椅（1945）与安特洛普椅（1951）是战后英国现代设计经典。",
+      "path": "persons/ernest-race.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "材料管制松紧直接决定他的设计路线，是「约束转设计」的样本。"
     },
     {
       "id": "persons:ettore-sottsass",
@@ -2609,6 +3139,40 @@
       "hierarchy_scope_note": "不覆盖其大型公共雕塑的完整目录。"
     },
     {
+      "id": "persons:hartmut-esslinger",
+      "title": "哈特穆德·艾斯林格",
+      "name_en": "Hartmut Esslinger",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "哈特穆德·艾斯林格",
+        "Hartmut Esslinger",
+        "青蛙设计",
+        "苹果"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1944 年生于黑森省布兰，1969 年创办青蛙设计（FROG 为「德意志联邦共和国」缩写），1982 年起为苹果制定设计策略，创立「白雪公主」语汇。",
+      "path": "persons/hartmut-esslinger.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与艾佛构成对照：他为苹果建立统一语汇，艾佛后来把它推翻。"
+    },
+    {
       "id": "persons:henry-cole",
       "title": "亨利·科尔",
       "name_en": "Henry Cole",
@@ -2727,10 +3291,10 @@
         "标准化",
         "功能主义"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "architect_theorist",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "德国建筑师、作者、外交官（1861–1927），德意志工作同盟的奠基人与精神领袖，主张以标准化、批量化把设计变成可量化的技术过程。",
       "path": "persons/hermann-muthesius.md",
@@ -2743,6 +3307,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-6-modernism-begins.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "key_person"
         }
       ],
@@ -2948,6 +3516,108 @@
       "hierarchy_scope_note": "只取 1925 年展与家具设计的事实。"
     },
     {
+      "id": "persons:james-dyson",
+      "title": "詹姆斯·戴森",
+      "name_en": "James Dyson",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "詹姆斯·戴森",
+        "James Dyson",
+        "无袋吸尘器",
+        "英国设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1947 年生，英国工业设计师与发明家；1986 年设计粉红色无袋吸尘器 G-Force，1993 年推出双气旋 DC01，此后做干手机与无叶片风扇。",
+      "path": "persons/james-dyson.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与布鲁内尔并列：发明者、设计师、工程师、企业家四位一体。"
+    },
+    {
+      "id": "persons:jasper-morrison",
+      "title": "贾斯帕·莫里逊",
+      "name_en": "Jasper Morrison",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "贾斯帕·莫里逊",
+        "Jasper Morrison",
+        "极简主义",
+        "英国设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1959 年生于伦敦，1982 年毕业于金斯顿理工学院设计系，1985 年获皇家艺术学院硕士；设计家具、产品、交通工具，以简朴低调、尊重材料著称。",
+      "path": "persons/jasper-morrison.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与艾佛的科技极简并行，但材料与语气更接近日常物件。"
+    },
+    {
+      "id": "persons:jil-sander",
+      "title": "吉尔·桑德",
+      "name_en": "Jil Sander",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "吉尔·桑德",
+        "Jil Sander",
+        "德国时装",
+        "极简主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "fashion_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1943 年生，德国时装设计师；1969 年在汉堡开店，1973 年推出同名品牌，以中性、色彩单纯、低调合身的职业女装著称。",
+      "path": "persons/jil-sander.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与维特拉、格里克同属德国极简谱系，但落在服装。"
+    },
+    {
       "id": "persons:johannes-itten",
       "title": "约翰尼斯·伊顿",
       "name_en": "Johannes Itten",
@@ -3017,6 +3687,40 @@
         }
       ],
       "hierarchy_scope_note": "只在「概念起源」脉络中使用；本书未讨论其著作细节。"
+    },
+    {
+      "id": "persons:jonathan-ive",
+      "title": "乔纳森·艾佛",
+      "name_en": "Jonathan Ive",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "乔纳森·艾佛",
+        "Jonathan Ive",
+        "苹果",
+        "工业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国籍工业设计师，1967 年生于伦敦清福德，1992 年加入苹果，1997 年起主持苹果工业设计团队，设计 iMac、iPod、iPhone、iPad 等。",
+      "path": "persons/jonathan-ive.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与艾斯林格构成苹果设计的两代：一个建立「白雪公主」，一个用半透明与金属改写。"
     },
     {
       "id": "persons:josef-muller-brockmann",
@@ -3317,6 +4021,40 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:konstantin-grcic",
+      "title": "康斯坦丁·格里克",
+      "name_en": "Konstantin Grcic",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "康斯坦丁·格里克",
+        "Konstantin Grcic",
+        "Chair One",
+        "德国设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1965 年生于慕尼黑，曾在英国学精细木工，1988–1990 在皇家艺术学院学设计，1991 年在慕尼黑开事务所；代表作 Chair One（2004）与 Mayday 灯具（1999）。",
+      "path": "persons/konstantin-grcic.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "承接莫里逊的极简，但更强调结构、比例与幽默感。"
+    },
+    {
       "id": "persons:kousuke-tsumura",
       "title": "津村耕佑（Kosuke Tsumura）",
       "name_en": "Kosuke Tsumura",
@@ -3415,6 +4153,40 @@
         }
       ],
       "hierarchy_scope_note": "只取《走向新建筑》、六原则与 1920 年代作品。"
+    },
+    {
+      "id": "persons:marc-harrison",
+      "title": "马克·哈里森",
+      "name_en": "Marc Harrison",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "马克·哈里森",
+        "Marc Harrison",
+        "全设计",
+        "罗得岛设计学院"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936–1998，美国工业设计师；11 岁时事故致脑部重伤，康复后决心做「为所有人的设计」；普拉特学院学士、克朗布鲁克艺术学院硕士，罗得岛设计学院教授。",
+      "path": "persons/marc-harrison.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "他以自身康复经历为起点，把残障需求转成普遍设计原则。"
     },
     {
       "id": "persons:marcel-breuer",
@@ -3958,6 +4730,40 @@
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
     },
     {
+      "id": "persons:otl-aicher",
+      "title": "奥托·艾舍",
+      "name_en": "Otl Aicher",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "奥托·艾舍",
+        "Otl Aicher",
+        "慕尼黑奥运",
+        "象形图标"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1922–1991，生于乌尔姆，德国 20 世纪最有影响力的设计师之一；参与乌尔姆建校并任教，1966 年任慕尼黑奥运会设计负责人，1988 年设计 Rotis 字体。",
+      "path": "persons/otl-aicher.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与拉姆斯同代，但主战场是视觉传达与系统设计。"
+    },
+    {
       "id": "persons:paul-rand",
       "title": "保罗·兰德",
       "name_en": "Paul Rand",
@@ -4230,6 +5036,40 @@
       "hierarchy_scope_note": "与罗杰斯合作把结构外露变成公共建筑的正面语言。"
     },
     {
+      "id": "persons:richard-riemerschmid",
+      "title": "理查德·莱姆斯密特",
+      "name_en": "Richard Riemerschmid",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "理查德·莱姆斯密特",
+        "Richard Riemerschmid",
+        "德国工作同盟",
+        "机械家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1868–1957，生于慕尼黑，做家具、地毯、玻璃器皿，后做产品与建筑设计；德国工作同盟与「联合工作坊」创办人之一。",
+      "path": "persons/richard-riemerschmid.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与穆特修斯同代，是把功能主义从理论推到市场的人。"
+    },
+    {
       "id": "persons:richard-rogers",
       "title": "理查德·罗杰斯",
       "name_en": "Richard Rogers",
@@ -4294,6 +5134,40 @@
         }
       ],
       "hierarchy_scope_note": "书中把理论文本与母亲住宅、AT&T 前后的论战放在同一条线上。"
+    },
+    {
+      "id": "persons:robin-day",
+      "title": "罗宾·戴",
+      "name_en": "Robin Day",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "罗宾·戴",
+        "Robin Day",
+        "聚丙烯椅",
+        "英国现代家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1915 年生于赫特福德郡，皇家艺术学院毕业；与露茜安·戴 1942 年结婚，1951 年共同在英国节展出；1950–1970 年代是现代家具先锋。",
+      "path": "persons/robin-day.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与露茜安·戴构成一对：家具与纺织同步进入英国节。"
     },
     {
       "id": "persons:ron-arad",
@@ -4770,10 +5644,10 @@
         "Habitat",
         "零售"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "designer",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "英国设计师、零售商、作家（1931–2020）。1964 年创办家具零售店「哈比塔特」（Habitat），以青少年为目标市场，后来发展成专门推销廉价、色彩鲜艳、设计特殊的家具与家庭用品的跨国专业集团。",
       "path": "persons/terence-conran.md",
@@ -4786,6 +5660,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "key_person"
         }
       ],
@@ -4858,6 +5736,40 @@
         }
       ],
       "hierarchy_scope_note": "不覆盖其阿根廷时期的艺术活动与意大利晚期思想全貌。"
+    },
+    {
+      "id": "persons:tom-dixon",
+      "title": "汤姆·迪克森",
+      "name_en": "Tom Dixon",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "汤姆·迪克森",
+        "Tom Dixon",
+        "英国设计",
+        "废料设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "industrial_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1959 年生于突尼斯斯法克斯，移居伦敦；自学电焊与设计，1985 年开设「创造性的废物利用」工作坊，用废旧材料做家具，1998–2008 年任哈比塔特设计主管。",
+      "path": "persons/tom-dixon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "代表英国「颠覆」一支：不循主流风格，以材料与手工制造差异。"
     },
     {
       "id": "persons:tsutsumi-seiji",
@@ -4959,6 +5871,40 @@
         }
       ],
       "hierarchy_scope_note": "不覆盖其后期在欧美各校的教学项目细节。"
+    },
+    {
+      "id": "persons:vivienne-westwood",
+      "title": "薇薇恩·韦斯特伍德",
+      "name_en": "Vivienne Westwood",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "薇薇恩·韦斯特伍德",
+        "Vivienne Westwood",
+        "庞克",
+        "英国时装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "fashion_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1941 年生，英国时装设计师；1970 年代初与麦克拉伦带起庞克风潮，1981 年「海盗系列」，1980 年代中推出迷你蓬裙，2006 年封爵。",
+      "path": "persons/vivienne-westwood.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "英国「颠覆」一支在服装上的代表。"
     },
     {
       "id": "persons:vladimir-tatlin",
@@ -6184,6 +7130,40 @@
       "hierarchy_scope_note": "不是设计方法论的全部；书中把它作为设计必须引入的外部学科。"
     },
     {
+      "id": "terms:experience-design",
+      "title": "体验设计",
+      "name_en": "Experience Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "体验设计",
+        "experience design",
+        "用户为中心",
+        "IDEO"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把设计对象从产品实体扩展到使用过程与感受的方法：先研究使用者的处境与情绪，再重组空间、流程与服务，使体验成为设计目标。",
+      "path": "terms/experience-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「以用户为中心的设计」（user-centered design）同源，但强调过程与感受。"
+    },
+    {
       "id": "terms:family-sedan",
       "title": "家庭轿车",
       "name_en": "Family Sedan",
@@ -6332,7 +7312,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "design_principle",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "Dieter Rams 提出的十条好设计标准，被本书当作当代设计评价的通用框架。",
       "path": "terms/good-design-ten-principles.md",
@@ -6349,6 +7329,10 @@
         },
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
           "role": "term_anchor"
         }
       ],
@@ -6452,6 +7436,40 @@
         }
       ],
       "hierarchy_scope_note": "它打破三段式车身划分，是「用包装换空间」的低成本解法。"
+    },
+    {
+      "id": "terms:high-street",
+      "title": "高街",
+      "name_en": "High Street",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "高街",
+        "High Street",
+        "零售设计",
+        "英国设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_context",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "原指英国市镇的商业中心，1960 年代以后成为时尚消费中心的代名词，品牌时尚店成为其主要内容；英国叫「高街」的街道有 5410 条。",
+      "path": "terms/high-street.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与哈比塔特、科兰的「好设计零售化」直接相连。"
     },
     {
       "id": "terms:high-tech-style",
@@ -6972,6 +7990,40 @@
       "hierarchy_scope_note": "它是「款式设计＋大功率」组合的极端形态，石油危机后随大车退潮。"
     },
     {
+      "id": "terms:neomodernism",
+      "title": "新现代",
+      "name_en": "Neomodern",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "新现代",
+        "Neomodern",
+        "极限主义",
+        "现代主义回潮"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "书对 1990 年代以后设计走向的命名：后现代主义衰退后，现代主义的合理内涵被重新认识，出现追求简洁、朴实、极限主义形式的新一轮现代主义。",
+      "path": "terms/neomodernism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与后现代主义的衰退、现代主义合理内涵被重新认识这一判断相连。"
+    },
+    {
       "id": "terms:new-german-design",
       "title": "新德国设计",
       "name_en": "Neue Deutsche Design",
@@ -7071,6 +8123,40 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖阿尔托及其北欧语境。"
+    },
+    {
+      "id": "terms:parametricism",
+      "title": "参数化设计",
+      "name_en": "Parametricism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "参数化设计",
+        "Parametricism",
+        "数码设计",
+        "脚本建模"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以参数与脚本驱动的电脑建模方法：在电脑几何体系中设定参数、由算法生成形体，用 Rhino、GC、DP 等工具实现，应用于建筑、雕塑、汽车造型与产品设计。",
+      "path": "terms/parametricism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与 3D 打印、脚本建模相连，是「数码转向」的技术底座。"
     },
     {
       "id": "terms:pictorial-modernism",
@@ -7600,6 +8686,40 @@
       "hierarchy_scope_note": "只覆盖美国汽车业的用法，不扩展到一般造型活动。"
     },
     {
+      "id": "terms:sustainable-design",
+      "title": "可持续设计",
+      "name_en": "Sustainable Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "可持续设计",
+        "sustainable design",
+        "绿色建筑",
+        "生态设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "始于 20 世纪下半叶、最早起于建筑的设计路线，早期称「环境派」。核心是让发展满足当前需求又不危害下一代，并在生态、社会、经济三方面同时成立。",
+      "path": "terms/sustainable-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「绿色建筑」「生态设计」构成同一族概念，但书强调它不只是物理目标。"
+    },
+    {
       "id": "terms:swiss-style",
       "title": "瑞士国际主义平面设计风格",
       "name_en": "Swiss Style / International Typographic Style",
@@ -7699,6 +8819,40 @@
         }
       ],
       "hierarchy_scope_note": "原名直译「过度高科技派」，实质是对高科技结果感到不安的反应。"
+    },
+    {
+      "id": "terms:universal-design",
+      "title": "全设计",
+      "name_en": "Universal Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "全设计",
+        "universal design",
+        "无障碍设计",
+        "通用设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "从「无障碍」「易接近的设计」「协助型技术」发展出来的设计方法：产品与建成环境无须特别调整就能适用于每一个人，包括老人、儿童与能力缺失者。英语通称 universal design，英国与日本更常用 inclusive design。",
+      "path": "terms/universal-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「可持续设计」并列，是 21 世纪设计伦理的两条主线。"
     },
     {
       "id": "terms:victorian-style",
@@ -7898,6 +9052,142 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "works:antelope-chair",
+      "title": "安特洛普椅",
+      "name_en": "Antelope Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "安特洛普椅",
+        "莱斯",
+        "细钢管",
+        "英国家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1951 年由恩奈斯特·莱斯设计，用细钢管做框架，在英国节活动中广受好评；1954 年第十届米兰三年展获银奖。",
+      "path": "works/antelope-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "材料管制松紧直接塑造了它的结构。"
+    },
+    {
+      "id": "works:apple-imac",
+      "title": "iMac（1998）",
+      "name_en": "Apple iMac G3",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "iMac",
+        "苹果",
+        "艾佛",
+        "半透明外壳"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1998 年推出的个人桌上电脑，主机与显示器一体，圆润顺滑的有机造型与水果糖般的半透明外壳；一年内销量 80 万台。",
+      "path": "works/apple-imac.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "艾佛上任后的第一件产品，也是「新现代」的样板。"
+    },
+    {
+      "id": "works:apple-iphone",
+      "title": "iPhone",
+      "name_en": "Apple iPhone",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "iPhone",
+        "苹果",
+        "智能手机",
+        "触屏"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "2007 年推出的触屏式智能手机；书把它与 2010 年的 iPad 一起，视为「再次更新『电脑』的定义、创立全新电子消费品框架」的产品。",
+      "path": "works/apple-iphone.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "与 iPod、iPad 构成苹果的三段式产品序列。"
+    },
+    {
+      "id": "works:apple-ipod",
+      "title": "iPod",
+      "name_en": "Apple iPod",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "iPod",
+        "苹果",
+        "数字音乐",
+        "消费电子"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "2001 年推出的便携式数字多媒体播放器，改变人们欣赏音乐的方式；书把它与 iTunes 一起视为苹果消费电子扩张的关键。",
+      "path": "works/apple-ipod.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "与 iTunes 一起构成「设备＋内容」的模式。"
     },
     {
       "id": "works:att-building",
@@ -8141,6 +9431,40 @@
       "hierarchy_scope_note": "潜台词是「为什么一定要功能呢？」"
     },
     {
+      "id": "works:chair-one",
+      "title": "一号椅子",
+      "name_en": "Chair One",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Chair One",
+        "格里克",
+        "铸铝",
+        "德国家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "2004 年由康斯坦丁·格里克设计，以铸铝网格构成椅面与支撑，被视为新世纪的设计经典之一。",
+      "path": "works/chair-one.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "新世纪德国设计的经典样本。"
+    },
+    {
       "id": "works:citroen-2cv",
       "title": "雪铁龙 2CV",
       "name_en": "Citroën 2CV",
@@ -8243,6 +9567,40 @@
       "hierarchy_scope_note": "只按书中对结构、材料与建造方式的叙述记录。"
     },
     {
+      "id": "works:cuisinart-food-processor",
+      "title": "Cuisinart 食品加工器",
+      "name_en": "Cuisinart Food Processor",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "Cuisinart",
+        "食品加工器",
+        "全设计",
+        "哈里森"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马克·哈里森为 Cuisinart 设计的厨用食品加工器，加大按钮、放大易握手柄、做容易阅读的面板，照顾关节残疾与弱视者；市场成功。",
+      "path": "works/cuisinart-food-processor.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "证明「为残障者考虑」的设计对所有人都有用。"
+    },
+    {
       "id": "works:diamond-chair",
       "title": "钻石椅",
       "name_en": "Diamond Chair",
@@ -8275,6 +9633,40 @@
         }
       ],
       "hierarchy_scope_note": "书中未给型号与尺寸，本库不补。"
+    },
+    {
+      "id": "works:dyson-dc01",
+      "title": "戴森 DC01 吸尘器",
+      "name_en": "Dyson DC01",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "戴森",
+        "DC01",
+        "无袋吸尘器",
+        "家用产品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1993 年推出的双气旋技术吸尘器，摒弃传统集尘袋，配亮丽色彩；销售业绩骄人，被书称为家用产品的时尚标杆。",
+      "path": "works/dyson-dc01.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "证明「个体发明家＋自有工厂」可以挑战既有品类。"
     },
     {
       "id": "works:eames-lounge-chair",
@@ -8825,6 +10217,40 @@
       "hierarchy_scope_note": "书中未给尺寸与材料牌号。"
     },
     {
+      "id": "works:polypropylene-chair",
+      "title": "聚丙烯椅",
+      "name_en": "Polypropylene Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "聚丙烯椅",
+        "罗宾·戴",
+        "注塑成型",
+        "英国家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1963 年由罗宾·戴设计的注塑成型聚丙烯椅，造型整体、价格低廉，完全适合批量化生产；2009 年被评为「大不列颠设计经典作品」。",
+      "path": "works/polypropylene-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "把「好设计」做成低价日用品的英国样本。"
+    },
+    {
       "id": "works:portland-building",
       "title": "波特兰市政服务大楼",
       "name_en": "Portland Municipal Services Building",
@@ -9361,6 +10787,40 @@
       "hierarchy_scope_note": "只按书中对 1929–1930 年住宅的描述记录。"
     },
     {
+      "id": "works:vitra-design-museum",
+      "title": "维特拉设计博物馆",
+      "name_en": "Vitra Design Museum",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "维特拉设计博物馆",
+        "盖里",
+        "椅子收藏",
+        "德国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "building",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1989 年由弗兰克·盖里设计，位于德国莱茵河畔威尔；拥有世界最齐全的椅子设计藏品，常办巡回展与新锐个展。",
+      "path": "works/vitra-design-museum.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-11-national-design-histories.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "维特拉「用建筑营造企业形象」策略的核心作品。"
+    },
+    {
       "id": "works:volkswagen-beetle",
       "title": "大众甲壳虫（Type 1）",
       "name_en": "Volkswagen Beetle",
@@ -9528,6 +10988,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:bill-moggridge",
+      "target": "institutions:ideo",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:bill-moggridge",
+      "target": "works:apple-iphone",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:brooks-stevens",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
@@ -9582,6 +11060,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:david-kelley",
+      "target": "institutions:ideo",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:david-kelley",
+      "target": "terms:experience-design",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:edward-welburn",
       "target": "institutions:general-motors",
       "relation_type": "associated_institution",
@@ -9621,6 +11117,24 @@
       "source": "persons:eero-saarinen",
       "target": "terms:international-style",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ernest-race",
+      "target": "works:antelope-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ernest-race",
+      "target": "events:britain-can-make-it-1946",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9816,6 +11330,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:hartmut-esslinger",
+      "target": "institutions:frog-design",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hartmut-esslinger",
+      "target": "institutions:apple-inc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hartmut-esslinger",
+      "target": "works:apple-imac",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:henry-dreyfuss",
       "target": "institutions:idsa",
       "relation_type": "associated_institution",
@@ -9879,6 +11420,87 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:james-dyson",
+      "target": "works:dyson-dc01",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:james-dyson",
+      "target": "persons:robin-day",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jasper-morrison",
+      "target": "terms:neomodernism",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jasper-morrison",
+      "target": "persons:konstantin-grcic",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jil-sander",
+      "target": "terms:neomodernism",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jil-sander",
+      "target": "institutions:vitra",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jonathan-ive",
+      "target": "institutions:apple-inc",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jonathan-ive",
+      "target": "works:apple-imac",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jonathan-ive",
+      "target": "works:apple-iphone",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:josef-muller-brockmann",
       "target": "terms:swiss-style",
       "relation_type": "related_to",
@@ -9897,8 +11519,44 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:konstantin-grcic",
+      "target": "works:chair-one",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:konstantin-grcic",
+      "target": "institutions:vitra",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:le-corbusier",
       "target": "works:villa-savoye",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marc-harrison",
+      "target": "terms:universal-design",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marc-harrison",
+      "target": "works:cuisinart-food-processor",
       "relation_type": "creator_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -10032,6 +11690,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:otl-aicher",
+      "target": "events:munich-olympics-1972",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:otl-aicher",
+      "target": "events:symbol-signs-1974",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:paul-rand",
       "target": "terms:new-york-school",
       "relation_type": "related_to",
@@ -10131,6 +11807,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:richard-riemerschmid",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:richard-riemerschmid",
+      "target": "persons:hermann-muthesius",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:richard-rogers",
       "target": "terms:high-tech-style",
       "relation_type": "associated_person",
@@ -10152,6 +11846,24 @@
       "source": "persons:robert-venturi",
       "target": "terms:postmodern-design",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:robin-day",
+      "target": "works:polypropylene-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:robin-day",
+      "target": "events:festival-of-britain-1951",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10266,6 +11978,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:tom-dixon",
+      "target": "institutions:habitat",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:tom-dixon",
+      "target": "terms:high-street",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:victor-papanek",
       "target": "terms:critical-design-theory",
       "relation_type": "related_to",
@@ -10278,6 +12008,24 @@
       "source": "persons:victor-papanek",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:vivienne-westwood",
+      "target": "terms:high-street",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:vivienne-westwood",
+      "target": "persons:mary-quant",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10332,6 +12080,33 @@
       "source": "institutions:alessi",
       "target": "persons:michael-graves",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:apple-inc",
+      "target": "persons:jonathan-ive",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:apple-inc",
+      "target": "works:apple-imac",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:apple-inc",
+      "target": "institutions:frog-design",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10464,6 +12239,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:design-council-uk",
+      "target": "events:festival-of-britain-1951",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:design-council-uk",
+      "target": "events:britain-can-make-it-1946",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:design-research-unit",
+      "target": "events:festival-of-britain-1951",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:design-research-unit",
+      "target": "institutions:design-council-uk",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:ford-motor-company",
       "target": "works:ford-model-t",
       "relation_type": "related_to",
@@ -10475,6 +12286,33 @@
     {
       "source": "institutions:ford-motor-company",
       "target": "works:ford-mustang",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:frog-design",
+      "target": "persons:hartmut-esslinger",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:frog-design",
+      "target": "institutions:apple-inc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:frog-design",
+      "target": "works:apple-imac",
       "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -10518,9 +12356,45 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:ideo",
+      "target": "persons:david-kelley",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ideo",
+      "target": "terms:experience-design",
+      "relation_type": "operationalizes",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:idsa",
       "target": "persons:henry-dreyfuss",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:if-design-forum",
+      "target": "institutions:rat-fur-formgebung",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:if-design-forum",
+      "target": "institutions:braun",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10626,9 +12500,45 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:rat-fur-formgebung",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:rat-fur-formgebung",
+      "target": "institutions:if-design-forum",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:toyota",
       "target": "works:toyota-prius",
       "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:vitra",
+      "target": "works:vitra-design-museum",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:vitra",
+      "target": "persons:konstantin-grcic",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10656,6 +12566,78 @@
       "source": "institutions:volkswagen",
       "target": "persons:walter-de-silva",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:antelope-chair",
+      "target": "persons:ernest-race",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:antelope-chair",
+      "target": "events:festival-of-britain-1951",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-imac",
+      "target": "persons:jonathan-ive",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-imac",
+      "target": "institutions:apple-inc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-iphone",
+      "target": "institutions:apple-inc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-iphone",
+      "target": "persons:jonathan-ive",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-ipod",
+      "target": "institutions:apple-inc",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-ipod",
+      "target": "persons:jonathan-ive",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10752,6 +12734,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:chair-one",
+      "target": "persons:konstantin-grcic",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:chair-one",
+      "target": "institutions:vitra",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:citroen-2cv",
       "target": "works:volkswagen-beetle",
       "relation_type": "related_to",
@@ -10788,6 +12788,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:cuisinart-food-processor",
+      "target": "persons:marc-harrison",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:cuisinart-food-processor",
+      "target": "terms:universal-design",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:diamond-chair",
       "target": "persons:harry-bertoia",
       "relation_type": "created_by",
@@ -10800,6 +12818,24 @@
       "source": "works:diamond-chair",
       "target": "institutions:knoll",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:dyson-dc01",
+      "target": "persons:james-dyson",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:dyson-dc01",
+      "target": "institutions:braun",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10986,6 +13022,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:polypropylene-chair",
+      "target": "persons:robin-day",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:polypropylene-chair",
+      "target": "persons:jasper-morrison",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:portland-building",
       "target": "persons:michael-graves",
       "relation_type": "created_by",
@@ -11097,6 +13151,24 @@
       "source": "works:vanna-venturi-house",
       "target": "persons:robert-venturi",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:vitra-design-museum",
+      "target": "institutions:vitra",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:vitra-design-museum",
+      "target": "persons:konstantin-grcic",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11346,6 +13418,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:experience-design",
+      "target": "institutions:ideo",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:experience-design",
+      "target": "terms:universal-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:family-sedan",
       "target": "terms:hatchback",
       "relation_type": "related_to",
@@ -11378,13 +13468,31 @@
       "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
       "source": "terms:hatchback",
       "target": "works:volkswagen-golf",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:high-street",
+      "target": "persons:terence-conran",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:high-street",
+      "target": "institutions:habitat",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11499,6 +13607,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:neomodernism",
+      "target": "persons:jonathan-ive",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:neomodernism",
+      "target": "works:apple-imac",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:new-german-design",
       "target": "persons:stefan-wewerka",
       "relation_type": "associated_person",
@@ -11547,6 +13673,24 @@
       "source": "terms:organic-functionalism",
       "target": "persons:alvar-aalto",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:parametricism",
+      "target": "terms:high-tech-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:parametricism",
+      "target": "persons:norman-foster",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11688,6 +13832,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sustainable-design",
+      "target": "terms:universal-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sustainable-design",
+      "target": "persons:victor-papanek",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:swiss-style",
       "target": "terms:international-style",
       "relation_type": "related_to",
@@ -11751,6 +13913,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:universal-design",
+      "target": "persons:marc-harrison",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design",
+      "target": "works:cuisinart-food-processor",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:britain-can-make-it-1946",
+      "target": "persons:ernest-race",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:britain-can-make-it-1946",
+      "target": "institutions:design-council-uk",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:federal-design-improvement-program-1974",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
@@ -11769,6 +13967,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:festival-of-britain-1951",
+      "target": "persons:robin-day",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:festival-of-britain-1951",
+      "target": "works:antelope-chair",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:futurama-1939",
       "target": "persons:norman-bel-geddes",
       "relation_type": "created_by",
@@ -11781,6 +13997,24 @@
       "source": "events:futurama-1939",
       "target": "institutions:general-motors",
       "relation_type": "hosted_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:german-reunification-1990",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:german-reunification-1990",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11817,6 +14051,24 @@
       "source": "events:italy-new-domestic-landscape-1972",
       "target": "terms:radical-design",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:munich-olympics-1972",
+      "target": "persons:otl-aicher",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:munich-olympics-1972",
+      "target": "events:symbol-signs-1974",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11868,6 +14120,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:ideo",
+      "target": "persons:bill-moggridge",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:ideo",
+      "target": "persons:david-kelley",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:memphis-group",
       "target": "persons:ettore-sottsass",
       "relation_type": "created_by",
@@ -11879,6 +14149,42 @@
     {
       "source": "works:red-blue-chair",
       "target": "persons:gerrit-rietveld",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:frog-design",
+      "target": "persons:hartmut-esslinger",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:konstantin-grcic",
+      "target": "persons:jasper-morrison",
+      "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:apple-inc",
+      "target": "persons:jonathan-ive",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-iphone",
+      "target": "persons:jonathan-ive",
       "relation_type": "created_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -11913,6 +14219,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:richard-riemerschmid",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:habitat",
       "target": "persons:terence-conran",
       "relation_type": "created_by",
@@ -11931,9 +14246,36 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:habitat",
+      "target": "persons:tom-dixon",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:jonathan-ive",
+      "target": "institutions:apple-inc",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:symbol-signs-1974",
       "target": "institutions:bcg",
       "relation_type": "host_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:experience-design",
+      "target": "institutions:ideo",
+      "relation_type": "operationalized_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11997,6 +14339,15 @@
       "source": "persons:joseph-paxton",
       "target": "works:crystal-palace",
       "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design",
+      "target": "works:cuisinart-food-processor",
+      "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -12161,7 +14512,7 @@
       "relation_type": "introducer_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -12194,6 +14545,15 @@
     {
       "source": "works:ford-mustang",
       "target": "terms:muscle-car",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:apple-imac",
+      "target": "terms:neomodernism",
       "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -12248,6 +14608,15 @@
     {
       "source": "works:coldspot-refrigerator",
       "target": "terms:styling",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:cuisinart-food-processor",
+      "target": "terms:universal-design",
       "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -12692,6 +15061,22 @@
         "path": "topics/c1-10-automotive-design.md"
       },
       {
+        "id": "c1-11-national-design-histories",
+        "code": "c1-11-national-design-histories",
+        "title": "美、德、英的当代设计为何走出不同路径？",
+        "name_en": "Why Did Contemporary Design in the US, Germany and Britain Diverge?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "D",
+          "B"
+        ],
+        "summary": "",
+        "path": "topics/c1-11-national-design-histories.md"
+      },
+      {
         "id": "c1-2-postwar-japan-industry-and-mingei",
         "code": "c1-2-postwar-japan-industry-and-mingei",
         "title": "战后日本的设计为何分裂为「生活文化」与「经济」两条路线？",
@@ -12895,31 +15280,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 278,
-    "total_links": 314,
-    "relation_index_total": 1315,
-    "skipped_non_unit_relations": 1001,
+    "total_nodes": 320,
+    "total_links": 415,
+    "relation_index_total": 1566,
+    "skipped_non_unit_relations": 1151,
     "by_type": {
-      "person": 107,
-      "institution": 31,
+      "person": 122,
+      "institution": 39,
       "place": 0,
-      "work": 46,
+      "work": 55,
       "publication": 3,
-      "term": 76,
+      "term": 82,
       "procedure": 1,
-      "event": 14
+      "event": 18
     },
     "hierarchy": {
-      "domain_assigned": 278,
-      "dimension_assigned": 278,
-      "theme_assigned": 278,
-      "topic_assigned": 278
+      "domain_assigned": 320,
+      "dimension_assigned": 320,
+      "theme_assigned": 320,
+      "topic_assigned": 320
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 27
+      "topics": 28
     }
   }
 }

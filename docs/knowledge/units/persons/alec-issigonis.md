@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [Mini](works/mini.md)
-- [英国汽车公司（BMC）](institutions/bmc.md)
+- [Mini](../works/mini.md)
+- [英国汽车公司（BMC）](../institutions/bmc.md)
 
 ## 验证状态
 

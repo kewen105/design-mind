@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [福特 T 型车](works/ford-model-t.md)
-- [福特野马](works/ford-mustang.md)
+- [福特 T 型车](../works/ford-model-t.md)
+- [福特野马](../works/ford-mustang.md)
 
 ## 验证状态
 

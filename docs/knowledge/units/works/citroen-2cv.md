@@ -64,7 +64,7 @@ relations:
 
 ## 相关知识元
 
-- [大众甲壳虫](works/volkswagen-beetle.md)
+- [大众甲壳虫](../works/volkswagen-beetle.md)
 
 ## 验证状态
 

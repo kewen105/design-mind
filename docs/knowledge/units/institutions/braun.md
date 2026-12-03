@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch07"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p380–p384 布劳恩与乌尔姆合作"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch10"
+      chunk_id: null
 created: 2026-12-03
 updated: 2026-12-03
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-03
 review_due: 2027-06-03
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "以「纯粹到极致」为设计哲学的德国家电企业，只覆盖其企业史、与乌尔姆的合作及设计原则。"
+  - topic: topics/c1-11-national-design-histories.md
+    role: key_institution
+    primary: false
+    scope_note: "第十章补「新功能主义」的第一次公开宣言与拉姆斯的国家角色。"
 hierarchy_scope_note: "不覆盖其 1990 年代以后被吉列收购等产权变动（书中未涉及）。"
 tags: [布劳恩, 乌尔姆, 拉姆斯, 古格洛特, 家电设计]
 relations:
@@ -78,6 +89,13 @@ relations:
 - **产品语言**：珍珠灰亚光表面、可调整支撑架、极少装饰、纯粹几何形；SK4 音响组合、Sixtant 剃须刀、D 系列音响是代表。
 - **制度意义**：它把「先在学院确立学科、再在企业执行」的德国模式落到实处，是「乌尔姆—布劳恩模式」的企业端。
 - **影响**：产品被纽约现代艺术博物馆等收藏；其语言经德国与低地国家扩散，影响战后家电与电子产品的「人—机适应」风格。
+
+### 王受之《世界现代设计史》第十章的补充
+
+- **宣言性展览**：1950 年代中期布劳恩在展览上展出与乌尔姆合作的收音机与留声机，被书称为「新的极端理性主义的第一个宣言」，预示产品设计的新视觉原则。
+- **同义词效应**：这套视觉原则后来成为德国设计的同义词。
+- **代表人物**：迪特·拉姆斯说「一件产品必须能够改善世界」，其「快乐的工程风格」与「好设计的十项原则」成为德国设计基本共识。
+- **产品谱系**：书把布劳恩收音机与徕卡相机、依科聚光灯、波特刀具、ICE 高速火车、荣汉斯手表并列，作为德国设计的优秀代表。
 
 ## 在层级体系中的位置
 

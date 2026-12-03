@@ -64,7 +64,7 @@ relations:
 
 ## 相关知识元
 
-- [丰田普锐斯](works/toyota-prius.md)
+- [丰田普锐斯](../works/toyota-prius.md)
 
 ## 验证状态
 

@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [油电混合动力车](terms/hybrid-electric-vehicle.md)
-- [1970 年代石油危机](events/oil-crisis-1973.md)
+- [油电混合动力车](../terms/hybrid-electric-vehicle.md)
+- [1970 年代石油危机](../events/oil-crisis-1973.md)
 
 ## 验证状态
 

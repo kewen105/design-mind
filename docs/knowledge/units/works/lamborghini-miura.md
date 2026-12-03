@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [马赛罗·甘蒂尼](persons/marcello-gandini.md)
-- [兰博基尼汽车公司](institutions/lamborghini.md)
+- [马赛罗·甘蒂尼](../persons/marcello-gandini.md)
+- [兰博基尼汽车公司](../institutions/lamborghini.md)
 
 ## 验证状态
 

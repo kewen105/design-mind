@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [汽车款式设计](terms/automotive-styling.md)
-- [电动车](terms/electric-vehicle.md)
+- [汽车款式设计](../terms/automotive-styling.md)
+- [电动车](../terms/electric-vehicle.md)
 
 ## 验证状态
 

@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [克里斯·班戈](persons/chris-bangle.md)
-- [Mini](works/mini.md)
+- [克里斯·班戈](../persons/chris-bangle.md)
+- [Mini](../works/mini.md)
 
 ## 验证状态
 

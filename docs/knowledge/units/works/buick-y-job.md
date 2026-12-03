@@ -70,8 +70,8 @@ relations:
 
 ## 相关知识元
 
-- [哈利·厄尔](persons/harley-earl.md)
-- [概念车](terms/concept-car.md)
+- [哈利·厄尔](../persons/harley-earl.md)
+- [概念车](../terms/concept-car.md)
 
 ## 验证状态
 

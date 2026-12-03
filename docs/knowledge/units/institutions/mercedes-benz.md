@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [Smart Fortwo](works/smart-fortwo.md)
-- [哥顿·华格纳](persons/gorden-wagner.md)
+- [Smart Fortwo](../works/smart-fortwo.md)
+- [哥顿·华格纳](../persons/gorden-wagner.md)
 
 ## 验证状态
 

@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [Mini](works/mini.md)
-- [亚历克·伊西格尼斯](persons/alec-issigonis.md)
+- [Mini](../works/mini.md)
+- [亚历克·伊西格尼斯](../persons/alec-issigonis.md)
 
 ## 验证状态
 

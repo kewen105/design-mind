@@ -64,8 +64,8 @@ relations:
 
 ## 相关知识元
 
-- [Smart Fortwo](works/smart-fortwo.md)
-- [多用途车](terms/mpv.md)
+- [Smart Fortwo](../works/smart-fortwo.md)
+- [多用途车](../terms/mpv.md)
 
 ## 验证状态
 

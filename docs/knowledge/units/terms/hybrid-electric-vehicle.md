@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [丰田普锐斯](works/toyota-prius.md)
-- [电动车](terms/electric-vehicle.md)
+- [丰田普锐斯](../works/toyota-prius.md)
+- [电动车](../terms/electric-vehicle.md)
 
 ## 验证状态
 

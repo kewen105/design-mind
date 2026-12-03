@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [掀背车](terms/hatchback.md)
-- [多用途车](terms/mpv.md)
+- [掀背车](../terms/hatchback.md)
+- [多用途车](../terms/mpv.md)
 
 ## 验证状态
 

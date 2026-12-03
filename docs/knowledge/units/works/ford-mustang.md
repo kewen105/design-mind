@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [肌肉车与马驹车](terms/muscle-car.md)
-- [福特汽车公司](institutions/ford-motor-company.md)
+- [肌肉车与马驹车](../terms/muscle-car.md)
+- [福特汽车公司](../institutions/ford-motor-company.md)
 
 ## 验证状态
 

@@ -65,7 +65,7 @@ relations:
 
 ## 相关知识元
 
-- [宝马汽车公司](institutions/bmw.md)
+- [宝马汽车公司](../institutions/bmw.md)
 
 ## 验证状态
 

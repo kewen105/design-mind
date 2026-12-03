@@ -78,9 +78,9 @@ relations:
 
 ## 相关知识元
 
-- [乔治亚罗](persons/giorgetto-giugiaro.md)
-- [大众汽车](institutions/volkswagen.md)
-- [大众甲壳虫](works/volkswagen-beetle.md)
+- [乔治亚罗](../persons/giorgetto-giugiaro.md)
+- [大众汽车](../institutions/volkswagen.md)
+- [大众甲壳虫](../works/volkswagen-beetle.md)
 
 ## 验证状态
 

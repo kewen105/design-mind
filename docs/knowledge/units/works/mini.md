@@ -71,8 +71,8 @@ Mini，亚历克·伊西格尼斯设计、BMC 生产，1959 年上市；1999 年
 
 ## 相关知识元
 
-- [伊西格尼斯](persons/alec-issigonis.md)
-- [英国汽车公司（BMC）](institutions/bmc.md)
+- [伊西格尼斯](../persons/alec-issigonis.md)
+- [英国汽车公司（BMC）](../institutions/bmc.md)
 
 ## 验证状态
 

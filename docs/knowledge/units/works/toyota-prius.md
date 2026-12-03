@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [丰田汽车公司](institutions/toyota.md)
-- [油电混合动力车](terms/hybrid-electric-vehicle.md)
+- [丰田汽车公司](../institutions/toyota.md)
+- [油电混合动力车](../terms/hybrid-electric-vehicle.md)
 
 ## 验证状态
 

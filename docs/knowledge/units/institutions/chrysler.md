@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [通用汽车](institutions/general-motors.md)
-- [拉尔夫·吉勒斯](persons/ralph-gilles.md)
+- [通用汽车](../institutions/general-motors.md)
+- [拉尔夫·吉勒斯](../persons/ralph-gilles.md)
 
 ## 验证状态
 

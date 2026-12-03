@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch08"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p404–p405 科兰与哈比塔特"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch10"
+      chunk_id: null
 created: 2026-12-03
 updated: 2026-12-03
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-03
 review_due: 2027-06-03
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "Habitat 创始人，把波普家具变成可零售的日常生活方式。"
+  - topic: topics/c1-11-national-design-histories.md
+    role: key_person
+    primary: false
+    scope_note: "第十章补其零售、出版与设计博物馆三线：把好设计送到大众身边。"
 hierarchy_scope_note: "书中把他写成设计师、零售商、作家的三重身份。"
 tags: [特伦斯·科兰, Habitat, 零售]
 relations:
@@ -55,6 +66,15 @@ relations:
 - **商品结构**：出售色彩单纯绚丽、造型简练的家具与家庭用品，也出售廉价陶瓷用品、首饰，不少从斯堪的纳维亚进口（p299）。
 - **市场效果**：波普风格鲜明，非常受青少年喜爱，生意兴隆（p299）。
 - **渠道意义**：书中把 Habitat 视为英国「波普」家具的主要推广渠道——设计风格通过零售网络而非博览会进入日常生活（p299）。
+
+### 王受之《世界现代设计史》第十章的补充
+
+- **定位**：书判断他是战后英国设计「影响最为深远的人物之一」，没有他，哈比塔特、科兰商店与伦敦设计博物馆恐怕都不会出现。
+- **信念**：对「好品位」（good taste）的不懈追求引领战后英伦现代风潮，并影响几代设计师。
+- **零售方法**：1964 年开第一家哈比塔特，从国外引进年轻化、时尚化家用产品，把格调与浪漫带进零售空间；商店吸引中产也受精英青睐，很快在曼彻斯特等城市开分店。
+- **商业扩张**：成立科兰设计公司（Conran Associates），收购希斯商店（Heal's）与英国家庭商店（BHS），把「好的设计是为每一个人的」灌进商业帝国。
+- **文化赞助**：出资把 V&A 的波勒大厅（Boilerhouse）改为设计展厅，1970 年代末赞助建成伦敦设计博物馆。
+- **写作**：撰写 50 多本设计著作，传播其设计哲学（书中销量数字 OCR 失真，不采具体值）。
 
 ## 在层级体系中的位置
 

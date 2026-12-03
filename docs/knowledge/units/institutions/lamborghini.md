@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [兰博基尼 Miura](works/lamborghini-miura.md)
-- [兰博基尼 Countach](works/lamborghini-countach.md)
+- [兰博基尼 Miura](../works/lamborghini-miura.md)
+- [兰博基尼 Countach](../works/lamborghini-countach.md)
 
 ## 验证状态
 

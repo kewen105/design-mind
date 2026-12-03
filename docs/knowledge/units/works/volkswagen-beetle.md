@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [福特 T 型车](works/ford-model-t.md)
-- [大众汽车](institutions/volkswagen.md)
+- [福特 T 型车](../works/ford-model-t.md)
+- [大众汽车](../institutions/volkswagen.md)
 
 ## 验证状态
 

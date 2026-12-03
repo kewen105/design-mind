@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [别克 Y-Job](works/buick-y-job.md)
-- [汽车款式设计](terms/automotive-styling.md)
+- [别克 Y-Job](../works/buick-y-job.md)
+- [汽车款式设计](../terms/automotive-styling.md)
 
 ## 验证状态
 

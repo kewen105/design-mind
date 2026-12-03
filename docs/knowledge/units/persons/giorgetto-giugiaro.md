@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [大众高尔夫](works/volkswagen-golf.md)
-- [意大利设计公司](institutions/italdesign.md)
+- [大众高尔夫](../works/volkswagen-golf.md)
+- [意大利设计公司](../institutions/italdesign.md)
 
 ## 验证状态
 

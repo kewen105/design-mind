@@ -71,8 +71,8 @@ Italdesign-Giugiaro S.p.A.（简称「意大利设计」），1968 年成立于�
 
 ## 相关知识元
 
-- [乔吉托·乔治亚罗](persons/giorgetto-giugiaro.md)
-- [平尼法里纳](institutions/pininfarina.md)
+- [乔吉托·乔治亚罗](../persons/giorgetto-giugiaro.md)
+- [平尼法里纳](../institutions/pininfarina.md)
 
 ## 验证状态
 

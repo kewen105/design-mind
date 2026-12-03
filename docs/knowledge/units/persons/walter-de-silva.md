@@ -65,7 +65,7 @@ relations:
 
 ## 相关知识元
 
-- [大众汽车](institutions/volkswagen.md)
+- [大众汽车](../institutions/volkswagen.md)
 
 ## 验证状态
 

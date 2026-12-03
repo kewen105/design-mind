@@ -64,7 +64,7 @@ relations:
 
 ## 相关知识元
 
-- [意大利设计公司](institutions/italdesign.md)
+- [意大利设计公司](../institutions/italdesign.md)
 
 ## 验证状态
 

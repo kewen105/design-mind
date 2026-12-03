@@ -63,8 +63,8 @@ relations:
 
 ## 相关知识元
 
-- [福特野马](works/ford-mustang.md)
-- [汽车款式设计](terms/automotive-styling.md)
+- [福特野马](../works/ford-mustang.md)
+- [汽车款式设计](../terms/automotive-styling.md)
 
 ## 验证状态
 

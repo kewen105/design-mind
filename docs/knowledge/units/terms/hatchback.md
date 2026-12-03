@@ -63,8 +63,8 @@ relations:
 
 ## 相关知识元
 
-- [大众高尔夫](works/volkswagen-golf.md)
-- [家庭轿车](terms/family-sedan.md)
+- [大众高尔夫](../works/volkswagen-golf.md)
+- [家庭轿车](../terms/family-sedan.md)
 
 ## 验证状态
 

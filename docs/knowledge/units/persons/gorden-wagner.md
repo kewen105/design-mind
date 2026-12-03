@@ -65,7 +65,7 @@ relations:
 
 ## 相关知识元
 
-- [梅赛德斯-奔驰](institutions/mercedes-benz.md)
+- [梅赛德斯-奔驰](../institutions/mercedes-benz.md)
 
 ## 验证状态
 

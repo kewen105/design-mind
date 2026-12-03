@@ -64,7 +64,7 @@ relations:
 
 ## 相关知识元
 
-- [通用汽车](institutions/general-motors.md)
+- [通用汽车](../institutions/general-motors.md)
 
 ## 验证状态
 

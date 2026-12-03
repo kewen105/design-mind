@@ -71,8 +71,8 @@ Smart Fortwo，Smart 城市车最初型号，双座硬顶小车，1998 年在欧
 
 ## 相关知识元
 
-- [城市车](terms/city-car.md)
-- [梅赛德斯-奔驰](institutions/mercedes-benz.md)
+- [城市车](../terms/city-car.md)
+- [梅赛德斯-奔驰](../institutions/mercedes-benz.md)
 
 ## 验证状态
 

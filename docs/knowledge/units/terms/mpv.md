@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [家庭轿车](terms/family-sedan.md)
-- [城市车](terms/city-car.md)
+- [家庭轿车](../terms/family-sedan.md)
+- [城市车](../terms/city-car.md)
 
 ## 验证状态
 

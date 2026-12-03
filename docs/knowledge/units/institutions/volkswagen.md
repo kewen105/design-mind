@@ -78,9 +78,9 @@ relations:
 
 ## 相关知识元
 
-- [大众甲壳虫](works/volkswagen-beetle.md)
-- [大众高尔夫](works/volkswagen-golf.md)
-- [沃尔特·德·席尔瓦](persons/walter-de-silva.md)
+- [大众甲壳虫](../works/volkswagen-beetle.md)
+- [大众高尔夫](../works/volkswagen-golf.md)
+- [沃尔特·德·席尔瓦](../persons/walter-de-silva.md)
 
 ## 验证状态
 

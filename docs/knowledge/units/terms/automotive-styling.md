@@ -71,8 +71,8 @@ relations:
 
 ## 相关知识元
 
-- [汽车工业的有计划废止制](terms/planned-obsolescence.md)
-- [家庭轿车](terms/family-sedan.md)
+- [汽车工业的有计划废止制](../terms/planned-obsolescence.md)
+- [家庭轿车](../terms/family-sedan.md)
 
 ## 验证状态
 

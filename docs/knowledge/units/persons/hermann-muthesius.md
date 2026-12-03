@@ -15,14 +15,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch05"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p381–p383 穆特修斯与德国工作同盟"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch10"
+      chunk_id: null
 created: 2026-12-02
-updated: 2026-12-02
-confidence: medium
+updated: 2026-12-03
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -34,6 +41,10 @@ topic_memberships:
     role: key_person
     primary: true
     scope_note: "工作同盟的标准化一派领袖。"
+  - topic: topics/c1-11-national-design-histories.md
+    role: key_person
+    primary: false
+    scope_note: "第十章补其在德国的制度性工作：从英国考察到海勒劳与工作同盟主席。"
 hierarchy_scope_note: "只取工作同盟与标准化辩论的事实。"
 tags: [穆特修斯, 工作同盟, 标准化, 功能主义]
 relations:
@@ -56,6 +67,15 @@ relations:
 - 1907 年与贝伦斯等成立德意志工作同盟，在柏林商学院讲座宣传「在设计专业人员与生产厂家之间建立合作」，以提高德国产品的世界竞争力。
 - 1914 年前后与威尔德就标准化展开现代设计史上第一次大辩论：他主张设计是科学、技术、可量化的过程，必须以标准化为中心；格罗皮乌斯、密斯、贝伦斯支持他，威尔德的主张被否定。
 - 1927 年建议由密斯领导斯图加特魏森霍夫现代建筑展。
+
+### 王受之《世界现代设计史》第十章的补充
+
+- **出身与训练**：1861 年生于建造商家庭，随父学营建，在柏林学哲学与艺术史，后入查洛特堡技术学院学建筑；曾在东京德国营建公司工作，1891 年回德。
+- **英国考察**：1896 年任德国驻伦敦使馆文化专员，详细调查英国建筑、生活与设计，亲访格拉斯哥了解马金托什；报告结集为《英国住房》（The English House）。
+- **回国实践**：1904 年开事务所并任普鲁士政府建筑顾问；1909 年在德累斯顿近郊设计德国第一座花园城市海勒劳（Hellerau）。
+- **工作同盟**：1910–1916 年任德国工作同盟主席；1907 年该同盟在德累斯顿与慕尼黑工作坊基础上成立，确立功能主义主流地位。
+- **标准化之争**：与亨利·凡·德·威尔德就「标准化还是自由化」辩论，战争使务实派胜出，诞生德国工业标准（DIN）。
+- **去世**：1927 年因车祸去世。
 
 ## 在层级体系中的位置
 

@@ -78,8 +78,8 @@ relations:
 
 ## 相关知识元
 
-- [兰博基尼 Miura](works/lamborghini-miura.md)
-- [博通集团](institutions/bertone.md)
+- [兰博基尼 Miura](../works/lamborghini-miura.md)
+- [博通集团](../institutions/bertone.md)
 
 ## 验证状态
 
