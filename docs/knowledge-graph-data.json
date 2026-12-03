@@ -241,6 +241,72 @@
       "hierarchy_scope_note": "事件作为证据节点，不作历史分期。"
     },
     {
+      "id": "events:italy-new-domestic-landscape-1972",
+      "title": "「意大利：新的国内景观」大展（1972）",
+      "name_en": "Italy: The New Domestic Landscape",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "MoMA",
+        "意大利激进设计",
+        "1972"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1972 年纽约现代艺术博物馆举办的「意大利：新的国内景观」（Italy: The New Domestic Landscape）展览。",
+      "path": "events/italy-new-domestic-landscape-1972.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "在介绍主流设计的同时，重点介绍激进设计师与作品。"
+    },
+    {
+      "id": "events:pritt-igoe-demolition-1972",
+      "title": "普艾特—伊戈建筑群拆除（1972）",
+      "name_en": "Pruitt-Igoe Demolition",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "普艾特—伊戈",
+        "现代主义终结",
+        "1972"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "demolition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1972 年，日裔建筑师山崎实（Minoru Yamasaki，1912–1986）设计的纯现代主义公寓建筑群「普艾特—伊戈」（Pruitt-Igoe）被有计划地拆毁。",
+      "path": "events/pritt-igoe-demolition-1972.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "山崎实设计的纯现代主义公寓群被有计划拆毁。"
+    },
+    {
       "id": "events:re-design-exhibition-2000",
       "title": "RE-DESIGN 展（2000，东京）",
       "name_en": "RE-DESIGN Exhibition 2000",
@@ -342,6 +408,72 @@
         }
       ],
       "hierarchy_scope_note": "只记录 1927 年斯图加特展的策划、参展与形式特征。"
+    },
+    {
+      "id": "institutions:alchimia-studio",
+      "title": "阿基米亚工作室",
+      "name_en": "Studio Alchimia",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "阿基米亚",
+        "门迪尼",
+        "反设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_collective",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1976 年成立于米兰的实验性设计事务所，由亚历山大德罗·古依里埃诺与妹妹亚德里安娜，以及布鲁诺、乔治·格里高利兄弟创办；是 1960 年代意大利反设计运动中的重要激进设计集团。",
+      "path": "institutions/alchimia-studio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "更偏诗意、浪漫的实验，不以零售为导向。"
+    },
+    {
+      "id": "institutions:alessi",
+      "title": "阿列西公司",
+      "name_en": "Alessi",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "阿列西",
+        "意大利设计",
+        "厨房用具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1921 年成立的意大利公司，起初手工生产木质或金属小型厨房用具与餐具，后成为后现代产品设计最重要的合作厂商之一。",
+      "path": "institutions/alessi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "把后现代设计师的限量作品转化为可生产、可收藏的商品。"
     },
     {
       "id": "institutions:bauhaus",
@@ -523,6 +655,39 @@
       "hierarchy_scope_note": "只覆盖造型部、品牌分层与废止制。"
     },
     {
+      "id": "institutions:habitat",
+      "title": "哈比塔特（Habitat）",
+      "name_en": "Habitat",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "Habitat",
+        "科兰",
+        "波普家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "company",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1964 年由英国设计师、零售商、作家特伦斯·科兰创办的家具零售店，以青少年为目标市场，是英国波普家具的主要推广渠道。",
+      "path": "institutions/habitat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "设计史意义在渠道，而不在单品。"
+    },
+    {
       "id": "institutions:herman-miller",
       "title": "赫尔曼·米勒公司",
       "name_en": "Herman Miller",
@@ -701,6 +866,39 @@
         }
       ],
       "hierarchy_scope_note": "机构在本书叙述中的功能定位。"
+    },
+    {
+      "id": "institutions:memphis-group",
+      "title": "孟菲斯集团",
+      "name_en": "The Memphis Group",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "孟菲斯集团",
+        "索扎斯",
+        "反设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_collective",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1981 年 12 月 30 日，艾托尔·索扎斯在米兰聚集一批来自多国的年轻建筑师、设计师，创建的建築与产品设计事务所「孟菲斯」集团（The Memphis Group）。它是建筑后现代运动之外最大规模的后现代设计中心。",
+      "path": "institutions/memphis-group.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "1988 年宣告结束；成员横跨建筑、产品、平面。"
     },
     {
       "id": "institutions:morris-and-company",
@@ -973,6 +1171,39 @@
         }
       ],
       "hierarchy_scope_note": "只取反装饰理论与其建筑立场。"
+    },
+    {
+      "id": "persons:alessandro-mendini",
+      "title": "亚历山德罗·门迪尼",
+      "name_en": "Alessandro Mendini",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "亚历山德罗·门迪尼",
+        "阿基米亚",
+        "普鲁斯特椅子"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利建筑师、设计师（1931–2019）。意大利后现代产品设计的主要代表人物之一，阿基米亚工作室的核心成员，1985 年起草《阿基米亚宣言》。",
+      "path": "persons/alessandro-mendini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与索扎斯并称，但更偏诗意、浪漫的实验方向。"
     },
     {
       "id": "persons:alexander-steinweiss",
@@ -1454,6 +1685,39 @@
         }
       ],
       "hierarchy_scope_note": "只取必比登椅、E-1027 住宅等事实。"
+    },
+    {
+      "id": "persons:ettore-sottsass",
+      "title": "艾托尔·索扎斯",
+      "name_en": "Ettore Sottsass",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "艾托尔·索扎斯",
+        "孟菲斯",
+        "奥利维蒂"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利设计师、建筑师（1917–2007）。意大利「激进设计」运动最受瞩目的代言人与指导者，1981 年创建孟菲斯集团；同时长期担任奥利维蒂设计部负责人，主持打字机与电脑设计。",
+      "path": "persons/ettore-sottsass.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "「反设计」的自我定位与奥利维蒂的经典产品在他身上并存。"
     },
     {
       "id": "persons:florence-knoll",
@@ -2506,6 +2770,39 @@
       "hierarchy_scope_note": "只取包豪斯时期与钢管家具谱系。"
     },
     {
+      "id": "persons:mary-quant",
+      "title": "玛丽·匡特",
+      "name_en": "Mary Quant",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "玛丽·匡特",
+        "迷你裙",
+        "街头时装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "fashion_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国时装设计师（1934–2023）。英国波普设计运动中最耀眼的明星，第一位把设计目标锁定在青少年身上的设计师。",
+      "path": "persons/mary-quant.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "把设计目标锁定在青少年，是波普时装市场逻辑的起点。"
+    },
+    {
       "id": "persons:masahiko-sato",
       "title": "佐藤雅彦（Masahiko Sato）",
       "name_en": "Masahiko Sato",
@@ -2606,6 +2903,39 @@
         }
       ],
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
+    },
+    {
+      "id": "persons:michael-graves",
+      "title": "迈克·格雷夫斯",
+      "name_en": "Michael Graves",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "迈克·格雷夫斯",
+        "波特兰大楼",
+        "鸟哨水壶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国建筑师、设计师（1934–2015）。后现代建筑与产品设计的重要代表，自称其 1976–1977 年的设计为「比喻性建筑」或「象征性建筑」，动机是表现建筑与自然、古典传统之间的关系。",
+      "path": "persons/michael-graves.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "书中把「比喻性建筑」的理论、孟菲斯成员身份与大众百货产品放在同一条轨迹上。"
     },
     {
       "id": "persons:michael-thonet",
@@ -2814,6 +3144,39 @@
       "hierarchy_scope_note": "只覆盖舞台背景、Futurama 与《地平线》。"
     },
     {
+      "id": "persons:norman-foster",
+      "title": "诺尔曼·福斯特",
+      "name_en": "Norman Foster",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "诺尔曼·福斯特",
+        "汇丰银行",
+        "诺莫斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国建筑师（1935– ）。高科技派建筑最重要的两位奠基者之一，代表作有香港汇丰银行大楼（1986）、香港赤鱲角新机场（1998 年 7 月启用）等。",
+      "path": "persons/norman-foster.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "把建筑的结构语言延伸到办公家具。"
+    },
+    {
       "id": "persons:ohnuki-takuya",
       "title": "大贯卓也",
       "name_en": "Takuya Ohnuki",
@@ -2920,6 +3283,72 @@
       "hierarchy_scope_note": "只取 AEG 与德国工业同盟两条线。"
     },
     {
+      "id": "persons:peter-blake",
+      "title": "彼得·布莱克",
+      "name_en": "Peter Blake",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "彼得·布莱克",
+        "披头士",
+        "唱片封套"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国艺术家、平面设计师（1932– ）。有「英国波普艺术教父」之称，英国波普艺术最早的组织成员之一。",
+      "path": "persons/peter-blake.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "把绘画、摄影、拼贴混合，是波普平面设计的典型手法。"
+    },
+    {
+      "id": "persons:philip-johnson",
+      "title": "菲利普·约翰逊",
+      "name_en": "Philip Johnson",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "菲利普·约翰逊",
+        "国际主义",
+        "AT&T 大楼"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国建筑师（1906–2005）。1932 年与亨利—拉瑟·希区柯克在纽约现代艺术博物馆举办「现代建筑——国际大展」，创造了「国际主义风格」这一术语；四十余年后又以 AT&T 大楼成为后现代主义正式登场的标志。",
+      "path": "persons/philip-johnson.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "同一个人先后站在国际主义与后现代两个阵营，是本章叙述的关键转折。"
+    },
+    {
       "id": "persons:ray-eames",
       "title": "雷·伊姆斯",
       "name_en": "Ray Eames",
@@ -2985,6 +3414,138 @@
         }
       ],
       "hierarchy_scope_note": "只取书中生涯、方法与代表作，不作完整作品年表考据。"
+    },
+    {
+      "id": "persons:renzo-piano",
+      "title": "伦佐·皮埃诺",
+      "name_en": "Renzo Piano",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "伦佐·皮埃诺",
+        "蓬皮杜中心",
+        "高科技"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利建筑师（1937– ）。1971–1977 年与理查德·罗杰斯共同设计巴黎蓬皮杜文化中心，这是高科技风格形成流派的重要里程碑。",
+      "path": "persons/renzo-piano.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与罗杰斯合作把结构外露变成公共建筑的正面语言。"
+    },
+    {
+      "id": "persons:richard-rogers",
+      "title": "理查德·罗杰斯",
+      "name_en": "Richard Rogers",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "理查德·罗杰斯",
+        "蓬皮杜中心",
+        "高科技"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国建筑师（1933–2021）。高科技派建筑最重要的两位奠基者之一，与伦佐·皮埃诺共同设计巴黎蓬皮杜文化中心（1971–1977），另有伦敦劳埃德保险公司大楼等代表作。",
+      "path": "persons/richard-rogers.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "与福斯特共同奠定高科技派的建筑模式。"
+    },
+    {
+      "id": "persons:robert-venturi",
+      "title": "罗伯特·文丘里",
+      "name_en": "Robert Venturi",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "罗伯特·文丘里",
+        "少就是乏味",
+        "后现代建筑理论"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国建筑师（1925– ），后现代主义建筑理论最早的提出者。他在宾夕法尼亚大学读书时就挑战密斯的「少就是多」，提出「少就是乏味」（Less is bore）。",
+      "path": "persons/robert-venturi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "书中把理论文本与母亲住宅、AT&T 前后的论战放在同一条线上。"
+    },
+    {
+      "id": "persons:ron-arad",
+      "title": "朗·阿拉德",
+      "name_en": "Ron Arad",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "朗·阿拉德",
+        "调侃高科技",
+        "书虫书架"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "出生于以色列的英国设计师（1951– ）。调侃「高科技」派最有代表性的人物，作品放荡不羁，基本难以批量生产，更接近艺术品而非实用品。",
+      "path": "persons/ron-arad.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "他的作品接近艺术品而非实用品，分寸感是其功力所在。"
     },
     {
       "id": "persons:russel-wright",
@@ -3089,6 +3650,39 @@
       "hierarchy_scope_note": "主导航 A.3；其灾后临时住宅可另归 D（人因与伦理），本包未展开。"
     },
     {
+      "id": "persons:shiro-kuramata",
+      "title": "仓俣史朗",
+      "name_en": "Shiro Kuramata",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "仓俣史朗",
+        "孟菲斯",
+        "月亮有多高"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本设计师（1934–1991）。日本后现代设计的主要干将，1981 年加入孟菲斯集团，是该集团唯一的亚洲人；与朗·阿拉德同属「调侃高科技」类型。",
+      "path": "persons/shiro-kuramata.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "以透明丙烯树脂与铁网把工业材料处理得很诗意。"
+    },
+    {
       "id": "persons:sonia-delaunay",
       "title": "索尼亚·德劳内",
       "name_en": "Sonia Delaunay",
@@ -3121,6 +3715,39 @@
         }
       ],
       "hierarchy_scope_note": "只取「同时」品牌与 1925 年展。"
+    },
+    {
+      "id": "persons:stefan-wewerka",
+      "title": "斯蒂凡·维维卡",
+      "name_en": "Stefan Wewerka",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "斯蒂凡·维维卡",
+        "新德国设计",
+        "特科塔"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国设计师、建筑师（1928–2013）。德国后现代产品设计中最突出的一位，以扭曲、非对称、缺腿断臂的家具挑战传统现代主义设计。",
+      "path": "persons/stefan-wewerka.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "他的挑战发生在包豪斯的故乡，因此被视为对德国理性主义传统的冲击。"
     },
     {
       "id": "persons:tajima-takeo",
@@ -3316,6 +3943,39 @@
         }
       ],
       "hierarchy_scope_note": "本书叙述范围内的人物定位，不作生平考据。"
+    },
+    {
+      "id": "persons:terence-conran",
+      "title": "特伦斯·科兰",
+      "name_en": "Terence Conran",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "特伦斯·科兰",
+        "Habitat",
+        "零售"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国设计师、零售商、作家（1931–2020）。1964 年创办家具零售店「哈比塔特」（Habitat），以青少年为目标市场，后来发展成专门推销廉价、色彩鲜艳、设计特殊的家具与家庭用品的跨国专业集团。",
+      "path": "persons/terence-conran.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "书中把他写成设计师、零售商、作家的三重身份。"
     },
     {
       "id": "persons:theo-van-doesburg",
@@ -3832,6 +4492,39 @@
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
     },
     {
+      "id": "terms:anti-design",
+      "title": "反设计",
+      "name_en": "Anti-Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "反设计",
+        "索扎斯",
+        "功能主义批判"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用来概括意大利激进设计与索扎斯个人实践的一类态度：不与功能主义在同一评价体系内竞争，而是用调侃、畸变、艳俗、无厘头把「功能」「好品位」「正确外形」这些教义本身变成可被嘲笑的对象。",
+      "path": "terms/anti-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "不是一个有组织的运动名，而是对一类态度的概括。"
+    },
+    {
       "id": "terms:art-deco",
       "title": "装饰艺术运动",
       "name_en": "Art Deco",
@@ -4179,6 +4872,39 @@
       "hierarchy_scope_note": "不是某一学派的方法论，而是一组以设计目的与社会后果为对象的批评文献。"
     },
     {
+      "id": "terms:critical-regionalism",
+      "title": "批判性地域主义",
+      "name_en": "Critical Regionalism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "批判性地域主义",
+        "弗兰普顿",
+        "地方风格"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_theory",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国建筑师、评论家肯尼斯·弗兰普顿结合现象学提出的建筑理论。它主张传统建筑特别是民俗建筑是针对特定地点发展出来的体系，具有功能、结构、形式上的合理性，因此不能简单否定地方风格。",
+      "path": "terms/critical-regionalism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "后现代建筑理论反对批量生产建筑的主要依据之一。"
+    },
+    {
       "id": "terms:de-stijl",
       "title": "风格派",
       "name_en": "De Stijl",
@@ -4507,6 +5233,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:genius-loci",
+      "title": "场所精神",
+      "name_en": "Genius Loci",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "场所精神",
+        "诺伯格—舒尔茨",
+        "现象学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_theory",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利语 genius loci，意为「具体地点的独特精神」（相当于英语 unique spirit of place）。建筑学对「地点」因素的研究与现象学密切相关，集中于地点独特的「精神内涵」。",
+      "path": "terms/genius-loci.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「地点创造」（place-making）成对使用。"
+    },
+    {
       "id": "terms:glasgow-four",
       "title": "格拉斯哥四人",
       "name_en": "Glasgow Four",
@@ -4643,6 +5402,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:high-tech-style",
+      "title": "高科技风格",
+      "name_en": "High Tech",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "高科技风格",
+        "蓬皮杜中心",
+        "结构外露"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1970 年代以来把工业环境中的技术特征引入建筑与家庭产品的风格。它把现代主义设计中的技术成分提炼、夸张，产生符号效果，核心是赋予工业结构、构造、机械部件以美学价值。",
+      "path": "terms/high-tech-style.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "「高」指高品位而非技术含量，因此是非民主化的。"
+    },
+    {
       "id": "terms:industrial-design",
       "title": "工业设计",
       "name_en": "industrial design",
@@ -4754,10 +5546,10 @@
         "玻璃幕墙",
         "形式主义"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "design_movement",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "二战前欧洲的「现代主义」设计在美国发展成的战后主导风格。形式与战前现代主义接近，但社会理想被抽空，形式本身成为追求目的，1960–1970 年代成为垄断性的国际风格。",
       "path": "terms/international-style.md",
@@ -4770,6 +5562,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
           "role": "term_anchor"
         }
       ],
@@ -4956,7 +5752,7 @@
       "confidence": "high",
       "consensus": "tentative",
       "sub_type": "movement",
-      "source_count": "3",
+      "source_count": "4",
       "evidence_status": "source_backed",
       "description": "本书使用的现代主义有两层含义：其一是包豪斯所处的历史框架，其二是被后现代主义反复引用的设计基准。作者的核心判断是现代主义「至今也没有走到尽头」。",
       "path": "terms/modernism.md",
@@ -4977,6 +5773,10 @@
         },
         {
           "topic": "topics/c1-8-consumption-era-design.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
           "role": "term_anchor"
         }
       ],
@@ -5014,6 +5814,39 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:new-german-design",
+      "title": "新德国设计",
+      "name_en": "Neue Deutsche Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "新德国设计",
+        "反功能主义",
+        "原始材料"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1980 年代初在联邦德国兴起的一股反功能主义设计浪潮，名称由德国建筑与设计理论家克里斯蒂安·伯恩格拉博（Christian Borngräber，1945–1992）提出。既是对当时时代氛围的反应，也受孟菲斯影响。",
+      "path": "terms/new-german-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "名称由伯恩格拉博提出，受孟菲斯影响，但不是孟菲斯的德国翻版。"
     },
     {
       "id": "terms:new-york-school",
@@ -5159,6 +5992,74 @@
       "hierarchy_scope_note": "既是第一章的概念界定，也是第六章的产业机制史；不作设计学一般理论的定论。"
     },
     {
+      "id": "terms:pop-design",
+      "title": "波普设计",
+      "name_en": "Pop Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "波普设计",
+        "英国",
+        "青少年市场",
+        "街头时装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1960 年代英国以「波普」（pop，来自 popular）为名的设计浪潮。它不是大众文化，而是知识分子借用大众文化形式发起的反现代主义运动，市场目标是战后婴儿潮一代的青少年。",
+      "path": "terms/pop-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "波普文化是知识分子的文化，借用了大众文化的形式，不等于大众文化。"
+    },
+    {
+      "id": "terms:postmodern-design",
+      "title": "后现代主义设计",
+      "name_en": "Postmodern Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "后现代主义设计",
+        "反国际主义",
+        "装饰",
+        "历史折中"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1960 年代末从建筑发轫、1970 年代进入产品、之后延伸到平面设计的反国际主义运动。它针对的是国际主义「形式」的垄断，而不是现代主义的构造与功能——后现代建筑在很大程度上继承现代主义的构造与功能，只在形式上刻意强调、夸张乃至戏谑。",
+      "path": "terms/postmodern-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与「后现代主义」（原研哉）条目构成同一术语的两套判断，需并列阅读。"
+    },
+    {
       "id": "terms:postmodernism",
       "title": "后现代主义（Postmodernism）",
       "name_en": "Postmodernism",
@@ -5170,10 +6071,10 @@
         "流派谱系",
         "争议"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "consensus": "tentative",
       "sub_type": "movement",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "二十世纪八十年代出现的设计流行现象，本书将其界定为「以建筑界、知识界和生产设计界为中心形成的流行现象」，并判断它不是设计史上的历史转折点。",
       "path": "terms/postmodernism.md",
@@ -5186,6 +6087,10 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-1-postmodern-and-style-mechanism.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
           "role": "term_anchor"
         }
       ],
@@ -5224,6 +6129,40 @@
         }
       ],
       "hierarchy_scope_note": "沿用书中转引的 Papanek 1986 提法，不当作学界通用分期。"
+    },
+    {
+      "id": "terms:radical-design",
+      "title": "激进设计",
+      "name_en": "Radical Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "激进设计",
+        "意大利",
+        "反设计",
+        "乌托邦"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_movement",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1960 年代意大利兴起的反国际主义设计浪潮，矛头指向美国式国际主义设计。它更像一次「休克疗法」：用震撼的方式对现存的设计理念、程式、原则、目的提出重新思考的问题，而不是提供可量产的产品。",
+      "path": "terms/radical-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与主流 Bel Design 并行；同一设计师可同时做两种风格。"
     },
     {
       "id": "terms:re-design",
@@ -5569,6 +6508,39 @@
       "hierarchy_scope_note": "不等同于系统工程；书中强调的是「全局系统化、细节精确化」的设计方法。"
     },
     {
+      "id": "terms:trans-high-tech",
+      "title": "调侃高科技",
+      "name_en": "Trans High Tech",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "调侃高科技",
+        "朗·阿拉德",
+        "仓俣史朗"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "原名直译是「过度高科技派」（Trans High Tech），实质是对高科技结果感到不安的一种反应：拿高科技开玩笑，戏谑、调侃、嘲笑、逗乐，作品放荡不羁，基本难以批量生产，更接近艺术品而非实用品。",
+      "path": "terms/trans-high-tech.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "原名直译「过度高科技派」，实质是对高科技结果感到不安的反应。"
+    },
+    {
       "id": "terms:victorian-style",
       "title": "维多利亚风格",
       "name_en": "Victorian Style",
@@ -5768,6 +6740,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "works:att-building",
+      "title": "AT&T 大楼（原美国电报电话公司大楼）",
+      "name_en": "AT&T Building",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "AT&T 大楼",
+        "菲利普·约翰逊",
+        "后现代建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "building",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1974 年菲利普·约翰逊在纽约完成的美国电报和电话公司（AT&T）大楼（现为日本索尼公司大楼）。书中把它视为后现代主义的里程碑建筑，其照片登上《时代》周刊封面，被认作后现代主义正式登场的信号。",
+      "path": "works/att-building.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "石头幕墙、三角山墙、古典拱券入口是它的识别符号。"
+    },
+    {
       "id": "works:ban-toilet-paper-roll",
       "title": "四角形卷筒卫生纸",
       "name_en": "Toilet Paper Roll with a Square Core",
@@ -5907,6 +6912,39 @@
         }
       ],
       "hierarchy_scope_note": "书中未给产量与售价，本库不补外部数据。"
+    },
+    {
+      "id": "works:carlton-bookcase",
+      "title": "卡尔顿书架",
+      "name_en": "Carlton Bookcase",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "卡尔顿书架",
+        "索扎斯",
+        "孟菲斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1981 年首届孟菲斯设计系列作品展上，艾托尔·索扎斯设计的书架，成为后现代主义产品设计的代表作。",
+      "path": "works/carlton-bookcase.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "潜台词是「为什么一定要功能呢？」"
     },
     {
       "id": "works:coldspot-refrigerator",
@@ -6185,6 +7223,39 @@
       "hierarchy_scope_note": "只记录 1897–1899 年主楼与新艺术有关的特征。"
     },
     {
+      "id": "works:graves-kettle",
+      "title": "格雷夫斯鸟哨水壶",
+      "name_en": "Kettle with Bird Whistle",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "鸟哨水壶",
+        "格雷夫斯",
+        "阿列西"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "product",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "迈克·格雷夫斯为意大利阿列西公司设计的带鸟哨不锈钢水壶，1985 年投产，是后现代产品设计少数在商业上大规模成功的作品。",
+      "path": "works/graves-kettle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "1985 年投产以来售出 130 万把，是后现代产品进入大众市场的少数成功案例。"
+    },
+    {
       "id": "works:horizon-campaign",
       "title": "地平线广告",
       "name_en": "Horizon Campaign",
@@ -6387,6 +7458,72 @@
       "hierarchy_scope_note": "书中未给尺寸与材料牌号。"
     },
     {
+      "id": "works:portland-building",
+      "title": "波特兰市政服务大楼",
+      "name_en": "Portland Municipal Services Building",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "波特兰大楼",
+        "格雷夫斯",
+        "历史符号"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "building",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1982 年建于俄勒冈州波特兰市的市政服务大楼，迈克·格雷夫斯的代表作，也是书中说明后现代建筑如何传达历史内容的主要案例。",
+      "path": "works/portland-building.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "书中把它作为后现代建筑传达历史内容的典型。"
+    },
+    {
+      "id": "works:proust-chair",
+      "title": "普鲁斯特椅子",
+      "name_en": "Proust Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "普鲁斯特椅子",
+        "门迪尼",
+        "后现代家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "furniture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1978 年亚历山德罗·门迪尼为意大利卡西那（Cassina）公司设计的扶手椅，以法国作家马塞尔·普鲁斯特的姓氏命名。书中称它为后现代主义在家具设计上「一声明亮激越的号角」。",
+      "path": "works/proust-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "以 18 世纪巴洛克座椅为原型，面料手工点绘。"
+    },
+    {
       "id": "works:red-blue-chair",
       "title": "红蓝椅",
       "name_en": "Red and Blue Chair",
@@ -6486,6 +7623,39 @@
         }
       ],
       "hierarchy_scope_note": "不作 B（形式语言）样本：此处造型只服务于语义。"
+    },
+    {
+      "id": "works:sgt-pepper-cover",
+      "title": "《佩珀中士》唱片封套",
+      "name_en": "Sgt. Pepper's Lonely Hearts Club Band Cover",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "佩珀中士",
+        "彼得·布莱克",
+        "唱片封套"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "graphic_design",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1967 年彼得·布莱克为披头士乐队专辑《佩珀中士的寂寞之心俱乐部乐队》（Sgt. Pepper's Lonely Hearts Club Band）设计的唱片封套，书中视其为英国波普平面设计的代表作。",
+      "path": "works/sgt-pepper-cover.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "绘画、摄影、拼贴混合，鲜亮原色系。"
     },
     {
       "id": "works:sky-forest",
@@ -6689,6 +7859,39 @@
       "hierarchy_scope_note": "作品作为方法样本，不作市场成败判断。"
     },
     {
+      "id": "works:vanna-venturi-house",
+      "title": "范娜·文丘里住宅",
+      "name_en": "Vanna Venturi House",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "范娜·文丘里住宅",
+        "文丘里",
+        "后现代建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "building",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1962–1964 年间，罗伯特·文丘里在费城栗山（Chestnut Hill，Philadelphia，Pennsylvania）为母亲范娜设计的住宅。书中把它认定为「具有完整后现代主义特征的最早建筑」。",
+      "path": "works/vanna-venturi-house.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-9-postmodern-design.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "以历史符号的戏谑使用区别于现代主义住宅。"
+    },
+    {
       "id": "works:villa-savoye",
       "title": "萨沃伊住宅",
       "name_en": "Villa Savoye",
@@ -6758,6 +7961,24 @@
     }
   ],
   "links": [
+    {
+      "source": "persons:alessandro-mendini",
+      "target": "institutions:alchimia-studio",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:alessandro-mendini",
+      "target": "works:proust-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
     {
       "source": "persons:alexander-steinweiss",
       "target": "terms:new-york-school",
@@ -6861,6 +8082,33 @@
       "source": "persons:eero-saarinen",
       "target": "terms:international-style",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ettore-sottsass",
+      "target": "terms:anti-design",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ettore-sottsass",
+      "target": "institutions:memphis-group",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ettore-sottsass",
+      "target": "works:carlton-bookcase",
+      "relation_type": "creator_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -7083,6 +8331,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:mary-quant",
+      "target": "terms:pop-design",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:michael-graves",
+      "target": "works:portland-building",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:michael-graves",
+      "target": "works:graves-kettle",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:michael-graves",
+      "target": "institutions:alessi",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:mies-van-der-rohe",
       "target": "works:barcelona-pavilion",
       "relation_type": "creator_of",
@@ -7104,6 +8388,15 @@
       "source": "persons:norman-bel-geddes",
       "target": "institutions:general-motors",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:norman-foster",
+      "target": "terms:high-tech-style",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -7137,6 +8430,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:peter-blake",
+      "target": "works:sgt-pepper-cover",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:philip-johnson",
+      "target": "works:att-building",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:philip-johnson",
+      "target": "terms:international-style",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:ray-eames",
       "target": "persons:charles-eames",
       "relation_type": "associated_person",
@@ -7164,6 +8484,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:renzo-piano",
+      "target": "terms:high-tech-style",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:richard-rogers",
+      "target": "terms:high-tech-style",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:robert-venturi",
+      "target": "works:vanna-venturi-house",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:robert-venturi",
+      "target": "terms:postmodern-design",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:ron-arad",
+      "target": "terms:trans-high-tech",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:russel-wright",
       "target": "terms:consumerism",
       "relation_type": "related_to",
@@ -7185,6 +8550,42 @@
       "source": "persons:saul-bass",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:shiro-kuramata",
+      "target": "institutions:memphis-group",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:shiro-kuramata",
+      "target": "terms:trans-high-tech",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:stefan-wewerka",
+      "target": "terms:new-german-design",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:terence-conran",
+      "target": "institutions:habitat",
+      "relation_type": "creator_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -7239,6 +8640,42 @@
       "source": "persons:walter-teague",
       "target": "institutions:idsa",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:alchimia-studio",
+      "target": "persons:alessandro-mendini",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:alchimia-studio",
+      "target": "institutions:memphis-group",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:alessi",
+      "target": "works:graves-kettle",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:alessi",
+      "target": "persons:michael-graves",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -7317,6 +8754,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:habitat",
+      "target": "persons:terence-conran",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:herman-miller",
       "target": "persons:gilbert-rohde",
       "relation_type": "associated_person",
@@ -7344,11 +8790,38 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:memphis-group",
+      "target": "persons:ettore-sottsass",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:memphis-group",
+      "target": "institutions:alchimia-studio",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:morris-and-company",
       "target": "persons:william-morris",
       "relation_type": "operated_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:att-building",
+      "target": "persons:philip-johnson",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -7392,6 +8865,24 @@
       "source": "works:braun-sk4",
       "target": "terms:system-design",
       "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:carlton-bookcase",
+      "target": "persons:ettore-sottsass",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:carlton-bookcase",
+      "target": "institutions:memphis-group",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -7497,6 +8988,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:graves-kettle",
+      "target": "persons:michael-graves",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:graves-kettle",
+      "target": "institutions:alessi",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:kuma-cockroach-tube",
       "target": "persons:kengo-kuma",
       "relation_type": "created_by",
@@ -7533,11 +9042,38 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:portland-building",
+      "target": "persons:michael-graves",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:proust-chair",
+      "target": "persons:alessandro-mendini",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:sato-passport-stamp",
       "target": "persons:masahiko-sato",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:sgt-pepper-cover",
+      "target": "persons:peter-blake",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -7572,6 +9108,33 @@
       "source": "works:tulip-chair",
       "target": "institutions:knoll",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:vanna-venturi-house",
+      "target": "persons:robert-venturi",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anti-design",
+      "target": "persons:ettore-sottsass",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anti-design",
+      "target": "works:carlton-bookcase",
+      "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -7641,6 +9204,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:critical-regionalism",
+      "target": "terms:genius-loci",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:critical-regionalism",
+      "target": "terms:postmodern-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:de-stijl",
       "target": "persons:theo-van-doesburg",
       "relation_type": "associated_institution",
@@ -7677,11 +9258,47 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:genius-loci",
+      "target": "terms:critical-regionalism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:good-design-ten-principles",
       "target": "persons:dieter-rams",
       "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:high-tech-style",
+      "target": "terms:trans-high-tech",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:high-tech-style",
+      "target": "persons:richard-rogers",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:high-tech-style",
+      "target": "persons:norman-foster",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -7715,6 +9332,24 @@
     {
       "source": "terms:marketing-mix",
       "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:new-german-design",
+      "target": "persons:stefan-wewerka",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:new-german-design",
+      "target": "terms:postmodern-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -7778,6 +9413,87 @@
     {
       "source": "terms:planned-obsolescence",
       "target": "terms:styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
+      "target": "terms:postmodern-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
+      "target": "persons:mary-quant",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
+      "target": "institutions:habitat",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodern-design",
+      "target": "terms:international-style",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodern-design",
+      "target": "terms:postmodernism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodern-design",
+      "target": "persons:robert-venturi",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:radical-design",
+      "target": "terms:anti-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:radical-design",
+      "target": "persons:ettore-sottsass",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:radical-design",
+      "target": "events:italy-new-domestic-landscape-1972",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -7857,6 +9573,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:trans-high-tech",
+      "target": "persons:ron-arad",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:trans-high-tech",
+      "target": "persons:shiro-kuramata",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:federal-design-improvement-program-1974",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
@@ -7902,6 +9636,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:italy-new-domestic-landscape-1972",
+      "target": "terms:radical-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:pritt-igoe-demolition-1972",
+      "target": "terms:international-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:symbol-signs-1974",
       "target": "institutions:bcg",
       "relation_type": "hosted_by",
@@ -7915,6 +9667,15 @@
       "target": "terms:new-york-school",
       "relation_type": "related_to",
       "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:memphis-group",
+      "target": "persons:ettore-sottsass",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
@@ -7956,6 +9717,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:habitat",
+      "target": "persons:terence-conran",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:max-bill",
       "target": "persons:thomas-maldonado",
       "relation_type": "successor_of",
@@ -7968,6 +9738,15 @@
       "source": "events:symbol-signs-1974",
       "target": "institutions:bcg",
       "relation_type": "host_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:alchimia-studio",
+      "target": "institutions:memphis-group",
+      "relation_type": "successor_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8118,6 +9897,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:carlton-bookcase",
+      "target": "terms:anti-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:skyscraper-furniture",
       "target": "terms:art-deco",
       "relation_type": "instantiates",
@@ -8187,6 +9975,15 @@
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:international-style",
+      "target": "terms:postmodern-design",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -8736,6 +10533,22 @@
         "path": "topics/c1-8-consumption-era-design.md"
       },
       {
+        "id": "c1-9-postmodern-design",
+        "code": "c1-9-postmodern-design",
+        "title": "后现代主义设计如何在各国展开？",
+        "name_en": "How Postmodern Design Unfolded Across Countries",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.1",
+        "secondary_themes": [
+          "A",
+          "D"
+        ],
+        "summary": "",
+        "path": "topics/c1-9-postmodern-design.md"
+      },
+      {
         "id": "c2-1-edge-culture-and-shadow",
         "code": "c2-1-edge-culture-and-shadow",
         "title": "边缘位置与「阴翳」如何塑造日本审美？",
@@ -8816,31 +10629,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 198,
-    "total_links": 165,
-    "relation_index_total": 859,
-    "skipped_non_unit_relations": 694,
+    "total_nodes": 234,
+    "total_links": 231,
+    "relation_index_total": 1080,
+    "skipped_non_unit_relations": 849,
     "by_type": {
-      "person": 81,
-      "institution": 16,
+      "person": 95,
+      "institution": 20,
       "place": 0,
-      "work": 29,
+      "work": 36,
       "publication": 3,
-      "term": 58,
+      "term": 67,
       "procedure": 1,
-      "event": 10
+      "event": 12
     },
     "hierarchy": {
-      "domain_assigned": 198,
-      "dimension_assigned": 198,
-      "theme_assigned": 198,
-      "topic_assigned": 198
+      "domain_assigned": 234,
+      "dimension_assigned": 234,
+      "theme_assigned": 234,
+      "topic_assigned": 234
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 10,
-      "topics": 25
+      "topics": 26
     }
   }
 }

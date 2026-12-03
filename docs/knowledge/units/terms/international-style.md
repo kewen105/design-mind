@@ -14,14 +14,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch07"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p288–p290 国际主义的垄断与式微"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch08"
+      chunk_id: null
 created: 2026-12-03
 updated: 2026-12-03
-confidence: medium
+confidence: high
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-12-03
 review_due: 2027-06-03
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -33,6 +40,10 @@ topic_memberships:
     role: term_anchor
     primary: true
     scope_note: "战后建筑、产品、平面共享的垄断风格，只覆盖书中建筑部分的界定与流变。"
+  - topic: topics/c1-9-postmodern-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "第八章补它作为反叛对象的具体历史：垄断三十年、千城一面、1970 年代后被后现代取代。"
 hierarchy_scope_note: "与「现代主义」是谱系关系：形式同源，社会目的被形式目的取代。"
 tags: [国际主义风格, 密斯, 玻璃幕墙, 形式主义]
 relations:
@@ -64,6 +75,13 @@ relations:
 - **千城一面**：1960 年代末、1970 年代初，世界大都会几乎一模一样：商业中心都是玻璃幕墙、立体主义与减少主义的高楼，各国原本多样的设计风格被单一风格取代，使用者的心理需求被漠视，简单功能需求也未完全满足。
 - **式微**：青年一代对现代主义、国际主义的广泛不满，是这一风格 1980 年代衰退、后现代主义等运动兴起的主要原因。
 - **外溢**：它不只作用于建筑，也对产品设计、平面设计、室内设计产生深远影响；平面设计上的对应形态即「瑞士国际主义平面设计风格」。
+
+### 王受之《世界现代设计史》第八章的补充
+
+- **垄断期**：二战后到 1960 年代末，国际主义垄断建筑、产品、平面设计近三十年，世界建筑日趋同质化，地方与民族特色消退。
+- **谱系**：以密斯「少就是多」为中心，衍生粗野主义、典雅主义、有机功能主义等次风格；柯布西耶战后的粗野主义经布鲁尔、路易斯·康推动，人情味被非个人化取代。
+- **命名的政治**：1932 年约翰逊与希区柯克在 MoMA 策划「现代建筑——国际大展」造出术语；1938 年欧洲建筑师移民美国后与市场经济结合，形成时尚。
+- **式微**：1974 年 AT&T 大楼标志后现代登场，1980 年代后现代成为主流，国际主义基本消失；书中把这一转折与 1960 年代反越战、环保主义、青年反叛的社会进程并置。
 
 ## 在层级体系中的位置
 

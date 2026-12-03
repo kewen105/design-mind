@@ -28,14 +28,21 @@ sources:
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
       chapter_id: "ch07"
       chunk_id: null
+  - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
+    location: "书内 p290–p292 现代主义的意义观与构造"
+    evidence_ref:
+      doc_id: "2026-wang-modern-design-history"
+      source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
+      chapter_id: "ch08"
+      chunk_id: null
 created: 2026-12-02
 updated: 2026-12-03
 confidence: high
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: 2026-12-02
 review_due: 2027-06-02
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: industrial-design-theory-and-practice
 secondary_domains: []
@@ -55,6 +62,10 @@ topic_memberships:
     role: term_anchor
     primary: false
     scope_note: "第七章补其战后形态「国际主义风格」：形式成为目的、社会理想被抽空。"
+  - topic: topics/c1-9-postmodern-design.md
+    role: term_anchor
+    primary: false
+    scope_note: "第八章补现代主义与后现代在意义、构造、立面三组概念上的正面对照。"
 hierarchy_scope_note: "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
 tags: [现代主义, 设计观念]
 ---
@@ -85,6 +96,13 @@ tags: [现代主义, 设计观念]
 - **战后的变形**：现代主义到美国后成为「国际主义风格」（International Style）。形式与战前接近，但社会目的被抽空：「少即是多」成了权力与实力的象征，为了形式可以让功能屈就。
 - **技术母题**：钢筋混凝土预制件（政府项目）与玻璃幕墙（企业大楼）组合成标准面貌；密斯纽约西格莱姆大厦、庞蒂米兰皮瑞利大厦是节点。
 - **后果**：1960 年代末世界大都会千城一面，使用者心理需求被漠视，青年一代的不满成为该风格 1980 年代衰退的主因。
+
+### 王受之《世界现代设计史》第八章的补充
+
+- **意义观**：现代主义认为建筑的意义不是预先通过形式设立，而是通过构造、功能的完成自然形成，意义由现代主义建筑组成的都市文化传达出来。
+- **构造与功能**：功能具有科学性与理性特征；形式追随功能，反对装饰、反对历史因素，讲究设计的诚实、透彻、明确、结构清楚。
+- **立面概念**：现代主义用 elevations（立面图），指外部可见的内部结构；后现代用源于古典的 façade，具强烈装饰性与符号性内涵。
+- **后现代的借用**：后现代很大程度上继承、借用了现代主义的构造与功能，只在形式上刻意强调、夸张甚至戏谑——反叛的对象是「形式」，不是建造方式。
 
 ## 在层级体系中的位置
 
