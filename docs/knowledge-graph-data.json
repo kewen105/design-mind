@@ -8219,6 +8219,40 @@
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
     },
     {
+      "id": "terms:anthropometric-data-sources",
+      "title": "人体数据资料来源",
+      "name_en": "Sources of Anthropometric Data",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人体数据",
+        "小原二郎",
+        "蒂利",
+        "国家标准"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本章指定的人体尺度数据来源：小原二郎《室内空间设计手册》、阿尔文·R·蒂利《人体工程学图解——设计中的人体因素》，以及各国国家标准。",
+      "path": "terms/anthropometric-data-sources.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:anthropometry",
       "title": "人体测量学",
       "name_en": "Anthropometry",
@@ -9131,6 +9165,40 @@
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
     },
     {
+      "id": "terms:design-sketch",
+      "title": "设计方案草图",
+      "name_en": "Design Sketch as Concept Medium",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计草图",
+        "概念可视化",
+        "沟通评选",
+        "图3-3"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把调查所得的人机数据转换成可视化形态的阶段性成果，用「眼见为实」的图面承担概念表达、沟通与评选。",
+      "path": "terms/design-sketch.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:designer-as-applier",
       "title": "设计师作为应用者",
       "name_en": "Designer as Applier",
@@ -9158,6 +9226,40 @@
       "topic_memberships": [
         {
           "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:dynamic-model",
+      "title": "动态模型",
+      "name_en": "Dynamic Model",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "动态模型",
+        "健身器材",
+        "运动范围",
+        "力学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "带可活动部件、按正常人运动范围制作的模型，用于检验人在运动过程中的舒适度，制作依赖力学知识与结构支撑。",
+      "path": "terms/dynamic-model.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
           "role": "term_anchor"
         }
       ],
@@ -9298,6 +9400,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:ergonomic-design-procedure",
+      "title": "人机工程学设计程序",
+      "name_en": "Ergonomic Design Procedure",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计程序",
+        "图3-1",
+        "人机概念",
+        "定案输出"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工业设计应用人机工程学解决实际设计问题时的阶段序列：从确立人机概念出发，经调查分析、草图、计算机辅助分析、审定设计稿、草模型、真实模型，到定案输出。",
+      "path": "terms/ergonomic-design-procedure.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:ergonomics-in-industrial-design",
       "title": "工业设计应用人机工程学",
       "name_en": "Human Engineering in Design",
@@ -9397,6 +9533,40 @@
         }
       ],
       "hierarchy_scope_note": "与「以用户为中心的设计」（user-centered design）同源，但强调过程与感受。"
+    },
+    {
+      "id": "terms:eye-tracking-device",
+      "title": "眼动仪",
+      "name_en": "Eye Tracker",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "眼动仪",
+        "ASL",
+        "视觉行程",
+        "视觉兴奋"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "记录人眼观察物像时运动轨迹的仪器，用于研究视觉行程与引起视觉兴奋的要素及规律。",
+      "path": "terms/eye-tracking-device.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:family-sedan",
@@ -9637,6 +9807,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:habit-analysis",
+      "title": "习惯分析",
+      "name_en": "Habitual-Behavior Analysis",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "习惯分析",
+        "行为观察",
+        "本能",
+        "约定俗成"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "通过对人的日常行为习惯的观察，找出器物该满足或该顺应的动作方式，从而理顺人机关系的分析方法。",
+      "path": "terms/habit-analysis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:hatchback",
@@ -10037,6 +10241,40 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:inclusive-user-testing",
+      "title": "弱势使用者测试",
+      "name_en": "Inclusive User Testing",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "老人",
+        "残障",
+        "障碍测试",
+        "常规实验假设"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "针对常规人机实验「使用者均为年轻健全个体」这一隐含假设提出的补充方法：在实验中加入障碍，体会老人与残障人士的真实差别。",
+      "path": "terms/inclusive-user-testing.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
           "role": "term_anchor"
         }
       ],
@@ -10484,6 +10722,40 @@
       "hierarchy_scope_note": "不是营销学教材意义上的 4P 理论复述，只记书中用来定位设计的一组环节。"
     },
     {
+      "id": "terms:material-tactility",
+      "title": "材料触感",
+      "name_en": "Material Tactility",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "材料性格",
+        "触感",
+        "语意差异法",
+        "材料样本"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "材料通过温度、硬度、表面肌理作用于皮肤而形成的感受，是尺寸之外的人机层面，可用语意差异法量化比较。",
+      "path": "terms/material-tactility.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:mingei-movement",
       "title": "民艺运动（Mingei Movement）",
       "name_en": "Mingei Movement",
@@ -10515,6 +10787,40 @@
         }
       ],
       "hierarchy_scope_note": "主导航 C.1；与工艺美术运动的类比关系写在描述里，不建立跨维度层级。"
+    },
+    {
+      "id": "terms:mock-up-model",
+      "title": "草模型",
+      "name_en": "Mock-up Model",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "草模型",
+        "61",
+        "静态使用模型",
+        "倒角"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "按 1∶1 制作的静态使用模型，用简易材料还原比例、倒角与功能界面，供人体实际接触以检验尺度与舒适性。",
+      "path": "terms/mock-up-model.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:modernism",
@@ -11284,6 +11590,40 @@
       "hierarchy_scope_note": "与 C.1（流派谱系）无直接关系；与 D（可持续）只在「资源」一句相接。"
     },
     {
+      "id": "terms:response-feel",
+      "title": "应答感",
+      "name_en": "Response Feel",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "应答感",
+        "操作快感",
+        "罗技鼠标",
+        "振动反馈"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "物体被施力后反作用于人体所带来的感受，由摩擦、挤压、振动引起神经兴奋，构成造型与舒适之外的「操作快感」。",
+      "path": "terms/response-feel.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:royal-patronage",
       "title": "御用设计体系",
       "name_en": "Royal Patronage System",
@@ -11762,6 +12102,40 @@
       "hierarchy_scope_note": "原名直译「过度高科技派」，实质是对高科技结果感到不安的反应。"
     },
     {
+      "id": "terms:transformable-model",
+      "title": "可变状态模型",
+      "name_en": "Transformable-State Model",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "可变状态",
+        "医疗仪器",
+        "可变形材料",
+        "模式切换"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "针对具有打开／收拢等多种造型状态的产品所制作的模型，重点验证状态切换的合理性与使用舒适性，而非造型本身。",
+      "path": "terms/transformable-model.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:universal-design",
       "title": "全设计",
       "name_en": "Universal Design",
@@ -11823,6 +12197,40 @@
       "topic_memberships": [
         {
           "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:user-analysis-five-surveys",
+      "title": "使用者分析五项调查",
+      "name_en": "Five Surveys of User Analysis",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "使用者分析",
+        "五项调查",
+        "生理特征",
+        "动作特征"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "设计程序调查分析阶段的五项固定调查对象：限制条件、使用者生理特征、动作特征、心理特征、产品使用环境特征。",
+      "path": "terms/user-analysis-five-surveys.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
           "role": "term_anchor"
         }
       ],
@@ -11929,6 +12337,40 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖 1897 年成立的分离派及其建筑与平面。"
+    },
+    {
+      "id": "terms:virtual-human-model",
+      "title": "虚拟人体数模",
+      "name_en": "Virtual Human Model",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "计算机辅助",
+        "虚拟人",
+        "RingModel",
+        "POSER"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在计算机环境中提供的人体或人体局部三维数字模型，用于在实体模型之前评估产品与人体的配合关系。",
+      "path": "terms/virtual-human-model.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-3-design-procedure-and-models.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:visual-communication",
@@ -18368,6 +18810,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:anthropometric-data-sources",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anthropometric-data-sources",
+      "target": "terms:design-ergonomics-principles",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:anthropometry",
       "target": "terms:human-factors",
       "relation_type": "related_to",
@@ -18647,8 +19107,35 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:design-sketch",
+      "target": "terms:design-ergonomics-principles",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:designer-as-applier",
       "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:dynamic-model",
+      "target": "terms:mock-up-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:dynamic-model",
+      "target": "terms:human-machine-function-allocation",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -18667,6 +19154,24 @@
     {
       "source": "terms:electric-vehicle",
       "target": "events:oil-crisis-1973",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomic-design-procedure",
+      "target": "terms:constraint-conditions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomic-design-procedure",
+      "target": "terms:use-process-analysis",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -18737,6 +19242,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:eye-tracking-device",
+      "target": "terms:human-machine-interface",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:family-sedan",
       "target": "terms:hatchback",
       "relation_type": "related_to",
@@ -18770,6 +19284,24 @@
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:habit-analysis",
+      "target": "terms:behavior-pattern-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:habit-analysis",
+      "target": "terms:use-process-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -18998,6 +19530,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:inclusive-user-testing",
+      "target": "terms:user-composition-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:inclusive-user-testing",
+      "target": "terms:human-reliability",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:international-style",
       "target": "terms:modernism",
       "relation_type": "related_to",
@@ -19126,6 +19676,42 @@
     {
       "source": "terms:marketing-mix",
       "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:material-tactility",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:material-tactility",
+      "target": "terms:response-feel",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mock-up-model",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mock-up-model",
+      "target": "terms:virtual-human-model",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -19430,6 +20016,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:response-feel",
+      "target": "terms:material-tactility",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:response-feel",
+      "target": "terms:human-machine-interface",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:royal-patronage",
       "target": "persons:josiah-wedgwood",
       "relation_type": "exemplified_by",
@@ -19592,6 +20196,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:transformable-model",
+      "target": "terms:mock-up-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:universal-design",
       "target": "persons:marc-harrison",
       "relation_type": "introduced_by",
@@ -19637,6 +20250,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:user-analysis-five-surveys",
+      "target": "terms:constraint-conditions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:user-analysis-five-surveys",
+      "target": "terms:thermal-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:user-composition-analysis",
       "target": "terms:human-factors",
       "relation_type": "related_to",
@@ -19648,6 +20279,24 @@
     {
       "source": "terms:user-composition-analysis",
       "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:virtual-human-model",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:virtual-human-model",
+      "target": "terms:mock-up-model",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -21510,35 +22159,50 @@
         ],
         "summary": "",
         "path": "topics/d3-2-ergonomics-analysis-elements.md"
+      },
+      {
+        "id": "d3-3-design-procedure-and-models",
+        "code": "d3-3-design-procedure-and-models",
+        "title": "设计程序里，人机分析怎么落到模型上？",
+        "name_en": "How Does Human-Factor Analysis Become Models in the Design Procedure?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "D.3",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/d3-3-design-procedure-and-models.md"
       }
     ]
   },
   "stats": {
-    "total_nodes": 428,
-    "total_links": 695,
-    "relation_index_total": 2248,
-    "skipped_non_unit_relations": 1553,
+    "total_nodes": 441,
+    "total_links": 718,
+    "relation_index_total": 2345,
+    "skipped_non_unit_relations": 1627,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
       "work": 70,
       "publication": 14,
-      "term": 118,
+      "term": 131,
       "procedure": 1,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 428,
-      "dimension_assigned": 428,
-      "theme_assigned": 428,
-      "topic_assigned": 428
+      "domain_assigned": 441,
+      "dimension_assigned": 441,
+      "theme_assigned": 441,
+      "topic_assigned": 441
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 11,
-      "topics": 31
+      "topics": 32
     }
   }
 }

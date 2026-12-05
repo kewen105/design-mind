@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D.3.3 设计程序里，人机分析怎么落到模型上？ · 设计阅读库</title>
+<style>
+:root{--ink:#1f2937;--muted:#64748b;--line:#e2e8f0;--accent:#4F7FEA}
+*{box-sizing:border-box}
+body{margin:0;background:#f8fafc;color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;gap:18px;align-items:center;font-size:14px}
+header a{color:var(--muted);text-decoration:none} header a:hover{color:var(--accent)}
+main{max-width:820px;margin:0 auto;padding:36px 24px 96px;background:#fff;min-height:100vh}
+h1{font-size:28px;line-height:1.35;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:24px 0 8px}
+p,li{color:#334155} ul,ol{padding-left:22px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left} th{background:#f1f5f9}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow:auto}
+blockquote{margin:14px 0;padding:8px 14px;border-left:3px solid var(--accent);background:#f8fafc;color:var(--muted)}
+a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin-bottom:18px}
+</style></head><body>
+<header><a href="../../index.html">← 返回总览</a><a href="../../knowledge/index.html">知识元索引</a><a href="../../knowledge-graph.html">知识图谱</a><a href="../../person-index.html">人物页码表</a></header>
+<main><h1>D.3.3 设计程序里，人机分析怎么落到模型上？</h1>
+<h2>可回答的问题</h2>
+<ol><li>为什么说「人机尺度查表就行」这个想法不全面，人的尺度与使用方式变化带来了什么后果？</li><li>图3-1 的八步程序里，哪一步是真正的起点，为什么起点不是画图而是「确立人机概念」？</li><li>调查分析阶段的五项调查分别查什么，它们与第 2 章的分析要素怎么对应？</li><li>「确定人机矛盾在所有矛盾中的地位」这句话在审定设计稿时意味着什么？</li><li>为什么对物的设计要先从观察人的行为习惯开始，凭什么由个体观察推及群体？</li><li>习惯分析的四类设计动作各解决什么问题，为什么「沿用约定俗成界面」也是一种设计策略？</li><li>小原二郎、蒂利与国家标准能提供什么，为什么作者仍要求设计者自己做调查？</li><li>草图在本程序里承担什么职能，为什么它不是最终表现？</li><li>计算机虚拟人体数模能替代实体模型吗，它在什么情况下最有价值？</li><li>1∶1 草模型为什么要求每个倒角与功能界面都准确，体量大小如何决定材料选择？</li><li>材料的「性格」如何影响可用性，语意差异法在这里怎么用？</li><li>应答感（操作快感）为什么被列为较高层次的实验，罗技鼠标说明了什么？</li><li>动态模型比静态草模型多验证了什么，门槛在哪里？</li><li>常规实验默认「年轻健全使用者」漏掉了谁，加障碍为什么能暴露差别？</li></ol>
+<h2>材料构成</h2>
+<table><thead><tr><th>角色</th><th>知识元</th></tr></thead><tbody><tr><td>term_anchor</td><td>人机工程学设计程序、使用者分析五项调查、习惯分析、人体数据资料来源、设计方案草图、虚拟人体数模、眼动仪、草模型、可变状态模型、材料触感、应答感、动态模型、弱势使用者测试</td></tr><tr><td>key_person</td><td>小原二郎、阿尔文·R·蒂利（作为数据源作者，未建人物节点）</td></tr><tr><td>key_institution</td><td>Design Simulation Technologies、e-frontier（原 Curious Labs）、罗技（作为工具与产品例证，未建节点）</td></tr><tr><td>representative_work</td><td>《室内空间设计手册》、《人体工程学图解——设计中的人体因素》、RingModel、POSER、ASL 眼动仪、罗技鼠标</td></tr><tr><td>evidence_event</td><td>无</td></tr></tbody></table>
+<h2>已有结论（受来源限制）</h2>
+<ul><li>人机关系不能只靠查表：生理尺度会变、使用方式会变，新关系书上没有，因此程序的重心是「实验方法与分析手段」（p026）。</li><li>程序是八步闭环：概念 → 调查 → 草图 → 虚拟分析 → 审稿 → 草模型 → 真实模型 → 定案，模型验证负责把结论变成可感知的反馈（p026–p027）。</li><li>调查阶段是五项固定清单（限制条件、生理、动作、心理、环境），与第 2 章一一对应（p027）。</li><li>习惯分析的可外推性建立在「人的本能基本相同」这一生理假设上，四类用法覆盖顺应、补偿、诱导与稳定（p027–p030）。</li><li>数据来源明确但不可替代本地调查：小原二郎、蒂利、国标给的是通用资料，细节仍须自行调查（p030）。</li><li>草图是沟通与评选的媒介，不是表现终点；形态处理与人机关系必须同时成立（p030–p031）。</li><li>计算机虚拟分析解决「没有原始用户模型时的参考」问题，眼动仪解决「视觉行程」问题，两者都不替代实体模型（p032）。</li><li>实体模型分三层：1∶1 静态草模型验尺度与倒角；可变状态模型验状态切换；动态模型验运动范围与舒适度（p032–p035）。</li><li>尺寸之外还有两层人机：材料触感（被动感受，可 SD 法量化）与应答感（施力反馈，属高层次实验）（p033–p035）。</li><li>常规实验漏掉老人与残障人士，加障碍是低成本暴露差别的方法（p035）。</li></ul></main></body></html>
