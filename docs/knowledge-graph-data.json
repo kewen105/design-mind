@@ -7684,6 +7684,40 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "procedures:ergonomics-course-assignment",
+      "title": "应用人机工程学课程作业规范",
+      "name_en": "Ergonomics Course Assignment Standard",
+      "type": "procedure",
+      "type_zh": "程序",
+      "color": "#EC4899",
+      "tags": [
+        "课程作业",
+        "三项能力",
+        "A3版面",
+        "人机试验"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "course_brief",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以人机问题发现为起点、以产品方案为落点的课程作业要求：三项能力、两段配分、版面与模型的硬性规定。",
+      "path": "procedures/ergonomics-course-assignment.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "procedures:re-design-method",
       "title": "再设计方法（把日用品陌生化的操作程序）",
       "name_en": "Re-design Method",
@@ -7812,6 +7846,75 @@
         {
           "topic": "topics/c1-12-italy-japan-nordic.md",
           "role": "evidence_source"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:ergonomics-gb-standards",
+      "title": "附录B 人机工程学设计主要国家标准",
+      "name_en": "Appendix B: Chinese National Standards for Ergonomic Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "国家标准",
+        "GB",
+        "人体尺寸",
+        "照明",
+        "噪声"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "standard_list",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "按九类用途归集的设计相关国家标准清单：人的因素、色彩显示、听觉显示、操纵控制、计算机交互、座椅、作业空间、作业环境、人机系统。",
+      "path": "publications/ergonomics-gb-standards.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:ergonomics-glossary-appendix",
+      "title": "附录A 人机工程学术语表",
+      "name_en": "Appendix A: Glossary of Ergonomics Terms",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "术语表",
+        "英中对照",
+        "劳动生理",
+        "生物力学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "glossary",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "教材附录的英中对照术语汇编，覆盖人体测量、生物力学、劳动生理、显示与控制、照明噪声热环境与人机系统。",
+      "path": "publications/ergonomics-glossary-appendix.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
         }
       ],
       "hierarchy_scope_note": ""
@@ -14518,6 +14621,176 @@
       "hierarchy_scope_note": "潜台词是「为什么一定要功能呢？」"
     },
     {
+      "id": "works:case-bus-seat",
+      "title": "课题范例：公交车座椅",
+      "name_en": "Student Project: Bus Seat",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "公交座椅",
+        "站立乘客",
+        "扶手",
+        "坐深"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_case",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以公交场景中站立与就座两类乘客的姿态关系为分析对象，经生理与动作特征分析后提出座椅方案的作业。",
+      "path": "works/case-bus-seat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:case-nail-clipper",
+      "title": "课题范例：指甲刀",
+      "name_en": "Student Project: Nail Clipper",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "指甲刀",
+        "拇指下压",
+        "受力面积",
+        "握力"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_case",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把指甲刀从「拇指下压」改为「握力」操作的作业：以拇指下压距离、指肚弧度、刀刃角度与受力面积为依据。",
+      "path": "works/case-nail-clipper.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:case-pregnant-audio",
+      "title": "课题范例：孕妇用音响",
+      "name_en": "Student Project: Audio Player for Pregnant Users",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "孕妇",
+        "音响",
+        "旋钮",
+        "手部活动范围"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_case",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以孕妇行动不便为前提的音响操作方案：比较平面按键与旋钮，主张简化按键、多用旋转动作、缩小手部活动范围。",
+      "path": "works/case-pregnant-audio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:case-public-trash-bin",
+      "title": "课题范例：公共垃圾桶",
+      "name_en": "Student Project: Public Trash Bin",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "公共设施",
+        "安放间距",
+        "持垃圾行走",
+        "隐蔽形态"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_case",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把「垃圾桶安放间距过长、使用者需长时间持垃圾行走」当作核心人机问题，用缩小体积、隐蔽形态来缩短间距的公共设施方案。",
+      "path": "works/case-public-trash-bin.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "works:case-supermarket-scanner",
+      "title": "课题范例：超市扫码枪",
+      "name_en": "Student Project: Supermarket Barcode Scanner",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "扫码枪",
+        "女性收银员",
+        "长期持握",
+        "拇指角度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_case",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "针对女性收银员长期持握的扫码枪再设计：以手部生理特征、持握角度与疲劳分析为依据改握持区与夹持形态。",
+      "path": "works/case-supermarket-scanner.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "application_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-7-five-training-projects.md",
+          "role": "application_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "works:chair-one",
       "title": "一号椅子",
       "name_en": "Chair One",
@@ -19235,6 +19508,96 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:case-bus-seat",
+      "target": "terms:static-anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-bus-seat",
+      "target": "terms:functional-dimensions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-nail-clipper",
+      "target": "terms:hand-design-parameters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-nail-clipper",
+      "target": "terms:grip-and-pinch-force",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-pregnant-audio",
+      "target": "terms:hand-design-parameters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-pregnant-audio",
+      "target": "terms:user-analysis-five-surveys",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-public-trash-bin",
+      "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-public-trash-bin",
+      "target": "terms:observation-method",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-supermarket-scanner",
+      "target": "terms:grip-and-pinch-force",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:case-supermarket-scanner",
+      "target": "terms:hand-injury-avoidance",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:chair-one",
       "target": "persons:konstantin-grcic",
       "relation_type": "created_by",
@@ -20083,6 +20446,42 @@
     {
       "source": "publications:domus-magazine",
       "target": "terms:italian-neo-rationalism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:ergonomics-gb-standards",
+      "target": "terms:lighting-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:ergonomics-gb-standards",
+      "target": "terms:noise-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:ergonomics-glossary-appendix",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:ergonomics-glossary-appendix",
+      "target": "terms:human-reliability",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -22565,6 +22964,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "procedures:ergonomics-course-assignment",
+      "target": "terms:ergonomic-design-procedure",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:ergonomics-course-assignment",
+      "target": "terms:mock-up-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:britain-can-make-it-1946",
       "target": "persons:ernest-race",
       "relation_type": "associated_person",
@@ -24408,35 +24825,50 @@
         ],
         "summary": "",
         "path": "topics/d3-6-hand-display-control-guidelines.md"
+      },
+      {
+        "id": "d3-7-five-training-projects",
+        "code": "d3-7-five-training-projects",
+        "title": "五个训练课题，人机准则怎么落到作业里？",
+        "name_en": "Five Training Projects: Turning Ergonomics Guidelines into Design Work",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "D.3",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/d3-7-five-training-projects.md"
       }
     ]
   },
   "stats": {
-    "total_nodes": 483,
-    "total_links": 802,
-    "relation_index_total": 2603,
+    "total_nodes": 491,
+    "total_links": 818,
+    "relation_index_total": 2619,
     "skipped_non_unit_relations": 1801,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
-      "work": 70,
-      "publication": 14,
+      "work": 75,
+      "publication": 16,
       "term": 173,
-      "procedure": 1,
+      "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 483,
-      "dimension_assigned": 483,
-      "theme_assigned": 483,
-      "topic_assigned": 483
+      "domain_assigned": 491,
+      "dimension_assigned": 491,
+      "theme_assigned": 491,
+      "topic_assigned": 491
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 11,
-      "topics": 35
+      "topics": 36
     }
   }
 }
