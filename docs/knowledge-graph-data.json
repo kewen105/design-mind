@@ -24846,8 +24846,8 @@
   "stats": {
     "total_nodes": 491,
     "total_links": 818,
-    "relation_index_total": 2619,
-    "skipped_non_unit_relations": 1801,
+    "relation_index_total": 2623,
+    "skipped_non_unit_relations": 1805,
     "by_type": {
       "person": 149,
       "institution": 52,
