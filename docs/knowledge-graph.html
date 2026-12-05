@@ -990,6 +990,7 @@ h3 {
   font-size: 12px;
 }
 
+.detail-link { display:inline-block; margin-top:12px; font-size:14px; color:#4F7FEA; text-decoration:none; }
 .detail-path {
   color: var(--muted);
   font-family: var(--font-mono);
@@ -1824,6 +1825,7 @@ function showDetail(node) {
     </div>
     ${node.description ? `<p class="detail-description">${escapeHtml(node.description)}</p>` : ""}
     <div class="detail-path">04-knowledge/units/${escapeHtml(node.path || "")}</div>
+    ${node.path && node.type !== "theme" && node.type !== "topic" ? `<a class="detail-link" href="knowledge/units/${escapeHtml(String(node.path).replace(/\.md$/, ".html"))}">阅读全文 →</a>` : ""}
   `;
   detail.classList.add("visible");
   detail.setAttribute("aria-hidden", "false");
