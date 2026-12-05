@@ -8186,6 +8186,72 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:accommodation-range",
+      "title": "适应域",
+      "name_en": "Accommodation Range",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "适应域",
+        "满足大多数人",
+        "适应面"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "设计所能适应的那部分使用者范围；适应域越宽，产品可覆盖的人群越广。",
+      "path": "terms/accommodation-range.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:adjustable-range",
+      "title": "可调尺寸的调节范围",
+      "name_en": "Adjustment Range",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "可调节",
+        "第5至第95百分位",
+        "姿势变换"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "对座椅、安全带、坐垫等可调产品，按第 5 至第 95 百分位确定的调节幅度，用以覆盖约 90% 的用户。",
+      "path": "terms/adjustable-range.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:affordance",
       "title": "给予性（AFFORDANCE）",
       "name_en": "Affordance",
@@ -8282,6 +8348,40 @@
         {
           "topic": "topics/d3-3-design-procedure-and-models.md",
           "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:anthropometric-measurement-types",
+      "title": "人体测量内容三类",
+      "name_en": "Three Categories of Anthropometric Measurement",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人体测量",
+        "形态测量",
+        "生理测定",
+        "运动测定"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "从实用角度对人体测量内容的分类：形态的测量、生理的测定、运动的测定，各自对应不同的设计依据。",
+      "path": "terms/anthropometric-measurement-types.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
         }
       ],
       "hierarchy_scope_note": ""
@@ -8695,6 +8795,40 @@
         }
       ],
       "hierarchy_scope_note": "以第二章的英、法、美三条路径为限，不扩展到其他国家的复古运动。"
+    },
+    {
+      "id": "terms:clothing-correction",
+      "title": "人体尺寸的衣着与装备修正",
+      "name_en": "Clothing and Equipment Correction",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "修正量",
+        "衣着增量",
+        "头盔",
+        "靴子"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把裸体或单薄衣着下测得的基本数据，修正为实际使用状态（衣着、头盔、靴、随身工具）的增量处理。",
+      "path": "terms/clothing-correction.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:communication-design",
@@ -9738,6 +9872,40 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:functional-dimensions",
+      "title": "功能尺寸",
+      "name_en": "Functional (Dynamic) Dimensions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "功能尺寸",
+        "动态测量",
+        "三维空间",
+        "关节约束"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在工作姿势或操作活动中测得的三维尺寸，涉及四肢挥动所占的空间体积与极限，受关节类型与衣着约束。",
+      "path": "terms/functional-dimensions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:genius-loci",
       "title": "场所精神",
       "name_en": "Genius Loci",
@@ -10242,6 +10410,40 @@
         {
           "topic": "topics/d3-1-ergonomics-scope.md",
           "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:human-model-verification",
+      "title": "人体模型与计算机验证",
+      "name_en": "Human Model Verification",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二维关节模型",
+        "三维人体模型",
+        "座舱",
+        "动态数据"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用带关节的二维人体模型或计算机三维人体模型，检验产品尺度与人体活动范围、净空间是否匹配的验证手段。",
+      "path": "terms/human-model-verification.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
         }
       ],
       "hierarchy_scope_note": ""
@@ -10892,6 +11094,40 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:mean-median-mode",
+      "title": "平均值·中值·众数",
+      "name_en": "Mean, Median and Mode",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "平均值",
+        "中值",
+        "众数",
+        "M"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "描述人体尺寸分布中心位置的三个统计量，在标准正态分布中非常接近，常统一用 M 表示。",
+      "path": "terms/mean-median-mode.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:measurement-method",
       "title": "实测法",
       "name_en": "Measurement Method",
@@ -11407,6 +11643,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:normal-distribution",
+      "title": "人体尺寸的正态分布",
+      "name_en": "Normal Distribution of Body Dimensions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "正态分布",
+        "中间大两头小",
+        "群体特征"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大量人体测量结果显示的分布规律：中等身高人数最多，离平均值越远人数越少，形成中间大两头小的曲线。",
+      "path": "terms/normal-distribution.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:observation-method",
       "title": "观察法",
       "name_en": "Observation Method",
@@ -11436,6 +11705,40 @@
         {
           "topic": "topics/d3-4-ergonomics-research-methods.md",
           "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:older-wheelchair-anthropometry",
+      "title": "老年人与轮椅使用者人体尺寸",
+      "name_en": "Anthropometry of Older Adults and Wheelchair Users",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "老年人",
+        "轮椅",
+        "特殊人群",
+        "伸展范围"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "针对老年人与坐轮椅者单独测定的人体尺寸数据集，用于弥补常规数据覆盖面不足的问题。",
+      "path": "terms/older-wheelchair-anthropometry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
         }
       ],
       "hierarchy_scope_note": ""
@@ -11541,6 +11844,74 @@
         }
       ],
       "hierarchy_scope_note": "与 3D 打印、脚本建模相连，是「数码转向」的技术底座。"
+    },
+    {
+      "id": "terms:percentile",
+      "title": "百分位",
+      "name_en": "Percentile",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "百分位",
+        "界限值",
+        "第5百分位",
+        "第95百分位"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用百分比表示分布横坐标位置的位置指标，是一个把总体分成「K% 等于或小于它、其余大于它」两部分的界限值。",
+      "path": "terms/percentile.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:photogrammetry-survey",
+      "title": "摄影法",
+      "name_en": "Photogrammetric Survey",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "摄影法",
+        "坐标格",
+        "多机位",
+        "电脑整理"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "设计师较易上手的人体尺寸调查方法：在带坐标格的背板前多角度拍摄，记录主观不适，再用电脑整理出均值与适应域。",
+      "path": "terms/photogrammetry-survey.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:pictorial-modernism",
@@ -11998,6 +12369,40 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:satisfaction-rate",
+      "title": "满足度",
+      "name_en": "Accommodation Rate (Satisfaction Percentage)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "满足度",
+        "90%",
+        "95%",
+        "安全例外"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "所设计产品在尺寸上能合适满足的使用者占目标用户总体的比率，通常用百分率表示，是选用百分位的经济依据。",
+      "path": "terms/satisfaction-rate.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:satori-nature",
       "title": "自然的睿智",
       "name_en": "Nature's Wisdom",
@@ -12265,6 +12670,74 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:standard-deviation",
+      "title": "标准差",
+      "name_en": "Standard Deviation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "标准差",
+        "SD",
+        "调节量",
+        "离散程度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "表示测量值相对平均值集中或离散程度的统计量，用于在平均值之外完整描述被测群体的整体特征。",
+      "path": "terms/standard-deviation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:static-anthropometry",
+      "title": "静态人体尺寸",
+      "name_en": "Static Anthropometry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "静态尺寸",
+        "裸体",
+        "规范姿势",
+        "身高"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_data",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在静态、裸体、规范化姿势下测得的人体尺寸，包括身高、眼高、手掌长度、腿高、坐高，是最容易取得的一类基础数据。",
+      "path": "terms/static-anthropometry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "data_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-5-anthropometric-data-in-design.md",
+          "role": "data_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:streamlined-design",
@@ -19253,6 +19726,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:accommodation-range",
+      "target": "terms:percentile",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:accommodation-range",
+      "target": "terms:satisfaction-rate",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:adjustable-range",
+      "target": "terms:percentile",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:adjustable-range",
+      "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:analysis-method",
       "target": "terms:motion-economy",
       "relation_type": "related_to",
@@ -19282,6 +19791,24 @@
     {
       "source": "terms:anthropometric-data-sources",
       "target": "terms:design-ergonomics-principles",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anthropometric-measurement-types",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anthropometric-measurement-types",
+      "target": "terms:measurement-method",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -19400,6 +19927,24 @@
       "source": "terms:city-car",
       "target": "works:smart-fortwo",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:clothing-correction",
+      "target": "terms:static-anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:clothing-correction",
+      "target": "terms:inclusive-user-testing",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -19766,6 +20311,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:functional-dimensions",
+      "target": "terms:static-anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:functional-dimensions",
+      "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:genius-loci",
       "target": "terms:critical-regionalism",
       "relation_type": "related_to",
@@ -19966,6 +20529,24 @@
     {
       "source": "terms:human-machine-interface",
       "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-model-verification",
+      "target": "terms:virtual-human-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-model-verification",
+      "target": "terms:mock-up-model",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -20216,6 +20797,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:mean-median-mode",
+      "target": "terms:normal-distribution",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mean-median-mode",
+      "target": "terms:standard-deviation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:measurement-method",
       "target": "terms:anthropometry",
       "relation_type": "related_to",
@@ -20414,6 +21013,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:normal-distribution",
+      "target": "terms:mean-median-mode",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:normal-distribution",
+      "target": "terms:standard-deviation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:observation-method",
       "target": "terms:use-process-analysis",
       "relation_type": "related_to",
@@ -20425,6 +21042,24 @@
     {
       "source": "terms:observation-method",
       "target": "terms:habit-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:older-wheelchair-anthropometry",
+      "target": "terms:inclusive-user-testing",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:older-wheelchair-anthropometry",
+      "target": "terms:percentile",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -20471,6 +21106,42 @@
       "source": "terms:parametricism",
       "target": "persons:norman-foster",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:percentile",
+      "target": "terms:accommodation-range",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:percentile",
+      "target": "terms:standard-deviation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:photogrammetry-survey",
+      "target": "terms:measurement-method",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:photogrammetry-survey",
+      "target": "terms:percentile",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -20666,6 +21337,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:satisfaction-rate",
+      "target": "terms:accommodation-range",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:satisfaction-rate",
+      "target": "terms:user-composition-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:scandinavian-design",
       "target": "terms:danish-modern",
       "relation_type": "related_to",
@@ -20740,6 +21429,42 @@
     {
       "source": "terms:shibumi",
       "target": "terms:mingei-movement",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:standard-deviation",
+      "target": "terms:accommodation-range",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:standard-deviation",
+      "target": "terms:percentile",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:static-anthropometry",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:static-anthropometry",
+      "target": "terms:functional-dimensions",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -22866,35 +23591,50 @@
         ],
         "summary": "",
         "path": "topics/d3-4-ergonomics-research-methods.md"
+      },
+      {
+        "id": "d3-5-anthropometric-data-in-design",
+        "code": "d3-5-anthropometric-data-in-design",
+        "title": "人体尺度怎么变成产品尺寸？",
+        "name_en": "How Do Body Measurements Become Product Dimensions?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "D.3",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/d3-5-anthropometric-data-in-design.md"
       }
     ]
   },
   "stats": {
-    "total_nodes": 454,
-    "total_links": 744,
-    "relation_index_total": 2419,
-    "skipped_non_unit_relations": 1675,
+    "total_nodes": 468,
+    "total_links": 772,
+    "relation_index_total": 2507,
+    "skipped_non_unit_relations": 1735,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
       "work": 70,
       "publication": 14,
-      "term": 144,
+      "term": 158,
       "procedure": 1,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 454,
-      "dimension_assigned": 454,
-      "theme_assigned": 454,
-      "topic_assigned": 454
+      "domain_assigned": 468,
+      "dimension_assigned": 468,
+      "theme_assigned": 468,
+      "topic_assigned": 468
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 11,
-      "topics": 33
+      "topics": 34
     }
   }
 }
