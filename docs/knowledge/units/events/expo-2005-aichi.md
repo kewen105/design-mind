@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "D.2.1 的主题词：自然的睿智。"
 hierarchy_scope_note: "事件作为证据节点，不作历史分期。"
 tags: [世博会, 爱知, 自然]
+relations:
+  - target: terms/eco-community.md
+    target_type: term
+    relation_type: related_to
+    claim_id: c-expo-forest-not-realized
+    note: "主题构想以生态共同体给出能源与碳排放预估"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

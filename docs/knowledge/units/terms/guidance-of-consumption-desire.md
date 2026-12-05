@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "D.1.1 的总纲：设计与欲望的关系。"
 hierarchy_scope_note: "术语在本书中的定义与用法。"
 tags: [消费, 欲望, 市场]
+relations:
+  - target: persons/kenya-hara.md
+    target_type: person
+    relation_type: introduced_by
+    claim_id: c-negative-guidance-of-housing
+    note: "「负的消费欲望的引导」是原研哉对「两室一厅」固化的判断"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

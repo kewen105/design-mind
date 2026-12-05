@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "材料先行的案例：先造出「冰雪纸」再谈图形。"
 hierarchy_scope_note: "作品作为方法样本，不作市场成败判断。"
 tags: [松屋银座, 白色, 触觉, 拉链]
+relations:
+  - target: persons/kenya-hara.md
+    target_type: person
+    relation_type: created_by
+    claim_id: c-matsuya-touch-medium
+    note: "松屋银座二次设计由原研哉主持"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

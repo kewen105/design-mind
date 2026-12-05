@@ -57,6 +57,14 @@ topic_memberships:
     scope_note: "本章把它作为 1930 年代美国的流行风格运动来叙述，补空气动力学前史与六条特征。"
 hierarchy_scope_note: "形态描述属 B 维度，本 KU 只记录其产业机制含义。"
 tags: [流线型, 美国设计, 风格机制]
+relations:
+  - target: persons/raymond-loewy.md
+    target_type: person
+    relation_type: associated_person
+    claim_id: c-streamline-commercial-diffusion
+    note: "美国设计师把空气动力学外形转为商业语汇"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 定义
 

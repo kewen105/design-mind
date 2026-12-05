@@ -17528,6 +17528,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:john-ruskin",
+      "target": "persons:william-morris",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:jonathan-ive",
       "target": "institutions:apple-inc",
       "relation_type": "member_of",
@@ -19994,6 +20003,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:matsuya-ginza-rebrand",
+      "target": "persons:kenya-hara",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:mende-anniversary-match",
       "target": "persons:kaoru-mende",
       "relation_type": "created_by",
@@ -20507,6 +20525,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:honzo-zusetsu",
+      "target": "persons:takagi-shunzan",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:jidpo-good-design-japan-2007",
       "target": "persons:sori-yanagi",
       "relation_type": "related_to",
@@ -20813,6 +20840,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:art-nouveau",
+      "target": "terms:whiplash-curve",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:art-nouveau",
+      "target": "terms:glasgow-four",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:automotive-styling",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
@@ -20824,6 +20869,15 @@
     {
       "source": "terms:automotive-styling",
       "target": "terms:family-sedan",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:beauty-of-information",
+      "target": "terms:communication-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -21191,6 +21245,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:emptiness",
+      "target": "works:horizon-campaign",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:ergonomic-design-procedure",
       "target": "terms:constraint-conditions",
       "relation_type": "related_to",
@@ -21383,6 +21446,15 @@
       "source": "terms:grip-and-pinch-force",
       "target": "terms:hand-injury-avoidance",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:guidance-of-consumption-desire",
+      "target": "persons:kenya-hara",
+      "relation_type": "introduced_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -22289,6 +22361,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:planned-obsolescence",
+      "target": "persons:dieter-rams",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:pop-design",
       "target": "terms:postmodern-design",
       "relation_type": "related_to",
@@ -22436,6 +22517,60 @@
       "source": "terms:radical-design",
       "target": "events:italy-new-domestic-landscape-1972",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:re-design",
+      "target": "works:ban-toilet-paper-roll",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:re-design",
+      "target": "works:sato-passport-stamp",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:re-design",
+      "target": "works:kuma-cockroach-tube",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:re-design",
+      "target": "works:mende-anniversary-match",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:re-design",
+      "target": "works:tsumura-adult-diaper",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:re-design",
+      "target": "works:fukasawa-tea-bag",
+      "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -22616,6 +22751,15 @@
       "source": "terms:static-anthropometry",
       "target": "terms:functional-dimensions",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:streamlined-design",
+      "target": "persons:raymond-loewy",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -23018,6 +23162,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:expo-2005-aichi",
+      "target": "terms:eco-community",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:exposition-1925-paris",
+      "target": "persons:jacques-emile-ruhlmann",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:federal-design-improvement-program-1974",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
@@ -23252,6 +23414,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:re-design-exhibition-2000",
+      "target": "persons:kenya-hara",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:stockholm-exhibition-1930",
       "target": "events:home-exhibition-1917",
       "relation_type": "related_to",
@@ -23362,6 +23533,15 @@
     {
       "source": "persons:konstantin-grcic",
       "target": "persons:jasper-morrison",
+      "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:william-morris",
+      "target": "persons:john-ruskin",
       "relation_type": "influenced_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -23693,6 +23873,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:kenya-hara",
+      "target": "works:matsuya-ginza-rebrand",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:kaoru-mende",
       "target": "works:mende-anniversary-match",
       "relation_type": "creator_of",
@@ -23828,6 +24017,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:takagi-shunzan",
+      "target": "publications:honzo-zusetsu",
+      "relation_type": "author_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:carlton-bookcase",
       "target": "terms:anti-design",
       "relation_type": "instantiates",
@@ -23873,6 +24071,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:horizon-campaign",
+      "target": "terms:emptiness",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:human-factors-engineering",
       "target": "terms:ergonomics-in-industrial-design",
       "relation_type": "source_of",
@@ -23897,6 +24104,15 @@
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:kenya-hara",
+      "target": "terms:guidance-of-consumption-desire",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -24008,6 +24224,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:ban-toilet-paper-roll",
+      "target": "terms:re-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:sato-passport-stamp",
+      "target": "terms:re-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:kuma-cockroach-tube",
+      "target": "terms:re-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:mende-anniversary-match",
+      "target": "terms:re-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:tsumura-adult-diaper",
+      "target": "terms:re-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:fukasawa-tea-bag",
+      "target": "terms:re-design",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:josiah-wedgwood",
       "target": "terms:royal-patronage",
       "relation_type": "instantiates",
@@ -24074,6 +24344,15 @@
       "source": "works:crystal-palace",
       "target": "events:great-exhibition-1851",
       "relation_type": "host_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:kenya-hara",
+      "target": "events:re-design-exhibition-2000",
+      "relation_type": "creator_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -24845,9 +25124,9 @@
   },
   "stats": {
     "total_nodes": 491,
-    "total_links": 818,
-    "relation_index_total": 2623,
-    "skipped_non_unit_relations": 1805,
+    "total_links": 849,
+    "relation_index_total": 2658,
+    "skipped_non_unit_relations": 1809,
     "by_type": {
       "person": 149,
       "institution": 52,

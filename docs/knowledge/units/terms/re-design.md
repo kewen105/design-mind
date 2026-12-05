@@ -35,6 +35,49 @@ topic_memberships:
     scope_note: "A.3 的总纲术语，A.3.1 的全部案例都为它作注。"
 hierarchy_scope_note: "与 C.1（流派谱系）无直接关系；与 D（可持续）只在「资源」一句相接。"
 tags: [再设计, 日常用品, 方法论]
+relations:
+  - target: works/ban-toilet-paper-roll.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-six-default-settings
+    note: "卫生纸提案：顺滑这一默认设定"
+    confidence: medium
+    relation_source: explicit
+  - target: works/sato-passport-stamp.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-six-default-settings
+    note: "出入境章提案：行政动作这一默认设定"
+    confidence: medium
+    relation_source: explicit
+  - target: works/kuma-cockroach-tube.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-six-default-settings
+    note: "捕蟑盒提案：房屋样式这一默认设定"
+    confidence: medium
+    relation_source: explicit
+  - target: works/mende-anniversary-match.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-six-default-settings
+    note: "火柴提案：工具性这一默认设定"
+    confidence: medium
+    relation_source: explicit
+  - target: works/tsumura-adult-diaper.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-six-default-settings
+    note: "尿不湿提案：护理属性这一默认设定"
+    confidence: medium
+    relation_source: explicit
+  - target: works/fukasawa-tea-bag.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-six-default-settings
+    note: "茶包提案：无参照这一默认设定"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 定义
 

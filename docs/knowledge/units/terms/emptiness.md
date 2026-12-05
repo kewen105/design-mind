@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "A.4.2 的核心概念：广告作为空容器。"
 hierarchy_scope_note: "术语在本书中的定义与用法。"
 tags: [虚无, 容器, 广告]
+relations:
+  - target: works/horizon-campaign.md
+    target_type: work
+    relation_type: exemplified_by
+    claim_id: c-muji-emptiness-container
+    note: "地平线影像把「空容器」机制推到极端"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

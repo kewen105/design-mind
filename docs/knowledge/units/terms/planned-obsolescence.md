@@ -83,6 +83,13 @@ relations:
     note: "式样化是废止制的技术手段"
     confidence: high
     relation_source: explicit
+  - target: persons/dieter-rams.md
+    target_type: person
+    relation_type: associated_person
+    claim_id: c-rams-ten-principles-braun
+    note: "拉姆斯在 1970 年代把「有计划废止制」称作「设计的罪恶」"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

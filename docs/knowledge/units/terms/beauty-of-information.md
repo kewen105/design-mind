@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "B.2.1 的核心术语。"
 hierarchy_scope_note: "术语在本书中的定义与用法。"
 tags: [信息, 美, 传达]
+relations:
+  - target: terms/communication-design.md
+    target_type: term
+    relation_type: related_to
+    claim_id: c-information-is-designed-product
+    note: "信息之美是传达设计的目标状态"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

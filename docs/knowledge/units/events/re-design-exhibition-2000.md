@@ -33,6 +33,14 @@ topic_memberships:
     scope_note: "全部六个作品的出处事件；巡展反响是「日常用品可被讨论」的证据。"
 hierarchy_scope_note: "不作 C（设计史）节点：它是单次策展事件，不是产业阶段。"
 tags: [展览, 2000年, 竹尾纸业, 巡展]
+relations:
+  - target: persons/kenya-hara.md
+    target_type: person
+    relation_type: created_by
+    claim_id: c-redesign-exhibition-facts
+    note: "原研哉策划该展，作为竹尾纸业百年纪念的一环"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

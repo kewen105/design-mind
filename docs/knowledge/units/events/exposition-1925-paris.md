@@ -32,6 +32,14 @@ topic_memberships:
     scope_note: "装饰艺术运动的命名来源与第一个高潮。"
 hierarchy_scope_note: "只记录与设计史有关的展馆、参展与影响。"
 tags: [1925, 巴黎, 装饰艺术, 博览会]
+relations:
+  - target: persons/jacques-emile-ruhlmann.md
+    target_type: person
+    relation_type: associated_person
+    claim_id: c-exposition-1925
+    note: "鲁赫曼的「收藏家酒店」展馆成为运动标志"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

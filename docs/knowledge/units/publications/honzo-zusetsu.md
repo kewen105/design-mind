@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "把「生命」当作展示内容的知识原型。"
 hierarchy_scope_note: "作为本书引用的文本，不作内容摘要以外的判断。"
 tags: [本草, 手绘, 江户]
+relations:
+  - target: persons/takagi-shunzan.md
+    target_type: person
+    relation_type: authored_by
+    claim_id: c-honzo-authored
+    note: "高木春山绘撰《本草图说》"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

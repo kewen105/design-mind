@@ -48,6 +48,14 @@ topic_memberships:
     scope_note: "本章给出其著作序列与对莫里斯的直接影响。"
 hierarchy_scope_note: "只在「概念起源」脉络中使用；本书未讨论其著作细节。"
 tags: [现代设计起源, 工艺美术运动, 英国]
+relations:
+  - target: persons/william-morris.md
+    target_type: person
+    relation_type: influenced
+    claim_id: c-ruskin-morris-programme
+    note: "拉斯金「劳动应是快乐的」纲领被莫里斯转为红屋与莫里斯公司的实践"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

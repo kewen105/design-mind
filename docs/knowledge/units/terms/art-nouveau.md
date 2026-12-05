@@ -47,6 +47,21 @@ topic_memberships:
     scope_note: "本章补足国别展开与曲线/直线两翼。"
 hierarchy_scope_note: "本书只在两句中出现，术语边界依其行文，未展开国别差异。"
 tags: [新艺术运动, 流派谱系]
+relations:
+  - target: terms/whiplash-curve.md
+    target_type: term
+    relation_type: related_to
+    claim_id: c-art-nouveau-two-wings
+    note: "法、比、西一翼以鞭痕曲线与有机形态为特征"
+    confidence: medium
+    relation_source: explicit
+  - target: terms/glasgow-four.md
+    target_type: term
+    relation_type: related_to
+    claim_id: c-art-nouveau-two-wings
+    note: "苏格兰一翼转向直线与几何，直接通向现代主义"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 定义
 
