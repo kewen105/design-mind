@@ -15,11 +15,11 @@ sources:
       chapter_id: "ch07"
       chunk_id: null
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
-source_count: 1
-last_verified: 2026-12-03
+source_count: 2
+last_verified: 2026-12-05
 review_due: 2027-06-03
 version: 1
 evidence_status: source_backed
@@ -36,6 +36,13 @@ topic_memberships:
 hierarchy_scope_note: "不是设计方法论的全部；书中把它作为设计必须引入的外部学科。"
 tags: [人体工程学, 人机工程, 人因, IEA]
 relations:
+  - target: terms/human-factors-engineering.md
+    target_type: term
+    relation_type: related_to
+    claim_id: c-d3-ergonomics-vs-human-factors
+    note: "胡海权把两者列为可互换但侧重不同的术语：工效学管工作负荷，人机工程学管界面与人因"
+    confidence: medium
+    relation_source: explicit
   - target: works/braun-sk4.md
     target_type: work
     relation_type: exemplified_by
@@ -65,6 +72,7 @@ relations:
 - **命名与建制**：1949 年查帕尼斯等出版《应用实验心理学：工程设计中的人体因素》；同年英国心理学家海维尔·穆里尔在英国海军部会议上首次用 "ergonomics" 命名这一领域，促成英国人机工程学协会成立。1958 年国际人体工程学会（IEA）在苏黎世成立，2008 年有 46 个成员组织。
 - **第三阶段（二战后至今）**：从扩展肌肉转向扩展脑力，从军事转向民用（制造、通信、运输），研究对象从单个仪表扩展到整个工作环境与系统；1965 年后随计算机与太空计划扩展；1970 年代达到高潮并被一定程度高估；1980 年代派生出环境心理学；此后重心依次为军事（1950s）、工业（1960s）、消费产品（1970s）、人机交互与软件（1980s）、认知与组织（1990s）、全球化通信（21 世纪）。
 - **IEA 四范畴**：生理性、认知性、组织性、环境性人体工程学。
+- **中文教材的第二套口径**（胡海权 2012, p002–p003）：工效学是「一门多学科的活动，致力于收集有关人的能力的信息，并把这些信息用于设计工作、产品、工作场所和设备」；它与「人机工程学」常作同义词，但传统上关注「工作如何影响人」——人对工作物理需求的生理反应、高温噪声照明等环境负荷、心理与运动组合任务、视觉监视任务，重点是通过设计工作任务降低疲劳。人机工程学则更关心人机界面与人因，重点放在「机」。同一书另设第三层「工业设计应用人机工程学」，即设计师以它为依据、兼顾成本形态制造文化的设计改善方法。
 
 ## 在层级体系中的位置
 
@@ -83,7 +91,7 @@ relations:
 
 - evidence_status: source_backed
 - limits: 单一来源；英文定义依书中注释，OCR 有个别字母误识，已按语义复原。
-- no-data: 各国人体工程学标准化组织的具体标准编号
+- no-data: 各国人体工程学标准化组织的具体标准编号；胡海权一书未给实验数据
 
 ## 参考文献
 

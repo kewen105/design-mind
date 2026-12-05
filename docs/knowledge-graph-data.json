@@ -8219,6 +8219,40 @@
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
     },
     {
+      "id": "terms:anthropometry",
+      "title": "人体测量学",
+      "name_en": "Anthropometry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人体测量",
+        "静态尺度",
+        "动态尺度",
+        "百分位"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "通过对人体结构特征与机能特征的测量，为工业设计提供静态尺度、动态参数与感官机能特征参数的学科方法。",
+      "path": "terms/anthropometry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:anti-design",
       "title": "反设计",
       "name_en": "Anti-Design",
@@ -8998,6 +9032,39 @@
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
     },
     {
+      "id": "terms:designer-as-applier",
+      "title": "设计师作为应用者",
+      "name_en": "Designer as Applier",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计师角色",
+        "应用者",
+        "照数据宣科"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本书对工业设计师在人机工程学中的角色定位：设计师不是人机工程学的研究者，而是其应用者，所用的人机因素不必很「专业」。",
+      "path": "terms/designer-as-applier.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:eco-community",
       "title": "生态共同体",
       "name_en": "eco-community",
@@ -9132,6 +9199,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:ergonomics-in-industrial-design",
+      "title": "工业设计应用人机工程学",
+      "name_en": "Human Engineering in Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "工业设计应用人机工程学",
+        "设计方法",
+        "应用者"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在工业设计范畴内，以人机工程学研究为依据，同时需要考虑成本、形态、制造、文化等其他因素的设计改善方法。",
+      "path": "terms/ergonomics-in-industrial-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:ergonomics",
       "title": "人体工程学",
       "name_en": "Ergonomics / Human Factors",
@@ -9147,7 +9247,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "discipline",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "研究人类与系统内其他因素相互关系的综合性学科，目的是把研究所得的理论、原则、数据与方法应用到设计中去，优化人的行为与系统的总体表现。中文也译「人机工程学」。",
       "path": "terms/ergonomics.md",
@@ -9539,6 +9639,207 @@
         }
       ],
       "hierarchy_scope_note": "「高」指高品位而非技术含量，因此是非民主化的。"
+    },
+    {
+      "id": "terms:human-factors-engineering",
+      "title": "人机工程学",
+      "name_en": "Human Factors Engineering",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人机工程学",
+        "human factors engineering",
+        "人因",
+        "人机界面"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "研究「人—机—环境」系统中人、机、环境三大要素之间关系，为解决该系统中人的工作效率、健康、安全等问题提供理论与方法的科学。",
+      "path": "terms/human-factors-engineering.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:human-factors",
+      "title": "人的因素",
+      "name_en": "Human Factors",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人的因素",
+        "人体尺度",
+        "认知",
+        "可靠性"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "产品系统中作为设计依据的六类人的属性：形态特征参数、机械力学功能、劳动生理特征、可靠性、认知特性、心理特性。",
+      "path": "terms/human-factors.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:human-machine-environment-system",
+      "title": "人—机—环境系统",
+      "name_en": "Human–Machine–Environment System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人机环境系统",
+        "系统论",
+        "整体属性"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由人、机、环境三大要素构成的作业系统；其整体属性不等于各部分内容的简单相加，而取决于系统的组织结构与内部协同作用程度。",
+      "path": "terms/human-machine-environment-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:human-machine-function-allocation",
+      "title": "人机功能分配",
+      "name_en": "Function Allocation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "功能分配",
+        "自动化",
+        "人机分工"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "按人与机器各自的能力、优势与限度，把系统功能分配给人和机器，使二者取长补短、相互协调配合。",
+      "path": "terms/human-machine-function-allocation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:human-machine-interface",
+      "title": "人机界面",
+      "name_en": "Human–Machine Interface",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人机界面",
+        "显示器",
+        "控制器",
+        "信息流"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "人机之间信息交换的渠道，包括硬件界面（显示器与控制器）与软件界面（程序界面、说明书、图纸、网页等）。",
+      "path": "terms/human-machine-interface.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:human-reliability",
+      "title": "人的可靠性",
+      "name_en": "Human Reliability",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人的可靠性",
+        "人为失误",
+        "安全"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "人在正常情况下不发生失误的可能性；人的失误由人的不可靠性引起，而系统事故大多数由人为失误造成。",
+      "path": "terms/human-reliability.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:hybrid-electric-vehicle",
@@ -10122,6 +10423,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c1-12-italy-japan-nordic.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:motion-economy",
+      "title": "动作经济原则",
+      "name_en": "Principles of Motion Economy",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "动作经济",
+        "无效劳动",
+        "电动工具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作业研究中用于减少无效动作、降低疲劳的动作设计原则，书中以电动切割锯的使用动作为例说明哪些动作易受伤、宜单手或双手。",
+      "path": "terms/motion-economy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
           "role": "term_anchor"
         }
       ],
@@ -11361,6 +11695,108 @@
         }
       ],
       "hierarchy_scope_note": "作为形式术语，不上升为风格定义。"
+    },
+    {
+      "id": "terms:work-environment",
+      "title": "作业环境",
+      "name_en": "Work Environment",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "作业环境",
+        "物理环境",
+        "社会环境",
+        "舒适范围"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作业所处的环境条件，按性质分为物理、化学、生物、美学、社会五类。",
+      "path": "terms/work-environment.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:work-study",
+      "title": "作业研究",
+      "name_en": "Work Study",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "作业研究",
+        "作业分析",
+        "说明书",
+        "网页"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以作业为对象的研究，含作业分析、动作经济原则、工作成效测量与评定，以及作业负荷、休息制度、作业程序与界面适配。",
+      "path": "terms/work-study.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:workplace-design",
+      "title": "作业场所设计",
+      "name_en": "Workplace Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "作业空间",
+        "作业器具",
+        "总体布置",
+        "工位"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "包括作业空间设计、作业器具设计、作业场所总体布置三部分，目标是姿势正确、范围适宜、条件合理。",
+      "path": "terms/workplace-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-1-ergonomics-scope.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:world-rational-value",
@@ -17566,6 +18002,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:anthropometry",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anthropometry",
+      "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:anti-design",
       "target": "persons:ettore-sottsass",
       "relation_type": "associated_person",
@@ -17791,6 +18245,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:designer-as-applier",
+      "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:electric-vehicle",
       "target": "terms:hybrid-electric-vehicle",
       "relation_type": "related_to",
@@ -17802,6 +18265,33 @@
     {
       "source": "terms:electric-vehicle",
       "target": "events:oil-crisis-1973",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomics-in-industrial-design",
+      "target": "terms:human-factors-engineering",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomics-in-industrial-design",
+      "target": "terms:designer-as-applier",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomics",
+      "target": "terms:human-factors-engineering",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -17929,6 +18419,123 @@
       "source": "terms:high-tech-style",
       "target": "persons:norman-foster",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors-engineering",
+      "target": "terms:ergonomics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors-engineering",
+      "target": "terms:human-machine-environment-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors-engineering",
+      "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors",
+      "target": "terms:human-reliability",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors",
+      "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-machine-environment-system",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-machine-environment-system",
+      "target": "terms:human-machine-interface",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-machine-function-allocation",
+      "target": "terms:human-machine-interface",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-machine-interface",
+      "target": "terms:human-machine-function-allocation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-machine-interface",
+      "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-reliability",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-reliability",
+      "target": "terms:work-environment",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -18109,6 +18716,15 @@
       "source": "terms:mono-no-aware",
       "target": "persons:koichi-sato",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:motion-economy",
+      "target": "terms:work-study",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -18522,6 +19138,60 @@
     {
       "source": "terms:wabi-sabi",
       "target": "terms:emptiness",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:work-environment",
+      "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:work-environment",
+      "target": "terms:ergonomics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:work-study",
+      "target": "terms:motion-economy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:work-study",
+      "target": "terms:ergonomics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:workplace-design",
+      "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:workplace-design",
+      "target": "terms:anthropometry",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -19420,6 +20090,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:human-factors-engineering",
+      "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:braun-sk4",
       "target": "terms:ergonomics",
       "relation_type": "instantiates",
@@ -19840,6 +20519,19 @@
         "secondary_themes": [],
         "summary": "",
         "path": "themes/d2-nature-and-expo.md"
+      },
+      {
+        "id": "d3-ergonomics-human-factors",
+        "code": "D.3",
+        "title": "人机工程学：尺度、界面与作业适配",
+        "name_en": "Ergonomics for Design: Scale, Interface and Task Fit",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "themes/d3-ergonomics-human-factors.md"
       }
     ],
     "topics": [
@@ -20259,35 +20951,51 @@
         "secondary_themes": [],
         "summary": "",
         "path": "topics/d2-2-nature-as-exhibition.md"
+      },
+      {
+        "id": "d3-1-ergonomics-scope",
+        "code": "d3-1-ergonomics-scope",
+        "title": "工业设计师要用的人机工程学，到底研究什么？",
+        "name_en": "What Does Ergonomics Actually Study for an Industrial Designer?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "D.3",
+        "secondary_themes": [
+          "A",
+          "C"
+        ],
+        "summary": "",
+        "path": "topics/d3-1-ergonomics-scope.md"
       }
     ]
   },
   "stats": {
-    "total_nodes": 404,
-    "total_links": 650,
-    "relation_index_total": 2083,
-    "skipped_non_unit_relations": 1433,
+    "total_nodes": 417,
+    "total_links": 677,
+    "relation_index_total": 2166,
+    "skipped_non_unit_relations": 1489,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
       "work": 70,
       "publication": 14,
-      "term": 94,
+      "term": 107,
       "procedure": 1,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 404,
-      "dimension_assigned": 404,
-      "theme_assigned": 404,
-      "topic_assigned": 404
+      "domain_assigned": 417,
+      "dimension_assigned": 417,
+      "theme_assigned": 417,
+      "topic_assigned": 417
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
-      "themes": 10,
-      "topics": 29
+      "themes": 11,
+      "topics": 30
     }
   }
 }
