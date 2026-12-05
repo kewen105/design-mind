@@ -8494,6 +8494,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:behavior-pattern-analysis",
+      "title": "行为方式分析",
+      "name_en": "Behaviour Pattern Analysis",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "行为方式",
+        "读写方向",
+        "跨文化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "分析由年龄、性别、地区、种族、职业、生活习惯形成的动作习惯与办事方法，因为它们直接影响人的操作习惯。",
+      "path": "terms/behavior-pattern-analysis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:bel-design",
       "title": "美丽设计",
       "name_en": "Bel Design",
@@ -8660,6 +8693,39 @@
         }
       ],
       "hierarchy_scope_note": "概念车与量产车的距离，是判断一家车厂技术胆量的刻度。"
+    },
+    {
+      "id": "terms:constraint-conditions",
+      "title": "限制条件",
+      "name_en": "Constraints of the Human-Machine System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "限制条件",
+        "边界条件",
+        "系统目标"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由工作目标决定、产品设计无法改变的外界因素；设计师须在设计伊始分析清楚，以界定人机问题的目标与边界。",
+      "path": "terms/constraint-conditions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:constructivism",
@@ -8998,6 +9064,39 @@
         }
       ],
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
+    },
+    {
+      "id": "terms:design-ergonomics-principles",
+      "title": "应用人机工程学的指导思想",
+      "name_en": "Guiding Principles for Designers Using Ergonomics",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计原则",
+        "人机平衡",
+        "照搬数据"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本书给工业设计师的五条工作原则：平衡人机因素与其他因素、分清主次矛盾、不照搬数据图表、创造自己的研究方法、明确应用目的。",
+      "path": "terms/design-ergonomics-principles.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:design-philosophy",
@@ -9775,6 +9874,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:human-machine-goal-system",
+      "title": "人—机—工作目标系统",
+      "name_en": "Human-Product-Goal System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人机系统",
+        "工作目标",
+        "使用过程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由使用者、产品与工作目标三要素构成、在使用过程中完成交互的系统；人的能力与目标既定，设计师只能通过改变产品建立新的人机关系。",
+      "path": "terms/human-machine-goal-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:human-machine-interface",
       "title": "人机界面",
       "name_en": "Human–Machine Interface",
@@ -10184,6 +10316,40 @@
       "hierarchy_scope_note": "只按书中德国部分的叙述界定，不并入奥地利分离派。"
     },
     {
+      "id": "terms:lighting-environment",
+      "title": "光环境",
+      "name_en": "Lighting Environment",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "光环境",
+        "照度",
+        "亮度对比",
+        "目眩"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "亮度＝照度×反射率；照明设计追求适宜亮度、合理布局、避免目眩，并以视域亮度对比限值控制舒适度。",
+      "path": "terms/lighting-environment.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:linea-italiana",
       "title": "意大利路线",
       "name_en": "Linea Italiana",
@@ -10429,6 +10595,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:motion-classification",
+      "title": "动作分类：必要·辅助·多余",
+      "name_en": "Classification of Motions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "动作分类",
+        "必要动作",
+        "多余动作"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "按系统目标把动作分为必要动作、辅助动作与多余动作；同时提醒：从生理心理看「多余」的动作可能必需。",
+      "path": "terms/motion-classification.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:motion-economy",
       "title": "动作经济原则",
       "name_en": "Principles of Motion Economy",
@@ -10663,6 +10862,73 @@
         }
       ],
       "hierarchy_scope_note": "不是严密组织，而是一批设计师各自探索形成的风格倾向。"
+    },
+    {
+      "id": "terms:noise-environment",
+      "title": "噪声环境",
+      "name_en": "Noise Environment",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "噪声",
+        "噪声负荷",
+        "听力损伤"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "凡干扰人的活动（含心理活动）的声音都是噪声；噪声负荷是一定时间内各种影响的综合作用，其危害随时间累积。",
+      "path": "terms/noise-environment.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:operation-psychology-five-steps",
+      "title": "操作的五心理过程",
+      "name_en": "Five Psychological Steps of Operation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "操作心理",
+        "意图",
+        "反馈",
+        "界面"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用户操作产品依次经历意图、计划、动作实施、感知、认知五个心理过程，界面设计应分别支撑这五步。",
+      "path": "terms/operation-psychology-five-steps.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:organic-functionalism",
@@ -11430,6 +11696,39 @@
       "hierarchy_scope_note": "不等同于系统工程；书中强调的是「全局系统化、细节精确化」的设计方法。"
     },
     {
+      "id": "terms:thermal-environment",
+      "title": "温度环境",
+      "name_en": "Thermal Environment",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "温度",
+        "热交换",
+        "作业效率"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作业区温度由气温、湿度、周围物体表面温度与空气流速共同决定；人体与环境以传导、对流、蒸发、辐射四种方式热交换。",
+      "path": "terms/thermal-environment.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:trans-high-tech",
       "title": "调侃高科技",
       "name_en": "Trans High Tech",
@@ -11495,6 +11794,73 @@
         }
       ],
       "hierarchy_scope_note": "与「可持续设计」并列，是 21 世纪设计伦理的两条主线。"
+    },
+    {
+      "id": "terms:use-process-analysis",
+      "title": "使用过程分析",
+      "name_en": "Use-Process Analysis",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "使用过程",
+        "动作分析",
+        "功能模型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以使用过程为对象、分五步（动作再现、记录、分解、评价、重构）的人机分析方法，用于发现短期使用察觉不到的累积性问题。",
+      "path": "terms/use-process-analysis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:user-composition-analysis",
+      "title": "使用者构成分析（90% 原则）",
+      "name_en": "User Composition Analysis",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "使用者构成",
+        "90%",
+        "批量产品",
+        "百分位"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "对使用者是谁、范围多大作出判断；批量产品至少应满足群体中 90％ 的人的身体条件。",
+      "path": "terms/user-composition-analysis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-2-ergonomics-analysis-elements.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:victorian-style",
@@ -18083,6 +18449,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:behavior-pattern-analysis",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:bel-design",
       "target": "institutions:memphis-group",
       "relation_type": "related_to",
@@ -18121,6 +18496,15 @@
     {
       "source": "terms:concept-car",
       "target": "terms:automotive-styling",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:constraint-conditions",
+      "target": "terms:human-machine-goal-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -18239,6 +18623,24 @@
       "source": "terms:de-stijl",
       "target": "works:red-blue-chair",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:design-ergonomics-principles",
+      "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:design-ergonomics-principles",
+      "target": "terms:designer-as-applier",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -18506,6 +18908,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:human-machine-goal-system",
+      "target": "terms:human-machine-environment-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-machine-goal-system",
+      "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:human-machine-interface",
       "target": "terms:human-machine-function-allocation",
       "relation_type": "related_to",
@@ -18659,6 +19079,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:lighting-environment",
+      "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:linea-italiana",
       "target": "terms:organic-functionalism",
       "relation_type": "related_to",
@@ -18716,6 +19145,24 @@
       "source": "terms:mono-no-aware",
       "target": "persons:koichi-sato",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:motion-classification",
+      "target": "terms:use-process-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:motion-classification",
+      "target": "terms:motion-economy",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -18815,6 +19262,33 @@
       "source": "terms:new-york-school",
       "target": "institutions:bcg",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:noise-environment",
+      "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:operation-psychology-five-steps",
+      "target": "terms:human-machine-interface",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:operation-psychology-five-steps",
+      "target": "terms:use-process-analysis",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -19091,6 +19565,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:thermal-environment",
+      "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:trans-high-tech",
       "target": "persons:ron-arad",
       "relation_type": "associated_person",
@@ -19121,6 +19604,51 @@
       "source": "terms:universal-design",
       "target": "works:cuisinart-food-processor",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:use-process-analysis",
+      "target": "terms:human-machine-goal-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:use-process-analysis",
+      "target": "terms:motion-classification",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:use-process-analysis",
+      "target": "terms:motion-economy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:user-composition-analysis",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:user-composition-analysis",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -20967,35 +21495,50 @@
         ],
         "summary": "",
         "path": "topics/d3-1-ergonomics-scope.md"
+      },
+      {
+        "id": "d3-2-ergonomics-analysis-elements",
+        "code": "d3-2-ergonomics-analysis-elements",
+        "title": "设计开始前，人机问题怎么拆？",
+        "name_en": "How Do You Break Down Human-Factor Problems Before Design Starts?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "D.3",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/d3-2-ergonomics-analysis-elements.md"
       }
     ]
   },
   "stats": {
-    "total_nodes": 417,
-    "total_links": 677,
-    "relation_index_total": 2166,
-    "skipped_non_unit_relations": 1489,
+    "total_nodes": 428,
+    "total_links": 695,
+    "relation_index_total": 2248,
+    "skipped_non_unit_relations": 1553,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
       "work": 70,
       "publication": 14,
-      "term": 107,
+      "term": 118,
       "procedure": 1,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 417,
-      "dimension_assigned": 417,
-      "theme_assigned": 417,
-      "topic_assigned": 417
+      "domain_assigned": 428,
+      "dimension_assigned": 428,
+      "theme_assigned": 428,
+      "topic_assigned": 428
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 11,
-      "topics": 30
+      "topics": 31
     }
   }
 }
