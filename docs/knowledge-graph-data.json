@@ -8219,6 +8219,40 @@
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
     },
     {
+      "id": "terms:analysis-method",
+      "title": "分析法",
+      "name_en": "Analysis Method",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "分析法",
+        "动作记录",
+        "无效动作",
+        "自变量"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在实测与试验基础上，对记录下来的连续动作作分解研究，排除无效动作、纠正不良姿势，以提高效率的方法。",
+      "path": "terms/analysis-method.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:anthropometric-data-sources",
       "title": "人体数据资料来源",
       "name_en": "Sources of Anthropometric Data",
@@ -8693,6 +8727,40 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:computer-simulation",
+      "title": "计算机仿真法",
+      "name_en": "Computer Simulation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "数值仿真",
+        "数学模拟",
+        "设计阶段",
+        "成本周期"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在计算机上利用系统的数学模拟做仿真试验，对尚在设计阶段的未来系统分析人、机、环境三要素的协调性。",
+      "path": "terms/computer-simulation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:concept-car",
@@ -9533,6 +9601,40 @@
         }
       ],
       "hierarchy_scope_note": "与「以用户为中心的设计」（user-centered design）同源，但强调过程与感受。"
+    },
+    {
+      "id": "terms:experiment-method",
+      "title": "试验法",
+      "name_en": "Experiment Method",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "试验法",
+        "自变量",
+        "因变量",
+        "随机化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在人为控制条件下系统改变变量、观察研究对象相应变化，以作因果推论与预测的方法，可重复、可验证、可排除干扰。",
+      "path": "terms/experiment-method.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:eye-tracking-device",
@@ -10554,6 +10656,40 @@
       "hierarchy_scope_note": "只按书中德国部分的叙述界定，不并入奥地利分离派。"
     },
     {
+      "id": "terms:kansei-engineering",
+      "title": "感性工学",
+      "name_en": "Kansei Engineering",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "感性工学",
+        "感性量",
+        "顺向型",
+        "逆向型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本 20 世纪 80 年代提出的方法：用工学手段把人的感性定量化，建立感性量与物理量之间的函数关系，作为设计依据。",
+      "path": "terms/kansei-engineering.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:lighting-environment",
       "title": "光环境",
       "name_en": "Lighting Environment",
@@ -10756,6 +10892,40 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:measurement-method",
+      "title": "实测法",
+      "name_en": "Measurement Method",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "实测法",
+        "马丁测量仪",
+        "肌电图",
+        "排水法"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "借助仪器设备对人体静态与动态参数、生理参数、系统参数与作业环境参数作实际测量的研究方法，是研究人体形体特征的主要手段。",
+      "path": "terms/measurement-method.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:mingei-movement",
       "title": "民艺运动（Mingei Movement）",
       "name_en": "Mingei Movement",
@@ -10818,6 +10988,40 @@
         {
           "topic": "topics/d3-3-design-procedure-and-models.md",
           "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:model-testing",
+      "title": "模型试验法",
+      "name_en": "Model Testing",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "模型试验",
+        "人体模板",
+        "1:1 模型",
+        "模拟器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用人的模型或物的模型对系统作逼真试验的方法，用于复杂、危险或预测性研究，是设计师构思方案与检查效果的必备手段。",
+      "path": "terms/model-testing.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
         }
       ],
       "hierarchy_scope_note": ""
@@ -11203,6 +11407,40 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:observation-method",
+      "title": "观察法",
+      "name_en": "Observation Method",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "观察法",
+        "参与观察",
+        "结构式观察",
+        "行为痕迹"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在自然情境下用感官或观察仪器（计时器、录像机）观察、测定并记录现象的方法，适合作业时间、节奏与动作分析。",
+      "path": "terms/observation-method.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:operation-psychology-five-steps",
       "title": "操作的五心理过程",
       "name_en": "Five Psychological Steps of Operation",
@@ -11489,6 +11727,40 @@
       "hierarchy_scope_note": "本书判断属作者立场，非史学定论，需在冲突裁决中单列。"
     },
     {
+      "id": "terms:posture-recording",
+      "title": "作业姿势的记录与测量",
+      "name_en": "Posture Recording",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "作业姿势",
+        "坐姿分期",
+        "标准化术语",
+        "录像记录"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把作业中身体各部位位置与姿态变化记录下来并加以测量的技术，用于发现不合理姿势并倒推设计解决办法。",
+      "path": "terms/posture-recording.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:premodern-design",
       "title": "前现代设计",
       "name_en": "Premodern Design",
@@ -11521,6 +11793,40 @@
         }
       ],
       "hierarchy_scope_note": "沿用书中转引的 Papanek 1986 提法，不当作学界通用分期。"
+    },
+    {
+      "id": "terms:psychological-test",
+      "title": "心理测验法",
+      "name_en": "Psychological Test",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "心理测验",
+        "常模",
+        "信度效度",
+        "个体差异"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以个体差异理论为基础，把被试在标准化测验上的成绩与常模比较，用以分析其心理素质的方法。",
+      "path": "terms/psychological-test.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:radical-design",
@@ -11658,6 +11964,40 @@
       "hierarchy_scope_note": "只在第二章历史叙述中使用，不作一般设计制度理论。"
     },
     {
+      "id": "terms:sampling-survey",
+      "title": "抽样调查",
+      "name_en": "Sampling Survey",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "抽样调查",
+        "离散度",
+        "数据处理",
+        "总体推断"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "根据部分实际调查结果推断总体的统计调查方法，用于把有离散度的群体数据处理成可用的设计依据。",
+      "path": "terms/sampling-survey.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:satori-nature",
       "title": "自然的睿智",
       "name_en": "Nature's Wisdom",
@@ -11790,6 +12130,74 @@
         }
       ],
       "hierarchy_scope_note": "只按书中 1855–1880 的流行区间界定。"
+    },
+    {
+      "id": "terms:semantic-differential",
+      "title": "语意差异法",
+      "name_en": "Semantic Differential Technique",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "SD 法",
+        "形容词量尺",
+        "Osgood",
+        "造型要素"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Osgood 等 1957 年提出的评价方法：让受试者在意义对立的形容词量尺上评估事物或概念，从而限制联想并把感觉量化。",
+      "path": "terms/semantic-differential.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:sensory-evaluation",
+      "title": "感觉评价法",
+      "name_en": "Sensory Evaluation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "感觉评价",
+        "主观量",
+        "客观量",
+        "整体评价"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用人的主观感受对系统的质量与性质作评价判定的方法，测量的是人对客观刺激形成的主观感觉量。",
+      "path": "terms/sensory-evaluation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:shibumi",
@@ -11932,6 +12340,41 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖美国汽车业的用法，不扩展到一般造型活动。"
+    },
+    {
+      "id": "terms:survey-method",
+      "title": "调查法",
+      "name_en": "Survey Method",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "调查法",
+        "访谈",
+        "考察",
+        "问卷",
+        "信度效度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ergonomics_method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "通过访谈、实地考察或问卷获取研究对象材料的方法，适合难以测量或无需精确测量的感觉与心理指标。",
+      "path": "terms/survey-method.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/d3-4-ergonomics-research-methods.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": ""
     },
     {
       "id": "terms:sustainable-design",
@@ -18810,6 +19253,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:analysis-method",
+      "target": "terms:motion-economy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:analysis-method",
+      "target": "terms:motion-classification",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:anthropometric-data-sources",
       "target": "terms:anthropometry",
       "relation_type": "related_to",
@@ -18939,6 +19400,24 @@
       "source": "terms:city-car",
       "target": "works:smart-fortwo",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:computer-simulation",
+      "target": "terms:virtual-human-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:computer-simulation",
+      "target": "terms:ergonomic-design-procedure",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -19235,6 +19714,24 @@
     {
       "source": "terms:experience-design",
       "target": "terms:universal-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:experiment-method",
+      "target": "terms:operation-psychology-five-steps",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:experiment-method",
+      "target": "terms:lighting-environment",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -19629,6 +20126,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:kansei-engineering",
+      "target": "terms:sensory-evaluation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:kansei-engineering",
+      "target": "terms:virtual-human-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lighting-environment",
       "target": "terms:work-environment",
       "relation_type": "related_to",
@@ -19701,6 +20216,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:measurement-method",
+      "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:measurement-method",
+      "target": "terms:anthropometric-data-sources",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:mock-up-model",
       "target": "terms:anthropometry",
       "relation_type": "related_to",
@@ -19711,6 +20244,24 @@
     },
     {
       "source": "terms:mock-up-model",
+      "target": "terms:virtual-human-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:model-testing",
+      "target": "terms:mock-up-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:model-testing",
       "target": "terms:virtual-human-model",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -19863,6 +20414,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:observation-method",
+      "target": "terms:use-process-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:observation-method",
+      "target": "terms:habit-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:operation-psychology-five-steps",
       "target": "terms:human-machine-interface",
       "relation_type": "related_to",
@@ -19989,6 +20558,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:posture-recording",
+      "target": "terms:observation-method",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:posture-recording",
+      "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:psychological-test",
+      "target": "terms:human-factors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:psychological-test",
+      "target": "terms:survey-method",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:radical-design",
       "target": "terms:anti-design",
       "relation_type": "related_to",
@@ -20043,6 +20648,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sampling-survey",
+      "target": "terms:survey-method",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sampling-survey",
+      "target": "terms:user-composition-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:scandinavian-design",
       "target": "terms:danish-modern",
       "relation_type": "related_to",
@@ -20064,6 +20687,42 @@
       "source": "terms:scandinavian-design",
       "target": "institutions:ikea",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:semantic-differential",
+      "target": "terms:material-tactility",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:semantic-differential",
+      "target": "terms:sensory-evaluation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sensory-evaluation",
+      "target": "terms:material-tactility",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sensory-evaluation",
+      "target": "terms:response-feel",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -20100,6 +20759,24 @@
       "source": "terms:styling",
       "target": "works:coldspot-refrigerator",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:survey-method",
+      "target": "terms:design-ergonomics-principles",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:survey-method",
+      "target": "terms:operation-psychology-five-steps",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -22174,35 +22851,50 @@
         ],
         "summary": "",
         "path": "topics/d3-3-design-procedure-and-models.md"
+      },
+      {
+        "id": "d3-4-ergonomics-research-methods",
+        "code": "d3-4-ergonomics-research-methods",
+        "title": "人机数据是怎么测出来的？",
+        "name_en": "How Are Human-Factor Data Actually Measured?",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "D",
+        "parent_theme": "D.3",
+        "secondary_themes": [
+          "A"
+        ],
+        "summary": "",
+        "path": "topics/d3-4-ergonomics-research-methods.md"
       }
     ]
   },
   "stats": {
-    "total_nodes": 441,
-    "total_links": 718,
-    "relation_index_total": 2345,
-    "skipped_non_unit_relations": 1627,
+    "total_nodes": 454,
+    "total_links": 744,
+    "relation_index_total": 2419,
+    "skipped_non_unit_relations": 1675,
     "by_type": {
       "person": 149,
       "institution": 52,
       "place": 0,
       "work": 70,
       "publication": 14,
-      "term": 131,
+      "term": 144,
       "procedure": 1,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 441,
-      "dimension_assigned": 441,
-      "theme_assigned": 441,
-      "topic_assigned": 441
+      "domain_assigned": 454,
+      "dimension_assigned": 454,
+      "theme_assigned": 454,
+      "topic_assigned": 454
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 11,
-      "topics": 32
+      "topics": 33
     }
   }
 }
