@@ -6,10 +6,10 @@
   "source_assets": [
     {
       "path": "02-sources/2026-world-design-history/reading-notes.md",
-      "sha256": "sha256:b997184eb5d1620804058e67ae79fbac0976d0f9d1f0513dc88c1eeeab5f73c5"
+      "sha256": "sha256:46f91a09c4a27d76a86872f93622e5dfddb1625aab470cfa036b55e7267f2a62"
     }
   ],
-  "input_fingerprint": "sha256:49287fe7d8eb3f0f14bf385157d7be77cdb158c721aa0cab6652b0898f4c6d9a",
+  "input_fingerprint": "sha256:e0381496324116ad3c0359294f3db4630de1183c226cd2e162ebc0ba85ebc63d",
   "processing_scope": {
     "mode": "full_asset",
     "assets": [
@@ -17,33 +17,33 @@
     ]
   },
   "coverage": {
-    "source_blocks_total": 21,
-    "source_blocks_reviewed": 21,
+    "source_blocks_total": 23,
+    "source_blocks_reviewed": 23,
     "unread_blocks": 0,
     "blocks_without_candidate_review": 0,
     "scope_assets_total": 1,
     "scope_assets_reviewed": 1,
-    "scope_lines_total": 57,
-    "scope_lines_reviewed": 57
+    "scope_lines_total": 71,
+    "scope_lines_reviewed": 71
   },
   "counts": {
-    "semantic_units": 18,
-    "candidates": 20
+    "semantic_units": 20,
+    "candidates": 30
   },
   "semantic_acceptance": {
     "reread_status": "accepted_with_findings",
     "reviewer_kind": "agent",
     "reviewer_id": "MainAgent",
     "reviewed_at": "2026-12-06",
-    "source_version": "sha256:49287fe7d8eb3f0f14bf385157d7be77cdb158c721aa0cab6652b0898f4c6d9a",
+    "source_version": "sha256:e0381496324116ad3c0359294f3db4630de1183c226cd2e162ebc0ba85ebc63d",
     "omission_count": 2,
-    "acceptance_boundary": "主编序、作者序、总论、第 1 章（书内 p010–p039）逐页读过；10 个单元逐条回原文比对引文与印刷页码，两轮自审 10/10 命中。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段的分布地域未逐条入笔记。"
+    "acceptance_boundary": "主编序、作者序、总论、第 1–3 章（书内 p010–p072）逐页读过；30 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单未逐条入笔记。"
   },
   "output_hashes": {
-    "source-map.jsonl": "sha256:2c4192b42716a352526ea4e3a1d87071841ef79fc144bfaa555c85d044d59c79",
-    "semantic-units.jsonl": "sha256:1d024eb4e2f034cd62bda7587d07e18447992be7076701c6f766325ed2d34a98",
-    "candidate-ledger.jsonl": "sha256:24ad3586be6321d2999cda711e42fe3c486219398ef67267f5e5bffbab3f345d",
-    "summary.md": "sha256:b405c41ce6f24718cd22ead17d912a88b93337e506d44e81ce60f8afb74bb1aa"
+    "source-map.jsonl": "sha256:67c062fce25b91b1096a7e17eb1e556f6210a01d4c33d3f9d05bad3171558251",
+    "semantic-units.jsonl": "sha256:178c2212fe687fa0f33443d192faab354c9009656d3d04d07634ea4b72629fe1",
+    "candidate-ledger.jsonl": "sha256:04cd344bf5eee9b8834f7680fc2a5033930296bd74be6f74fb4d334a6c251304",
+    "summary.md": "sha256:f2710720499ee8ae329221ed08d41baf1a98746afb8455f99b3a56a205e78cf4"
   },
   "created_at": "2026-12-06",
   "updated_at": "2026-12-06"

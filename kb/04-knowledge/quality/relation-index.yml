@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 2881
-# sources: {'inferred_by_rule': 1052, 'explicit': 1829}
+# total: 2929
+# sources: {'inferred_by_rule': 1072, 'explicit': 1857}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -12669,6 +12669,56 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/aeolipile.md
+  source_type: term
+  target: terms/philon-automaton.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同为希腊化机械装置的蒸汽与自动机两条线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-aeolipile
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/aeolipile.md
+  source_type: term
+  target: terms/roman-water-mill.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 能源利用：蒸汽模型与水力实用化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-roman-water-mill
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/aeolipile.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/aeolipile.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/affordance.md
   source_type: term
   target: structure/themes/a3-everyday-redesign.md
@@ -13197,6 +13247,42 @@
 - source: terms/automotive-styling.md
   source_type: term
   target: structure/topics/c1-10-automotive-design.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/banausoi.md
+  source_type: term
+  target: terms/invention-as-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同一章的两个前提：匠人阶层与发明观念
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-banausoi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/banausoi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/banausoi.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -15236,6 +15322,42 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/greek-alphabet-adoption.md
+  source_type: term
+  target: terms/phoenician-alphabet.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 直接承继：腓尼基字母 → 希腊元音化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-greek-alphabet-adoption
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/greek-alphabet-adoption.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/greek-alphabet-adoption.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/grip-and-pinch-force.md
   source_type: term
   target: terms/hand-design-parameters.md
@@ -16309,6 +16431,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/invention-as-design.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/invention-as-design.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/italian-neo-rationalism.md
   source_type: term
   target: persons/franco-albini.md
@@ -16601,6 +16745,42 @@
 - source: terms/kaogongji.md
   source_type: term
   target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kismos-chair.md
+  source_type: term
+  target: terms/egyptian-folding-stool.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 家具谱系：埃及折叠凳 → 希腊克里斯莫斯椅与 X 型折椅
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kismos-chair
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kismos-chair.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kismos-chair.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -17734,6 +17914,42 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/ordinator.md
+  source_type: term
+  target: terms/greek-alphabet-adoption.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 字母形态的规范化与其在碑刻上的执行
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ordinator
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ordinator.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ordinator.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/organic-functionalism.md
   source_type: term
   target: persons/alvar-aalto.md
@@ -17824,6 +18040,28 @@
   claim_id: c-d3-percentile-reading
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/philon-automaton.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/philon-automaton.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/phoenician-alphabet.md
@@ -18722,6 +18960,100 @@
 - source: terms/rococo.md
   source_type: term
   target: structure/topics/c1-3-industrial-revolution-before-after.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-glass-blowing.md
+  source_type: term
+  target: terms/roman-water-mill.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 罗马工艺的两条产业化线索：玻璃与水力
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-roman-glass-blowing
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-glass-blowing.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-glass-blowing.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-shop-signs.md
+  source_type: term
+  target: terms/cylinder-seal.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 图像承载识别与权威的谱系：印章 → 店铺标识
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-roman-shop-signs
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-shop-signs.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-shop-signs.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-water-mill.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-water-mill.md
+  source_type: term
+  target: structure/topics/c3-4-classical-and-byzantine.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -34352,6 +34684,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-kaogongji -> terms/kaogongji.md'
   evidence_ref: *id228
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/banausoi.md
+  source_type: term
+  target: claim/c-banausoi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-banausoi -> terms/banausoi.md'
+  evidence_ref: &id229
+    doc_id: 2026-world-design-history
+    source_span: 书内 p062
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-banausoi
+  source_type: claim
+  target: terms/banausoi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-banausoi -> terms/banausoi.md'
+  evidence_ref: *id229
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/invention-as-design.md
+  source_type: term
+  target: claim/c-invention-as-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-invention-as-design -> terms/invention-as-design.md'
+  evidence_ref: &id230
+    doc_id: 2026-world-design-history
+    source_span: 书内 p062
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-invention-as-design
+  source_type: claim
+  target: terms/invention-as-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-invention-as-design -> terms/invention-as-design.md'
+  evidence_ref: *id230
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kismos-chair.md
+  source_type: term
+  target: claim/c-kismos-chair
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kismos-chair -> terms/kismos-chair.md'
+  evidence_ref: &id231
+    doc_id: 2026-world-design-history
+    source_span: 书内 p064
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kismos-chair
+  source_type: claim
+  target: terms/kismos-chair.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kismos-chair -> terms/kismos-chair.md'
+  evidence_ref: *id231
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/aeolipile.md
+  source_type: term
+  target: claim/c-aeolipile
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-aeolipile -> terms/aeolipile.md'
+  evidence_ref: &id232
+    doc_id: 2026-world-design-history
+    source_span: 书内 p065
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-aeolipile
+  source_type: claim
+  target: terms/aeolipile.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-aeolipile -> terms/aeolipile.md'
+  evidence_ref: *id232
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/greek-alphabet-adoption.md
+  source_type: term
+  target: claim/c-greek-alphabet-adoption
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-greek-alphabet-adoption -> terms/greek-alphabet-adoption.md'
+  evidence_ref: &id233
+    doc_id: 2026-world-design-history
+    source_span: 书内 p066
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-greek-alphabet-adoption
+  source_type: claim
+  target: terms/greek-alphabet-adoption.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-greek-alphabet-adoption -> terms/greek-alphabet-adoption.md'
+  evidence_ref: *id233
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-water-mill.md
+  source_type: term
+  target: claim/c-roman-water-mill
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-roman-water-mill -> terms/roman-water-mill.md'
+  evidence_ref: &id234
+    doc_id: 2026-world-design-history
+    source_span: 书内 p067
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-roman-water-mill
+  source_type: claim
+  target: terms/roman-water-mill.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-roman-water-mill -> terms/roman-water-mill.md'
+  evidence_ref: *id234
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-glass-blowing.md
+  source_type: term
+  target: claim/c-roman-glass-blowing
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-roman-glass-blowing -> terms/roman-glass-blowing.md'
+  evidence_ref: &id235
+    doc_id: 2026-world-design-history
+    source_span: 书内 p068
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-roman-glass-blowing
+  source_type: claim
+  target: terms/roman-glass-blowing.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-roman-glass-blowing -> terms/roman-glass-blowing.md'
+  evidence_ref: *id235
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-shop-signs.md
+  source_type: term
+  target: claim/c-roman-shop-signs
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-roman-shop-signs -> terms/roman-shop-signs.md'
+  evidence_ref: &id236
+    doc_id: 2026-world-design-history
+    source_span: 书内 p069
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-roman-shop-signs
+  source_type: claim
+  target: terms/roman-shop-signs.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-roman-shop-signs -> terms/roman-shop-signs.md'
+  evidence_ref: *id236
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ordinator.md
+  source_type: term
+  target: claim/c-ordinator
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ordinator -> terms/ordinator.md'
+  evidence_ref: &id237
+    doc_id: 2026-world-design-history
+    source_span: 书内 p069
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ordinator
+  source_type: claim
+  target: terms/ordinator.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ordinator -> terms/ordinator.md'
+  evidence_ref: *id237
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/philon-automaton.md
+  source_type: term
+  target: claim/c-philon-automaton
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-philon-automaton -> terms/philon-automaton.md'
+  evidence_ref: &id238
+    doc_id: 2026-world-design-history
+    source_span: 书内 p072
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-philon-automaton
+  source_type: claim
+  target: terms/philon-automaton.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-philon-automaton -> terms/philon-automaton.md'
+  evidence_ref: *id238
   confidence: high
   relation_source: explicit
   bidirectional_required: false

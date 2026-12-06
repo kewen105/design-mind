@@ -1,4 +1,4 @@
-# total: 228
+# total: 238
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3429,6 +3429,156 @@
     - "04-knowledge/units/terms/kaogongji.md"
   attachment: topic
   topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-banausoi
+  claim_type: interpretive_claim
+  statement_zh: "希腊罗马把建筑师、雕刻家、工程师、陶艺画家与修鞋匠一律视为以技能为生的体力劳动者（banausoi），各行业共享「器物制造者」这一统一社会身份，但其地位低于哲学与文学。"
+  statement_en: "Greeks and Romans classed architects, sculptors, engineers, vase painters and cobblers alike as banausoi, sharing one identity as makers of things, though ranked below philosophy and literature."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p062"
+  supported_by:
+    - "04-knowledge/units/terms/banausoi.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-invention-as-design
+  claim_type: interpretive_claim
+  statement_zh: "马格林把发明界定为「设计新事物而非改进现有事物」的思想活动，认为这一观念最早在希腊成形；希腊实践有限，罗马把工程设计当作发明的一种形式，实现了道路、桥梁、沟渠与下水道等大型项目。"
+  statement_en: "Margolin defines invention as designing something new rather than improving the existing, an idea first formed in Greece; Rome treated engineering design as invention."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p062"
+  supported_by:
+    - "04-knowledge/units/terms/invention-as-design.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kismos-chair
+  claim_type: interpretive_claim
+  statement_zh: "克里斯莫斯椅于公元前 5 世纪定型，弧形椅背与曲形椅腿比例精巧，为居家舒适与美观而非仪式而设计；作者以它说明希腊出现功能与外形相联系的设计美学萌芽，美已与叙事功能分离。"
+  statement_en: "The kismos took standard form by the 5th century BCE, designed for domestic comfort and beauty; Margolin reads it as the germ of an aesthetic linking function and form."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p064"
+  supported_by:
+    - "04-knowledge/units/terms/kismos-chair.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-aeolipile
+  claim_type: factual_claim
+  statement_zh: "亚历山大的希罗设计的汽转球由蓄水池、旋转球与两喷嘴构成，蒸汽喷出产生反作用力使球体转动；许多学者视其为早期蒸汽机，但希腊社会不重视发明，这类力学理论未被继续开发。"
+  statement_en: "Hero's aeolipile used a heated reservoir, a rotating sphere and two nozzles; steam jets spun it, and many scholars treat it as an early steam engine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p065"
+  supported_by:
+    - "04-knowledge/units/terms/aeolipile.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-greek-alphabet-adoption
+  claim_type: factual_claim
+  statement_zh: "约公元前 1000 年希腊人采用腓尼基字母，把部分辅音字母改作元音，约公元前 400 年编成通行字母表；公元 2 世纪抄写员创制圆形安色尔字体，字母经伊特鲁里亚人传给罗马。"
+  statement_en: "Around 1000 BCE Greeks adopted Phoenician letters, turned some consonants into vowels, standardized an alphabet by 400 BCE, and later created uncials."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p066"
+  supported_by:
+    - "04-knowledge/units/terms/greek-alphabet-adoption.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-roman-water-mill
+  claim_type: factual_claim
+  statement_zh: "2 世纪前半叶直轮水磨在罗马帝国广泛应用，除磨粮外还用于锯木、切割大理石与锻造制铁；罗马比希腊更有意识地开发利用水力。"
+  statement_en: "In the first half of the 2nd century the vertical-wheel water mill spread through the empire, used for sawing, marble cutting and forging iron."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p067"
+  supported_by:
+    - "04-knowledge/units/terms/roman-water-mill.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-roman-glass-blowing
+  claim_type: factual_claim
+  statement_zh: "公元前 1 世纪玻璃吹制技术发明，熔融玻璃可吹胀成形或置入模具塑形；罗马人同时精通玻璃切削，波特兰花瓶以紫罗兰瓶身覆白色玻璃层雕刻人物为代表。"
+  statement_en: "Glass blowing was invented in the 1st century BCE, shaping molten glass by inflation or moulds; Romans also cut cameo reliefs, as on the Portland Vase."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p068"
+  supported_by:
+    - "04-knowledge/units/terms/roman-glass-blowing.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-roman-shop-signs
+  claim_type: interpretive_claim
+  statement_zh: "罗马商人以固定图形作行业标志（灌木＝酒馆、山羊＝奶制品、拉磨的骡子＝面包师），部分标识采用叙事策略把产品嵌入故事，是图像传达商品与服务的早期广告形态。"
+  statement_en: "Roman traders used fixed images as trade signs, some narrating the product; Margolin treats them as an early advertising form."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p069"
+  supported_by:
+    - "04-knowledge/units/terms/roman-shop-signs.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ordinator
+  claim_type: factual_claim
+  statement_zh: "罗马碑文由造字师（ordinator）先用画笔在石上画出字母形状，再由石匠雕刻；这种设计与雕刻的分工产出了形式美感极高的罗马方块大写字母，另有方形大写与简写大写用于告示。"
+  statement_en: "Roman inscriptions were laid out by an ordinator who painted letters before masons cut them, producing the monumental Roman capitals."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p069"
+  supported_by:
+    - "04-knowledge/units/terms/ordinator.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-philon-automaton
+  claim_type: interpretive_claim
+  statement_zh: "拜占庭的菲隆（约前 280–前 220）在《力学纲要》中把力学原理用于港口、堡垒与机械玩具，其类人自动装置可在放杯时自动倾酒并混合；作者视之为依据机械原理综合构想多样造物的早期案例。"
+  statement_en: "Philon of Byzantium applied mechanics to harbours, fortresses and toys; his automaton poured and mixed wine when a cup was placed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p072"
+  supported_by:
+    - "04-knowledge/units/terms/philon-automaton.md"
+  attachment: topic
+  topic_ref: "topics/c3-4-classical-and-byzantine.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

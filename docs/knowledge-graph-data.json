@@ -8554,6 +8554,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:aeolipile",
+      "title": "汽转球（aeolipile）",
+      "name_en": "aeolipile",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "汽转球（aeolipile）",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "亚历山大的希罗设计的蒸汽反冲装置：底部热源加热蓄水池，蒸汽经直管进入旋转球体、从两喷嘴喷出产生推力使球转动。许多学者视其为早期蒸汽机。",
+      "path": "terms/aeolipile.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:affordance",
       "title": "给予性（AFFORDANCE）",
       "name_en": "Affordance",
@@ -8962,6 +8995,39 @@
         }
       ],
       "hierarchy_scope_note": "与「有计划废止制」构成一对：前者是分工，后者是该分工被制度化后的产物。"
+    },
+    {
+      "id": "terms:banausoi",
+      "title": "banausoi（希腊手工匠人阶层）",
+      "name_en": "banausoi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "banausoi（希腊手工匠人阶层）",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "希腊人把建筑师、雕刻家、工程师、陶艺画家、修鞋匠一律看作以技能为生的体力劳动者，统称 banausoi；这些行业第一次共享同一个社会身份——器物制造者。",
+      "path": "terms/banausoi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:beauty-of-information",
@@ -10816,6 +10882,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:greek-alphabet-adoption",
+      "title": "希腊字母表的改制",
+      "name_en": "Greek alphabet",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "希腊字母表的改制",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "约公元前 1000 年希腊人采用腓尼基字母，把部分腓尼基辅音改作元音，约公元前 400 年编成通行字母表；这是音标文字第一次能完整记录语言。",
+      "path": "terms/greek-alphabet-adoption.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:grip-and-pinch-force",
       "title": "握力与捏握力",
       "name_en": "Grip and Pinch Strength",
@@ -11663,6 +11762,39 @@
       "hierarchy_scope_note": "与「现代主义」是谱系关系：形式同源，社会目的被形式目的取代。"
     },
     {
+      "id": "terms:invention-as-design",
+      "title": "发明作为设计新事物的活动",
+      "name_en": "invention as the design of the new",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "发明作为设计新事物的活动",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作者把「发明」界定为设计新事物而非改进现有事物的思想活动，并认为这一观念在希腊最早成形：建筑、金属加工乃至烹饪都是人自己造生活方式的途径，而非神定秩序中的元素。",
+      "path": "terms/invention-as-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:italian-neo-rationalism",
       "title": "意大利新理性主义",
       "name_en": "Italian Neo-Rationalism",
@@ -11891,6 +12023,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:kismos-chair",
+      "title": "克里斯莫斯椅（kismos）",
+      "name_en": "kismos",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "克里斯莫斯椅（kismos）",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "公元前 5 世纪定型的希腊轻便座椅，弧形椅背与曲形椅腿比例精巧，为居家舒适与美观而设计，而非仪式所需；作者视其为「功能与外形联系」的设计美学萌芽。",
+      "path": "terms/kismos-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
           "role": "term_anchor"
         }
       ],
@@ -12847,6 +13012,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:ordinator",
+      "title": "造字师（ordinator）",
+      "name_en": "ordinator",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "造字师（ordinator）",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "罗马负责碑文文字排布的人称 ordinator：先用画笔在石头上画出字母形状，再由石匠雕刻成型。罗马方块大写字母在早期阶段已具备形式美感。",
+      "path": "terms/ordinator.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:organic-functionalism",
       "title": "有机功能主义",
       "name_en": "Organic Functionalism",
@@ -12947,6 +13145,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:philon-automaton",
+      "title": "菲隆的自动装置",
+      "name_en": "Philon's automaton",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "菲隆的自动装置",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "拜占庭的希腊工程师菲隆（约前 280–前 220）著《力学纲要》，把力学一般原理用于港口、堡垒、机械玩具；他设计的类人自动装置在左手放杯时即令右手酒壶自动倾倒、按比例兑水兑酒。",
+      "path": "terms/philon-automaton.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:phoenician-alphabet",
@@ -13569,6 +13800,105 @@
         }
       ],
       "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
+    },
+    {
+      "id": "terms:roman-glass-blowing",
+      "title": "玻璃吹制",
+      "name_en": "glass blowing",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "玻璃吹制",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "公元前 1 世纪玻璃吹制发明：熔融玻璃由内而外吹胀成形，也可置入模具塑形；罗马人还精通玻璃切削，用不同颜色的玻璃层做浮雕。",
+      "path": "terms/roman-glass-blowing.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:roman-shop-signs",
+      "title": "罗马店铺标识",
+      "name_en": "Roman shop signs",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗马店铺标识",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "罗马商人用固定图形作象征标志：灌木示酒馆、山羊示奶制品、拉磨的骡子示面包师；部分标识采用叙事策略，把产品放进故事或情境里。",
+      "path": "terms/roman-shop-signs.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:roman-water-mill",
+      "title": "罗马直轮水磨",
+      "name_en": "Roman water mill",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗马直轮水磨",
+        "古典时期",
+        "拜占庭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "2 世纪前半叶直轮水磨在罗马帝国广泛应用，并被用于锯木、切割大理石与锻造制铁——罗马比希腊更有意识地开发利用水力。",
+      "path": "terms/roman-water-mill.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:royal-patronage",
@@ -21612,6 +21942,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:aeolipile",
+      "target": "terms:philon-automaton",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:aeolipile",
+      "target": "terms:roman-water-mill",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:analysis-method",
       "target": "terms:motion-economy",
       "relation_type": "related_to",
@@ -21794,6 +22142,15 @@
     {
       "source": "terms:automotive-styling",
       "target": "terms:family-sedan",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:banausoi",
+      "target": "terms:invention-as-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -22449,6 +22806,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:greek-alphabet-adoption",
+      "target": "terms:phoenician-alphabet",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:grip-and-pinch-force",
       "target": "terms:hand-design-parameters",
       "relation_type": "related_to",
@@ -22971,6 +23337,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:kismos-chair",
+      "target": "terms:egyptian-folding-stool",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lighting-environment",
       "target": "terms:work-environment",
       "relation_type": "related_to",
@@ -23369,6 +23744,15 @@
     {
       "source": "terms:operation-psychology-five-steps",
       "target": "terms:use-process-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ordinator",
+      "target": "terms:greek-alphabet-adoption",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23787,6 +24171,24 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:roman-glass-blowing",
+      "target": "terms:roman-water-mill",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:roman-shop-signs",
+      "target": "terms:cylinder-seal",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -26408,6 +26810,19 @@
         "path": "topics/c3-3-early-civilizations-craft-and-institutions.md"
       },
       {
+        "id": "c3-4-classical-and-byzantine",
+        "code": "c3-4-classical-and-byzantine",
+        "title": "古典与拜占庭：匠人、机械与符号",
+        "name_en": "Classical and Byzantine: Craftsmen, Machines, Signs",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-4-classical-and-byzantine.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -26568,31 +26983,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 517,
-    "total_links": 910,
-    "relation_index_total": 2881,
-    "skipped_non_unit_relations": 1971,
+    "total_nodes": 527,
+    "total_links": 918,
+    "relation_index_total": 2929,
+    "skipped_non_unit_relations": 2011,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 195,
+      "term": 205,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 517,
-      "dimension_assigned": 517,
-      "theme_assigned": 517,
-      "topic_assigned": 517
+      "domain_assigned": 527,
+      "dimension_assigned": 527,
+      "theme_assigned": 527,
+      "topic_assigned": 527
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 39
+      "topics": 40
     }
   }
 }

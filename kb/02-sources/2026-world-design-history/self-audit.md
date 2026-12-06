@@ -52,3 +52,20 @@
 | kaogongji | p056 | PASS |
 
 一致 10/10（第2章 offset 由 PDF p2 = 书内 042 确认为 +40）。
+
+## 第3章 自审（书内 = PDF + 60）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| banausoi | p062 | 62 | 1 | PASS |
+| invention-as-design | p062 | 62 | 1 | PASS |
+| kismos-chair | p064 | 64 | 3 | PASS |
+| aeolipile | p065 | 65 | 4 | PASS |
+| greek-alphabet-adoption | p066 | 66 | 5 | PASS |
+| roman-water-mill | p067 | 67 | 6 | PASS |
+| roman-glass-blowing | p068 | 68 | 7 | PASS |
+| roman-shop-signs | p069 | 69 | 8 | PASS |
+| ordinator | p069 | 69 | 8 | PASS |
+| philon-automaton | p072 | 72 | 11 | PASS |
+
+一致 10/10（第3章 offset 由 PDF p2 = 书内 062 确认为 +60）。
