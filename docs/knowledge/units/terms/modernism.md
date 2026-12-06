@@ -29,7 +29,7 @@ sources:
       chapter_id: "ch07"
       chunk_id: null
   - citation: "王受之. 世界现代设计史（第2版）[M]. 北京: 中国青年出版社."
-    location: "书内 p290–p292 现代主义的意义观与构造"
+    location: "书内 p290–p292 现代主义的意义观与构造（位于第八章后现代主义章节内，作现代／后现代意义观对比）"
     evidence_ref:
       doc_id: "2026-wang-modern-design-history"
       source_file: "02-sources/2026-wang-modern-design-history/reading-notes.md"
