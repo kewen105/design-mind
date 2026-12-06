@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3440
-# sources: {'inferred_by_rule': 1200, 'explicit': 2240}
+# total: 3480
+# sources: {'inferred_by_rule': 1210, 'explicit': 2270}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -12669,6 +12669,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/aeg-behrens.md
+  source_type: term
+  target: terms/machine-aesthetics.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 机器美学的企业化落地
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-aeg-behrens
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/aeg-behrens.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/aeolipile.md
   source_type: term
   target: terms/philon-automaton.md
@@ -15305,6 +15330,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/deutscher-werkbund.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 设计教育与企业结合的制度化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-deutscher-werkbund
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/deutscher-werkbund.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -18703,6 +18753,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/london-underground-identity.md
+  source_type: term
+  target: terms/central-school-lethaby.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 莱斯比门下走出的字体与标识
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-london-underground-identity
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/london-underground-identity.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/lucien-henry.md
   source_type: term
   target: terms/design-school-system.md
@@ -19114,6 +19189,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/model-t-assembly-line.md
+  source_type: term
+  target: terms/singer-sewing-machine.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 批量生产的两次跃迁
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-model-t-assembly-line
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/model-t-assembly-line.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/model-testing.md
   source_type: term
   target: terms/mock-up-model.md
@@ -19257,6 +19357,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/montessori-material.md
+  source_type: term
+  target: terms/five-designer-types.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 教育者作为第五类设计者
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-montessori-material
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/montessori-material.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19928,6 +20053,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/olivetti-mi.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 办公机械化的两条路线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-olivetti-mi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/olivetti-mi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/operation-psychology-five-steps.md
   source_type: term
   target: terms/human-machine-interface.md
@@ -20390,6 +20540,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/playfair-bar-chart.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poiret-martine-pattern.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 装饰艺术与商业图像的合流
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-poiret-martine-pattern
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poiret-martine-pattern.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -21487,6 +21662,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/sachplakat.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 从叙事海报到实情招贴
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-sachplakat
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sachplakat.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/sampling-survey.md
   source_type: term
   target: terms/survey-method.md
@@ -21651,6 +21851,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/scientific-management.md
+  source_type: term
+  target: terms/craft-specialization.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 分工的极端化：从技艺到动作
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-scientific-management
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/scientific-management.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/second-empire-style.md
   source_type: term
   target: structure/themes/c1-movements-lineage.md
@@ -21669,6 +21894,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/self-service-store.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 包装与广告成为自助的前提
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-self-service-store
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/self-service-store.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -41458,6 +41708,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-bangkok-recorder -> terms/bangkok-recorder.md'
   evidence_ref: *id366
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/model-t-assembly-line.md
+  source_type: term
+  target: claim/c-model-t-assembly-line
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-model-t-assembly-line -> terms/model-t-assembly-line.md'
+  evidence_ref: &id367
+    doc_id: 2026-world-design-history
+    source_span: 书内 p534
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-model-t-assembly-line
+  source_type: claim
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-model-t-assembly-line -> terms/model-t-assembly-line.md'
+  evidence_ref: *id367
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/scientific-management.md
+  source_type: term
+  target: claim/c-scientific-management
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-scientific-management -> terms/scientific-management.md'
+  evidence_ref: &id368
+    doc_id: 2026-world-design-history
+    source_span: 书内 p568
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-scientific-management
+  source_type: claim
+  target: terms/scientific-management.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-scientific-management -> terms/scientific-management.md'
+  evidence_ref: *id368
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/deutscher-werkbund.md
+  source_type: term
+  target: claim/c-deutscher-werkbund
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-deutscher-werkbund -> terms/deutscher-werkbund.md'
+  evidence_ref: &id369
+    doc_id: 2026-world-design-history
+    source_span: 书内 p542
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-deutscher-werkbund
+  source_type: claim
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-deutscher-werkbund -> terms/deutscher-werkbund.md'
+  evidence_ref: *id369
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/aeg-behrens.md
+  source_type: term
+  target: claim/c-aeg-behrens
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-aeg-behrens -> terms/aeg-behrens.md'
+  evidence_ref: &id370
+    doc_id: 2026-world-design-history
+    source_span: 书内 p540
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-aeg-behrens
+  source_type: claim
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-aeg-behrens -> terms/aeg-behrens.md'
+  evidence_ref: *id370
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sachplakat.md
+  source_type: term
+  target: claim/c-sachplakat
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-sachplakat -> terms/sachplakat.md'
+  evidence_ref: &id371
+    doc_id: 2026-world-design-history
+    source_span: 书内 p544
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-sachplakat
+  source_type: claim
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-sachplakat -> terms/sachplakat.md'
+  evidence_ref: *id371
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poiret-martine-pattern.md
+  source_type: term
+  target: claim/c-poiret-martine-pattern
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-poiret-martine-pattern -> terms/poiret-martine-pattern.md'
+  evidence_ref: &id372
+    doc_id: 2026-world-design-history
+    source_span: 书内 p553
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-poiret-martine-pattern
+  source_type: claim
+  target: terms/poiret-martine-pattern.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-poiret-martine-pattern -> terms/poiret-martine-pattern.md'
+  evidence_ref: *id372
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/london-underground-identity.md
+  source_type: term
+  target: claim/c-london-underground-identity
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-london-underground-identity -> terms/london-underground-identity.md'
+  evidence_ref: &id373
+    doc_id: 2026-world-design-history
+    source_span: 书内 p560
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-london-underground-identity
+  source_type: claim
+  target: terms/london-underground-identity.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-london-underground-identity -> terms/london-underground-identity.md'
+  evidence_ref: *id373
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/montessori-material.md
+  source_type: term
+  target: claim/c-montessori-material
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-montessori-material -> terms/montessori-material.md'
+  evidence_ref: &id374
+    doc_id: 2026-world-design-history
+    source_span: 书内 p562
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-montessori-material
+  source_type: claim
+  target: terms/montessori-material.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-montessori-material -> terms/montessori-material.md'
+  evidence_ref: *id374
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/olivetti-mi.md
+  source_type: term
+  target: claim/c-olivetti-mi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-olivetti-mi -> terms/olivetti-mi.md'
+  evidence_ref: &id375
+    doc_id: 2026-world-design-history
+    source_span: 书内 p564
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-olivetti-mi
+  source_type: claim
+  target: terms/olivetti-mi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-olivetti-mi -> terms/olivetti-mi.md'
+  evidence_ref: *id375
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/self-service-store.md
+  source_type: term
+  target: claim/c-self-service-store
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-self-service-store -> terms/self-service-store.md'
+  evidence_ref: &id376
+    doc_id: 2026-world-design-history
+    source_span: 书内 p572
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-self-service-store
+  source_type: claim
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-self-service-store -> terms/self-service-store.md'
+  evidence_ref: *id376
   confidence: high
   relation_source: explicit
   bidirectional_required: false

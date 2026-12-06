@@ -8554,6 +8554,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:aeg-behrens",
+      "title": "贝伦斯与 AEG：第一个企业设计系统",
+      "name_en": "Peter Behrens at AEG",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "AEG",
+        "企业设计",
+        "艺术总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国通用电力公司（AEG）聘请贝伦斯为「艺术总监」，监管公司所有设计相关工作，从工厂与电器到标识、字体与海报。1907—1914 年间，这是首次由应邀的设计师掌控一个大公司的整个设计过程。",
+      "path": "terms/aeg-behrens.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:aeolipile",
       "title": "汽转球（aeolipile）",
       "name_en": "aeolipile",
@@ -11250,6 +11283,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:deutscher-werkbund",
+      "title": "德意志制造联盟与 1914 年标准之争",
+      "name_en": "the Deutscher Werkbund and the 1914 standardization debate",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "制造联盟",
+        "标准化",
+        "穆特修斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德意志制造联盟 1907 年成立，致力于联合艺术家与工业人士共同打造更优质品质的德国产品；穆特修斯、凡·德·维尔德与政治家瑙曼在创建中都扮演重要角色。1914 年 7 月科隆展会期间的会议上，穆特修斯传阅十种不同主张，提出标准化形式的意见，他称之为类型化或创作的形式。",
+      "path": "terms/deutscher-werkbund.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:didot-greek-type",
@@ -14534,6 +14600,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:london-underground-identity",
+      "title": "伦敦地铁：一套可复制的视觉系统",
+      "name_en": "the London Underground identity",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "地铁",
+        "字体",
+        "标识"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1909 年弗兰克·皮克任伦敦地铁交通发展主任，任务一是规划线路发展，二是为地铁站招揽张贴广告。他在地铁站提供特制发光板、约束各公司的海报分布，以整治墙面无组织的信息。作为发展主任，他有权监督地铁系统的完整可视化环境：海报、地图、站标与车厢布告。",
+      "path": "terms/london-underground-identity.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:lucien-henry",
       "title": "吕西安·亨利与本土植物装饰",
       "name_en": "Lucien Henry and a native ornamental vocabulary",
@@ -14999,6 +15098,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:model-t-assembly-line",
+      "title": "T 型车与流水线",
+      "name_en": "the Model T and the moving assembly line",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "福特",
+        "流水线",
+        "大规模生产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1908 年福特造出最便宜的 Model T，并持续探索降低生产成本。1910 年在密歇根高地公园开新厂，Model T 以每十秒一台的速度生产；产量从 1910 年的 32,000 台增至 1916 年的 735,000 台，超过任何一家欧洲公司。",
+      "path": "terms/model-t-assembly-line.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:model-testing",
       "title": "模型试验法",
       "name_en": "Model Testing",
@@ -15109,6 +15241,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:montessori-material",
+      "title": "蒙台梭利：把教室当作设计对象",
+      "name_en": "Montessori's materialized abstractions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "教育",
+        "器物",
+        "空间"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "蒙台梭利（1870—1952）设计了一套基于材料的教育体系，培养孩子的独立性与好奇心。她先为心理失常的孩子工作，1906 年前后转向圣洛伦佐贫民窟学校的正常孩子；在课堂上她抛弃办公桌，认为办公桌使工作看起来像机器，改以小椅子和小桌子，让自己与孩子一起工作。",
+      "path": "terms/montessori-material.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:morris-company",
@@ -15710,6 +15875,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:olivetti-mi",
+      "title": "奥利维蒂 M1：把打字机当文化产品",
+      "name_en": "the Olivetti M1",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "打字机",
+        "意大利",
+        "企业文化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥利维蒂公司 1908 年由卡米约·奥利维蒂（1868—1943）建立，生产打字机。他在都灵理工学院学电气工程，后赴美研究自动化与新兴机械（包括美国市场上供应充足的打字机）。1911 年都灵展览会上，他展示自己设计的第一个模型 M1。",
+      "path": "terms/olivetti-mi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:operation-psychology-five-steps",
       "title": "操作的五心理过程",
       "name_en": "Five Psychological Steps of Operation",
@@ -16151,6 +16349,39 @@
       "topic_memberships": [
         {
           "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:poiret-martine-pattern",
+      "title": "波烈与马丁工作室：时尚作为装饰艺术",
+      "name_en": "Paul Poiret and Atelier Martine",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "时尚",
+        "装饰艺术",
+        "巴黎"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "波烈（1879—1944）以直线为基础的更古典女装取代 19 世纪的华丽风格，灵感来自俄罗斯芭蕾，又融合穆斯林头巾与他本人对女性的理解。他承认时尚属于装饰艺术这个更大范畴，并对维也纳工坊与慕尼黑联合工坊很感兴趣。回到巴黎后，他成立了马丁工作室。",
+      "path": "terms/poiret-martine-pattern.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
           "role": "term_anchor"
         }
       ],
@@ -17096,6 +17327,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:sachplakat",
+      "title": "实情招贴：伯恩哈德与「适当的海报派」",
+      "name_en": "Sachplakat and Lucian Bernhard",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "海报",
+        "柏林",
+        "商业艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伯恩哈德（1883—1972）作为赛奇艺术的顾问，提出了平面海报这一想法——这正是「适当的海报派」（Sachplakat）或「实情招贴」（fact poster）的雏形。他在慕尼黑学院学习，那里曾是德国新艺术运动的中心，但真正影响他的是偶然看到的比格斯塔夫兄弟的设计草图：一张简洁、只伴以文字的单一图片。",
+      "path": "terms/sachplakat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:sampling-survey",
       "title": "抽样调查",
       "name_en": "Sampling Survey",
@@ -17264,6 +17528,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:scientific-management",
+      "title": "科学管理：把劳动拆成动作",
+      "name_en": "scientific management",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "泰勒",
+        "动作研究",
+        "效率"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "关于工作效率最伟大的理论家是泰勒（1865—1915）。他规范工人的工作表现，把人力劳动集成进更大的生产系统。早期一个项目把伯利恒钢铁厂的工人从 500 人减到 140 人，为此他重新设计了工人的铁铲，让他们可以铲一整天。",
+      "path": "terms/scientific-management.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:second-empire-style",
       "title": "第二帝国风格",
       "name_en": "Second Empire Style",
@@ -17296,6 +17593,39 @@
         }
       ],
       "hierarchy_scope_note": "只按书中 1855–1880 的流行区间界定。"
+    },
+    {
+      "id": "terms:self-service-store",
+      "title": "自助商店：把货架当界面",
+      "name_en": "the self-service grocery store",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "零售",
+        "包装",
+        "动线"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1916 年桑德斯（1881—1953）改造传统干货店：过去由职员为顾客下单、打包、交货，他改为让顾客在一行行货架间自选，再去柜台结账；1917 年他为第一家自助杂货店申请专利，店名「猪仔超市」令人费解，地点在田纳西州孟菲斯。",
+      "path": "terms/self-service-store.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:semana-ilustrada",
@@ -26192,6 +26522,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:aeg-behrens",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:aeolipile",
       "target": "terms:philon-automaton",
       "relation_type": "related_to",
@@ -27076,6 +27415,15 @@
     {
       "source": "terms:designer-as-applier",
       "target": "terms:ergonomics-in-industrial-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:deutscher-werkbund",
+      "target": "terms:design-school-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28289,6 +28637,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:london-underground-identity",
+      "target": "terms:central-school-lethaby",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lucien-henry",
       "target": "terms:design-school-system",
       "relation_type": "related_to",
@@ -28433,6 +28790,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:model-t-assembly-line",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:model-testing",
       "target": "terms:mock-up-model",
       "relation_type": "related_to",
@@ -28472,6 +28838,15 @@
       "source": "terms:mono-no-aware",
       "target": "persons:koichi-sato",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:montessori-material",
+      "target": "terms:five-designer-types",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -28730,6 +29105,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:olivetti-mi",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:operation-psychology-five-steps",
       "target": "terms:human-machine-interface",
       "relation_type": "related_to",
@@ -28885,6 +29269,15 @@
     {
       "source": "terms:playfair-bar-chart",
       "target": "terms:quipu",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:poiret-martine-pattern",
+      "target": "terms:mucha-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29315,6 +29708,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sachplakat",
+      "target": "terms:cheret-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:sampling-survey",
       "target": "terms:survey-method",
       "relation_type": "related_to",
@@ -29372,6 +29774,24 @@
       "source": "terms:scandinavian-design",
       "target": "institutions:ikea",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:scientific-management",
+      "target": "terms:craft-specialization",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:self-service-store",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -32272,6 +32692,19 @@
         "path": "topics/c3-17-asia-africa-preindustrial.md"
       },
       {
+        "id": "c3-18-modern-design-1900-1917",
+        "code": "c3-18-modern-design-1900-1917",
+        "title": "现代设计的成形：流水线、制造联盟与企业标识",
+        "name_en": "Making Modern Design: Assembly Lines, the Werkbund, and Corporate Identity",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-18-modern-design-1900-1917.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -32536,31 +32969,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 656,
-    "total_links": 1044,
-    "relation_index_total": 3440,
-    "skipped_non_unit_relations": 2396,
+    "total_nodes": 666,
+    "total_links": 1054,
+    "relation_index_total": 3480,
+    "skipped_non_unit_relations": 2426,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 334,
+      "term": 344,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 656,
-      "dimension_assigned": 656,
-      "theme_assigned": 656,
-      "topic_assigned": 656
+      "domain_assigned": 666,
+      "dimension_assigned": 666,
+      "theme_assigned": 666,
+      "topic_assigned": 666
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 53
+      "topics": 54
     }
   }
 }

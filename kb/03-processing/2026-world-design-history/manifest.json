@@ -6,10 +6,10 @@
   "source_assets": [
     {
       "path": "02-sources/2026-world-design-history/reading-notes.md",
-      "sha256": "sha256:69c4b0db1caecd0efca363c9f2f5328cb6de35865d7e305c1fa2ca48dc9c4164"
+      "sha256": "sha256:b440b40ceb8d8c6fa969a23b81242b8efe6c5202289fc93a0dba583d354a5fc6"
     }
   ],
-  "input_fingerprint": "sha256:7d1ee866047a8cf0fc96a97bf03d83765ae7cb7a66799669bde82f8a487cabe3",
+  "input_fingerprint": "sha256:df8f2fece06047bca141356bb1a2860db2a1b65d318a338495c79386675469a4",
   "processing_scope": {
     "mode": "full_asset",
     "assets": [
@@ -17,33 +17,33 @@
     ]
   },
   "coverage": {
-    "source_blocks_total": 149,
-    "source_blocks_reviewed": 149,
+    "source_blocks_total": 158,
+    "source_blocks_reviewed": 158,
     "unread_blocks": 0,
     "blocks_without_candidate_review": 0,
     "scope_assets_total": 1,
     "scope_assets_reviewed": 1,
-    "scope_lines_total": 264,
-    "scope_lines_reviewed": 264
+    "scope_lines_total": 274,
+    "scope_lines_reviewed": 274
   },
   "counts": {
-    "semantic_units": 133,
-    "candidates": 160
+    "semantic_units": 140,
+    "candidates": 170
   },
   "semantic_acceptance": {
     "reread_status": "accepted_with_findings",
     "reviewer_kind": "agent",
     "reviewer_id": "MainAgent",
     "reviewed_at": "2026-12-06",
-    "source_version": "sha256:7d1ee866047a8cf0fc96a97bf03d83765ae7cb7a66799669bde82f8a487cabe3",
+    "source_version": "sha256:df8f2fece06047bca141356bb1a2860db2a1b65d318a338495c79386675469a4",
     "omission_count": 2,
-    "acceptance_boundary": "主编序、作者序、总论、第 1–16 章（书内 p010–p525）逐页读过；160 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1–16章各 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节、第 8 章各国产量与专利诉讼细节、第 9 章各校课程与报刊发行量、第 10–11 章各厂产量与售价、第 12 章各展获奖名单、第 13 章各公司产量与专利号、第 14 章土著族群清单与各厂产量、第 15 章各国口岸贸易额与报刊发行量、第 16 章各殖民地贸易额与展会观众数未逐条入笔记。"
+    "acceptance_boundary": "主编序、作者序、总论、第 1–17 章（书内 p010–p584）逐页读过；170 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1–17章各 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节、第 8 章各国产量与专利诉讼细节、第 9 章各校课程与报刊发行量、第 10–11 章各厂产量与售价、第 12 章各展获奖名单、第 13 章各公司产量与专利号、第 14 章土著族群清单与各厂产量、第 15 章各国口岸贸易额与报刊发行量、第 16 章各殖民地贸易额与展会观众数、第 17 章各国汽车产量与广告投放额未逐条入笔记。"
   },
   "output_hashes": {
-    "source-map.jsonl": "sha256:99c588a8403cbbaa7036205a8a7071fa03dba5aae5752816489045323ceb4687",
-    "semantic-units.jsonl": "sha256:4b080dbc5b5570a2022fe0fb051ce5d62e67d00b3a0e6006381b8a4ce8fc73e6",
-    "candidate-ledger.jsonl": "sha256:103d855a584686c4b09e8708fc3b10222abdc3e3757832228d039d030f90cddb",
-    "summary.md": "sha256:0b5e5513f4fe775aea496826e8c84a2004a0df2e64eb6fb22ecd21346b9d0ac7"
+    "source-map.jsonl": "sha256:069ec11a3fb227ea91e7d3753c98fea81edbafb524b36402ef7ddf779468d1f2",
+    "semantic-units.jsonl": "sha256:1989bb81dc6dfbc857cafefbef9305aa39a397ffd1ff61b1286dd9ef2286afc0",
+    "candidate-ledger.jsonl": "sha256:200d805ed11ce6bf3bd89903639dca775a594cf627f32584fe885348371f376b",
+    "summary.md": "sha256:e7dbc0ed0286a8bb220df05059091281967353071e5b5405364d273b380fcbe3"
   },
   "created_at": "2026-12-06",
   "updated_at": "2026-12-06"

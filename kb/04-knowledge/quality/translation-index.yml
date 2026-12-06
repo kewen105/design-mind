@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 630
+total: 640
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -925,6 +925,12 @@ index:
   title: 可调尺寸的调节范围
   name_original: ''
   language_original: ''
+- slug: terms/aeg-behrens
+  type: terms
+  name_en: '"Peter Behrens at AEG"'
+  title: 贝伦斯与 AEG：第一个企业设计系统
+  name_original: ''
+  language_original: ''
 - slug: terms/aeolipile
   type: terms
   name_en: '"aeolipile"'
@@ -1409,6 +1415,12 @@ index:
   type: terms
   name_en: '"Designer as Applier"'
   title: 设计师作为应用者
+  name_original: ''
+  language_original: ''
+- slug: terms/deutscher-werkbund
+  type: terms
+  name_en: '"the Deutscher Werkbund and the 1914 standardization debate"'
+  title: 德意志制造联盟与 1914 年标准之争
   name_original: ''
   language_original: ''
 - slug: terms/didot-greek-type
@@ -1999,6 +2011,12 @@ index:
   title: 罗伯麦的维也纳玻璃
   name_original: ''
   language_original: ''
+- slug: terms/london-underground-identity
+  type: terms
+  name_en: '"the London Underground identity"'
+  title: 伦敦地铁：一套可复制的视觉系统
+  name_original: ''
+  language_original: ''
 - slug: terms/lucien-henry
   type: terms
   name_en: '"Lucien Henry and a native ornamental vocabulary"'
@@ -2083,6 +2101,12 @@ index:
   title: 草模型
   name_original: ''
   language_original: ''
+- slug: terms/model-t-assembly-line
+  type: terms
+  name_en: '"the Model T and the moving assembly line"'
+  title: T 型车与流水线
+  name_original: ''
+  language_original: ''
 - slug: terms/model-testing
   type: terms
   name_en: '"Model Testing"'
@@ -2099,6 +2123,12 @@ index:
   type: terms
   name_en: '"Mono no aware"'
   title: 物哀
+  name_original: ''
+  language_original: ''
+- slug: terms/montessori-material
+  type: terms
+  name_en: '"Montessori''s materialized abstractions"'
+  title: 蒙台梭利：把教室当作设计对象
   name_original: ''
   language_original: ''
 - slug: terms/morris-company
@@ -2209,6 +2239,12 @@ index:
   title: 奥杜韦文化（Mode 1）
   name_original: ''
   language_original: ''
+- slug: terms/olivetti-mi
+  type: terms
+  name_en: '"the Olivetti M1"'
+  title: 奥利维蒂 M1：把打字机当文化产品
+  name_original: ''
+  language_original: ''
 - slug: terms/operation-psychology-five-steps
   type: terms
   name_en: '"Five Psychological Steps of Operation"'
@@ -2285,6 +2321,12 @@ index:
   type: terms
   name_en: '"Playfair''s statistical graphics"'
   title: 普莱费尔的统计图表
+  name_original: ''
+  language_original: ''
+- slug: terms/poiret-martine-pattern
+  type: terms
+  name_en: '"Paul Poiret and Atelier Martine"'
+  title: 波烈与马丁工作室：时尚作为装饰艺术
   name_original: ''
   language_original: ''
 - slug: terms/pop-design
@@ -2455,6 +2497,12 @@ index:
   title: 拉斯金：哥特的天性与劳动分工批判
   name_original: ''
   language_original: ''
+- slug: terms/sachplakat
+  type: terms
+  name_en: '"Sachplakat and Lucian Bernhard"'
+  title: 实情招贴：伯恩哈德与「适当的海报派」
+  name_original: ''
+  language_original: ''
 - slug: terms/sampling-survey
   type: terms
   name_en: '"Sampling Survey"'
@@ -2485,10 +2533,22 @@ index:
   title: 斯堪的纳维亚设计
   name_original: ''
   language_original: ''
+- slug: terms/scientific-management
+  type: terms
+  name_en: '"scientific management"'
+  title: 科学管理：把劳动拆成动作
+  name_original: ''
+  language_original: ''
 - slug: terms/second-empire-style
   type: terms
   name_en: '"Second Empire Style"'
   title: 第二帝国风格
+  name_original: ''
+  language_original: ''
+- slug: terms/self-service-store
+  type: terms
+  name_en: '"the self-service grocery store"'
+  title: 自助商店：把货架当界面
   name_original: ''
   language_original: ''
 - slug: terms/semana-ilustrada

@@ -307,3 +307,20 @@
 | bangkok-recorder | p520 | 520 | 20 | PASS |
 
 一致 10/10。
+
+## 第17章 欧美现代设计（1900—1917） 自审（书内 = PDF + 526）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| model-t-assembly-line | p534 | 534 | 8 | PASS |
+| scientific-management | p568 | 568 | 42 | PASS |
+| deutscher-werkbund | p542 | 542 | 16 | PASS |
+| aeg-behrens | p540 | 540 | 14 | PASS |
+| sachplakat | p544 | 544 | 18 | PASS |
+| poiret-martine-pattern | p553 | 553 | 27 | PASS |
+| london-underground-identity | p560 | 560 | 34 | PASS |
+| montessori-material | p562 | 562 | 36 | PASS |
+| olivetti-mi | p564 | 564 | 38 | PASS |
+| self-service-store | p572 | 572 | 46 | PASS |
+
+一致 10/10。

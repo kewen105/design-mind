@@ -1,4 +1,4 @@
-# total: 366
+# total: 376
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5499,6 +5499,156 @@
     - "04-knowledge/units/terms/bangkok-recorder.md"
   attachment: topic
   topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-model-t-assembly-line
+  claim_type: interpretive_claim
+  statement_zh: "福特流水线以节拍与工位决定形式，设计转为生产系统问题。"
+  statement_en: "Ford's line made production rhythm decide form."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p534"
+  supported_by:
+    - "04-knowledge/units/terms/model-t-assembly-line.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-scientific-management
+  claim_type: interpretive_claim
+  statement_zh: "科学管理把劳动拆成可计时动作，人成为设计对象。"
+  statement_en: "Scientific management turned labor into designable motion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p568"
+  supported_by:
+    - "04-knowledge/units/terms/scientific-management.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-deutscher-werkbund
+  claim_type: interpretive_claim
+  statement_zh: "1914 标准之争公开了设计所有权：企业标准还是艺术家自由。"
+  statement_en: "The 1914 debate exposed who owns design standards."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p542"
+  supported_by:
+    - "04-knowledge/units/terms/deutscher-werkbund.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-aeg-behrens
+  claim_type: interpretive_claim
+  statement_zh: "贝伦斯在 AEG 把标识、字体、产品与建筑统一为企业设计系统。"
+  statement_en: "Behrens built the first corporate design system at AEG."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p540"
+  supported_by:
+    - "04-knowledge/units/terms/aeg-behrens.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sachplakat
+  claim_type: interpretive_claim
+  statement_zh: "实情招贴把海报压缩为一次识别，奠定商标与包装语法。"
+  statement_en: "Sachplakat reduced posters to instant recognition."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p544"
+  supported_by:
+    - "04-knowledge/units/terms/sachplakat.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-poiret-martine-pattern
+  claim_type: interpretive_claim
+  statement_zh: "波烈以马丁工作室把服装、织物与插画合成品牌世界。"
+  statement_en: "Poiret fused fashion and interiors into a brand world."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p553"
+  supported_by:
+    - "04-knowledge/units/terms/poiret-martine-pattern.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-london-underground-identity
+  claim_type: interpretive_claim
+  statement_zh: "皮克与詹斯顿以字体、圆标与海报规范建立可复制视觉系统。"
+  statement_en: "Pick and Johnston built a reproducible Underground identity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p560"
+  supported_by:
+    - "04-knowledge/units/terms/london-underground-identity.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-montessori-material
+  claim_type: interpretive_claim
+  statement_zh: "蒙台梭利把教室家具、尺度与器材作为系统设计。"
+  statement_en: "Montessori designed the classroom as a system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p562"
+  supported_by:
+    - "04-knowledge/units/terms/montessori-material.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-olivetti-mi
+  claim_type: interpretive_claim
+  statement_zh: "奥利维蒂以文化定位把打字机、工厂与海报统一为企业语调。"
+  statement_en: "Olivetti unified product, factory, and poster as culture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p564"
+  supported_by:
+    - "04-knowledge/units/terms/olivetti-mi.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-self-service-store
+  claim_type: interpretive_claim
+  statement_zh: "自助商店以货架、包装与动线替代店员，零售空间成为界面。"
+  statement_en: "Self-service turned the store into an interface."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p572"
+  supported_by:
+    - "04-knowledge/units/terms/self-service-store.md"
+  attachment: topic
+  topic_ref: "c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
