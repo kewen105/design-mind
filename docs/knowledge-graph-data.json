@@ -9590,6 +9590,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:big-bertha-long-max",
+      "title": "贝尔莎与长马克斯：把尺度当威慑",
+      "name_en": "Big Bertha and Long Max",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "火炮",
+        "克虏伯",
+        "尺度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克虏伯最强大的炮是「贝尔莎大炮」，这是一种可移动的榴弹炮，能发射重达一吨、射程超过 9 英里的炮弹。战争最初几天，它摧毁了比利时的一个关键堡垒，使德军途经比利时向法国推进的道路畅通。克虏伯还生产了「长马克斯」，炮管长达 112 英尺，重 180 吨，需 60 人共同装载与发射。",
+      "path": "terms/big-bertha-long-max.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:birchbark-canoe",
       "title": "桦树皮独木舟",
       "name_en": "birchbark canoe",
@@ -10690,6 +10723,39 @@
         {
           "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
           "role": "concept"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:creel-committee-pictorial-publicity",
+      "title": "克里尔委员会：把插画师编成宣传部门",
+      "name_en": "the Committee on Public Information",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "宣传",
+        "美国",
+        "插画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1917 年宣战后，美国立即成立公共信息委员会，由记者克里尔率领，约 20 个部门覆盖报纸杂志广告、公共演讲、漫画与电影。克里尔另设绘画宣传部，由插画家协会主席、著名艺术家吉布森领导，从协会招募战时海报作者。",
+      "path": "terms/creel-committee-pictorial-publicity.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
+          "role": "term_anchor"
         }
       ],
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
@@ -12221,6 +12287,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:fokker-interrupter-gear",
+      "title": "福克射击协调装置：让子弹穿过螺旋桨",
+      "name_en": "the Fokker interrupter gear",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "飞机",
+        "同步机构",
+        "一战"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战争开始时荷兰人福克在德国建立战斗机工厂。基于瑞士工程师施耐德与法国设计师索尼耶的几项早期专利，福克工程团队设计出一个系统，使机枪发射与螺旋桨旋转叶片同步，子弹不会打到旋转的叶片——这个系统被称为射击电动协调装置，首次装在「福克 E1」型飞机上，此后的 E 系列也都安装。",
+      "path": "terms/fokker-interrupter-gear.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:functional-dimensions",
       "title": "功能尺寸",
       "name_en": "Functional (Dynamic) Dimensions",
@@ -12320,6 +12419,39 @@
         }
       ],
       "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
+    },
+    {
+      "id": "terms:german-war-posters",
+      "title": "德国战时海报：退回黑字母",
+      "name_en": "German war posters and blackletter",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "黑字母",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国为战时海报树立了国家最高标准：许多由海报之友协会委托，该协会战前正是「适当的海报派」的推广者。主要设计者包括伯恩哈德、尔特、吉普肯斯、奥本海姆与霍尔维恩，他们在广告领域都很有成就，战前海报往往有强烈图像特征与典型印刷字体。",
+      "path": "terms/german-war-posters.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:glasgow-four",
@@ -14269,6 +14401,39 @@
       "hierarchy_scope_note": "只按书中德国部分的叙述界定，不并入奥地利分离派。"
     },
     {
+      "id": "terms:junkers-j1",
+      "title": "容克斯 J1：全金属单翼的起点",
+      "name_en": "the Junkers J1",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "全金属",
+        "单翼",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "雨果·容克斯的一项重大创新是在德绍创立自己的飞机制造厂，所产飞机机身采用类似「宝玑 14」的硬铝。第一架「容克斯 J1」单翼机 1916 年底完成；它在重量上有一些问题，但沉重的装甲使它抵御地面火力时没有被击落。",
+      "path": "terms/junkers-j1.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:kana-syllabaries",
       "title": "假名（平假名与片假名）",
       "name_en": "kana syllabaries",
@@ -14526,6 +14691,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:kitchener-recruitment-poster",
+      "title": "「你的国家需要你」：征兵海报的语法",
+      "name_en": "the Kitchener recruitment poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "海报",
+        "征兵",
+        "英国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国不像其他国家那样征兵，只能依靠志愿者，因此招募委员会制作了大量征兵海报。利特 1916 年的海报描绘战争部长基奇纳勋爵用一根手指指向潜在新兵，配上「你的国家需要你」；用这张海报羞辱健全男子没有参军，是典型的招募策略。",
+      "path": "terms/kitchener-recruitment-poster.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
           "role": "term_anchor"
         }
       ],
@@ -15023,6 +15221,39 @@
       "topic_memberships": [
         {
           "topic": "c3-19-avant-garde-art-literature.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mark-i-tank",
+      "title": "马克 I 型坦克：履带、装甲与越壕",
+      "name_en": "the Mark I tank",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "坦克",
+        "履带",
+        "人机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "坦克是运行在轨道或踏板上的机动装甲车辆，有旋转炮塔且顶部装机枪。第一个实验坦克叫「小威利」，随后第二个版本「马克 I」被研发并被英军采用；1916 年末坦克首次投入行动，一年后战斗期间部署近 500 辆，包括更快的马克 I、马克 A 与「惠比特」，帮助英军击穿德军防线。",
+      "path": "terms/mark-i-tank.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
           "role": "term_anchor"
         }
       ],
@@ -19195,6 +19426,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:u-boat-campaign",
+      "title": "U 型潜艇：封锁作为设计目标",
+      "name_en": "the U-boat campaign",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "潜艇",
+        "封锁",
+        "海战"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战争开始时英德是欧洲两大海洋强国。英国战舰更多，德国人并不惧怕，而是依靠潜艇发起猛烈攻击，首先用水下鱼雷攻击一连串商船。1915 年德军击沉英国邮轮卢西塔尼亚号，船上有近 2,000 名乘客与工作人员。",
+      "path": "terms/u-boat-campaign.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:ubaid-culture",
       "title": "奥贝德文明（Ubaid）",
       "name_en": "Ubaid culture",
@@ -19524,6 +19788,39 @@
       "topic_memberships": [
         {
           "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:vickers-maxim-gun",
+      "title": "维克斯机枪：从马克沁到机枪 08",
+      "name_en": "the Vickers machine gun",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "机枪",
+        "武器",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1896 年维克斯父子公司收购了一家生产马克沁机枪的公司。这种枪机通过减轻重量、引入高强度金属合金组件改进设计；1912 年英国军队采用维氏枪为标准机枪，并在整个战争中沿用。它后来成为英法军用飞机的标准武器，尤其 1916 年之后——这也是首次把机枪装到飞机上使用。",
+      "path": "terms/vickers-maxim-gun.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
           "role": "term_anchor"
         }
       ],
@@ -20254,6 +20551,39 @@
       "topic_memberships": [
         {
           "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:zeppelin-r80",
+      "title": "齐柏林与 R80：流线型的军事起源",
+      "name_en": "Zeppelin and the R80",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "飞艇",
+        "流线型",
+        "气动"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国与英国都使用飞船或飞艇——有顶的巨大桁架，由内燃机驱动。最初的飞艇以其开发者齐柏林命名；他在 1870—1871 年普法战争围攻巴黎期间，通过观察法国上空的热气球获得最初设计思路，飞艇 1900 年首次试飞。一战期间德国最高指挥部成功把飞艇当轰炸机使用，因为它们能携带更大炸弹、也飞得更高，但极易受炮火攻击。",
+      "path": "terms/zeppelin-r80.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-20-first-world-war.md",
           "role": "term_anchor"
         }
       ],
@@ -27230,6 +27560,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:big-bertha-long-max",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:birchbark-canoe",
       "target": "terms:thule-igloo",
       "relation_type": "related_to",
@@ -27574,6 +27913,15 @@
     {
       "source": "terms:craft-specialization",
       "target": "terms:stone-tool-five-modes",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:creel-committee-pictorial-publicity",
+      "target": "terms:bradley-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28076,6 +28424,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:fokker-interrupter-gear",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:functional-dimensions",
       "target": "terms:static-anthropometry",
       "relation_type": "related_to",
@@ -28109,6 +28466,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:german-war-posters",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -28850,6 +29216,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:junkers-j1",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:kana-syllabaries",
       "target": "terms:carolingian-minuscule",
       "relation_type": "related_to",
@@ -28924,6 +29299,15 @@
     {
       "source": "terms:kismos-chair",
       "target": "terms:egyptian-folding-stool",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:kitchener-recruitment-poster",
+      "target": "terms:cheret-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29068,6 +29452,15 @@
     {
       "source": "terms:marinetti-free-words",
       "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mark-i-tank",
+      "target": "terms:model-t-assembly-line",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30650,6 +31043,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:u-boat-campaign",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:universal-design-priority",
       "target": "terms:universal-design",
       "relation_type": "part_of",
@@ -30830,6 +31232,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:vickers-maxim-gun",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:vienna-secession",
       "target": "terms:art-nouveau",
       "relation_type": "part_of",
@@ -31003,6 +31414,15 @@
     {
       "source": "terms:yuefenpai",
       "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:zeppelin-r80",
+      "target": "terms:london-underground-identity",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -33151,6 +33571,19 @@
         "path": "topics/c3-2-writing-world-design-history.md"
       },
       {
+        "id": "c3-20-first-world-war",
+        "code": "c3-20-first-world-war",
+        "title": "第一次世界大战：武器设计与宣传机器",
+        "name_en": "The First World War: Weapon Design and the Propaganda Machine",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-20-first-world-war.md"
+      },
+      {
         "id": "c3-3-early-civilizations-craft-and-institutions",
         "code": "c3-3-early-civilizations-craft-and-institutions",
         "title": "早期文明：制度化的造物",
@@ -33402,31 +33835,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 676,
-    "total_links": 1064,
-    "relation_index_total": 3520,
-    "skipped_non_unit_relations": 2456,
+    "total_nodes": 686,
+    "total_links": 1074,
+    "relation_index_total": 3560,
+    "skipped_non_unit_relations": 2486,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 354,
+      "term": 364,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 676,
-      "dimension_assigned": 676,
-      "theme_assigned": 676,
-      "topic_assigned": 676
+      "domain_assigned": 686,
+      "dimension_assigned": 686,
+      "theme_assigned": 686,
+      "topic_assigned": 686
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 55
+      "topics": 56
     }
   }
 }

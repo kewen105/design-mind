@@ -341,3 +341,20 @@
 | duchamp-readymade | p609 | 609 | 25 | PASS |
 
 一致 10/10。
+
+## 第19章 第一次世界大战（1914—1918） 自审（书内 = PDF + 614）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| vickers-maxim-gun | p616 | 616 | 2 | PASS |
+| big-bertha-long-max | p616 | 616 | 2 | PASS |
+| mark-i-tank | p617 | 617 | 3 | PASS |
+| u-boat-campaign | p617 | 617 | 3 | PASS |
+| fokker-interrupter-gear | p620 | 620 | 6 | PASS |
+| junkers-j1 | p620 | 620 | 6 | PASS |
+| zeppelin-r80 | p621 | 621 | 7 | PASS |
+| kitchener-recruitment-poster | p622 | 622 | 8 | PASS |
+| creel-committee-pictorial-publicity | p622 | 622 | 8 | PASS |
+| german-war-posters | p623 | 623 | 9 | PASS |
+
+一致 10/10。

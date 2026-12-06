@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | `2026-wang-modern-design-history` | 王受之《世界现代设计史》（第 2 版，中国青年出版社） | 中文 | `world-modern-design-history-2e-zh.pdf`（498 页扫描件，291 MB，无文字层）、`reading-notes.md`（前言＋第一至十一章，全书正文） | **全书正文覆盖**：前言＋第一至十一章（书内 p22–p461）；含书末参考书目 p462 的 10 个来源节点；人名索引 p463–p489 已转成 `05-outputs/person-index.html` 检索表（784 条，工具不建元） |
 | `2026-hu-ergonomics-industry-design` | 胡海权《工业设计应用人机工程学》（2012） | 中文 | `ergonomics-for-industrial-design-2012.pdf`（145 页扫描件，24 MB，无文字层）、`reading-notes.md`（前言＋第 1–7 章＋附录A/B） | **已读完**：前言（PDF p7–p8）＋第 1–7 章与附录 A/B（书内 p001–p133）全部落库（87 单元 / 81 断言 / Theme D.3 + Topic D.3.1–D.3.7）；后续为数值与标准号回查 |
-| `2026-world-design-history` | 马格林（Victor Margolin）《世界设计史》第 1 卷（汪芸译，江苏凤凰美术出版社 2020） | 中文（译自英文） | `世界设计史.zip` 解压为 47 个分章 PDF（全部自带文字层）、`reading-notes.md`、`self-audit.md` | **部分覆盖**：主编序、作者序、总论、第 1–18 章（书内 p010–p614）已落库（180 单元 / 180 断言 / Theme C.3 + 19 Topic）；第 1 卷余第 19 章与译后记、第 2 卷 18 章未读 |
+| `2026-world-design-history` | 马格林（Victor Margolin）《世界设计史》第 1 卷（汪芸译，江苏凤凰美术出版社 2020） | 中文（译自英文） | `世界设计史.zip` 解压为 47 个分章 PDF（全部自带文字层）、`reading-notes.md`、`self-audit.md` | **部分覆盖**：主编序、作者序、总论、第 1 卷（书内 p010–p627，含译后记）已落库（190 单元 / 190 断言 / Theme C.3 + 20 Topic）；第 2 卷 18 章未读 |
 | `2026-kanazawa-design-of-design` | 原研哉《设计中的设计》（朱锷译，山东人民出版社 2006；日文原版岩波书店 2003） | 中文（译自日文） | `design-of-design-2006-zh.pdf`（213 页扫描件，无文字层）、`reading-notes-ch01.md`（逐页阅读笔记） | **全书覆盖**：p5–p211（第一至八章＋后记）；编后记只作边界记录 |
 
 ## 已知缺口

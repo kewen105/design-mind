@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-06 23:23
+> Snapshot: 2026-12-06 23:27
 > Structural health: 130/130
-> Knowledge units: 676
+> Knowledge units: 686
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -20,7 +20,7 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-CONTENT-TITLE | title format issue | 630 findings | open |
+| P2-CONTENT-TITLE | title format issue | 640 findings | open |
 | P2-CONTENT-DUP | duplicate title | 2 findings | open |
 | P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 2 findings | open |
 
@@ -28,8 +28,8 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 644 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 676 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 654 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 686 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 

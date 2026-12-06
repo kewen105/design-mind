@@ -1,4 +1,4 @@
-# total: 386
+# total: 396
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5799,6 +5799,156 @@
     - "04-knowledge/units/terms/duchamp-readymade.md"
   attachment: topic
   topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vickers-maxim-gun
+  claim_type: interpretive_claim
+  statement_zh: "军方选型锁定机枪的批量生产与配套设计。"
+  statement_en: "Procurement fixed the machine gun standard."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p616"
+  supported_by:
+    - "04-knowledge/units/terms/vickers-maxim-gun.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-big-bertha-long-max
+  claim_type: interpretive_claim
+  statement_zh: "巨型火炮以射程换重量与人力，设计变成后勤问题。"
+  statement_en: "Super-heavy artillery made design logistics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p616"
+  supported_by:
+    - "04-knowledge/units/terms/big-bertha-long-max.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mark-i-tank
+  claim_type: interpretive_claim
+  statement_zh: "坦克以通过性与乘员环境为核心，越壕框架是工程式形态创新。"
+  statement_en: "The tank's core was mobility and crew environment."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p617"
+  supported_by:
+    - "04-knowledge/units/terms/mark-i-tank.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-u-boat-campaign
+  claim_type: interpretive_claim
+  statement_zh: "潜艇形态由封锁目标与隐蔽性、续航、载弹量的拉扯决定。"
+  statement_en: "The U-boat was shaped by blockade."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p617"
+  supported_by:
+    - "04-knowledge/units/terms/u-boat-campaign.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fokker-interrupter-gear
+  claim_type: interpretive_claim
+  statement_zh: "射击协调装置是机构相位同步的早期范例。"
+  statement_en: "The interrupter gear solved phase synchronization."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p620"
+  supported_by:
+    - "04-knowledge/units/terms/fokker-interrupter-gear.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-junkers-j1
+  claim_type: interpretive_claim
+  statement_zh: "容克斯 J1 以硬铝单翼换抗损性，材料革命先在军用被容忍。"
+  statement_en: "Metal monoplane construction was proven in combat."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p620"
+  supported_by:
+    - "04-knowledge/units/terms/junkers-j1.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-zeppelin-r80
+  claim_type: interpretive_claim
+  statement_zh: "流线型先在飞艇上被工程化，后成为商业语汇。"
+  statement_en: "Streamlining was engineered on airships first."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p621"
+  supported_by:
+    - "04-knowledge/units/terms/zeppelin-r80.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kitchener-recruitment-poster
+  claim_type: interpretive_claim
+  statement_zh: "基奇纳海报建立了直指观者与第二人称的动员语法。"
+  statement_en: "The Kitchener poster invented direct address."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p622"
+  supported_by:
+    - "04-knowledge/units/terms/kitchener-recruitment-poster.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-creel-committee-pictorial-publicity
+  claim_type: interpretive_claim
+  statement_zh: "美国把商业插画师整体编为国家图像生产线。"
+  statement_en: "The CPI industrialized state imagery."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p622"
+  supported_by:
+    - "04-knowledge/units/terms/creel-committee-pictorial-publicity.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-german-war-posters
+  claim_type: interpretive_claim
+  statement_zh: "黑字母成为国籍标记，宣传偏好旧符号而非先锋形式。"
+  statement_en: "Blackletter marked nationhood in war posters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p623"
+  supported_by:
+    - "04-knowledge/units/terms/german-war-posters.md"
+  attachment: topic
+  topic_ref: "c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

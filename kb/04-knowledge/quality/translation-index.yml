@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 650
+total: 660
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1111,6 +1111,12 @@ index:
   title: 比德迈厄风格
   name_original: ''
   language_original: ''
+- slug: terms/big-bertha-long-max
+  type: terms
+  name_en: '"Big Bertha and Long Max"'
+  title: 贝尔莎与长马克斯：把尺度当威慑
+  name_original: ''
+  language_original: ''
 - slug: terms/birchbark-canoe
   type: terms
   name_en: '"birchbark canoe"'
@@ -1307,6 +1313,12 @@ index:
   type: terms
   name_en: '"occupational specialization of craft"'
   title: 职业工匠与劳动分工
+  name_original: ''
+  language_original: ''
+- slug: terms/creel-committee-pictorial-publicity
+  type: terms
+  name_en: '"the Committee on Public Information"'
+  title: 克里尔委员会：把插画师编成宣传部门
   name_original: ''
   language_original: ''
 - slug: terms/critical-design-theory
@@ -1585,6 +1597,12 @@ index:
   title: 五感
   name_original: ''
   language_original: ''
+- slug: terms/fokker-interrupter-gear
+  type: terms
+  name_en: '"the Fokker interrupter gear"'
+  title: 福克射击协调装置：让子弹穿过螺旋桨
+  name_original: ''
+  language_original: ''
 - slug: terms/functional-dimensions
   type: terms
   name_en: '"Functional (Dynamic) Dimensions"'
@@ -1601,6 +1619,12 @@ index:
   type: terms
   name_en: '"George Style"'
   title: 乔治风格
+  name_original: ''
+  language_original: ''
+- slug: terms/german-war-posters
+  type: terms
+  name_en: '"German war posters and blackletter"'
+  title: 德国战时海报：退回黑字母
   name_original: ''
   language_original: ''
 - slug: terms/glasgow-four
@@ -1951,6 +1975,12 @@ index:
   title: 青年风格
   name_original: ''
   language_original: ''
+- slug: terms/junkers-j1
+  type: terms
+  name_en: '"the Junkers J1"'
+  title: 容克斯 J1：全金属单翼的起点
+  name_original: ''
+  language_original: ''
 - slug: terms/kana-syllabaries
   type: terms
   name_en: '"kana syllabaries"'
@@ -1997,6 +2027,12 @@ index:
   type: terms
   name_en: '"kismos"'
   title: 克里斯莫斯椅（kismos）
+  name_original: ''
+  language_original: ''
+- slug: terms/kitchener-recruitment-poster
+  type: terms
+  name_en: '"the Kitchener recruitment poster"'
+  title: 「你的国家需要你」：征兵海报的语法
   name_original: ''
   language_original: ''
 - slug: terms/kodak-brownie
@@ -2087,6 +2123,12 @@ index:
   type: terms
   name_en: '"Marinetti''s words in freedom"'
   title: 自由词：把版面变成噪音
+  name_original: ''
+  language_original: ''
+- slug: terms/mark-i-tank
+  type: terms
+  name_en: '"the Mark I tank"'
+  title: 马克 I 型坦克：履带、装甲与越壕
   name_original: ''
   language_original: ''
 - slug: terms/marketing-mix
@@ -2833,6 +2875,12 @@ index:
   title: 可变状态模型
   name_original: ''
   language_original: ''
+- slug: terms/u-boat-campaign
+  type: terms
+  name_en: '"the U-boat campaign"'
+  title: U 型潜艇：封锁作为设计目标
+  name_original: ''
+  language_original: ''
 - slug: terms/ubaid-culture
   type: terms
   name_en: '"Ubaid culture"'
@@ -2891,6 +2939,12 @@ index:
   type: terms
   name_en: '"vertical integration and product service"'
   title: 垂直一体化与产品服务体系
+  name_original: ''
+  language_original: ''
+- slug: terms/vickers-maxim-gun
+  type: terms
+  name_en: '"the Vickers machine gun"'
+  title: 维克斯机枪：从马克沁到机枪 08
   name_original: ''
   language_original: ''
 - slug: terms/victorian-style
@@ -3023,6 +3077,12 @@ index:
   type: terms
   name_en: '"the yuefenpai calendar poster"'
   title: 月份牌：从灶君到广告
+  name_original: ''
+  language_original: ''
+- slug: terms/zeppelin-r80
+  type: terms
+  name_en: '"Zeppelin and the R80"'
+  title: 齐柏林与 R80：流线型的军事起源
   name_original: ''
   language_original: ''
 - slug: publications/bosoni-antonelli-italian-design-2008

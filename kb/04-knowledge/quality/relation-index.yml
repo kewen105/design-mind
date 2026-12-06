@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3520
-# sources: {'inferred_by_rule': 1220, 'explicit': 2300}
+# total: 3560
+# sources: {'inferred_by_rule': 1230, 'explicit': 2330}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13763,6 +13763,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/big-bertha-long-max.md
+  source_type: term
+  target: terms/machine-aesthetics.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 巨械尺度作为美学与威慑
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-big-bertha-long-max
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/big-bertha-long-max.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/birchbark-canoe.md
   source_type: term
   target: terms/thule-igloo.md
@@ -14703,6 +14728,31 @@
   claim_id: c-craft-specialization
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/creel-committee-pictorial-publicity.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 美国插画师进入国家宣传
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-creel-committee-pictorial-publicity
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/creel-committee-pictorial-publicity.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/critical-design-theory.md
@@ -16278,6 +16328,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/fokker-interrupter-gear.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 精密机械的同步问题
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-fokker-interrupter-gear
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/fokker-interrupter-gear.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/functional-dimensions.md
   source_type: term
   target: terms/static-anthropometry.md
@@ -16374,6 +16449,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/german-war-posters.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 实情招贴的战时转向
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-german-war-posters
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/german-war-posters.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -18428,6 +18528,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/junkers-j1.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 材料与结构的工业化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-junkers-j1
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/junkers-j1.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/kana-syllabaries.md
   source_type: term
   target: terms/carolingian-minuscule.md
@@ -18649,6 +18774,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kitchener-recruitment-poster.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 海报从娱乐转向动员
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kitchener-recruitment-poster
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kitchener-recruitment-poster.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19065,6 +19215,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/marinetti-free-words.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mark-i-tank.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 内燃机与履带的军事化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mark-i-tank
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mark-i-tank.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -23329,6 +23504,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/u-boat-campaign.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 运输线即战争线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-u-boat-campaign
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/u-boat-campaign.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/ubaid-culture.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
@@ -23742,6 +23942,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/vertical-integration.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vickers-maxim-gun.md
+  source_type: term
+  target: terms/singer-sewing-machine.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 可互换零件与批量生产的军民两用
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vickers-maxim-gun
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vickers-maxim-gun.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -24388,6 +24613,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/yuefenpai.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/zeppelin-r80.md
+  source_type: term
+  target: terms/london-underground-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 流线型进入公共交通
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-zeppelin-r80
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/zeppelin-r80.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -42478,6 +42728,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-duchamp-readymade -> terms/duchamp-readymade.md'
   evidence_ref: *id386
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vickers-maxim-gun.md
+  source_type: term
+  target: claim/c-vickers-maxim-gun
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vickers-maxim-gun -> terms/vickers-maxim-gun.md'
+  evidence_ref: &id387
+    doc_id: 2026-world-design-history
+    source_span: 书内 p616
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vickers-maxim-gun
+  source_type: claim
+  target: terms/vickers-maxim-gun.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vickers-maxim-gun -> terms/vickers-maxim-gun.md'
+  evidence_ref: *id387
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/big-bertha-long-max.md
+  source_type: term
+  target: claim/c-big-bertha-long-max
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-big-bertha-long-max -> terms/big-bertha-long-max.md'
+  evidence_ref: &id388
+    doc_id: 2026-world-design-history
+    source_span: 书内 p616
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-big-bertha-long-max
+  source_type: claim
+  target: terms/big-bertha-long-max.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-big-bertha-long-max -> terms/big-bertha-long-max.md'
+  evidence_ref: *id388
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mark-i-tank.md
+  source_type: term
+  target: claim/c-mark-i-tank
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mark-i-tank -> terms/mark-i-tank.md'
+  evidence_ref: &id389
+    doc_id: 2026-world-design-history
+    source_span: 书内 p617
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mark-i-tank
+  source_type: claim
+  target: terms/mark-i-tank.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mark-i-tank -> terms/mark-i-tank.md'
+  evidence_ref: *id389
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/u-boat-campaign.md
+  source_type: term
+  target: claim/c-u-boat-campaign
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-u-boat-campaign -> terms/u-boat-campaign.md'
+  evidence_ref: &id390
+    doc_id: 2026-world-design-history
+    source_span: 书内 p617
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-u-boat-campaign
+  source_type: claim
+  target: terms/u-boat-campaign.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-u-boat-campaign -> terms/u-boat-campaign.md'
+  evidence_ref: *id390
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/fokker-interrupter-gear.md
+  source_type: term
+  target: claim/c-fokker-interrupter-gear
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-fokker-interrupter-gear -> terms/fokker-interrupter-gear.md'
+  evidence_ref: &id391
+    doc_id: 2026-world-design-history
+    source_span: 书内 p620
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-fokker-interrupter-gear
+  source_type: claim
+  target: terms/fokker-interrupter-gear.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-fokker-interrupter-gear -> terms/fokker-interrupter-gear.md'
+  evidence_ref: *id391
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/junkers-j1.md
+  source_type: term
+  target: claim/c-junkers-j1
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-junkers-j1 -> terms/junkers-j1.md'
+  evidence_ref: &id392
+    doc_id: 2026-world-design-history
+    source_span: 书内 p620
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-junkers-j1
+  source_type: claim
+  target: terms/junkers-j1.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-junkers-j1 -> terms/junkers-j1.md'
+  evidence_ref: *id392
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/zeppelin-r80.md
+  source_type: term
+  target: claim/c-zeppelin-r80
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-zeppelin-r80 -> terms/zeppelin-r80.md'
+  evidence_ref: &id393
+    doc_id: 2026-world-design-history
+    source_span: 书内 p621
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-zeppelin-r80
+  source_type: claim
+  target: terms/zeppelin-r80.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-zeppelin-r80 -> terms/zeppelin-r80.md'
+  evidence_ref: *id393
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kitchener-recruitment-poster.md
+  source_type: term
+  target: claim/c-kitchener-recruitment-poster
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kitchener-recruitment-poster -> terms/kitchener-recruitment-poster.md'
+  evidence_ref: &id394
+    doc_id: 2026-world-design-history
+    source_span: 书内 p622
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kitchener-recruitment-poster
+  source_type: claim
+  target: terms/kitchener-recruitment-poster.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kitchener-recruitment-poster -> terms/kitchener-recruitment-poster.md'
+  evidence_ref: *id394
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/creel-committee-pictorial-publicity.md
+  source_type: term
+  target: claim/c-creel-committee-pictorial-publicity
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-creel-committee-pictorial-publicity -> terms/creel-committee-pictorial-publicity.md'
+  evidence_ref: &id395
+    doc_id: 2026-world-design-history
+    source_span: 书内 p622
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-creel-committee-pictorial-publicity
+  source_type: claim
+  target: terms/creel-committee-pictorial-publicity.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-creel-committee-pictorial-publicity -> terms/creel-committee-pictorial-publicity.md'
+  evidence_ref: *id395
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/german-war-posters.md
+  source_type: term
+  target: claim/c-german-war-posters
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-german-war-posters -> terms/german-war-posters.md'
+  evidence_ref: &id396
+    doc_id: 2026-world-design-history
+    source_span: 书内 p623
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-german-war-posters
+  source_type: claim
+  target: terms/german-war-posters.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-german-war-posters -> terms/german-war-posters.md'
+  evidence_ref: *id396
   confidence: high
   relation_source: explicit
   bidirectional_required: false
