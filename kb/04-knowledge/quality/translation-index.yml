@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 581
+total: 590
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1003,6 +1003,12 @@ index:
   title: 艺术总监
   name_original: ''
   language_original: ''
+- slug: terms/art-nouveau-as-modernity
+  type: terms
+  name_en: '"Art Nouveau as a cultural response to modernity"'
+  title: 新艺术作为现代性的第一次展现
+  name_original: ''
+  language_original: ''
 - slug: terms/art-nouveau
   type: terms
   name_en: Art Nouveau
@@ -1509,8 +1515,8 @@ index:
   language_original: ''
 - slug: terms/glasgow-four
   type: terms
-  name_en: '"Glasgow Four"'
-  title: 格拉斯哥四人
+  name_en: '"the Glasgow Four and the Glasgow Style"'
+  title: 格拉斯哥四人：麦金托什与「格拉斯哥风格」
   name_original: ''
   language_original: ''
 - slug: terms/good-design-ten-principles
@@ -1559,6 +1565,12 @@ index:
   type: terms
   name_en: '"craft guild"'
   title: 手工业行会
+  name_original: ''
+  language_original: ''
+- slug: terms/guimard-metro
+  type: terms
+  name_en: '"Guimard''s Paris Metro entrances"'
+  title: 吉玛德的地铁入口
   name_original: ''
   language_original: ''
 - slug: terms/gutenberg-system
@@ -1813,6 +1825,12 @@ index:
   title: 琼斯的《装饰法则》
   name_original: ''
   language_original: ''
+- slug: terms/jugendstil-magazine
+  type: terms
+  name_en: '"Jugend and the naming of Jugendstil"'
+  title: 《青年》与青年风格的命名
+  name_original: ''
+  language_original: ''
 - slug: terms/jugendstil
   type: terms
   name_en: '"Jugendstil"'
@@ -1985,6 +2003,12 @@ index:
   type: terms
   name_en: '"MPV / SUV / Crossover"'
   title: 多用途车与跨界车
+  name_original: ''
+  language_original: ''
+- slug: terms/mucha-poster
+  type: terms
+  name_en: '"Mucha and the Bernhardt posters"'
+  title: 穆夏与莎拉·伯恩哈特海报
   name_original: ''
   language_original: ''
 - slug: terms/mukayu-no-sato
@@ -2413,6 +2437,12 @@ index:
   title: 抽屉柜与高脚橱柜
   name_original: ''
   language_original: ''
+- slug: terms/tassel-house
+  type: terms
+  name_en: '"Victor Horta and the Hotel Tassel"'
+  title: 霍塔与塔赛尔公馆
+  name_original: ''
+  language_original: ''
 - slug: terms/teotihuacan-molds
   type: terms
   name_en: '"Teotihuacan mould-made pottery"'
@@ -2447,6 +2477,12 @@ index:
   type: terms
   name_en: '"Thule igloo"'
   title: 图勒人的冰屋
+  name_original: ''
+  language_original: ''
+- slug: terms/tiffany-favrile
+  type: terms
+  name_en: '"Tiffany and favrile glass"'
+  title: 蒂芙尼与法夫赖尔玻璃
   name_original: ''
   language_original: ''
 - slug: terms/trans-high-tech
@@ -2501,6 +2537,12 @@ index:
   type: terms
   name_en: '"User Composition Analysis"'
   title: 使用者构成分析（90% 原则）
+  name_original: ''
+  language_original: ''
+- slug: terms/van-de-velde-line
+  type: terms
+  name_en: '"Henry van de Velde: line as force"'
+  title: 凡·德·维尔德：「线是一种力量」
   name_original: ''
   language_original: ''
 - slug: terms/venetian-arsenal
@@ -2569,10 +2611,22 @@ index:
   title: 威治伍德的「不会犯错的机器工人」
   name_original: ''
   language_original: ''
+- slug: terms/werkstatten-munich
+  type: terms
+  name_en: '"the Vereinigte Werkstätten für Kunst im Handwerk"'
+  title: 慕尼黑工作室联合会
+  name_original: ''
+  language_original: ''
 - slug: terms/whiplash-curve
   type: terms
   name_en: '"Whiplash Curve"'
   title: 鞭痕曲线
+  name_original: ''
+  language_original: ''
+- slug: terms/wiener-werkstatte
+  type: terms
+  name_en: '"the Wiener Werkstätte and Gitterwerk"'
+  title: 维也纳工作室与「格子架」
   name_original: ''
   language_original: ''
 - slug: terms/work-environment

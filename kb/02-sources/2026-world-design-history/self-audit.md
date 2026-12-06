@@ -222,3 +222,20 @@
 | didot-greek-type | p311 | 311 | 29 | PASS |
 
 一致 10/10。
+
+## 第12章 新艺术和装饰的冲动 自审（书内 = PDF + 316）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| art-nouveau-as-modernity | p319 | 319 | 3 | PASS |
+| tassel-house | p321 | 321 | 5 | PASS |
+| van-de-velde-line | p322 | 322 | 6 | PASS |
+| guimard-metro | p329 | 329 | 13 | PASS |
+| mucha-poster | p332 | 332 | 16 | PASS |
+| glasgow-four | p338 | 338 | 22 | PASS |
+| jugendstil-magazine | p340 | 340 | 24 | PASS |
+| werkstatten-munich | p344 | 344 | 28 | PASS |
+| wiener-werkstatte | p349 | 349 | 33 | PASS |
+| tiffany-favrile | p364 | 364 | 48 | PASS |
+
+一致 10/10。

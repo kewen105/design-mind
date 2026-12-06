@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3242
-# sources: {'inferred_by_rule': 1152, 'explicit': 2090}
+# total: 3280
+# sources: {'inferred_by_rule': 1160, 'explicit': 2120}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13158,6 +13158,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/art-nouveau-as-modernity.md
+  source_type: term
+  target: terms/ruskin-gothic-labour.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 对拉斯金道德批判的继承与偏离
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-art-nouveau-as-modernity
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-nouveau-as-modernity.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/art-nouveau.md
   source_type: term
   target: terms/vienna-secession.md
@@ -15980,22 +16005,25 @@
   review_status: auto_validated
 - source: terms/glasgow-four.md
   source_type: term
-  target: structure/themes/c1-movements-lineage.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
+  target: terms/kelmscott-golden.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 书籍排印与格拉斯哥风格
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-glasgow-four
+  confidence: medium
+  relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/glasgow-four.md
   source_type: term
-  target: structure/topics/c1-4-arts-and-crafts-art-nouveau.md
-  target_type: topic
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
   relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -16248,6 +16276,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/guild-system.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guimard-metro.md
+  source_type: term
+  target: terms/eiffel-tower.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 铁在公共空间中的表现
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-guimard-metro
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guimard-metro.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -17839,6 +17892,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/jugendstil-magazine.md
+  source_type: term
+  target: terms/illustrated-london-news.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 期刊与大众图像生产
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jugendstil-magazine
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jugendstil-magazine.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/jugendstil.md
   source_type: term
   target: terms/art-nouveau.md
@@ -18868,6 +18946,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mucha-poster.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 海报语言的两次定型
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mucha-poster
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mucha-poster.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -21532,6 +21635,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/tassel-house.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 整体室内设计的两个起点
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-tassel-house
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tassel-house.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/teotihuacan-molds.md
   source_type: term
   target: terms/potters-wheel.md
@@ -21680,6 +21808,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/thule-igloo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tiffany-favrile.md
+  source_type: term
+  target: terms/american-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 美国制造体系与装饰品批量
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-tiffany-favrile
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tiffany-favrile.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -22124,6 +22277,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/van-de-velde-line.md
+  source_type: term
+  target: terms/morris-company.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 从图案到结构线的主张
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-van-de-velde-line
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/van-de-velde-line.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/venetian-arsenal.md
   source_type: term
   target: terms/guild-system.md
@@ -22437,6 +22615,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/werkstatten-munich.md
+  source_type: term
+  target: terms/ashbee-guild.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 行会理想与工业规模
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-werkstatten-munich
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/werkstatten-munich.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/whiplash-curve.md
   source_type: term
   target: structure/themes/c1-movements-lineage.md
@@ -22455,6 +22658,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wiener-werkstatte.md
+  source_type: term
+  target: terms/liberty-cymric.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 手工艺风格的商业零售
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wiener-werkstatte
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wiener-werkstatte.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -38930,6 +39158,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-didot-greek-type -> terms/didot-greek-type.md'
   evidence_ref: *id316
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-nouveau-as-modernity.md
+  source_type: term
+  target: claim/c-art-nouveau-as-modernity
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-art-nouveau-as-modernity -> terms/art-nouveau-as-modernity.md'
+  evidence_ref: &id317
+    doc_id: 2026-world-design-history
+    source_span: 书内 p319
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-art-nouveau-as-modernity
+  source_type: claim
+  target: terms/art-nouveau-as-modernity.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-art-nouveau-as-modernity -> terms/art-nouveau-as-modernity.md'
+  evidence_ref: *id317
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tassel-house.md
+  source_type: term
+  target: claim/c-tassel-house
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-tassel-house -> terms/tassel-house.md'
+  evidence_ref: &id318
+    doc_id: 2026-world-design-history
+    source_span: 书内 p321
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-tassel-house
+  source_type: claim
+  target: terms/tassel-house.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-tassel-house -> terms/tassel-house.md'
+  evidence_ref: *id318
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/van-de-velde-line.md
+  source_type: term
+  target: claim/c-van-de-velde-line
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-van-de-velde-line -> terms/van-de-velde-line.md'
+  evidence_ref: &id319
+    doc_id: 2026-world-design-history
+    source_span: 书内 p322
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-van-de-velde-line
+  source_type: claim
+  target: terms/van-de-velde-line.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-van-de-velde-line -> terms/van-de-velde-line.md'
+  evidence_ref: *id319
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guimard-metro.md
+  source_type: term
+  target: claim/c-guimard-metro
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-guimard-metro -> terms/guimard-metro.md'
+  evidence_ref: &id320
+    doc_id: 2026-world-design-history
+    source_span: 书内 p329
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-guimard-metro
+  source_type: claim
+  target: terms/guimard-metro.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-guimard-metro -> terms/guimard-metro.md'
+  evidence_ref: *id320
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mucha-poster.md
+  source_type: term
+  target: claim/c-mucha-poster
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mucha-poster -> terms/mucha-poster.md'
+  evidence_ref: &id321
+    doc_id: 2026-world-design-history
+    source_span: 书内 p332
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mucha-poster
+  source_type: claim
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mucha-poster -> terms/mucha-poster.md'
+  evidence_ref: *id321
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/glasgow-four.md
+  source_type: term
+  target: claim/c-glasgow-four
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-glasgow-four -> terms/glasgow-four.md'
+  evidence_ref: &id322
+    doc_id: 2026-world-design-history
+    source_span: 书内 p338
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-glasgow-four
+  source_type: claim
+  target: terms/glasgow-four.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-glasgow-four -> terms/glasgow-four.md'
+  evidence_ref: *id322
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jugendstil-magazine.md
+  source_type: term
+  target: claim/c-jugendstil-magazine
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jugendstil-magazine -> terms/jugendstil-magazine.md'
+  evidence_ref: &id323
+    doc_id: 2026-world-design-history
+    source_span: 书内 p340
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jugendstil-magazine
+  source_type: claim
+  target: terms/jugendstil-magazine.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jugendstil-magazine -> terms/jugendstil-magazine.md'
+  evidence_ref: *id323
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/werkstatten-munich.md
+  source_type: term
+  target: claim/c-werkstatten-munich
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-werkstatten-munich -> terms/werkstatten-munich.md'
+  evidence_ref: &id324
+    doc_id: 2026-world-design-history
+    source_span: 书内 p344
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-werkstatten-munich
+  source_type: claim
+  target: terms/werkstatten-munich.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-werkstatten-munich -> terms/werkstatten-munich.md'
+  evidence_ref: *id324
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wiener-werkstatte.md
+  source_type: term
+  target: claim/c-wiener-werkstatte
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-wiener-werkstatte -> terms/wiener-werkstatte.md'
+  evidence_ref: &id325
+    doc_id: 2026-world-design-history
+    source_span: 书内 p349
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-wiener-werkstatte
+  source_type: claim
+  target: terms/wiener-werkstatte.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-wiener-werkstatte -> terms/wiener-werkstatte.md'
+  evidence_ref: *id325
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tiffany-favrile.md
+  source_type: term
+  target: claim/c-tiffany-favrile
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-tiffany-favrile -> terms/tiffany-favrile.md'
+  evidence_ref: &id326
+    doc_id: 2026-world-design-history
+    source_span: 书内 p364
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-tiffany-favrile
+  source_type: claim
+  target: terms/tiffany-favrile.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-tiffany-favrile -> terms/tiffany-favrile.md'
+  evidence_ref: *id326
   confidence: high
   relation_source: explicit
   bidirectional_required: false

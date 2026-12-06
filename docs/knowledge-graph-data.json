@@ -8989,6 +8989,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:art-nouveau-as-modernity",
+      "title": "新艺术作为现代性的第一次展现",
+      "name_en": "Art Nouveau as a cultural response to modernity",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "新艺术",
+        "现代性",
+        "装饰"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "19 世纪晚期遍及欧洲、以赋予装饰艺术新生命为目的的各种运动，常被统称为「新艺术」。该名词 1895 年因德国艺术品商人宾在巴黎开店而广泛传播，1884 年比利时慕斯等人已自称 Art Nouveau 的追随者。与许多学者相反，作者认为引发新艺术的动力从未形成统一风格：从霍塔扭曲的铁制植物卷须到麦金托什椅子上整洁的方格子，彼此差别极大，许多人并不把自己看作更大运动的一部分。",
+      "path": "terms/art-nouveau-as-modernity.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:art-nouveau",
       "title": "新艺术运动（Art Nouveau）",
       "name_en": "Art Nouveau",
@@ -11795,37 +11828,36 @@
     },
     {
       "id": "terms:glasgow-four",
-      "title": "格拉斯哥四人",
-      "name_en": "Glasgow Four",
+      "title": "格拉斯哥四人：麦金托什与「格拉斯哥风格」",
+      "name_en": "the Glasgow Four and the Glasgow Style",
       "type": "term",
       "type_zh": "术语",
       "color": "#10B981",
       "tags": [
-        "格拉斯哥四人",
-        "苏格兰",
-        "直线几何",
-        "马金托什"
+        "麦金托什",
+        "格拉斯哥",
+        "方格子"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "group",
+      "sub_type": "concept",
       "source_count": "1",
       "evidence_status": "source_backed",
-      "description": "1896 年前后在格拉斯哥形成的设计团体，成员为马金托什、麦克唐纳姐妹（Margaret & Frances Macdonald）与麦克奈尔（J. Herbert McNair）。",
+      "description": "格拉斯哥在 1900 年是最富有的城市之一。格拉斯哥艺术学院 1885 年在纽伯瑞主持下脱离伦敦的公立设计院校体系，成为新艺术中心，其风格被《工作室》编辑怀特称为「格拉斯哥风格」。海外最知名的代表是「格拉斯哥四人」：麦克唐纳姐妹与麦金托什、麦克奈尔。",
       "path": "terms/glasgow-four.md",
       "primary_domain": "industrial-design-theory-and-practice",
       "secondary_domains": [],
       "primary_dimension": "C",
-      "primary_theme": "C.1",
+      "primary_theme": "C.3",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
         {
-          "topic": "topics/c1-4-arts-and-crafts-art-nouveau.md",
+          "topic": "c3-13-art-nouveau.md",
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "作为团体条目，个体成就归入马金托什。"
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:good-design-ten-principles",
@@ -12096,6 +12128,39 @@
       "topic_memberships": [
         {
           "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:guimard-metro",
+      "title": "吉玛德的地铁入口",
+      "name_en": "Guimard's Paris Metro entrances",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "吉玛德",
+        "地铁",
+        "模块化预制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1895 年赴比利时结识霍塔，对吉玛德把鞭条线用作主要装饰主题意义重大。1900–1913 年间他为巴黎地铁公司设计入口：一套用铸铁、瓷和玻璃制成的模块化预制构件，被组合成超过 140 个不同出口，安装在城市不同地点；有的用铁与玻璃顶板覆盖，有的只是呈植物般韧性的巨大铁制拱形茎。",
+      "path": "terms/guimard-metro.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
           "role": "term_anchor"
         }
       ],
@@ -13510,6 +13575,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:jugendstil-magazine",
+      "title": "《青年》与青年风格的命名",
+      "name_en": "Jugend and the naming of Jugendstil",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "青年风格",
+        "期刊",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国的新艺术被称为「青年风格」，名字取自 1896 年首次出版于慕尼黑的文学杂志《青年》。该刊由赫斯创办并编辑，内容奉献给艺术与文学中的新动向及自然崇拜等精神性主题；每期封面都要更换，允许艺术家设计与之相配的新报头。主要插图师包括克里斯坦森、保罗、伯恩斯、艾克曼、雷曼施密特与潘考克，他们同时活跃于装饰艺术。",
+      "path": "terms/jugendstil-magazine.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:jugendstil",
       "title": "青年风格",
       "name_en": "Jugendstil",
@@ -14487,6 +14585,39 @@
         }
       ],
       "hierarchy_scope_note": "与城市车同处 21 世纪，代表相反的市场判断。"
+    },
+    {
+      "id": "terms:mucha-poster",
+      "title": "穆夏与莎拉·伯恩哈特海报",
+      "name_en": "Mucha and the Bernhardt posters",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "穆夏",
+        "海报",
+        "石印"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "穆夏（1860–1939）1888 年到巴黎，1894 年因美国女演员莎拉·伯恩哈特委托为《吉斯蒙达》作海报而获得突破，此后成为她的主要设计师。这些海报往往长而窄，每幅都以身着主角服装的伯恩哈特为特色，字体与画面有恰到好处的区分。他标志性的图画是一个美丽的梦幻女性，常穿轻柔衣服，被成功用于啤酒、烟纸等商业客户。",
+      "path": "terms/mucha-poster.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:mukayu-no-sato",
@@ -16889,6 +17020,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:tassel-house",
+      "title": "霍塔与塔赛尔公馆",
+      "name_en": "Victor Horta and the Hotel Tassel",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "霍塔",
+        "铁",
+        "一体化室内"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "霍塔在新艺术中的地位，很大程度来自他把鞭形线从植物世界转化为曲线优美的铁支架。他为比利时工人阶级做过不少家居设计，而布鲁塞尔的塔赛尔公馆是其中最常被提及的作品：鞭形线不只在铁栏杆上，也在从一楼到二楼的弧形楼梯、灯具甚至天窗彩绘玻璃上，构成一体化的室内。",
+      "path": "terms/tassel-house.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:teotihuacan-molds",
       "title": "特奥蒂瓦坎的模具陶器",
       "name_en": "Teotihuacan mould-made pottery",
@@ -17079,6 +17243,39 @@
       "topic_memberships": [
         {
           "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:tiffany-favrile",
+      "title": "蒂芙尼与法夫赖尔玻璃",
+      "name_en": "Tiffany and favrile glass",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "蒂芙尼",
+        "玻璃",
+        "美国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "新艺术对美国几乎没有影响，美国人更着迷于老欧洲。作为对英国艺术与手工艺运动的美国回应，斯迪克里创造了传教士风格家具；而宾在《工匠》1903 年一期的回复中宣布，美国是「未来艺术最闪耀花朵的注定土壤」。蒂芙尼从画家起步，1881 年获得发光玻璃专利，受 1893 年哥伦比亚世纪博览会成功鼓励，开始生产他命名为「法夫赖尔玻璃」的吹制玻璃。",
+      "path": "terms/tiffany-favrile.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
           "role": "term_anchor"
         }
       ],
@@ -17386,6 +17583,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:van-de-velde-line",
+      "title": "凡·德·维尔德：「线是一种力量」",
+      "name_en": "Henry van de Velde: line as force",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "凡·德·维尔德",
+        "线",
+        "居住的房子"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "凡·德·维尔德（1863–1957）最初是画家，后转向建筑与应用艺术；与瑟瑞-博威一样深受拉斯金和莫里斯影响，也是社会主义者。他 1894 年在演讲《为艺术清理道路》中提出「功用自身就能够使美再生」。他喜爱抽象的线，相信线应是对象结构中不可缺少的一部分，而不是外部的装饰——「线是一种力量」，1893 年的扶手椅即以此呈现。",
+      "path": "terms/van-de-velde-line.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:venetian-arsenal",
@@ -17754,6 +17984,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:werkstatten-munich",
+      "title": "慕尼黑工作室联合会",
+      "name_en": "the Vereinigte Werkstätten für Kunst im Handwerk",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "工作室联合会",
+        "批量",
+        "民族主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1897 年慕尼黑「玻璃宫」应用艺术展之后，奥布里斯特、恩代尔、伯恩斯、潘考克、保罗与瑞莫施密特等人成立「手工艺术工作室联合会」。目的既是经济的也是民族主义的：希望以批量化产品把新装饰艺术带给大众，同时把新东西当作与充斥德国市场的国外流行产品的战斗。",
+      "path": "terms/werkstatten-munich.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:whiplash-curve",
       "title": "鞭痕曲线",
       "name_en": "Whiplash Curve",
@@ -17785,6 +18048,39 @@
         }
       ],
       "hierarchy_scope_note": "作为形式术语，不上升为风格定义。"
+    },
+    {
+      "id": "terms:wiener-werkstatte",
+      "title": "维也纳工作室与「格子架」",
+      "name_en": "the Wiener Werkstätte and Gitterwerk",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "维也纳工作室",
+        "霍夫曼",
+        "方块"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "维也纳分离派 1897 年由克里姆特领导成立，格言是「每个时代有它自己的艺术，艺术有它的自由」。霍夫曼与穆萨 1903 年与富商威尔恩多佛创建「维也纳工作室」，产品包括书籍装帧、纺织品、皮革、家具、金属、搪瓷、珠宝与服装，并设展示间向公众出售。",
+      "path": "terms/wiener-werkstatte.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:work-environment",
@@ -24758,6 +25054,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:art-nouveau-as-modernity",
+      "target": "terms:ruskin-gothic-labour",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:art-nouveau",
       "target": "terms:vienna-secession",
       "relation_type": "contains",
@@ -25694,6 +25999,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:glasgow-four",
+      "target": "terms:kelmscott-golden",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:good-design-ten-principles",
       "target": "persons:dieter-rams",
       "relation_type": "introduced_by",
@@ -25768,6 +26082,15 @@
     {
       "source": "terms:guild-system",
       "target": "terms:cathedral-building-team",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:guimard-metro",
+      "target": "terms:eiffel-tower",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -26360,6 +26683,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:jugendstil-magazine",
+      "target": "terms:illustrated-london-news",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:jugendstil",
       "target": "terms:art-nouveau",
       "relation_type": "part_of",
@@ -26713,6 +27045,15 @@
     {
       "source": "terms:mpv",
       "target": "terms:city-car",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mucha-poster",
+      "target": "terms:cheret-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27737,6 +28078,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:tassel-house",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:teotihuacan-molds",
       "target": "terms:potters-wheel",
       "relation_type": "related_to",
@@ -27775,6 +28125,15 @@
     {
       "source": "terms:three-age-system",
       "target": "terms:stone-tool-five-modes",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:tiffany-favrile",
+      "target": "terms:american-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27962,6 +28321,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:van-de-velde-line",
+      "target": "terms:morris-company",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:venetian-arsenal",
       "target": "terms:guild-system",
       "relation_type": "related_to",
@@ -28036,6 +28404,24 @@
     {
       "source": "terms:wedgwood-machine-workers",
       "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:werkstatten-munich",
+      "target": "terms:ashbee-guild",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wiener-werkstatte",
+      "target": "terms:liberty-cymric",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30143,6 +30529,19 @@
         "path": "topics/c3-12-exhibition-age-continental-europe.md"
       },
       {
+        "id": "c3-13-art-nouveau",
+        "code": "c3-13-art-nouveau",
+        "title": "新艺术：装饰作为现代性的第一次展现",
+        "name_en": "Art Nouveau: Ornament as the First Appearance of Modernity",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-13-art-nouveau.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -30407,31 +30806,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 607,
-    "total_links": 994,
-    "relation_index_total": 3242,
-    "skipped_non_unit_relations": 2248,
+    "total_nodes": 616,
+    "total_links": 1004,
+    "relation_index_total": 3280,
+    "skipped_non_unit_relations": 2276,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 285,
+      "term": 294,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 607,
-      "dimension_assigned": 607,
-      "theme_assigned": 607,
-      "topic_assigned": 607
+      "domain_assigned": 616,
+      "dimension_assigned": 616,
+      "theme_assigned": 616,
+      "topic_assigned": 616
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 48
+      "topics": 49
     }
   }
 }

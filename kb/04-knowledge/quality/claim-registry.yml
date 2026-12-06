@@ -1,4 +1,4 @@
-# total: 316
+# total: 326
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -4749,6 +4749,156 @@
     - "04-knowledge/units/terms/didot-greek-type.md"
   attachment: topic
   topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-art-nouveau-as-modernity
+  claim_type: interpretive_claim
+  statement_zh: "新艺术无统一风格，只有「做自己时代的主宰」这一共同承诺，因而成为文化现代性的早期表现。"
+  statement_en: "Art Nouveau shared a commitment to contemporaneity rather than a style."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p319"
+  supported_by:
+    - "04-knowledge/units/terms/art-nouveau-as-modernity.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tassel-house
+  claim_type: interpretive_claim
+  statement_zh: "塔赛尔公馆以鞭形线统合铁、楼梯与天窗，来源是象征主义而非英国材料论。"
+  statement_en: "Horta's Tassel House drew its iron tendrils from Symbolism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p321"
+  supported_by:
+    - "04-knowledge/units/terms/tassel-house.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-van-de-velde-line
+  claim_type: interpretive_claim
+  statement_zh: "凡·德·维尔德把线规定为结构要素，并以「居住的房子」统合房子与全部陈设。"
+  statement_en: "Van de Velde made line structural and the house a total work."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p322"
+  supported_by:
+    - "04-knowledge/units/terms/van-de-velde-line.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-guimard-metro
+  claim_type: interpretive_claim
+  statement_zh: "吉玛德以模块化预制件造出 140 多个地铁入口，把装饰推到城市公共物件尺度。"
+  statement_en: "Guimard's modular entrances carried ornament into public urban furniture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p329"
+  supported_by:
+    - "04-knowledge/units/terms/guimard-metro.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mucha-poster
+  claim_type: interpretive_claim
+  statement_zh: "穆夏把海报做成可识别形象，并以图案书使之可复制，商业化反过来瓦解了新艺术的原则。"
+  statement_en: "Mucha's pattern books made Art Nouveau reproducible and dissolved its principles."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p332"
+  supported_by:
+    - "04-knowledge/units/terms/mucha-poster.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-glasgow-four
+  claim_type: interpretive_claim
+  statement_zh: "麦金托什让装饰严格从属于结构，格拉斯哥风格的生命周期被有限市场终结。"
+  statement_en: "Mackintosh subordinated ornament to structure; a narrow market ended the style."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p338"
+  supported_by:
+    - "04-knowledge/units/terms/glasgow-four.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jugendstil-magazine
+  claim_type: interpretive_claim
+  statement_zh: "《青年》以每期更换封面与报头形成生产机制，其字体经铸造厂商品化。"
+  statement_en: "Jugend's rotating covers industrialized graphic design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p340"
+  supported_by:
+    - "04-knowledge/units/terms/jugendstil-magazine.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-werkstatten-munich
+  claim_type: interpretive_claim
+  statement_zh: "慕尼黑工作室联合会以「手工或机器皆可」的工业规模争取中产市场。"
+  statement_en: "The Munich Werkstätten pursued the middle-class market at industrial scale."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p344"
+  supported_by:
+    - "04-knowledge/units/terms/werkstatten-munich.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wiener-werkstatte
+  claim_type: interpretive_claim
+  statement_zh: "维也纳工作室以格子架形成产品语言，以大师作坊保护工匠，服务精英客户。"
+  statement_en: "The Wiener Werkstätte served an elite with a workshop of masters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p349"
+  supported_by:
+    - "04-knowledge/units/terms/wiener-werkstatte.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tiffany-favrile
+  claim_type: interpretive_claim
+  statement_zh: "蒂芙尼以专利玻璃与工作室系列化生产接近「平价之美」的目标。"
+  statement_en: "Tiffany approached affordable beauty through patents and workshop series."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p364"
+  supported_by:
+    - "04-knowledge/units/terms/tiffany-favrile.md"
+  attachment: topic
+  topic_ref: "c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
