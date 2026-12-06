@@ -1,0 +1,50 @@
+{
+  "doc_id": "2026-world-design-history",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-world-design-history/reading-notes.md",
+      "sha256": "sha256:e7ca3c51c759484f44bc76a3f042ff331d049bae2736dfe08b0eabd99bce7b5e"
+    }
+  ],
+  "input_fingerprint": "sha256:d491694a124bec6ddc4374a8cf94b2a33b4c4c7878032ec6f2d25edebbfff8a6",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-world-design-history/reading-notes.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 17,
+    "source_blocks_reviewed": 17,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 42,
+    "scope_lines_reviewed": 42
+  },
+  "counts": {
+    "semantic_units": 15,
+    "candidates": 10
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "MainAgent",
+    "reviewed_at": "2026-12-06",
+    "source_version": "sha256:d491694a124bec6ddc4374a8cf94b2a33b4c4c7878032ec6f2d25edebbfff8a6",
+    "omission_count": 2,
+    "acceptance_boundary": "主编序、作者序、总论、第 1 章（书内 p010–p039）逐页读过；10 个单元逐条回原文比对引文与印刷页码，两轮自审 10/10 命中。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段的分布地域未逐条入笔记。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:251a1013a172c642c1330d89ac3051f6d514176e8c39408f2d4535b0f2b7a92b",
+    "semantic-units.jsonl": "sha256:7f58e72aa64671f930eaa261fd7ad6d50fa717ffe42295ff545f7bc9d157c543",
+    "candidate-ledger.jsonl": "sha256:4afb65bca77272c6b27a5d661ea9e25db5f31e80a4870015fa75f29ab6f31f8d",
+    "summary.md": "sha256:025b7815dd2ca4bfcb127fa542b913a4fa1a94f026c64879b54de88c7d0aad8b"
+  },
+  "created_at": "2026-12-06",
+  "updated_at": "2026-12-06"
+}

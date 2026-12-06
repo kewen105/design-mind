@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 2784
-# sources: {'inferred_by_rule': 1014, 'explicit': 1770}
+# total: 2835
+# sources: {'inferred_by_rule': 1034, 'explicit': 1801}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -6848,6 +6848,42 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/design-history-society.md
+  source_type: institution
+  target: terms/world-design-history-scope.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 学科建制使世界设计史的写作成为可能，书中作为学术史背景
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-design-history-society-1976
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-society.md
+  source_type: institution
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-society.md
+  source_type: institution
+  target: structure/topics/c3-2-writing-world-design-history.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/design-research-unit.md
   source_type: institution
   target: events/festival-of-britain-1951.md
@@ -12569,6 +12605,42 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/acheulean-industry.md
+  source_type: term
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 阿舍利工业是五阶段序列中的 Mode 2
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-acheulean-mode2
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/acheulean-industry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/acheulean-industry.md
+  source_type: term
+  target: structure/topics/c3-1-prehistoric-tools-and-craft.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/adjustable-range.md
   source_type: term
   target: terms/percentile.md
@@ -13922,6 +13994,56 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/design-as-use-bound.md
+  source_type: term
+  target: terms/design-lowercase-uppercase.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同一写作口径的两个面：d/D 区分给出范围，使用判据给出边界
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-design-use-criterion
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-as-use-bound.md
+  source_type: term
+  target: terms/world-design-history-scope.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 判据服务于「设计如何运行」的提问方式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wdh-scope-method
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-as-use-bound.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-as-use-bound.md
+  source_type: term
+  target: structure/topics/c3-2-writing-world-design-history.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/design-classification.md
   source_type: term
   target: structure/themes/a1-functionalism.md
@@ -14008,6 +14130,28 @@
 - source: terms/design-ergonomics-principles.md
   source_type: term
   target: structure/topics/d3-2-ergonomics-analysis-elements.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-lowercase-uppercase.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-lowercase-uppercase.md
+  source_type: term
+  target: structure/topics/c3-2-writing-world-design-history.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -16185,6 +16329,42 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/jomon-pottery.md
+  source_type: term
+  target: terms/prehistoric-cave-art.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同为工具制造之外的两类早期造物：容器与图像
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jomon-pottery
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jomon-pottery.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jomon-pottery.md
+  source_type: term
+  target: structure/topics/c3-1-prehistoric-tools-and-craft.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/jugendstil.md
   source_type: term
   target: terms/art-nouveau.md
@@ -17252,6 +17432,42 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/oldowan-industry.md
+  source_type: term
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 奥杜韦工业是五阶段序列中的 Mode 1
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-oldowan-mode1
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/oldowan-industry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/oldowan-industry.md
+  source_type: term
+  target: structure/topics/c3-1-prehistoric-tools-and-craft.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/operation-psychology-five-steps.md
   source_type: term
   target: terms/human-machine-interface.md
@@ -17812,6 +18028,42 @@
   claim_id: c-d3-observation-limits
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/prehistoric-cave-art.md
+  source_type: term
+  target: terms/jomon-pottery.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 图像与容器并置，说明早期造物不限于工具
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cave-art-reading
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/prehistoric-cave-art.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/prehistoric-cave-art.md
+  source_type: term
+  target: structure/topics/c3-1-prehistoric-tools-and-craft.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/premodern-design.md
@@ -18596,6 +18848,56 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/stone-tool-five-modes.md
+  source_type: term
+  target: terms/oldowan-industry.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: Mode 1 的具体工业
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-oldowan-mode1
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/stone-tool-five-modes.md
+  source_type: term
+  target: terms/acheulean-industry.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: Mode 2 的具体工业
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-acheulean-mode2
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/stone-tool-five-modes.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stone-tool-five-modes.md
+  source_type: term
+  target: structure/topics/c3-1-prehistoric-tools-and-craft.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/streamlined-design.md
   source_type: term
   target: persons/raymond-loewy.md
@@ -18902,6 +19204,42 @@
 - source: terms/thermal-environment.md
   source_type: term
   target: structure/topics/d3-2-ergonomics-analysis-elements.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 两种分期互为参照：三时代按材料，五阶段按技术特征
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-three-age-system
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: structure/topics/c3-1-prehistoric-tools-and-craft.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -19694,6 +20032,20 @@
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/world-design-history-scope.md
+  source_type: term
+  target: terms/design-lowercase-uppercase.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 范围定义承接作者序的 d/D 区分
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wdh-scope-method
+  confidence: medium
+  relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/world-rational-value.md
@@ -33174,6 +33526,266 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/design-lowercase-uppercase.md
+  source_type: term
+  target: claim/c-design-lowercase-uppercase
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-design-lowercase-uppercase -> terms/design-lowercase-uppercase.md'
+  evidence_ref: &id209
+    doc_id: 2026-world-design-history
+    source_span: 书内 p013
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-design-lowercase-uppercase
+  source_type: claim
+  target: terms/design-lowercase-uppercase.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-design-lowercase-uppercase -> terms/design-lowercase-uppercase.md'
+  evidence_ref: *id209
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/world-design-history-scope.md
+  source_type: term
+  target: claim/c-wdh-scope-method
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-wdh-scope-method -> terms/world-design-history-scope.md'
+  evidence_ref: &id210
+    doc_id: 2026-world-design-history
+    source_span: 书内 p016
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-wdh-scope-method
+  source_type: claim
+  target: terms/world-design-history-scope.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-wdh-scope-method -> terms/world-design-history-scope.md'
+  evidence_ref: *id210
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-as-use-bound.md
+  source_type: term
+  target: claim/c-design-use-criterion
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-design-use-criterion -> terms/design-as-use-bound.md'
+  evidence_ref: &id211
+    doc_id: 2026-world-design-history
+    source_span: 书内 p017
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-design-use-criterion
+  source_type: claim
+  target: terms/design-as-use-bound.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-design-use-criterion -> terms/design-as-use-bound.md'
+  evidence_ref: *id211
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-society.md
+  source_type: institution
+  target: claim/c-design-history-society-1976
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-design-history-society-1976 -> institutions/design-history-society.md'
+  evidence_ref: &id212
+    doc_id: 2026-world-design-history
+    source_span: 书内 p018
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-design-history-society-1976
+  source_type: claim
+  target: institutions/design-history-society.md
+  target_type: institution
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-design-history-society-1976 -> institutions/design-history-society.md'
+  evidence_ref: *id212
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/oldowan-industry.md
+  source_type: term
+  target: claim/c-oldowan-mode1
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-oldowan-mode1 -> terms/oldowan-industry.md'
+  evidence_ref: &id213
+    doc_id: 2026-world-design-history
+    source_span: 书内 p034
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-oldowan-mode1
+  source_type: claim
+  target: terms/oldowan-industry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-oldowan-mode1 -> terms/oldowan-industry.md'
+  evidence_ref: *id213
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/acheulean-industry.md
+  source_type: term
+  target: claim/c-acheulean-mode2
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-acheulean-mode2 -> terms/acheulean-industry.md'
+  evidence_ref: &id214
+    doc_id: 2026-world-design-history
+    source_span: 书内 p034
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-acheulean-mode2
+  source_type: claim
+  target: terms/acheulean-industry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-acheulean-mode2 -> terms/acheulean-industry.md'
+  evidence_ref: *id214
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stone-tool-five-modes.md
+  source_type: term
+  target: claim/c-five-modes-sequence
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-five-modes-sequence -> terms/stone-tool-five-modes.md'
+  evidence_ref: &id215
+    doc_id: 2026-world-design-history
+    source_span: 书内 p036
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-five-modes-sequence
+  source_type: claim
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-five-modes-sequence -> terms/stone-tool-five-modes.md'
+  evidence_ref: *id215
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: claim/c-three-age-system
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-three-age-system -> terms/three-age-system.md'
+  evidence_ref: &id216
+    doc_id: 2026-world-design-history
+    source_span: 书内 p036–p037
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-three-age-system
+  source_type: claim
+  target: terms/three-age-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-three-age-system -> terms/three-age-system.md'
+  evidence_ref: *id216
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jomon-pottery.md
+  source_type: term
+  target: claim/c-jomon-pottery
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jomon-pottery -> terms/jomon-pottery.md'
+  evidence_ref: &id217
+    doc_id: 2026-world-design-history
+    source_span: 书内 p038
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jomon-pottery
+  source_type: claim
+  target: terms/jomon-pottery.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jomon-pottery -> terms/jomon-pottery.md'
+  evidence_ref: *id217
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/prehistoric-cave-art.md
+  source_type: term
+  target: claim/c-cave-art-reading
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cave-art-reading -> terms/prehistoric-cave-art.md'
+  evidence_ref: &id218
+    doc_id: 2026-world-design-history
+    source_span: 书内 p039
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cave-art-reading
+  source_type: claim
+  target: terms/prehistoric-cave-art.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cave-art-reading -> terms/prehistoric-cave-art.md'
+  evidence_ref: *id218
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/ideo.md
   source_type: institution
   target: persons/bill-moggridge.md
@@ -34556,6 +35168,34 @@
   evidence: ''
   evidence_ref: null
   claim_id: c11-sweden-welfare-ikea
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/oldowan-industry.md
+  source_type: term
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-oldowan-mode1
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/acheulean-industry.md
+  source_type: term
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-acheulean-mode2
   confidence: medium
   relation_source: inferred_by_rule
   bidirectional_required: true

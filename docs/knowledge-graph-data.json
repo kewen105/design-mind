@@ -1271,6 +1271,37 @@
       "hierarchy_scope_note": "与 1946 年「英国能做到」、1951 年英国节构成战后设计制度链。"
     },
     {
+      "id": "institutions:design-history-society",
+      "title": "设计史学会",
+      "name_en": "Design History Society",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "设计史学会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "academic_society",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1976 年在英国成立的设计史学术团体。作者把它作为设计史「成为一门学科」的制度标志：此前只有佩夫斯纳、吉迪翁式的专题著作，没有学科建制。",
+      "path": "institutions/design-history-society.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-2-writing-world-design-history.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "institutions:design-research-unit",
       "title": "设计研究部",
       "name_en": "Design Research Unit",
@@ -8459,6 +8490,37 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:acheulean-industry",
+      "title": "阿舍利文化（Mode 2）",
+      "name_en": "Acheulean industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "阿舍利文化（Mode 2）"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "lithic_industry",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥杜韦之后的新式石器工业，约 170 万年前开始扩散到非洲、亚洲与欧洲大部分地区；名称来自法国亚眠郊外的圣阿舍利，19 世纪在那里发现样品。",
+      "path": "terms/acheulean-industry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:adjustable-range",
       "title": "可调尺寸的调节范围",
       "name_en": "Adjustment Range",
@@ -9581,6 +9643,37 @@
       "hierarchy_scope_note": "定义锚点留在 A.1；其延伸（从生活中发现新问题）与 C.1、D 有交叉，暂不展开。"
     },
     {
+      "id": "terms:design-as-use-bound",
+      "title": "设计必须被使用",
+      "name_en": "design is defined by use",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计必须被使用"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "criterion",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作者给出的设计判据：一件人工制品或设计过程的产物，要被认定为设计，必须「高于其本身所承载的意义」——即它总是被人们用于特定目的。",
+      "path": "terms/design-as-use-bound.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-2-writing-world-design-history.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:design-classification",
       "title": "设计的分类与范畴",
       "name_en": "design categories",
@@ -9676,6 +9769,37 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:design-lowercase-uppercase",
+      "title": "小写 d 的设计与大写 D 的设计",
+      "name_en": "design (lowercase) / Design (uppercase)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "小写 d 的设计与大写 D 的设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "definition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林为写一部从人类起源讲起的设计史，刻意在两类「设计」之间划界：小写 d 的设计指人类为满足需求所创造的一切事物；大写 D 的设计指与工业革命相关的构思、制作实践。",
+      "path": "terms/design-lowercase-uppercase.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-2-writing-world-design-history.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:design-philosophy",
@@ -11476,6 +11600,37 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:jomon-pottery",
+      "title": "绳文陶器",
+      "name_en": "Jomon pottery",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "绳文陶器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "craft",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本绳文时代（约公元前 12000–前 300 年）的陶器，被普遍视为世界上最古老的陶器之一。书中以它说明「器皿」与「工具」在设计上的分野。",
+      "path": "terms/jomon-pottery.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:jugendstil",
       "title": "青年风格",
       "name_en": "Jugendstil",
@@ -12396,6 +12551,37 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:oldowan-industry",
+      "title": "奥杜韦文化（Mode 1）",
+      "name_en": "Oldowan industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奥杜韦文化（Mode 1）"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "lithic_industry",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与能人及东非直立人等相关的早期石器工业，考古学上称奥杜韦文化，得名于坦桑尼亚奥杜韦峡谷——路易斯·利基 1930 年代在那里发现第一批此类工具。现亦按「Mode 1」称呼，以便与后续 Mode 2–5 序列区分。",
+      "path": "terms/oldowan-industry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:operation-psychology-five-steps",
       "title": "操作的五心理过程",
       "name_en": "Five Psychological Steps of Operation",
@@ -12817,6 +13003,37 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:prehistoric-cave-art",
+      "title": "史前洞穴与岩画",
+      "name_en": "prehistoric cave and rock art",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "史前洞穴与岩画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "visual_reproduction",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "人类最早的一批图像：洞穴壁画、石刻与少量蜡质浮雕，内容多为鸟、动物与狩猎场景。欧洲旧石器晚期（约公元前 40000–前 10000 年）的拉斯科、阿尔塔米拉等是最受关注的一批。",
+      "path": "terms/prehistoric-cave-art.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:premodern-design",
@@ -13496,6 +13713,37 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:stone-tool-five-modes",
+      "title": "石器五阶段（Mode 1–5）",
+      "name_en": "five modes of stone tool technology",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "石器五阶段（Mode 1–5）"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "考古学描述石器技术演进的五段序列：Mode 1 奥杜韦、Mode 2 阿舍利、Mode 3 莫斯特、Mode 4 奥瑞纳、Mode 5 细石器。书中用它替代「旧石器／中石器／新石器」这类纯时间划分，兼顾技术特征。",
+      "path": "terms/stone-tool-five-modes.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:streamlined-design",
       "title": "流线型设计（Streamlined Design）",
       "name_en": "Streamlined Design",
@@ -13739,6 +13987,37 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:three-age-system",
+      "title": "三时代体系",
+      "name_en": "three-age system",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "三时代体系"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦考古学家托姆森（1788–1865）在 19 世纪初系统总结的史前分期：石器时代、青铜时代、铁器时代。目的是给不同地区、不同时代制造的史前器物建立分类体系。",
+      "path": "terms/three-age-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:trans-high-tech",
@@ -14345,6 +14624,37 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:world-design-history-scope",
+      "title": "世界设计史的范围设定",
+      "name_en": "scope of a world design history",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史的范围设定"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "method",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本书的方法论前提：不对设计做单一界定，而是考察「各种形式的设计在世界各地区一直以来如何运行」，据此把非欧美地区的造物纳入同一叙述。",
+      "path": "terms/world-design-history-scope.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "method_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-2-writing-world-design-history.md",
+          "role": "method_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:world-rational-value",
@@ -18920,6 +19230,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:design-history-society",
+      "target": "terms:world-design-history-scope",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:design-research-unit",
       "target": "events:festival-of-britain-1951",
       "relation_type": "associated_institution",
@@ -20936,6 +21255,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:acheulean-industry",
+      "target": "terms:stone-tool-five-modes",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:adjustable-range",
       "target": "terms:percentile",
       "relation_type": "related_to",
@@ -21425,6 +21753,24 @@
       "source": "terms:de-stijl",
       "target": "works:red-blue-chair",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:design-as-use-bound",
+      "target": "terms:design-lowercase-uppercase",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:design-as-use-bound",
+      "target": "terms:world-design-history-scope",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -22214,6 +22560,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:jomon-pottery",
+      "target": "terms:prehistoric-cave-art",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:jugendstil",
       "target": "terms:art-nouveau",
       "relation_type": "part_of",
@@ -22610,6 +22965,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:oldowan-industry",
+      "target": "terms:stone-tool-five-modes",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:operation-psychology-five-steps",
       "target": "terms:human-machine-interface",
       "relation_type": "related_to",
@@ -22837,6 +23201,15 @@
     {
       "source": "terms:posture-recording",
       "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:prehistoric-cave-art",
+      "target": "terms:jomon-pottery",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23177,6 +23550,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:stone-tool-five-modes",
+      "target": "terms:oldowan-industry",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:stone-tool-five-modes",
+      "target": "terms:acheulean-industry",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:streamlined-design",
       "target": "persons:raymond-loewy",
       "relation_type": "associated_person",
@@ -23287,6 +23678,15 @@
     {
       "source": "terms:thermal-environment",
       "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "terms:stone-tool-five-modes",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23566,6 +23966,15 @@
     {
       "source": "terms:workplace-design",
       "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:world-design-history-scope",
+      "target": "terms:design-lowercase-uppercase",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24842,6 +25251,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:oldowan-industry",
+      "target": "terms:stone-tool-five-modes",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:acheulean-industry",
+      "target": "terms:stone-tool-five-modes",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:coldspot-refrigerator",
       "target": "terms:styling",
       "relation_type": "instantiates",
@@ -25119,6 +25546,19 @@
         "secondary_themes": [],
         "summary": "",
         "path": "themes/c2-japaneseness-edge-and-void.md"
+      },
+      {
+        "id": "c3-world-design-history",
+        "code": "C.3",
+        "title": "世界设计史：从石器到工业化的造物谱系",
+        "name_en": "World Design History: Artifacts from Stone Tools to Industrialisation",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "themes/c3-world-design-history.md"
       },
       {
         "id": "d1-guidance-of-consumption",
@@ -25527,6 +25967,32 @@
         "path": "topics/c2-2-mukayu-and-mature-culture.md"
       },
       {
+        "id": "c3-1-prehistoric-tools-and-craft",
+        "code": "c3-1-prehistoric-tools-and-craft",
+        "title": "史前造物：工具、器皿与图像如何成为设计？",
+        "name_en": "Prehistoric Making: Tools, Vessels and Images as Design",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-1-prehistoric-tools-and-craft.md"
+      },
+      {
+        "id": "c3-2-writing-world-design-history",
+        "code": "c3-2-writing-world-design-history",
+        "title": "如何写一部世界设计史？",
+        "name_en": "How to Write a World Design History",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-2-writing-world-design-history.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -25687,31 +26153,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 497,
-    "total_links": 889,
-    "relation_index_total": 2784,
-    "skipped_non_unit_relations": 1895,
+    "total_nodes": 507,
+    "total_links": 902,
+    "relation_index_total": 2835,
+    "skipped_non_unit_relations": 1933,
     "by_type": {
       "person": 150,
-      "institution": 54,
+      "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 176,
+      "term": 185,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 497,
-      "dimension_assigned": 497,
-      "theme_assigned": 497,
-      "topic_assigned": 497
+      "domain_assigned": 507,
+      "dimension_assigned": 507,
+      "theme_assigned": 507,
+      "topic_assigned": 507
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
-      "themes": 11,
-      "topics": 36
+      "themes": 12,
+      "topics": 38
     }
   }
 }

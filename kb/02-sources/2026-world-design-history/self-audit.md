@@ -1,0 +1,37 @@
+# 世界设计史 · 第1轮自审
+
+规则：每条单元必须能在所声明的书内页码上找到引文原文（去空白后比对，允许 ±1 页的排版位移）。
+
+| 单元 | 声明页码 | 命中 PDF 页 | 结果 | 引文 |
+|---|---|---|---|---|
+| design-lowercase-uppercase | 书内 p013（作者序） | p5 | PASS | 小写字母“d”打头的设计包含了人类所创造的一切用于满足需求的事物 |
+| world-design-history-scope | 书内 p016 | p2 | PASS | 这意味着不能对设计进行单一的定义 |
+| design-as-use-bound | 书内 p017 | p3 | PASS | 人们使用设计的方式对设计史来说是至关重要的 |
+| design-history-society | 书内 p018 | p4 | PASS | 设计史学会于1976年在英国成立 |
+| oldowan-industry | 书内 p034 | p4 | PASS | 该文化得名于坦桑尼亚的奥杜韦峡谷 |
+| acheulean-industry | 书内 p034 | p4 | PASS | 它的名字起源于法国亚眠一个叫圣阿舍利的郊区 |
+| stone-tool-five-modes | 书内 p036 | p6 | PASS | “Mode 5”工具，即一种细石器 |
+| three-age-system | 书内 p036–p037 | p6 | PASS | 于19世纪初系统总结的三个时代之一 |
+| jomon-pottery | 书内 p038 | p8 | PASS | 考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片 |
+| prehistoric-cave-art | 书内 p039 | p9 | PASS | 更准确地说要追溯到大约公元前40000年到公元前10000年 |
+
+通过 10/10。
+
+## 附表：印刷页码核对
+
+印刷页 = 命中 PDF 页 + 文件级 offset（序 +8、总论 +14、第1章 +30，均由已知锚点页确认）。
+
+| 单元 | 声明 | 推算印刷页 | 结果 |
+|---|---|---|---|
+| design-lowercase-uppercase | p013 | p013 | PASS |
+| world-design-history-scope | p016 | p016 | PASS |
+| design-as-use-bound | p017 | p017 | PASS |
+| design-history-society | p018 | p018 | PASS |
+| oldowan-industry | p034 | p034 | PASS |
+| acheulean-industry | p034 | p034 | PASS |
+| stone-tool-five-modes | p036 | p036 | PASS |
+| three-age-system | p036 | p036 | PASS |
+| jomon-pottery | p038 | p038 | PASS |
+| prehistoric-cave-art | p039 | p039 | PASS |
+
+完全一致 10/10。

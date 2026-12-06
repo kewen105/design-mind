@@ -1,5 +1,6 @@
-# total: 208
+# total: 218
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
+# 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
 - claim_id: c-redesign-exhibition-facts
   claim_type: factual_claim
@@ -3129,6 +3130,156 @@
   supported_by:
     - "04-knowledge/units/persons/johannes-gutenberg.md"
   confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-design-lowercase-uppercase
+  claim_type: interpretive_claim
+  statement_zh: "作者以大小写区分两种设计：小写 d 的设计指人类为满足需求创造的一切事物，大写 D 的设计指与工业革命相关的构思与制作实践；本书选择前者，故从人类出现写起而不从 18 世纪后期写起。"
+  statement_en: "Margolin separates design with a lowercase d (everything humans make to meet needs) from Design with a capital D (conception and production tied to the Industrial Revolution); the book adopts the former and therefore begins with the emergence of humans rather than the late 18th century."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p013"
+  supported_by:
+    - "04-knowledge/units/terms/design-lowercase-uppercase.md"
+  attachment: topic
+  topic_ref: "topics/c3-2-writing-world-design-history.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wdh-scope-method
+  claim_type: interpretive_claim
+  statement_zh: "本书的起点问题不是「设计是什么」，而是「各种形式的设计在世界各地区一直以来如何运行」；因此不做单一定义，改看人们为满足日常需求进行物品生产的不同条件，并拒用假定设计之前实践稳定的「准设计（proto-design）」一词。"
+  statement_en: "The book replaces 'what is design' with 'how has design in its various forms operated in different parts of the world', avoids a single definition, and rejects 'proto-design' because it presumes pre-design practice was static."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p016"
+  supported_by:
+    - "04-knowledge/units/terms/world-design-history-scope.md"
+  attachment: topic
+  topic_ref: "topics/c3-2-writing-world-design-history.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-design-use-criterion
+  claim_type: interpretive_claim
+  statement_zh: "本书以「使用」界定设计：人工制品要成为设计，必须高于其本身承载的意义，因为它总被用于特定目的；此判据同时把设计史与重个人艺术家的艺术史、重功能与机械性能的技术史区分开。"
+  statement_en: "Margolin defines design by use: an artifact counts as design because it is always used for a purpose, which separates design history from art history (the individual artist) and the history of technology (function and mechanical performance)."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p017"
+  supported_by:
+    - "04-knowledge/units/terms/design-as-use-bound.md"
+  attachment: topic
+  topic_ref: "topics/c3-2-writing-world-design-history.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-design-history-society-1976
+  claim_type: factual_claim
+  statement_zh: "设计史学科建制的关键节点：1976 年英国成立设计史学会，1983 年美国大学艺术学会设设计史论坛，1999 年巴塞罗那研讨会促成国际设计史与设计研究委员会；期刊《设计问题》创刊于 1984 年，《设计史学报》创刊于 1988 年。"
+  statement_en: "Key dates in the institutionalization of design history: the Design History Society in Britain (1976), the CAA design history forum (1983), the Barcelona meeting that produced ICDHS (1999); Design Issues (1984) and the Journal of Design History (1988)."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p018"
+  supported_by:
+    - "04-knowledge/units/institutions/design-history-society.md"
+  attachment: topic
+  topic_ref: "topics/c3-2-writing-world-design-history.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-oldowan-mode1
+  claim_type: factual_claim
+  statement_zh: "奥杜韦工业得名于坦桑尼亚的奥杜韦峡谷，由利基家族在 1930 年代发现，属石器五阶段中的 Mode 1，以简单打制砾石工具为特征。"
+  statement_en: "The Oldowan industry is named after Olduvai Gorge in Tanzania, discovered by the Leakeys in the 1930s, and constitutes Mode 1 of the five-mode sequence."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p034"
+  supported_by:
+    - "04-knowledge/units/terms/oldowan-industry.md"
+  attachment: relation
+  relation_ref: "04-knowledge/quality/relation-index.yml"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-acheulean-mode2
+  claim_type: factual_claim
+  statement_zh: "阿舍利工业的名字来自法国亚眠的圣阿舍利，属 Mode 2，以心形、锥形、卵形手斧等两面器为标志，由奥杜韦工业发展而来。"
+  statement_en: "The Acheulean is named after Saint-Acheul near Amiens and constitutes Mode 2, marked by bifacial handaxes in heart, pointed and oval forms."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p034"
+  supported_by:
+    - "04-knowledge/units/terms/acheulean-industry.md"
+  attachment: relation
+  relation_ref: "04-knowledge/quality/relation-index.yml"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-five-modes-sequence
+  claim_type: factual_claim
+  statement_zh: "书中以五阶段描述石器技术演进：Mode 1 奥杜韦、Mode 2 阿舍利、Mode 3 莫斯特（勒瓦卢瓦技术）、Mode 4 奥瑞纳、Mode 5 细石器；细石器用于矛尖箭头，与木骨杆结合成复合工具，丹麦候姆皋弓约公元前 9000 年。"
+  statement_en: "Stone tool technology is described in five modes: Oldowan, Acheulean, Mousterian (Levallois), Aurignacian and microlithic; microliths were hafted into composite tools, and the Holmegaard bow dates to about 9000 BCE."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p036"
+  supported_by:
+    - "04-knowledge/units/terms/stone-tool-five-modes.md"
+  attachment: topic
+  topic_ref: "topics/c3-1-prehistoric-tools-and-craft.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-three-age-system
+  claim_type: factual_claim
+  statement_zh: "三时代体系由托姆森（1788–1865）在 19 世纪初总结为石器、青铜、铁三期；威尔逊 1851 年出书把它介绍给英语世界；石器时代再分旧石器（200 万年前–前 10000）、中石器（前 10000–前 7000）、新石器（前 7000–前 2300）。"
+  statement_en: "Thomsen systematized the three-age system (stone, bronze, iron) in the early 19th century; Wilson introduced it to English readers in 1851; the Stone Age divides into Palaeolithic, Mesolithic and Neolithic."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p036–p037"
+  supported_by:
+    - "04-knowledge/units/terms/three-age-system.md"
+  attachment: topic
+  topic_ref: "topics/c3-1-prehistoric-tools-and-craft.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jomon-pottery
+  claim_type: factual_claim
+  statement_zh: "考古学家在中国南部湖南省发掘出 18000 年前的陶器碎片；绳文陶器约公元前 12000 年至公元前 300 年，陶罐作为预先构想的容器，功能数千年不变，代表早期工艺而非工具制造。"
+  statement_en: "Pottery sherds dated to 18,000 years ago were excavated in Hunan; Jomon pottery spans roughly 12000-300 BCE, and the pot as a preconceived container represents early craft rather than tool making."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p038"
+  supported_by:
+    - "04-knowledge/units/terms/jomon-pottery.md"
+  attachment: topic
+  topic_ref: "topics/c3-1-prehistoric-tools-and-craft.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cave-art-reading
+  claim_type: interpretive_claim
+  statement_zh: "欧洲旧石器晚期洞穴壁画与岩画约公元前 40000 年至公元前 10000 年（拉斯科、阿尔塔米拉）；书中否定狩猎巫术与洞穴神殿两种旧说，倾向视为对狩猎观察的描述，并指出岩刻与类文字有联系但过渡并非必然。"
+  statement_en: "Upper Palaeolithic cave art (Lascaux, Altamira) dates to roughly 40000-10000 BCE; the book rejects the hunting-magic and cave-sanctuary readings in favour of depiction of hunting observation, and treats the link between petroglyphs and proto-writing as non-inevitable."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p039"
+  supported_by:
+    - "04-knowledge/units/terms/prehistoric-cave-art.md"
+  attachment: topic
+  topic_ref: "topics/c3-1-prehistoric-tools-and-craft.md"
+  confidence: medium
   consensus: tentative
   created: 2026-12-06
   updated: 2026-12-06

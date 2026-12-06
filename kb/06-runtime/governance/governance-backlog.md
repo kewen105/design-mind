@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-06 14:48
+> Snapshot: 2026-12-06 14:59
 > Structural health: 130/130
-> Knowledge units: 497
+> Knowledge units: 507
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -14,22 +14,22 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-TRANSLATION-INDEX-DRIFT | translation index differs from eligible knowledge units | expected=471, indexed=0 | open |
+| P1-TRANSLATION-INDEX-DRIFT | translation index differs from eligible knowledge units | expected=481, indexed=0 | open |
 | P1-CONTENT-SECTIONS | required content sections missing | 9 files | open |
 
 ## System defects - P2
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-CONTENT-TITLE | title format issue | 463 findings | open |
+| P2-CONTENT-TITLE | title format issue | 470 findings | open |
 | P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 1 findings | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 465 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 497 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 475 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 507 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
