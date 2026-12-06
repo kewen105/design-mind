@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3480
-# sources: {'inferred_by_rule': 1210, 'explicit': 2270}
+# total: 3520
+# sources: {'inferred_by_rule': 1220, 'explicit': 2300}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13086,6 +13086,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/apollinaire-calligramme.md
+  source_type: term
+  target: terms/five-designer-types.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 诗人作为设计者
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-apollinaire-calligramme
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/apollinaire-calligramme.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/ard-plough.md
   source_type: term
   target: terms/ubaid-culture.md
@@ -14913,6 +14938,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/czech-cubism-pud.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 切面装饰与标准化路线的对立
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-czech-cubism-pud
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-cubism-pud.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/danish-modern.md
   source_type: term
   target: persons/borge-mogensen.md
@@ -15477,6 +15527,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/dresser-art-botanist.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/duchamp-readymade.md
+  source_type: term
+  target: terms/crystal-palace.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 展示语境决定物的意义
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-duchamp-readymade
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/duchamp-readymade.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -18517,6 +18592,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/kirchner-bruecke-manifesto.md
+  source_type: term
+  target: terms/arts-and-crafts-movement.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 木版画复兴的手工艺脉络
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kirchner-bruecke-manifesto
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kirchner-bruecke-manifesto.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/kismos-chair.md
   source_type: term
   target: terms/egyptian-folding-stool.md
@@ -18593,6 +18693,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/krupp-cannon.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lewis-blast.md
+  source_type: term
+  target: terms/london-underground-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 英国平面传统的两端
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-lewis-blast
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lewis-blast.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -18839,6 +18964,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/mallarme-un-coup-de-des.md
+  source_type: term
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 活字排版的页面空间传统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mallarme-un-coup-de-des
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mallarme-un-coup-de-des.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/management-of-constraints.md
   source_type: term
   target: persons/dino-dini.md
@@ -18890,6 +19040,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/maori-craft.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/marinetti-free-words.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 自由词与实情招贴的版面竞争
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-marinetti-free-words
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/marinetti-free-words.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -20392,6 +20567,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/picasso-collage.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 片段化语法的两条路径
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-picasso-collage
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/picasso-collage.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/pictorial-modernism.md
   source_type: term
   target: persons/a-m-cassandre.md
@@ -21662,6 +21862,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/russian-futurist-book.md
+  source_type: term
+  target: terms/arts-and-crafts-movement.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 手工书对手工传统的激进回收
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-russian-futurist-book
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/russian-futurist-book.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/sachplakat.md
   source_type: term
   target: terms/cheret-poster.md
@@ -22241,6 +22466,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/song-paper-money.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sonia-delaunay-transsiberien.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 色彩的同时对比进入商业图像
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-sonia-delaunay-transsiberien
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sonia-delaunay-transsiberien.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -41968,6 +42218,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-self-service-store -> terms/self-service-store.md'
   evidence_ref: *id376
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mallarme-un-coup-de-des.md
+  source_type: term
+  target: claim/c-mallarme-un-coup-de-des
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mallarme-un-coup-de-des -> terms/mallarme-un-coup-de-des.md'
+  evidence_ref: &id377
+    doc_id: 2026-world-design-history
+    source_span: 书内 p587
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mallarme-un-coup-de-des
+  source_type: claim
+  target: terms/mallarme-un-coup-de-des.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mallarme-un-coup-de-des -> terms/mallarme-un-coup-de-des.md'
+  evidence_ref: *id377
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kirchner-bruecke-manifesto.md
+  source_type: term
+  target: claim/c-kirchner-bruecke-manifesto
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kirchner-bruecke-manifesto -> terms/kirchner-bruecke-manifesto.md'
+  evidence_ref: &id378
+    doc_id: 2026-world-design-history
+    source_span: 书内 p589
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kirchner-bruecke-manifesto
+  source_type: claim
+  target: terms/kirchner-bruecke-manifesto.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kirchner-bruecke-manifesto -> terms/kirchner-bruecke-manifesto.md'
+  evidence_ref: *id378
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/picasso-collage.md
+  source_type: term
+  target: claim/c-picasso-collage
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-picasso-collage -> terms/picasso-collage.md'
+  evidence_ref: &id379
+    doc_id: 2026-world-design-history
+    source_span: 书内 p591
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-picasso-collage
+  source_type: claim
+  target: terms/picasso-collage.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-picasso-collage -> terms/picasso-collage.md'
+  evidence_ref: *id379
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sonia-delaunay-transsiberien.md
+  source_type: term
+  target: claim/c-sonia-delaunay-transsiberien
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-sonia-delaunay-transsiberien -> terms/sonia-delaunay-transsiberien.md'
+  evidence_ref: &id380
+    doc_id: 2026-world-design-history
+    source_span: 书内 p593
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-sonia-delaunay-transsiberien
+  source_type: claim
+  target: terms/sonia-delaunay-transsiberien.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-sonia-delaunay-transsiberien -> terms/sonia-delaunay-transsiberien.md'
+  evidence_ref: *id380
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/apollinaire-calligramme.md
+  source_type: term
+  target: claim/c-apollinaire-calligramme
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-apollinaire-calligramme -> terms/apollinaire-calligramme.md'
+  evidence_ref: &id381
+    doc_id: 2026-world-design-history
+    source_span: 书内 p594
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-apollinaire-calligramme
+  source_type: claim
+  target: terms/apollinaire-calligramme.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-apollinaire-calligramme -> terms/apollinaire-calligramme.md'
+  evidence_ref: *id381
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-cubism-pud.md
+  source_type: term
+  target: claim/c-czech-cubism-pud
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-czech-cubism-pud -> terms/czech-cubism-pud.md'
+  evidence_ref: &id382
+    doc_id: 2026-world-design-history
+    source_span: 书内 p595
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-czech-cubism-pud
+  source_type: claim
+  target: terms/czech-cubism-pud.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-czech-cubism-pud -> terms/czech-cubism-pud.md'
+  evidence_ref: *id382
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/marinetti-free-words.md
+  source_type: term
+  target: claim/c-marinetti-free-words
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-marinetti-free-words -> terms/marinetti-free-words.md'
+  evidence_ref: &id383
+    doc_id: 2026-world-design-history
+    source_span: 书内 p599
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-marinetti-free-words
+  source_type: claim
+  target: terms/marinetti-free-words.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-marinetti-free-words -> terms/marinetti-free-words.md'
+  evidence_ref: *id383
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/russian-futurist-book.md
+  source_type: term
+  target: claim/c-russian-futurist-book
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-russian-futurist-book -> terms/russian-futurist-book.md'
+  evidence_ref: &id384
+    doc_id: 2026-world-design-history
+    source_span: 书内 p603
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-russian-futurist-book
+  source_type: claim
+  target: terms/russian-futurist-book.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-russian-futurist-book -> terms/russian-futurist-book.md'
+  evidence_ref: *id384
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lewis-blast.md
+  source_type: term
+  target: claim/c-lewis-blast
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-lewis-blast -> terms/lewis-blast.md'
+  evidence_ref: &id385
+    doc_id: 2026-world-design-history
+    source_span: 书内 p605
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-lewis-blast
+  source_type: claim
+  target: terms/lewis-blast.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-lewis-blast -> terms/lewis-blast.md'
+  evidence_ref: *id385
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/duchamp-readymade.md
+  source_type: term
+  target: claim/c-duchamp-readymade
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-duchamp-readymade -> terms/duchamp-readymade.md'
+  evidence_ref: &id386
+    doc_id: 2026-world-design-history
+    source_span: 书内 p608
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-duchamp-readymade
+  source_type: claim
+  target: terms/duchamp-readymade.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-duchamp-readymade -> terms/duchamp-readymade.md'
+  evidence_ref: *id386
   confidence: high
   relation_source: explicit
   bidirectional_required: false

@@ -324,3 +324,20 @@
 | self-service-store | p572 | 572 | 46 | PASS |
 
 一致 10/10。
+
+## 第18章 先锋派的艺术与文学（1897—1918） 自审（书内 = PDF + 584）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| mallarme-un-coup-de-des | p587 | 587 | 3 | PASS |
+| kirchner-bruecke-manifesto | p589 | 589 | 5 | PASS |
+| picasso-collage | p591 | 591 | 7 | PASS |
+| sonia-delaunay-transsiberien | p593 | 593 | 9 | PASS |
+| apollinaire-calligramme | p594 | 594 | 10 | PASS |
+| czech-cubism-pud | p595 | 595 | 11 | PASS |
+| marinetti-free-words | p599 | 599 | 15 | PASS |
+| russian-futurist-book | p603 | 603 | 19 | PASS |
+| lewis-blast | p605 | 605 | 21 | PASS |
+| duchamp-readymade | p609 | 609 | 25 | PASS |
+
+一致 10/10。

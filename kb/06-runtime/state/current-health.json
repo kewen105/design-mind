@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T23:20:04",
+  "timestamp": "2026-12-06T23:23:31",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 666,
+    "total_units": 676,
     "type_coverage": "7/8",
     "base_type_coverage": "7/8",
     "structure_node_coverage": "4/4",
@@ -23,19 +23,19 @@
     "domains": 1,
     "dimensions": 5,
     "themes": 12,
-    "topics": 54
+    "topics": 55
   },
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 666,
-    "complete_assignments": 666,
+    "total_units": 676,
+    "complete_assignments": 676,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "666/666",
-      "primary_dimension": "666/666",
-      "primary_theme": "666/666",
-      "topic_memberships": "666/666"
+      "primary_domain": "676/676",
+      "primary_dimension": "676/676",
+      "primary_theme": "676/676",
+      "topic_memberships": "676/676"
     }
   },
   "counts_by_type": {
@@ -44,7 +44,7 @@
     "places": 0,
     "works": 75,
     "publications": 16,
-    "terms": 344,
+    "terms": 354,
     "procedures": 2,
     "events": 24
   },
@@ -163,24 +163,24 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 666,
+    "sources_with_evidence_ref": 676,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 666,
+    "evidence_ref_resolvable": 676,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 376,
-    "claims_with_source": 376,
-    "claims_with_source_span": 376,
+    "total_claims": 386,
+    "claims_with_source": 386,
+    "claims_with_source_span": 386,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 376,
-    "claims_with_statement_en": 376
+    "claims_with_supported_by": 386,
+    "claims_with_statement_en": 386
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 2270,
-    "explicit_relations_with_evidence": 2270
+    "explicit_relations": 2300,
+    "explicit_relations_with_evidence": 2300
   },
   "source_hash": {
     "total_sources": 0,
@@ -258,9 +258,9 @@
         "package": "03-processing/2026-world-design-history",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
-        "source_version": "sha256:df8f2fece06047bca141356bb1a2860db2a1b65d318a338495c79386675469a4",
+        "source_version": "sha256:6ef07448852229fcb47a68587aa351e7954f419443da9a2df8a6c43f9e8cf5cf",
         "omission_count": 2,
-        "acceptance_boundary": "主编序、作者序、总论、第 1–17 章（书内 p010–p584）逐页读过；170 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1–17章各 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节、第 8 章各国产量与专利诉讼细节、第 9 章各校课程与报刊发行量、第 10–11 章各厂产量与售价、第 12 章各展获奖名单、第 13 章各公司产量与专利号、第 14 章土著族群清单与各厂产量、第 15 章各国口岸贸易额与报刊发行量、第 16 章各殖民地贸易额与展会观众数、第 17 章各国汽车产量与广告投放额未逐条入笔记。"
+        "acceptance_boundary": "主编序、作者序、总论、第 1–18 章（书内 p010–p614）逐页读过；180 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1–18章各 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节、第 8 章各国产量与专利诉讼细节、第 9 章各校课程与报刊发行量、第 10–11 章各厂产量与售价、第 12 章各展获奖名单、第 13 章各公司产量与专利号、第 14 章土著族群清单与各厂产量、第 15 章各国口岸贸易额与报刊发行量、第 16 章各殖民地贸易额与展会观众数、第 17 章各国汽车产量与广告投放额、第 18 章各先锋刊物印数未逐条入笔记。"
       }
     ]
   },
@@ -311,19 +311,19 @@
       }
     },
     "terms": {
-      "total": 344,
+      "total": 354,
       "coverage": {
-        "term_original": "344/344",
-        "term_zh": "344/344",
-        "academic_translation_status": "344/344"
+        "term_original": "354/354",
+        "term_zh": "354/354",
+        "academic_translation_status": "354/354"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 640,
-    "indexed": 640,
-    "declared_total": 640,
+    "expected": 650,
+    "indexed": 650,
+    "declared_total": 650,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -331,9 +331,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 3480,
-    "explicit_relation_count": 2270,
-    "inferred_relation_count": 1210,
+    "relation_index_total": 3520,
+    "explicit_relation_count": 2300,
+    "inferred_relation_count": 1220,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 504,
@@ -392,20 +392,20 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 666,
+    "total_units": 676,
     "source_count_distribution": {
       "multi_source": 32,
-      "single_source": 634
+      "single_source": 644
     },
     "confidence_distribution": {
       "high": 31,
-      "medium": 635
+      "medium": 645
     },
     "consensus_distribution": {
-      "tentative": 666
+      "tentative": 676
     },
     "evidence_status_distribution": {
-      "source_backed": 666
+      "source_backed": 676
     },
     "isolated_units": {
       "count": 0,
@@ -443,8 +443,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 634,
-      "tentative_units": 666,
+      "single_source_units": 644,
+      "tentative_units": 676,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -457,7 +457,7 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 9,
     "text_corruption": 0,
-    "title_format_issues": 620,
+    "title_format_issues": 630,
     "duplicate_titles": 2,
     "cross_type_same_name": 2,
     "body_verify_vs_fm": 0,
@@ -467,7 +467,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 666,
-    "total_findings": 633
+    "total_files": 676,
+    "total_findings": 643
   }
 }

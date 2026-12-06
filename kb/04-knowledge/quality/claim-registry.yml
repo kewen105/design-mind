@@ -1,4 +1,4 @@
-# total: 376
+# total: 386
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5649,6 +5649,156 @@
     - "04-knowledge/units/terms/self-service-store.md"
   attachment: topic
   topic_ref: "c3-18-modern-design-1900-1917.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mallarme-un-coup-de-des
+  claim_type: interpretive_claim
+  statement_zh: "马拉美以空白与字体为材料，使页面成为设计对象。"
+  statement_en: "Mallarmé designed the page itself."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p587"
+  supported_by:
+    - "04-knowledge/units/terms/mallarme-un-coup-de-des.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kirchner-bruecke-manifesto
+  claim_type: interpretive_claim
+  statement_zh: "桥社把字体刻进木板，文字与图像同工序生成。"
+  statement_en: "Die Brücke cut type into the block."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p589"
+  supported_by:
+    - "04-knowledge/units/terms/kirchner-bruecke-manifesto.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-picasso-collage
+  claim_type: interpretive_claim
+  statement_zh: "拼贴以印刷品为材料、以局部代整体，直接进入平面设计。"
+  statement_en: "Collage made print the material of design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p591"
+  supported_by:
+    - "04-knowledge/units/terms/picasso-collage.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sonia-delaunay-transsiberien
+  claim_type: interpretive_claim
+  statement_zh: "《跨西伯利亚散文》以色彩与字体编排旅程，把书做成同时性体验。"
+  statement_en: "The book was designed as simultaneity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p593"
+  supported_by:
+    - "04-knowledge/units/terms/sonia-delaunay-transsiberien.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-apollinaire-calligramme
+  claim_type: interpretive_claim
+  statement_zh: "图像诗让文字成为图形，取消页面层级。"
+  statement_en: "Calligrammes dissolved page hierarchy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p594"
+  supported_by:
+    - "04-knowledge/units/terms/apollinaire-calligramme.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-czech-cubism-pud
+  claim_type: interpretive_claim
+  statement_zh: "布拉格立体主义把切面翻译成家具与字母。"
+  statement_en: "Czech Cubism translated facets into furniture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p595"
+  supported_by:
+    - "04-knowledge/units/terms/czech-cubism-pud.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-marinetti-free-words
+  claim_type: interpretive_claim
+  statement_zh: "自由词把版面变成噪音的演出。"
+  statement_en: "Words in freedom staged noise."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p599"
+  supported_by:
+    - "04-knowledge/units/terms/marinetti-free-words.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-russian-futurist-book
+  claim_type: interpretive_claim
+  statement_zh: "俄国未来主义以粗纸与错字把手工艺变为对抗性设计。"
+  statement_en: "Russian Futurist books weaponized rough craft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p603"
+  supported_by:
+    - "04-knowledge/units/terms/russian-futurist-book.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lewis-blast
+  claim_type: interpretive_claim
+  statement_zh: "《爆炸》以单一字体与不对称证明版面张力。"
+  statement_en: "Blast proved tension with one typeface."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p605"
+  supported_by:
+    - "04-knowledge/units/terms/lewis-blast.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-duchamp-readymade
+  claim_type: interpretive_claim
+  statement_zh: "现成品把设计动作改为选择与安置，语境生产意义。"
+  statement_en: "The readymade turned design into framing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p608"
+  supported_by:
+    - "04-knowledge/units/terms/duchamp-readymade.md"
+  attachment: topic
+  topic_ref: "c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 640
+total: 650
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -991,6 +991,12 @@ index:
   title: 反时装
   name_original: ''
   language_original: ''
+- slug: terms/apollinaire-calligramme
+  type: terms
+  name_en: '"Apollinaire''s calligrammes"'
+  title: 阿波利奈尔：图像诗
+  name_original: ''
+  language_original: ''
 - slug: terms/ard-plough
   type: terms
   name_en: '"ard plough"'
@@ -1345,6 +1351,12 @@ index:
   title: 圆柱印章
   name_original: ''
   language_original: ''
+- slug: terms/czech-cubism-pud
+  type: terms
+  name_en: '"Czech Cubism and the Prague Art Workshops"'
+  title: 布拉格立体主义：把切面做成家具
+  name_original: ''
+  language_original: ''
 - slug: terms/danish-modern
   type: terms
   name_en: '"Danish Modern"'
@@ -1451,6 +1463,12 @@ index:
   type: terms
   name_en: '"Christopher Dresser, the art-botanist"'
   title: 德雷瑟：艺术界的植物学家
+  name_original: ''
+  language_original: ''
+- slug: terms/duchamp-readymade
+  type: terms
+  name_en: '"Duchamp''s readymades"'
+  title: 现成品：语境即设计
   name_original: ''
   language_original: ''
 - slug: terms/dynamic-model
@@ -1969,6 +1987,12 @@ index:
   title: 凯尔姆斯哥特的「金色」字体
   name_original: ''
   language_original: ''
+- slug: terms/kirchner-bruecke-manifesto
+  type: terms
+  name_en: '"the Brücke manifesto as woodcut"'
+  title: 桥社宣言：木版画作为字体
+  name_original: ''
+  language_original: ''
 - slug: terms/kismos-chair
   type: terms
   name_en: '"kismos"'
@@ -1985,6 +2009,12 @@ index:
   type: terms
   name_en: '"Krupp''s steel cannon and seamless wheel"'
   title: 克虏伯的钢炮与无缝车轮
+  name_original: ''
+  language_original: ''
+- slug: terms/lewis-blast
+  type: terms
+  name_en: '"Wyndham Lewis''s Blast"'
+  title: 《爆炸》：旋涡主义的版面宣言
   name_original: ''
   language_original: ''
 - slug: terms/liberty-cymric
@@ -2035,6 +2065,12 @@ index:
   title: 机械美学
   name_original: ''
   language_original: ''
+- slug: terms/mallarme-un-coup-de-des
+  type: terms
+  name_en: '"Mallarmé''s Un coup de dés"'
+  title: 马拉美《骰子一掷》：把空白当作材料
+  name_original: ''
+  language_original: ''
 - slug: terms/management-of-constraints
   type: terms
   name_en: '"the management of constraints"'
@@ -2045,6 +2081,12 @@ index:
   type: terms
   name_en: '"Maori craft and the Treaty of Waitangi"'
   title: 毛利工艺与《怀唐伊条约》
+  name_original: ''
+  language_original: ''
+- slug: terms/marinetti-free-words
+  type: terms
+  name_en: '"Marinetti''s words in freedom"'
+  title: 自由词：把版面变成噪音
   name_original: ''
   language_original: ''
 - slug: terms/marketing-mix
@@ -2305,6 +2347,12 @@ index:
   title: 摄影法
   name_original: ''
   language_original: ''
+- slug: terms/picasso-collage
+  type: terms
+  name_en: '"collage and papier collé"'
+  title: 拼贴：把印刷品贴进画面
+  name_original: ''
+  language_original: ''
 - slug: terms/pictorial-modernism
   type: terms
   name_en: '"Pictorial Modernism"'
@@ -2497,6 +2545,12 @@ index:
   title: 拉斯金：哥特的天性与劳动分工批判
   name_original: ''
   language_original: ''
+- slug: terms/russian-futurist-book
+  type: terms
+  name_en: '"Russian Futurist handmade books"'
+  title: 俄国未来主义手工书：粗纸与错字
+  name_original: ''
+  language_original: ''
 - slug: terms/sachplakat
   type: terms
   name_en: '"Sachplakat and Lucian Bernhard"'
@@ -2621,6 +2675,12 @@ index:
   type: terms
   name_en: '"Song paper money"'
   title: 宋代纸币（交子）
+  name_original: ''
+  language_original: ''
+- slug: terms/sonia-delaunay-transsiberien
+  type: terms
+  name_en: '"La prose du Transsibérien"'
+  title: 《跨西伯利亚散文》：色彩与文本同步
   name_original: ''
   language_original: ''
 - slug: terms/standard-deviation
