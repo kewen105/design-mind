@@ -46,6 +46,14 @@ topic_memberships:
     scope_note: "第八章补史学进程：文丘里、AT&T 大楼、两派分野、类型学与装饰的皮、商业收编。"
 hierarchy_scope_note: "本书判断属作者立场，非史学定论，需在冲突裁决中单列。"
 tags: [后现代主义, 流派谱系, 争议]
+relations:
+  - target: terms/postmodern-design.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-postmodern-design-part-of-postmodernism
+    note: "思潮下的设计运动"
+    confidence: high
+    relation_source: explicit
 ---
 ## 定义
 

@@ -36,6 +36,14 @@ topic_memberships:
 hierarchy_scope_note: "与「后现代主义」（原研哉）条目构成同一术语的两套判断，需并列阅读。"
 tags: [后现代主义设计, 反国际主义, 装饰, 历史折中]
 relations:
+  - target: terms/postmodernism.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-postmodern-design-part-of-postmodernism
+    note: "后现代思潮在设计领域的运动形态"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/international-style.md
     target_type: term
     relation_type: predecessor_of

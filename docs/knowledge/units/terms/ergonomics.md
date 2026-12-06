@@ -3,6 +3,7 @@ title: 人体工程学
 name_en: "Ergonomics / Human Factors"
 term_original: "Ergonomics"
 term_zh: "人体工程学"
+aliases: ["人机工程学", "人因工程学", "Human Factors & Ergonomics", "HF&E"]
 academic_translation_status: "standard_zh"
 type: term
 sub_type: discipline
@@ -36,6 +37,14 @@ topic_memberships:
 hierarchy_scope_note: "不是设计方法论的全部；书中把它作为设计必须引入的外部学科。"
 tags: [人体工程学, 人机工程, 人因, IEA]
 relations:
+  - target: terms/human-factors-engineering.md
+    target_type: term
+    relation_type: same_as
+    claim_id: c-ergonomics-same-as-human-factors
+    note: "王书自述「中文也有人机工程学的译法」，同义"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/human-factors-engineering.md
     target_type: term
     relation_type: related_to

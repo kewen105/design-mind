@@ -48,6 +48,22 @@ topic_memberships:
 hierarchy_scope_note: "本书只在两句中出现，术语边界依其行文，未展开国别差异。"
 tags: [新艺术运动, 流派谱系]
 relations:
+  - target: terms/vienna-secession.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-vienna-secession-part-of-art-nouveau
+    note: "奥地利分支，包含关系"
+    confidence: high
+    relation_source: explicit
+
+  - target: terms/jugendstil.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-jugendstil-part-of-art-nouveau
+    note: "德语区分支，包含关系"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/whiplash-curve.md
     target_type: term
     relation_type: related_to

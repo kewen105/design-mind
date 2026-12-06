@@ -3,6 +3,7 @@ title: 共用性设计七原则
 name_en: "Seven Principles of Universal Design"
 term_original: "universal design seven"
 term_zh: "共用性设计七原则"
+aliases: ["通用设计七原则", "全设计七原则"]
 academic_translation_status: "working_zh"
 type: term
 sub_type: ergonomics_guideline
@@ -35,6 +36,14 @@ topic_memberships:
     scope_note: "37 项指针的完整条目在 OCR 中残缺，须回查原书表6-5。"
 tags: [共用性设计, 七原则, 37项指针, PP法]
 relations:
+  - target: terms/universal-design.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-ud-seven-part-of-ud
+    note: "七原则是通用设计概念的操作化"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/inclusive-user-testing.md
     target_type: term
     relation_type: related_to

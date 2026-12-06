@@ -35,6 +35,22 @@ topic_memberships:
     scope_note: "18 世纪下半叶至 19 世纪上半叶的复古设计浪潮。"
 hierarchy_scope_note: "以第二章的英、法、美三条路径为限，不扩展到其他国家的复古运动。"
 tags: [新古典主义, 复古, 资产阶级, 考古学]
+relations:
+  - target: terms/george-style.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-george-style-part-of-neoclassicism
+    note: "英国本地形态"
+    confidence: high
+    relation_source: explicit
+
+  - target: terms/empire-style.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-empire-style-part-of-neoclassicism
+    note: "帝国时期的政治化形态"
+    confidence: high
+    relation_source: explicit
 ---
 ## 描述
 

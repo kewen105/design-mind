@@ -2044,6 +2044,40 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "institutions:manufacture-des-gobelins",
+      "title": "戈别林皇家制造局",
+      "name_en": "Manufacture des Gobelins",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "戈别林",
+        "皇家制造局",
+        "挂毯",
+        "法国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "royal_manufactory",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1662 年路易十四在巴黎戈别林大道设立的皇家制造局，雇约 250 位匠人，生产挂毯与室内软饰，是「御用体系」最完整的建制样本。",
+      "path": "institutions/manufacture-des-gobelins.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-3-industrial-revolution-before-after.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
+    },
+    {
       "id": "institutions:marimekko",
       "title": "玛丽美歌",
       "name_en": "Marimekko",
@@ -2076,6 +2110,40 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "institutions:meissen-porcelain",
+      "title": "迈森瓷厂",
+      "name_en": "Meissen Porcelain Manufactory",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "迈森",
+        "瓷器",
+        "萨克森",
+        "技术扩散"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufactory",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1710 年在萨克森成立的瓷器厂，书中明确称其为欧洲第一家瓷厂；它的出现结束了欧洲长期只能进口中国瓷器的局面。",
+      "path": "institutions/meissen-porcelain.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-3-industrial-revolution-before-after.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
       "id": "institutions:memphis-group",
@@ -4636,6 +4704,40 @@
         }
       ],
       "hierarchy_scope_note": "与维特拉、格里克同属德国极简谱系，但落在服装。"
+    },
+    {
+      "id": "persons:johannes-gutenberg",
+      "title": "约翰内斯·古腾堡",
+      "name_en": "Johannes Gutenberg",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "古腾堡",
+        "活字",
+        "印刷",
+        "平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "printer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "15 世纪德国金匠与印刷者，书中判定是他把活字技术完善为现代印刷法，而不是欧洲活字的「发明者」——更早的金属字母与科斯特之说都只作背景。",
+      "path": "persons/johannes-gutenberg.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-3-industrial-revolution-before-after.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
       "id": "persons:johannes-itten",
@@ -9812,6 +9914,40 @@
       "hierarchy_scope_note": "书中判断：技术会改变 21 世纪汽车设计方向，但成本与氢储运仍未解。"
     },
     {
+      "id": "terms:empire-style",
+      "title": "帝国风格",
+      "name_en": "Empire Style",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "帝国风格",
+        "拿破仑",
+        "新古典",
+        "法国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1804 年拿破仑称帝后法国进入的官方风格时期（1804–1815），是新古典主义在帝国政治下的强化形态。",
+      "path": "terms/empire-style.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-3-industrial-revolution-before-after.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
+    },
+    {
       "id": "terms:emptiness",
       "title": "虚无（EMPTINESS）",
       "name_en": "EMPTINESS",
@@ -10213,6 +10349,40 @@
         }
       ],
       "hierarchy_scope_note": "与「地点创造」（place-making）成对使用。"
+    },
+    {
+      "id": "terms:george-style",
+      "title": "乔治风格",
+      "name_en": "George Style",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "乔治风格",
+        "英国",
+        "新古典",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国汉诺威王朝前期（乔治时期 1714–1830）的新古典风格称呼；书中把它与新古典主义设计运动视为同一潮流的不同国别称谓。",
+      "path": "terms/george-style.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-3-industrial-revolution-before-after.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
       "id": "terms:glasgow-four",
@@ -12851,6 +13021,40 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:rococo",
+      "title": "洛可可风格",
+      "name_en": "Rococo",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "洛可可",
+        "宫廷风格",
+        "法国",
+        "装饰"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "style",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "18 世纪法国宫廷主导的装饰与家具风格，书中按王朝命名体系把它系于路易十五时期；服务对象仍是皇室与贵族，不是市民。",
+      "path": "terms/rococo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c1-3-industrial-revolution-before-after.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
       "id": "terms:royal-patronage",
@@ -17528,6 +17732,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:johannes-gutenberg",
+      "target": "terms:premodern-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:john-ruskin",
       "target": "persons:william-morris",
       "relation_type": "influenced",
@@ -19076,6 +19289,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:manufacture-des-gobelins",
+      "target": "terms:royal-patronage",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:marimekko",
       "target": "persons:maija-isola",
       "relation_type": "associated_person",
@@ -19100,6 +19322,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:meissen-porcelain",
+      "target": "terms:royal-patronage",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -20796,6 +21027,15 @@
     },
     {
       "source": "terms:anti-design",
+      "target": "terms:radical-design",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anti-design",
       "target": "persons:ettore-sottsass",
       "relation_type": "associated_person",
       "relation_source": "explicit",
@@ -20837,6 +21077,24 @@
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:art-nouveau",
+      "target": "terms:vienna-secession",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:art-nouveau",
+      "target": "terms:jugendstil",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -20936,6 +21194,24 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:classic-revival",
+      "target": "terms:george-style",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:classic-revival",
+      "target": "terms:empire-style",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -21245,6 +21521,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:empire-style",
+      "target": "terms:classic-revival",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:emptiness",
       "target": "works:horizon-campaign",
       "relation_type": "exemplified_by",
@@ -21287,6 +21572,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ergonomics",
+      "target": "terms:human-factors-engineering",
+      "relation_type": "same_as",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -21404,6 +21698,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:george-style",
+      "target": "terms:classic-revival",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -21602,6 +21905,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:human-factors-engineering",
+      "target": "terms:ergonomics",
+      "relation_type": "same_as",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -21814,6 +22126,15 @@
     {
       "source": "terms:international-style",
       "target": "terms:modernism",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:international-style",
+      "target": "terms:modernism",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -21890,6 +22211,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:jugendstil",
+      "target": "terms:art-nouveau",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -22055,6 +22385,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:modernism",
+      "target": "terms:international-style",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:mono-no-aware",
       "target": "terms:wabi-sabi",
       "relation_type": "related_to",
@@ -22074,6 +22413,15 @@
     },
     {
       "source": "terms:motion-classification",
+      "target": "terms:motion-economy",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:motion-classification",
       "target": "terms:use-process-analysis",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -22088,6 +22436,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:motion-economy",
+      "target": "terms:motion-classification",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -22371,6 +22728,15 @@
     },
     {
       "source": "terms:pop-design",
+      "target": "terms:radical-design",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
       "target": "terms:postmodern-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -22416,6 +22782,15 @@
     },
     {
       "source": "terms:postmodern-design",
+      "target": "terms:postmodernism",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodern-design",
       "target": "terms:international-style",
       "relation_type": "predecessor_of",
       "relation_source": "explicit",
@@ -22439,6 +22814,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodernism",
+      "target": "terms:postmodern-design",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -22493,6 +22877,24 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:radical-design",
+      "target": "terms:pop-design",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:radical-design",
+      "target": "terms:anti-design",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -22592,6 +22994,24 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:rococo",
+      "target": "terms:royal-patronage",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:rococo",
+      "target": "terms:classic-revival",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -22902,6 +23322,15 @@
     },
     {
       "source": "terms:universal-design-priority",
+      "target": "terms:universal-design",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design-priority",
       "target": "terms:universal-design-seven",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -22920,6 +23349,15 @@
     },
     {
       "source": "terms:universal-design-seven",
+      "target": "terms:universal-design",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design-seven",
       "target": "terms:inclusive-user-testing",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -22934,6 +23372,24 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design",
+      "target": "terms:universal-design-priority",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design",
+      "target": "terms:universal-design-seven",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -23015,6 +23471,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:vienna-secession",
+      "target": "terms:art-nouveau",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -24044,12 +24509,48 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:vienna-secession",
+      "target": "terms:art-nouveau",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:jugendstil",
+      "target": "terms:art-nouveau",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:smart-fortwo",
       "target": "terms:city-car",
       "relation_type": "instantiates",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:george-style",
+      "target": "terms:classic-revival",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:empire-style",
+      "target": "terms:classic-revival",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -24170,6 +24671,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:international-style",
+      "target": "terms:modernism",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:motion-classification",
+      "target": "terms:motion-economy",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:ford-mustang",
       "target": "terms:muscle-car",
       "relation_type": "instantiates",
@@ -24221,6 +24740,33 @@
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodern-design",
+      "target": "terms:postmodernism",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pop-design",
+      "target": "terms:radical-design",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:anti-design",
+      "target": "terms:radical-design",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -24302,6 +24848,24 @@
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design-priority",
+      "target": "terms:universal-design",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:universal-design-seven",
+      "target": "terms:universal-design",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
       "evidence_ref": {}
     },
     {
@@ -25123,25 +25687,25 @@
     ]
   },
   "stats": {
-    "total_nodes": 491,
-    "total_links": 849,
-    "relation_index_total": 2676,
-    "skipped_non_unit_relations": 1827,
+    "total_nodes": 497,
+    "total_links": 889,
+    "relation_index_total": 2784,
+    "skipped_non_unit_relations": 1895,
     "by_type": {
-      "person": 149,
-      "institution": 52,
+      "person": 150,
+      "institution": 54,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 173,
+      "term": 176,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 491,
-      "dimension_assigned": 491,
-      "theme_assigned": 491,
-      "topic_assigned": 491
+      "domain_assigned": 497,
+      "dimension_assigned": 497,
+      "theme_assigned": 497,
+      "topic_assigned": 497
     },
     "structure_nodes": {
       "domains": 1,

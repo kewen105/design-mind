@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "奥地利新艺术的组织化形态。"
 hierarchy_scope_note: "只覆盖 1897 年成立的分离派及其建筑与平面。"
 tags: [维也纳分离派, 奥地利, 新艺术, 霍夫曼]
+relations:
+  - target: terms/art-nouveau.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-vienna-secession-part-of-art-nouveau
+    note: "奥地利一支，属新艺术运动"
+    confidence: high
+    relation_source: explicit
 ---
 ## 描述
 

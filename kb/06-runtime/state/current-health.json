@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T23:47:21",
+  "timestamp": "2026-12-06T14:48:39",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 491,
+    "total_units": 497,
     "type_coverage": "7/8",
     "base_type_coverage": "7/8",
     "structure_node_coverage": "4/4",
@@ -28,23 +28,23 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 491,
-    "complete_assignments": 491,
+    "total_units": 497,
+    "complete_assignments": 497,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "491/491",
-      "primary_dimension": "491/491",
-      "primary_theme": "491/491",
-      "topic_memberships": "491/491"
+      "primary_domain": "497/497",
+      "primary_dimension": "497/497",
+      "primary_theme": "497/497",
+      "topic_memberships": "497/497"
     }
   },
   "counts_by_type": {
-    "persons": 149,
-    "institutions": 52,
+    "persons": 150,
+    "institutions": 54,
     "places": 0,
     "works": 75,
     "publications": 16,
-    "terms": 173,
+    "terms": 176,
     "procedures": 2,
     "events": 24
   },
@@ -151,24 +151,24 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 491,
+    "sources_with_evidence_ref": 497,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 491,
+    "evidence_ref_resolvable": 497,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 192,
-    "claims_with_source": 192,
-    "claims_with_source_span": 192,
+    "total_claims": 208,
+    "claims_with_source": 208,
+    "claims_with_source_span": 208,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 192,
-    "claims_with_statement_en": 192
+    "claims_with_supported_by": 208,
+    "claims_with_statement_en": 208
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1685,
-    "explicit_relations_with_evidence": 1685
+    "explicit_relations": 1770,
+    "explicit_relations_with_evidence": 1770
   },
   "source_hash": {
     "total_sources": 0,
@@ -257,21 +257,21 @@
   },
   "translation_health": {
     "persons": {
-      "total": 149,
+      "total": 150,
       "coverage": {
-        "name_original": "149/149",
-        "language_original": "149/149",
-        "name_zh": "149/149",
-        "translation_status": "149/149"
+        "name_original": "150/150",
+        "language_original": "150/150",
+        "name_zh": "150/150",
+        "translation_status": "150/150"
       }
     },
     "institutions": {
-      "total": 52,
+      "total": 54,
       "coverage": {
-        "name_original": "52/52",
-        "name_original_language": "52/52",
-        "name_zh": "52/52",
-        "translation_status": "52/52"
+        "name_original": "54/54",
+        "name_original_language": "54/54",
+        "name_zh": "54/54",
+        "translation_status": "54/54"
       }
     },
     "works": {
@@ -291,17 +291,17 @@
       }
     },
     "terms": {
-      "total": 173,
+      "total": 176,
       "coverage": {
-        "term_original": "173/173",
-        "term_zh": "173/173",
-        "academic_translation_status": "173/173"
+        "term_original": "176/176",
+        "term_zh": "176/176",
+        "academic_translation_status": "176/176"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 465,
+    "expected": 471,
     "indexed": 0,
     "declared_total": 0,
     "missing": [
@@ -340,7 +340,9 @@
       "institutions/kobushido",
       "institutions/lamborghini",
       "institutions/lego",
+      "institutions/manufacture-des-gobelins",
       "institutions/marimekko",
+      "institutions/meissen-porcelain",
       "institutions/memphis-group",
       "institutions/mercedes-benz",
       "institutions/morris-and-company",
@@ -416,6 +418,7 @@
       "persons/james-dyson",
       "persons/jasper-morrison",
       "persons/jil-sander",
+      "persons/johannes-gutenberg",
       "persons/johannes-itten",
       "persons/john-ruskin",
       "persons/jonathan-ive",
@@ -567,6 +570,7 @@
       "terms/dynamic-model",
       "terms/eco-community",
       "terms/electric-vehicle",
+      "terms/empire-style",
       "terms/emptiness",
       "terms/ems",
       "terms/ergonomic-design-procedure",
@@ -579,6 +583,7 @@
       "terms/five-senses",
       "terms/functional-dimensions",
       "terms/genius-loci",
+      "terms/george-style",
       "terms/glasgow-four",
       "terms/good-design-ten-principles",
       "terms/graphic-design",
@@ -656,6 +661,7 @@
       "terms/radical-design",
       "terms/re-design",
       "terms/response-feel",
+      "terms/rococo",
       "terms/royal-patronage",
       "terms/sampling-survey",
       "terms/satisfaction-rate",
@@ -777,14 +783,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 2676,
-    "explicit_relation_count": 1685,
-    "inferred_relation_count": 991,
+    "relation_index_total": 2784,
+    "explicit_relation_count": 1770,
+    "inferred_relation_count": 1014,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 498,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "29/67"
+    "relation_type_coverage": "31/67"
   },
   "output_file_back": {
     "total_outputs": 4,
@@ -838,20 +844,20 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 491,
+    "total_units": 497,
     "source_count_distribution": {
       "multi_source": 32,
-      "single_source": 459
+      "single_source": 465
     },
     "confidence_distribution": {
       "high": 31,
-      "medium": 460
+      "medium": 466
     },
     "consensus_distribution": {
-      "tentative": 491
+      "tentative": 497
     },
     "evidence_status_distribution": {
-      "source_backed": 491
+      "source_backed": 497
     },
     "isolated_units": {
       "count": 0,
@@ -889,8 +895,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 459,
-      "tentative_units": 491,
+      "single_source_units": 465,
+      "tentative_units": 497,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -903,7 +909,7 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 9,
     "text_corruption": 0,
-    "title_format_issues": 457,
+    "title_format_issues": 463,
     "duplicate_titles": 0,
     "cross_type_same_name": 1,
     "body_verify_vs_fm": 0,
@@ -913,7 +919,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 491,
-    "total_findings": 467
+    "total_files": 497,
+    "total_findings": 473
   }
 }

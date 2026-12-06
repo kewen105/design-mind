@@ -36,6 +36,14 @@ topic_memberships:
 hierarchy_scope_note: "不是一个有组织的运动名，而是对一类态度的概括。"
 tags: [反设计, 索扎斯, 功能主义批判]
 relations:
+  - target: terms/radical-design.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-anti-design-part-of-radical-design
+    note: "意大利激进设计中的反设计支线"
+    confidence: high
+    relation_source: explicit
+
   - target: persons/ettore-sottsass.md
     target_type: person
     relation_type: associated_person

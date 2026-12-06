@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "原则本身在本书只给例证未给完整条目表，细则需另找专书。"
 tags: [动作经济, 无效劳动, 电动工具]
 relations:
+  - target: terms/motion-classification.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-motion-classification-part-of-motion-economy
+    note: "动作分类为执行前提"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/work-study.md
     target_type: term
     relation_type: related_to

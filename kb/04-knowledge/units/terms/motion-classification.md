@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "用于判断「去掉这个动作会不会伤人」，而非纯粹省时。"
 tags: [动作分类, 必要动作, 多余动作]
 relations:
+  - target: terms/motion-economy.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-motion-classification-part-of-motion-economy
+    note: "动作分类是动作经济原则的执行前提"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/use-process-analysis.md
     target_type: term
     relation_type: related_to

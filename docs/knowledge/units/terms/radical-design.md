@@ -36,6 +36,22 @@ topic_memberships:
 hierarchy_scope_note: "与主流 Bel Design 并行；同一设计师可同时做两种风格。"
 tags: [激进设计, 意大利, 反设计, 乌托邦]
 relations:
+  - target: terms/pop-design.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-pop-design-part-of-radical-design
+    note: "波普支线"
+    confidence: high
+    relation_source: explicit
+
+  - target: terms/anti-design.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-anti-design-part-of-radical-design
+    note: "意大利支线"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/anti-design.md
     target_type: term
     relation_type: related_to

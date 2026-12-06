@@ -36,6 +36,14 @@ topic_memberships:
 hierarchy_scope_note: "波普文化是知识分子的文化，借用了大众文化的形式，不等于大众文化。"
 tags: [波普设计, 英国, 青少年市场, 街头时装]
 relations:
+  - target: terms/radical-design.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-pop-design-part-of-radical-design
+    note: "同族中的波普一支"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/postmodern-design.md
     target_type: term
     relation_type: related_to

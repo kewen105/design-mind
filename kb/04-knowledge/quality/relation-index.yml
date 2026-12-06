@@ -1,7 +1,7 @@
 # Relation Index v2.1
-# generated: 2026-12-05
-# total: 2676
-# sources: {'inferred_by_rule': 991, 'explicit': 1685}
+# generated: 2026-12-06
+# total: 2784
+# sources: {'inferred_by_rule': 1014, 'explicit': 1770}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -2605,6 +2605,42 @@
 - source: persons/jil-sander.md
   source_type: person
   target: structure/topics/c1-11-national-design-histories.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johannes-gutenberg.md
+  source_type: person
+  target: terms/premodern-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 印刷批量化属前现代设计的技术条件
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-gutenberg-printing-facts
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johannes-gutenberg.md
+  source_type: person
+  target: structure/themes/c1-movements-lineage.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johannes-gutenberg.md
+  source_type: person
+  target: structure/topics/c1-3-industrial-revolution-before-after.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_person'
@@ -7947,6 +7983,42 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/manufacture-des-gobelins.md
+  source_type: institution
+  target: terms/royal-patronage.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 御用体系的建制化样本
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-gobelins-royal-manufactory
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/manufacture-des-gobelins.md
+  source_type: institution
+  target: structure/themes/c1-movements-lineage.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/manufacture-des-gobelins.md
+  source_type: institution
+  target: structure/topics/c1-3-industrial-revolution-before-after.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/marimekko.md
   source_type: institution
   target: persons/maija-isola.md
@@ -8003,6 +8075,42 @@
 - source: institutions/marimekko.md
   source_type: institution
   target: structure/topics/c1-12-italy-japan-nordic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/meissen-porcelain.md
+  source_type: institution
+  target: terms/royal-patronage.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 御用需求推动的技术攻关
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-meissen-first-european-porcelain
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/meissen-porcelain.md
+  source_type: institution
+  target: structure/themes/c1-movements-lineage.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/meissen-porcelain.md
+  source_type: institution
+  target: structure/topics/c1-3-industrial-revolution-before-after.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_institution'
@@ -12669,6 +12777,20 @@
   review_status: auto_validated
 - source: terms/anti-design.md
   source_type: term
+  target: terms/radical-design.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 意大利激进设计中的反设计支线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-anti-design-part-of-radical-design
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/anti-design.md
+  source_type: term
   target: persons/ettore-sottsass.md
   target_type: person
   relation_type: associated_person
@@ -12802,6 +12924,34 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-nouveau.md
+  source_type: term
+  target: terms/vienna-secession.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 奥地利分支，包含关系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vienna-secession-part-of-art-nouveau
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/art-nouveau.md
+  source_type: term
+  target: terms/jugendstil.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 德语区分支，包含关系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jugendstil-part-of-art-nouveau
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/art-nouveau.md
   source_type: term
@@ -13132,6 +13282,34 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/classic-revival.md
+  source_type: term
+  target: terms/george-style.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 英国本地形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-george-style-part-of-neoclassicism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/classic-revival.md
+  source_type: term
+  target: terms/empire-style.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 帝国时期的政治化形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-empire-style-part-of-neoclassicism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/classic-revival.md
   source_type: term
@@ -14082,6 +14260,42 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/empire-style.md
+  source_type: term
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 新古典在帝国时期的国家化形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-empire-style-part-of-neoclassicism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/empire-style.md
+  source_type: term
+  target: structure/themes/c1-movements-lineage.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/empire-style.md
+  source_type: term
+  target: structure/topics/c1-3-industrial-revolution-before-after.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/emptiness.md
   source_type: term
   target: works/horizon-campaign.md
@@ -14238,6 +14452,20 @@
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ergonomics.md
+  source_type: term
+  target: terms/human-factors-engineering.md
+  target_type: term
+  relation_type: same_as
+  inverse_relation_type: null
+  note: 王书自述「中文也有人机工程学的译法」，同义
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ergonomics-same-as-human-factors
+  confidence: high
+  relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/ergonomics.md
@@ -14546,6 +14774,42 @@
 - source: terms/genius-loci.md
   source_type: term
   target: structure/topics/c1-9-postmodern-design.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/george-style.md
+  source_type: term
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 新古典的英国本地形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-george-style-part-of-neoclassicism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/george-style.md
+  source_type: term
+  target: structure/themes/c1-movements-lineage.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/george-style.md
+  source_type: term
+  target: structure/topics/c1-3-industrial-revolution-before-after.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -15058,6 +15322,20 @@
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/human-factors-engineering.md
+  source_type: term
+  target: terms/ergonomics.md
+  target_type: term
+  relation_type: same_as
+  inverse_relation_type: null
+  note: 同义译名
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ergonomics-same-as-human-factors
+  confidence: high
+  relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/human-factors-engineering.md
@@ -15672,6 +15950,20 @@
   source_type: term
   target: terms/modernism.md
   target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 现代主义形式化后的国际扩散
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-international-style-part-of-modernism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/international-style.md
+  source_type: term
+  target: terms/modernism.md
+  target_type: term
   relation_type: related_to
   inverse_relation_type: null
   note: 同源而社会目的被形式取代
@@ -15892,6 +16184,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jugendstil.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 德语区对新艺术运动的称呼与分支
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jugendstil-part-of-art-nouveau
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/jugendstil.md
   source_type: term
@@ -16323,6 +16629,20 @@
   review_status: auto_validated
 - source: terms/modernism.md
   source_type: term
+  target: terms/international-style.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 形式化后的国际扩散形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-international-style-part-of-modernism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/modernism.md
+  source_type: term
   target: structure/themes/c1-movements-lineage.md
   target_type: theme
   relation_type: member_of
@@ -16428,6 +16748,20 @@
   review_status: auto_validated
 - source: terms/motion-classification.md
   source_type: term
+  target: terms/motion-economy.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 动作分类是动作经济原则的执行前提
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-motion-classification-part-of-motion-economy
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/motion-classification.md
+  source_type: term
   target: terms/use-process-analysis.md
   target_type: term
   relation_type: related_to
@@ -16475,6 +16809,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/motion-economy.md
+  source_type: term
+  target: terms/motion-classification.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 动作分类为执行前提
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-motion-classification-part-of-motion-economy
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/motion-economy.md
   source_type: term
@@ -17209,6 +17557,20 @@
   review_status: auto_validated
 - source: terms/pop-design.md
   source_type: term
+  target: terms/radical-design.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 同族中的波普一支
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-pop-design-part-of-radical-design
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/pop-design.md
+  source_type: term
   target: terms/postmodern-design.md
   target_type: term
   relation_type: related_to
@@ -17301,6 +17663,20 @@
   review_status: auto_validated
 - source: terms/postmodern-design.md
   source_type: term
+  target: terms/postmodernism.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 后现代思潮在设计领域的运动形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-design-part-of-postmodernism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/postmodern-design.md
+  source_type: term
   target: terms/international-style.md
   target_type: term
   relation_type: predecessor_of
@@ -17362,6 +17738,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/postmodernism.md
+  source_type: term
+  target: terms/postmodern-design.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 思潮下的设计运动
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-design-part-of-postmodernism
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/postmodernism.md
   source_type: term
@@ -17501,6 +17891,34 @@
   confidence: medium
   relation_source: explicit
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/radical-design.md
+  source_type: term
+  target: terms/pop-design.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 波普支线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-pop-design-part-of-radical-design
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/radical-design.md
+  source_type: term
+  target: terms/anti-design.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 意大利支线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-anti-design-part-of-radical-design
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/radical-design.md
   source_type: term
@@ -17714,6 +18132,56 @@
 - source: terms/response-feel.md
   source_type: term
   target: structure/topics/d3-3-design-procedure-and-models.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rococo.md
+  source_type: term
+  target: terms/royal-patronage.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同属御用体系：风格由宫廷定
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rococo-court-style
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rococo.md
+  source_type: term
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 大革命后由新古典取代
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rococo-court-style
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rococo.md
+  source_type: term
+  target: structure/themes/c1-movements-lineage.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rococo.md
+  source_type: term
+  target: structure/topics/c1-3-industrial-revolution-before-after.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -18530,6 +18998,20 @@
   review_status: auto_validated
 - source: terms/universal-design-priority.md
   source_type: term
+  target: terms/universal-design.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 优先次序解决原则冲突时的取舍
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ud-priority-part-of-ud
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/universal-design-priority.md
+  source_type: term
   target: terms/universal-design-seven.md
   target_type: term
   relation_type: related_to
@@ -18558,6 +19040,20 @@
   review_status: auto_validated
 - source: terms/universal-design-seven.md
   source_type: term
+  target: terms/universal-design.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 七原则是通用设计概念的操作化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ud-seven-part-of-ud
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/universal-design-seven.md
+  source_type: term
   target: terms/inclusive-user-testing.md
   target_type: term
   relation_type: related_to
@@ -18583,6 +19079,34 @@
   confidence: medium
   relation_source: explicit
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/universal-design.md
+  source_type: term
+  target: terms/universal-design-priority.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 优先次序为其执行规则
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ud-priority-part-of-ud
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/universal-design.md
+  source_type: term
+  target: terms/universal-design-seven.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: null
+  note: 七原则为其操作化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ud-seven-part-of-ud
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/universal-design.md
   source_type: term
@@ -18819,6 +19343,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vienna-secession.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 奥地利一支，属新艺术运动
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vienna-secession-part-of-art-nouveau
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/vienna-secession.md
   source_type: term
@@ -31932,6 +32470,710 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/jugendstil.md
+  source_type: term
+  target: claim/c-jugendstil-part-of-art-nouveau
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jugendstil-part-of-art-nouveau -> terms/jugendstil.md'
+  evidence_ref: &id193
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p105–p113
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jugendstil-part-of-art-nouveau
+  source_type: claim
+  target: terms/jugendstil.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jugendstil-part-of-art-nouveau -> terms/jugendstil.md'
+  evidence_ref: *id193
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-nouveau.md
+  source_type: term
+  target: claim/c-jugendstil-part-of-art-nouveau
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jugendstil-part-of-art-nouveau -> terms/art-nouveau.md'
+  evidence_ref: *id193
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jugendstil-part-of-art-nouveau
+  source_type: claim
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jugendstil-part-of-art-nouveau -> terms/art-nouveau.md'
+  evidence_ref: *id193
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vienna-secession.md
+  source_type: term
+  target: claim/c-vienna-secession-part-of-art-nouveau
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vienna-secession-part-of-art-nouveau -> terms/vienna-secession.md'
+  evidence_ref: &id194
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p108–p111
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vienna-secession-part-of-art-nouveau
+  source_type: claim
+  target: terms/vienna-secession.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vienna-secession-part-of-art-nouveau -> terms/vienna-secession.md'
+  evidence_ref: *id194
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-nouveau.md
+  source_type: term
+  target: claim/c-vienna-secession-part-of-art-nouveau
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vienna-secession-part-of-art-nouveau -> terms/art-nouveau.md'
+  evidence_ref: *id194
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vienna-secession-part-of-art-nouveau
+  source_type: claim
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vienna-secession-part-of-art-nouveau -> terms/art-nouveau.md'
+  evidence_ref: *id194
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/international-style.md
+  source_type: term
+  target: claim/c-international-style-part-of-modernism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-international-style-part-of-modernism -> terms/international-style.md'
+  evidence_ref: &id195
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p268–p269
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-international-style-part-of-modernism
+  source_type: claim
+  target: terms/international-style.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-international-style-part-of-modernism -> terms/international-style.md'
+  evidence_ref: *id195
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/modernism.md
+  source_type: term
+  target: claim/c-international-style-part-of-modernism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-international-style-part-of-modernism -> terms/modernism.md'
+  evidence_ref: *id195
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-international-style-part-of-modernism
+  source_type: claim
+  target: terms/modernism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-international-style-part-of-modernism -> terms/modernism.md'
+  evidence_ref: *id195
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/postmodern-design.md
+  source_type: term
+  target: claim/c-postmodern-design-part-of-postmodernism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-postmodern-design-part-of-postmodernism -> terms/postmodern-design.md'
+  evidence_ref: &id196
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p288–p295、p302、p310、p322
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-postmodern-design-part-of-postmodernism
+  source_type: claim
+  target: terms/postmodern-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-postmodern-design-part-of-postmodernism -> terms/postmodern-design.md'
+  evidence_ref: *id196
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/postmodernism.md
+  source_type: term
+  target: claim/c-postmodern-design-part-of-postmodernism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-postmodern-design-part-of-postmodernism -> terms/postmodernism.md'
+  evidence_ref: *id196
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-postmodern-design-part-of-postmodernism
+  source_type: claim
+  target: terms/postmodernism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-postmodern-design-part-of-postmodernism -> terms/postmodernism.md'
+  evidence_ref: *id196
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/anti-design.md
+  source_type: term
+  target: claim/c-anti-design-part-of-radical-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-anti-design-part-of-radical-design -> terms/anti-design.md'
+  evidence_ref: &id197
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p302–p308
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-anti-design-part-of-radical-design
+  source_type: claim
+  target: terms/anti-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-anti-design-part-of-radical-design -> terms/anti-design.md'
+  evidence_ref: *id197
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/radical-design.md
+  source_type: term
+  target: claim/c-anti-design-part-of-radical-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-anti-design-part-of-radical-design -> terms/radical-design.md'
+  evidence_ref: *id197
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-anti-design-part-of-radical-design
+  source_type: claim
+  target: terms/radical-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-anti-design-part-of-radical-design -> terms/radical-design.md'
+  evidence_ref: *id197
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/pop-design.md
+  source_type: term
+  target: claim/c-pop-design-part-of-radical-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-pop-design-part-of-radical-design -> terms/pop-design.md'
+  evidence_ref: &id198
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p295–p306
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-pop-design-part-of-radical-design
+  source_type: claim
+  target: terms/pop-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-pop-design-part-of-radical-design -> terms/pop-design.md'
+  evidence_ref: *id198
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/radical-design.md
+  source_type: term
+  target: claim/c-pop-design-part-of-radical-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-pop-design-part-of-radical-design -> terms/radical-design.md'
+  evidence_ref: *id198
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-pop-design-part-of-radical-design
+  source_type: claim
+  target: terms/radical-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-pop-design-part-of-radical-design -> terms/radical-design.md'
+  evidence_ref: *id198
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/universal-design-seven.md
+  source_type: term
+  target: claim/c-ud-seven-part-of-ud
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ud-seven-part-of-ud -> terms/universal-design-seven.md'
+  evidence_ref: &id199
+    doc_id: 2026-hu-ergonomics-industry-design
+    source_span: 书内 p072–p074
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ud-seven-part-of-ud
+  source_type: claim
+  target: terms/universal-design-seven.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ud-seven-part-of-ud -> terms/universal-design-seven.md'
+  evidence_ref: *id199
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/universal-design.md
+  source_type: term
+  target: claim/c-ud-seven-part-of-ud
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ud-seven-part-of-ud -> terms/universal-design.md'
+  evidence_ref: *id199
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ud-seven-part-of-ud
+  source_type: claim
+  target: terms/universal-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ud-seven-part-of-ud -> terms/universal-design.md'
+  evidence_ref: *id199
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/universal-design-priority.md
+  source_type: term
+  target: claim/c-ud-priority-part-of-ud
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ud-priority-part-of-ud -> terms/universal-design-priority.md'
+  evidence_ref: &id200
+    doc_id: 2026-hu-ergonomics-industry-design
+    source_span: 书内 p073–p074
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ud-priority-part-of-ud
+  source_type: claim
+  target: terms/universal-design-priority.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ud-priority-part-of-ud -> terms/universal-design-priority.md'
+  evidence_ref: *id200
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/universal-design.md
+  source_type: term
+  target: claim/c-ud-priority-part-of-ud
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ud-priority-part-of-ud -> terms/universal-design.md'
+  evidence_ref: *id200
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ud-priority-part-of-ud
+  source_type: claim
+  target: terms/universal-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ud-priority-part-of-ud -> terms/universal-design.md'
+  evidence_ref: *id200
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/motion-classification.md
+  source_type: term
+  target: claim/c-motion-classification-part-of-motion-economy
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-motion-classification-part-of-motion-economy -> terms/motion-classification.md'
+  evidence_ref: &id201
+    doc_id: 2026-hu-ergonomics-industry-design
+    source_span: 书内 p008、p021–p022
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-motion-classification-part-of-motion-economy
+  source_type: claim
+  target: terms/motion-classification.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-motion-classification-part-of-motion-economy -> terms/motion-classification.md'
+  evidence_ref: *id201
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/motion-economy.md
+  source_type: term
+  target: claim/c-motion-classification-part-of-motion-economy
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-motion-classification-part-of-motion-economy -> terms/motion-economy.md'
+  evidence_ref: *id201
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-motion-classification-part-of-motion-economy
+  source_type: claim
+  target: terms/motion-economy.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-motion-classification-part-of-motion-economy -> terms/motion-economy.md'
+  evidence_ref: *id201
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ergonomics.md
+  source_type: term
+  target: claim/c-ergonomics-same-as-human-factors
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ergonomics-same-as-human-factors -> terms/ergonomics.md'
+  evidence_ref: &id202
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p264
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ergonomics-same-as-human-factors
+  source_type: claim
+  target: terms/ergonomics.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ergonomics-same-as-human-factors -> terms/ergonomics.md'
+  evidence_ref: *id202
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/human-factors-engineering.md
+  source_type: term
+  target: claim/c-ergonomics-same-as-human-factors
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ergonomics-same-as-human-factors -> terms/human-factors-engineering.md'
+  evidence_ref: *id202
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ergonomics-same-as-human-factors
+  source_type: claim
+  target: terms/human-factors-engineering.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ergonomics-same-as-human-factors -> terms/human-factors-engineering.md'
+  evidence_ref: *id202
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rococo.md
+  source_type: term
+  target: claim/c-rococo-court-style
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-rococo-court-style -> terms/rococo.md'
+  evidence_ref: &id203
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p33–p36
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-rococo-court-style
+  source_type: claim
+  target: terms/rococo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-rococo-court-style -> terms/rococo.md'
+  evidence_ref: *id203
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/empire-style.md
+  source_type: term
+  target: claim/c-empire-style-part-of-neoclassicism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-empire-style-part-of-neoclassicism -> terms/empire-style.md'
+  evidence_ref: &id204
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p47–p49
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-empire-style-part-of-neoclassicism
+  source_type: claim
+  target: terms/empire-style.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-empire-style-part-of-neoclassicism -> terms/empire-style.md'
+  evidence_ref: *id204
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/classic-revival.md
+  source_type: term
+  target: claim/c-empire-style-part-of-neoclassicism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-empire-style-part-of-neoclassicism -> terms/classic-revival.md'
+  evidence_ref: *id204
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-empire-style-part-of-neoclassicism
+  source_type: claim
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-empire-style-part-of-neoclassicism -> terms/classic-revival.md'
+  evidence_ref: *id204
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/george-style.md
+  source_type: term
+  target: claim/c-george-style-part-of-neoclassicism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-george-style-part-of-neoclassicism -> terms/george-style.md'
+  evidence_ref: &id205
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p44–p46
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-george-style-part-of-neoclassicism
+  source_type: claim
+  target: terms/george-style.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-george-style-part-of-neoclassicism -> terms/george-style.md'
+  evidence_ref: *id205
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/classic-revival.md
+  source_type: term
+  target: claim/c-george-style-part-of-neoclassicism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-george-style-part-of-neoclassicism -> terms/classic-revival.md'
+  evidence_ref: *id205
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-george-style-part-of-neoclassicism
+  source_type: claim
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-george-style-part-of-neoclassicism -> terms/classic-revival.md'
+  evidence_ref: *id205
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/manufacture-des-gobelins.md
+  source_type: institution
+  target: claim/c-gobelins-royal-manufactory
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-gobelins-royal-manufactory -> institutions/manufacture-des-gobelins.md'
+  evidence_ref: &id206
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p32–p33
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-gobelins-royal-manufactory
+  source_type: claim
+  target: institutions/manufacture-des-gobelins.md
+  target_type: institution
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-gobelins-royal-manufactory -> institutions/manufacture-des-gobelins.md'
+  evidence_ref: *id206
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/meissen-porcelain.md
+  source_type: institution
+  target: claim/c-meissen-first-european-porcelain
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-meissen-first-european-porcelain -> institutions/meissen-porcelain.md'
+  evidence_ref: &id207
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p34–p35
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-meissen-first-european-porcelain
+  source_type: claim
+  target: institutions/meissen-porcelain.md
+  target_type: institution
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-meissen-first-european-porcelain -> institutions/meissen-porcelain.md'
+  evidence_ref: *id207
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johannes-gutenberg.md
+  source_type: person
+  target: claim/c-gutenberg-printing-facts
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-gutenberg-printing-facts -> persons/johannes-gutenberg.md'
+  evidence_ref: &id208
+    doc_id: 2026-wang-modern-design-history
+    source_span: 书内 p37–p38
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-gutenberg-printing-facts
+  source_type: claim
+  target: persons/johannes-gutenberg.md
+  target_type: person
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-gutenberg-printing-facts -> persons/johannes-gutenberg.md'
+  evidence_ref: *id208
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/ideo.md
   source_type: institution
   target: persons/bill-moggridge.md
@@ -32800,6 +34042,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: terms/vienna-secession.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vienna-secession-part-of-art-nouveau
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/jugendstil.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jugendstil-part-of-art-nouveau
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: works/smart-fortwo.md
   source_type: work
   target: terms/city-car.md
@@ -32811,6 +34081,34 @@
   evidence_ref: null
   claim_id: c9-city-car-efficiency
   confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/george-style.md
+  source_type: term
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-george-style-part-of-neoclassicism
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/empire-style.md
+  source_type: term
+  target: terms/classic-revival.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-empire-style-part-of-neoclassicism
+  confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
@@ -32996,6 +34294,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: terms/international-style.md
+  source_type: term
+  target: terms/modernism.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-international-style-part-of-modernism
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/motion-classification.md
+  source_type: term
+  target: terms/motion-economy.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-motion-classification-part-of-motion-economy
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: works/ford-mustang.md
   source_type: work
   target: terms/muscle-car.md
@@ -33077,6 +34403,48 @@
   evidence_ref: null
   claim_id: c-postmodern-vs-international
   confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/postmodern-design.md
+  source_type: term
+  target: terms/postmodernism.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-design-part-of-postmodernism
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/pop-design.md
+  source_type: term
+  target: terms/radical-design.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-pop-design-part-of-radical-design
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/anti-design.md
+  source_type: term
+  target: terms/radical-design.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-anti-design-part-of-radical-design
+  confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
@@ -33203,6 +34571,34 @@
   evidence_ref: null
   claim_id: c-styling-vs-design
   confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/universal-design-priority.md
+  source_type: term
+  target: terms/universal-design.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ud-priority-part-of-ud
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/universal-design-seven.md
+  source_type: term
+  target: terms/universal-design.md
+  target_type: term
+  relation_type: member_of
+  inverse_relation_type: contains
+  note: auto-inverse of contains
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ud-seven-part-of-ud
+  confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated

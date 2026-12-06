@@ -68,6 +68,14 @@ topic_memberships:
     scope_note: "第八章补现代主义与后现代在意义、构造、立面三组概念上的正面对照。"
 hierarchy_scope_note: "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
 tags: [现代主义, 设计观念]
+relations:
+  - target: terms/international-style.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-international-style-part-of-modernism
+    note: "形式化后的国际扩散形态"
+    confidence: high
+    relation_source: explicit
 ---
 ## 定义
 

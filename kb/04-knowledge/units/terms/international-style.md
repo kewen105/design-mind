@@ -49,6 +49,14 @@ tags: [国际主义风格, 密斯, 玻璃幕墙, 形式主义]
 relations:
   - target: terms/modernism.md
     target_type: term
+    relation_type: part_of
+    claim_id: c-international-style-part-of-modernism
+    note: "现代主义形式化后的国际扩散"
+    confidence: high
+    relation_source: explicit
+
+  - target: terms/modernism.md
+    target_type: term
     relation_type: related_to
     claim_id: c-international-style-formalism
     note: "同源而社会目的被形式取代"

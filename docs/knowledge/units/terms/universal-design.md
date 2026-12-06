@@ -3,6 +3,7 @@ title: 全设计
 name_en: "Universal Design"
 term_original: "universal design"
 term_zh: "全设计"
+aliases: ["通用设计", "共用性设计", "Universal Design"]
 academic_translation_status: "standard_zh"
 type: term
 sub_type: design_concept
@@ -36,6 +37,22 @@ topic_memberships:
 hierarchy_scope_note: "与「可持续设计」并列，是 21 世纪设计伦理的两条主线。"
 tags: [全设计, universal design, 无障碍设计, 通用设计]
 relations:
+  - target: terms/universal-design-priority.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-ud-priority-part-of-ud
+    note: "优先次序为其执行规则"
+    confidence: high
+    relation_source: explicit
+
+  - target: terms/universal-design-seven.md
+    target_type: term
+    relation_type: contains
+    claim_id: c-ud-seven-part-of-ud
+    note: "七原则为其操作化"
+    confidence: high
+    relation_source: explicit
+
   - target: persons/marc-harrison.md
     target_type: person
     relation_type: introduced_by

@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "德国版新艺术运动。"
 hierarchy_scope_note: "只按书中德国部分的叙述界定，不并入奥地利分离派。"
 tags: [青年风格, 德国, 新艺术, 慕尼黑]
+relations:
+  - target: terms/art-nouveau.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-jugendstil-part-of-art-nouveau
+    note: "德语区对新艺术运动的称呼与分支"
+    confidence: high
+    relation_source: explicit
 ---
 ## 描述
 

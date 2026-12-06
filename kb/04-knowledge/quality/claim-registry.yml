@@ -1,4 +1,4 @@
-# total: 192
+# total: 208
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
 - claim_id: c-redesign-exhibition-facts
@@ -2912,3 +2912,223 @@
   created: 2026-12-06
   updated: 2026-12-06
 
+- claim_id: c-jugendstil-part-of-art-nouveau
+  claim_type: interpretive_claim
+  statement_zh: "青年风格（Jugendstil）是新艺术运动在德语区的称呼与分支，与法比西一线条形态同源而异名。"
+  statement_en: "Jugendstil is the German-language name and branch of Art Nouveau."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p105–p113"
+  supported_by:
+    - "04-knowledge/units/terms/jugendstil.md"
+    - "04-knowledge/units/terms/art-nouveau.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vienna-secession-part-of-art-nouveau
+  claim_type: interpretive_claim
+  statement_zh: "维也纳分离派是新艺术运动在奥地利的一支，以直线与几何化装饰转向现代主义。"
+  statement_en: "The Vienna Secession is the Austrian branch of Art Nouveau, turning to geometry."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p108–p111"
+  supported_by:
+    - "04-knowledge/units/terms/vienna-secession.md"
+    - "04-knowledge/units/terms/art-nouveau.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-international-style-part-of-modernism
+  claim_type: interpretive_claim
+  statement_zh: "国际主义风格是现代主义在设计上被形式化、抽掉社会理想后的国际扩散形态。"
+  statement_en: "The International Style is modernism formalised and stripped of its social programme."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p268–p269"
+  supported_by:
+    - "04-knowledge/units/terms/international-style.md"
+    - "04-knowledge/units/terms/modernism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-postmodern-design-part-of-postmodernism
+  claim_type: interpretive_claim
+  statement_zh: "后现代主义设计是后现代思潮在设计领域的运动形态，以历史折中与装饰性符号对抗现代主义。"
+  statement_en: "Postmodern design is the design movement of the broader postmodern current."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p288–p295、p302、p310、p322"
+  supported_by:
+    - "04-knowledge/units/terms/postmodern-design.md"
+    - "04-knowledge/units/terms/postmodernism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-anti-design-part-of-radical-design
+  claim_type: interpretive_claim
+  statement_zh: "反设计是意大利激进设计运动中的支线，以反功能、反既有品味的方式提出替代方案。"
+  statement_en: "Anti-Design is a branch of the Italian Radical Design movement."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p302–p308"
+  supported_by:
+    - "04-knowledge/units/terms/anti-design.md"
+    - "04-knowledge/units/terms/radical-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-pop-design-part-of-radical-design
+  claim_type: interpretive_claim
+  statement_zh: "波普设计与激进设计同族，取材大众消费符号，以通俗图像消解现代主义的严肃性。"
+  statement_en: "Pop Design belongs to the same family as Radical Design, using mass-culture imagery."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p295–p306"
+  supported_by:
+    - "04-knowledge/units/terms/pop-design.md"
+    - "04-knowledge/units/terms/radical-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ud-seven-part-of-ud
+  claim_type: interpretive_claim
+  statement_zh: "共用性设计七原则是通用设计概念的操作化条目，用于把「为多数人可用」转成可检查的设计要求。"
+  statement_en: "The seven principles operationalise universal design."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "书内 p072–p074"
+  supported_by:
+    - "04-knowledge/units/terms/universal-design-seven.md"
+    - "04-knowledge/units/terms/universal-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ud-priority-part-of-ud
+  claim_type: interpretive_claim
+  statement_zh: "共用性的优先次序处理七原则彼此冲突时的取舍，属通用设计的执行规则而非独立概念。"
+  statement_en: "Priority ordering resolves conflicts among the seven universal-design principles."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "书内 p073–p074"
+  supported_by:
+    - "04-knowledge/units/terms/universal-design-priority.md"
+    - "04-knowledge/units/terms/universal-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-motion-classification-part-of-motion-economy
+  claim_type: interpretive_claim
+  statement_zh: "动作分类（必要／辅助／多余）是动作经济原则的执行前提：先分类，才能删多余动作。"
+  statement_en: "Motion classification precedes the principles of motion economy."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "书内 p008、p021–p022"
+  supported_by:
+    - "04-knowledge/units/terms/motion-classification.md"
+    - "04-knowledge/units/terms/motion-economy.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ergonomics-same-as-human-factors
+  claim_type: factual_claim
+  statement_zh: "人体工程学即人机工程学：王受之原文注明「Human Factors & Ergonomics（缩写 HF&E），中文也有人机工程学的译法」。"
+  statement_en: "Ergonomics and human-factors engineering are the same discipline; the source states the alternative Chinese name."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p264"
+  supported_by:
+    - "04-knowledge/units/terms/ergonomics.md"
+    - "04-knowledge/units/terms/human-factors-engineering.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rococo-court-style
+  claim_type: interpretive_claim
+  statement_zh: "洛可可即法国路易十五时期的宫廷风格，经戈别林挂毯与家具行会扩散；其社会前提是单一权贵消费群，大革命后被新古典取代。"
+  statement_en: "Rococo is the French court style of Louis XV, spread through Gobelins tapestry and the furniture guilds, ended by the Revolution."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p33–p36"
+  supported_by:
+    - "04-knowledge/units/terms/rococo.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-empire-style-part-of-neoclassicism
+  claim_type: interpretive_claim
+  statement_zh: "帝国风格（1804–1815）是新古典在拿破仑帝国下的政治化延续：刻意避开波旁用过的巴洛克与洛可可，全力罗马化。"
+  statement_en: "The Empire Style is the politicised continuation of Neoclassicism under Napoleon."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p47–p49"
+  supported_by:
+    - "04-knowledge/units/terms/empire-style.md"
+    - "04-knowledge/units/terms/classic-revival.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-george-style-part-of-neoclassicism
+  claim_type: interpretive_claim
+  statement_zh: "乔治风格是英国新古典的本地形态，1714–1830 分早中晚三期，家具四家把古典比例转成可复制的家具类型。"
+  statement_en: "George Style is the British form of Neoclassicism, 1714–1830, in three phases."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p44–p46"
+  supported_by:
+    - "04-knowledge/units/terms/george-style.md"
+    - "04-knowledge/units/terms/classic-revival.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gobelins-royal-manufactory
+  claim_type: factual_claim
+  statement_zh: "1662 年路易十四设戈别林皇家制造局，雇约 250 位匠人；凡尔赛宫 14 块大挂毯由勒·布隆设计、工场织造，形成「御用艺术家定风格—贵族追随—厂家跟随」的链条。"
+  statement_en: "Louis XIV founded the Gobelins manufactory in 1662 with about 250 craftsmen; Le Brun designed 14 Versailles tapestries."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p32–p33"
+  supported_by:
+    - "04-knowledge/units/institutions/manufacture-des-gobelins.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-meissen-first-european-porcelain
+  claim_type: factual_claim
+  statement_zh: "1708 年博特格在迈森以 1350℃ 烧出欧洲第一只无釉瓷杯，1710 年迈森瓷厂成立，为欧洲第一家；1712 年殷弘绪公开制瓷技术后垄断被打破。"
+  statement_en: "Böttger fired Europe's first porcelain cup in 1708; the Meissen works of 1710 was Europe's first porcelain factory."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p34–p35"
+  supported_by:
+    - "04-knowledge/units/institutions/meissen-porcelain.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gutenberg-printing-facts
+  claim_type: factual_claim
+  statement_zh: "古腾堡以铅铸字模、铅锌锑合金与油性印墨把活字完善为现代印刷法，1455 年完成《古腾堡圣经》；1500 年前后欧洲 270 多座城市有印刷厂。"
+  statement_en: "Gutenberg perfected movable type with cast lead matrices, alloy and oil ink; his Bible appeared in 1455."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p37–p38"
+  supported_by:
+    - "04-knowledge/units/persons/johannes-gutenberg.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06

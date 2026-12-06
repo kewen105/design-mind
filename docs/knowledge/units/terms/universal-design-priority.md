@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "本章不给具体品类的优先级清单。"
 tags: [优先次序, 基本需求, 社会需求, 综合需求]
 relations:
+  - target: terms/universal-design.md
+    target_type: term
+    relation_type: part_of
+    claim_id: c-ud-priority-part-of-ud
+    note: "优先次序解决原则冲突时的取舍"
+    confidence: high
+    relation_source: explicit
+
   - target: terms/universal-design-seven.md
     target_type: term
     relation_type: related_to
