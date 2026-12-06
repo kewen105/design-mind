@@ -8653,6 +8653,39 @@
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
     },
     {
+      "id": "terms:agit-train",
+      "title": "宣传列车：把媒介装上车",
+      "name_en": "the agit-train",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "宣传列车",
+        "移动媒介",
+        "内战"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "内战期间更有创意的宣传形式是宣传列车，创意起于军队：最初只向前线送印刷品，进而想到让鼓动者随行，沿途与人们直接交流。第一列鼓动列车即「列宁号」，去过很多偏远地区的小镇；因成效显著，后来增开了更多列车。",
+      "path": "terms/agit-train.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:al-jazari-water-clock",
       "title": "艾尔·加扎利的水钟",
       "name_en": "al-Jazari's water clock",
@@ -9358,6 +9391,105 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:bauhaus-manifesto-feininger",
+      "title": "包豪斯宣言：大教堂作为总纲",
+      "name_en": "the Bauhaus manifesto and Feininger's woodcut",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "包豪斯",
+        "宣言",
+        "木刻"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1919 年格罗皮乌斯任魏玛包豪斯校长，沿用凡·德·维尔德设计的校舍与部分教员。他在成立宣言中展现乌托邦理想：封面是教员法宁格的木刻版画，画着一座「社会主义大教堂」。",
+      "path": "terms/bauhaus-manifesto-feininger.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bauhaus-table-lamp",
+      "title": "包豪斯台灯：几何语汇的第一件工业品",
+      "name_en": "the Bauhaus table lamp",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "灯具",
+        "莫霍利-纳吉",
+        "金属工作室"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1923 年莫霍利-纳吉加入教员团队并接管基础课与金属工作室，是第一位对工业设计有浓厚兴趣的教员。在他的推动下，包豪斯开始成为工业产品范本设计的引领者，工作室内唯一的女性布兰德与学生用圆环、半球等几何形体设计茶壶、水罐与果盘。",
+      "path": "terms/bauhaus-table-lamp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bayer-universal-alphabet",
+      "title": "通用字母表：效率作为字体原则",
+      "name_en": "Bayer's Universal alphabet",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "字体",
+        "拜耳",
+        "小写"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德绍时期拜耳把绘画作坊改成以海报、广告与宣传资料为对象的现代设计工作室，负责全校图像设计。他采纳工程师博斯曼在《演讲与写作》中的观点——大写字母是无效率的——开始使用「区分大小写」或完全小写，以支持提高文字交流效率。",
+      "path": "terms/bayer-universal-alphabet.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:beardsley-salome",
       "title": "比亚兹莱与《莎乐美》插图",
       "name_en": "Beardsley's Salome illustrations",
@@ -9689,6 +9821,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:bolshevik-satirical-journals",
+      "title": "1905 年的讽刺期刊：革命的平面预演",
+      "name_en": "the satirical journals of 1905",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "讽刺画",
+        "期刊",
+        "俄国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1905 年 1 月「血腥周日」之后，一批编辑与画家创办了近 400 种讽刺期刊支持反沙皇运动，刊名多为《机关枪》《弓箭》《圈套》《鞭子》《地狱邮局》《牛虻》一类。此前历代沙皇严厉封锁敌对新闻，少数刊物只能秘密出版；到 1905 年，大批作家与画家公开加入反对阵营。",
+      "path": "terms/bolshevik-satirical-journals.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:bon-marche",
       "title": "百货商店与中产生活方式",
       "name_en": "the department store",
@@ -9848,6 +10013,39 @@
       "topic_memberships": [
         {
           "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:breuer-wassily-chair",
+      "title": "瓦西里椅：钢管进入室内",
+      "name_en": "Breuer's Wassily chair",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "钢管家具",
+        "布劳耶",
+        "1925"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德绍时期格罗皮乌斯把工作室定义为「为批量化大生产与具有时代特征的形态不断创造新范本的实验室」。1925 年布劳耶设计瓦西里椅，最初用镀镍钢管框架与织物椅面靠背，后来织物换成皮革。",
+      "path": "terms/breuer-wassily-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
           "role": "term_anchor"
         }
       ],
@@ -11483,6 +11681,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:din-standards",
+      "title": "DIN 标准：把设计问题变成组织问题",
+      "name_en": "the DIN standards",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "标准化",
+        "DIN",
+        "合理化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 年代德国大公司关心的不是产品形式而是组织与生产效率，所谓合理化即效率与标准，贯穿生产体系、物资调运与市场营销。这场运动由 1916 年成立的德国标准委员会倡导，起初为军用设备设定制作标准，后覆盖零部件与所有制造业，出版的工业标准即「德国工业标准」（DIN）。",
+      "path": "terms/din-standards.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:disegno",
       "title": "素描（disegno）",
       "name_en": "disegno",
@@ -12320,6 +12551,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:frankfurt-kitchen",
+      "title": "法兰克福厨房：把家务当生产来设计",
+      "name_en": "the Frankfurt Kitchen",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "厨房",
+        "家务劳动",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法兰克福建筑项目由恩斯特·梅主持，他组建「新法兰克福」多学科团队（建筑师、规划师、家具设计师、图形设计师），以模块化门窗、可拼搭地板预制件与混凝土预制墙板压低成本。厨房是这些公寓的代表，设计者为来自波兰的许特·利霍茨基。",
+      "path": "terms/frankfurt-kitchen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:functional-dimensions",
       "title": "功能尺寸",
       "name_en": "Functional (Dynamic) Dimensions",
@@ -12861,6 +13125,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:hammer-and-sickle-emblem",
+      "title": "锤子与镰刀：国家标志的设计",
+      "name_en": "the hammer and sickle emblem",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "标志",
+        "国家符号",
+        "1924"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "布尔什维克的首批宣传活动之一就是为新政权设计一套官方标志。1918 年 7 月，俄罗斯苏维埃联邦社会主义共和国的第一部宪法公布锤子与镰刀图案，代表工人与农民的联盟，即工业与农业；1924 年苏联第一部宪法把红色五角星加入图案，红星 1918 年 4 月已获准成为红军的象征。",
+      "path": "terms/hammer-and-sickle-emblem.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:hand-design-parameters",
       "title": "手的三参数与参考姿势",
       "name_en": "Hand Parameters: Accuracy, Force, Range",
@@ -13158,6 +13455,39 @@
       "topic_memberships": [
         {
           "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:heartfield-adolf-superman",
+      "title": "《超人阿道夫》：蒙太奇作为政治武器",
+      "name_en": "Heartfield's Adolf the Superman",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "哈特菲尔德",
+        "蒙太奇",
+        "反纳粹"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "哈特菲尔德是马利克出版社艺术总监，为几乎全部书籍设计封面，多数用蒙太奇摄影而非绘画。1930 年起他为发行量 45 万册的《工人画报》工作，把蒙太奇图配文用于封面与封底。",
+      "path": "terms/heartfield-adolf-superman.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
           "role": "term_anchor"
         }
       ],
@@ -14930,6 +15260,72 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:lissitzky-about-two-squares",
+      "title": "《两个正方形的故事》：排版即叙事",
+      "name_en": "About Two Squares",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "利西茨基",
+        "排版",
+        "儿童书"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "利西茨基 1920 年在维特伯斯克创作《两个正方形的故事》，1922 年才由戈斯达特出版社在柏林出版。故事里红黑两个正方形来到地球，目睹一场横扫一切的风暴，风暴后一个三维红色结构植入黑色土地，最后黑色正方形飞离，红色正方形覆盖在三维结构上。",
+      "path": "terms/lissitzky-about-two-squares.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:lissitzky-veesch-objet",
+      "title": "《物象》：把封面当结构来设计",
+      "name_en": "Lissitzky's Veshch/Gegenstand/Objet",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "利西茨基",
+        "版面",
+        "构成主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1922 年利西茨基与爱伦堡合编两期文化杂志《物象》，意在成为欧洲与苏俄艺术家交流的桥梁。首期编辑用「构成艺术」表述使命——「归根结底，我们并非生活的修饰者，而是其组织者」。利西茨基为此刊所做的封面与版式，正是这种组织意识的范例。",
+      "path": "terms/lissitzky-veesch-objet.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:lobmeyr-glass",
       "title": "罗伯麦的维也纳玻璃",
       "name_en": "J. & L. Lobmeyr",
@@ -15771,6 +16167,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:mosselprom-trademark",
+      "title": "莫塞普罗姆商标：把口号做成识别系统",
+      "name_en": "the Mosselprom trademark",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "商标",
+        "广告",
+        "罗德琴科"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "新经济政策时期国营销售部门要与私营企业竞争，需要艺术家为产品做广告。马雅科夫斯基与罗德琴科 1923 年合办广告代理机构，自称「广告的建造者」：马雅科夫斯基写文案，罗德琴科带学生设计海报与图表。客户包括雷兹诺切斯特、古姆百货、戈斯达特出版社与农产品分销机构莫塞普罗姆。",
+      "path": "terms/mosselprom-trademark.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:motion-classification",
       "title": "动作分类：必要·辅助·多余",
       "name_en": "Classification of Motions",
@@ -16364,6 +16793,39 @@
       "topic_memberships": [
         {
           "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:opel-tree-frog",
+      "title": "欧宝「树蛙」：德国第一辆流水线大众车",
+      "name_en": "the Opel Tree Frog",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "汽车",
+        "流水线",
+        "大众市场"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "戴姆勒-奔驰最早研发全冲程引擎，却从未设想汽车会成为大工业产品；福特以流水线开创廉价汽车。德国车厂面对的是老牌贵族与新贵阶层，设计师难以进入生产。欧宝可能是第一个正式引入设计的公司：委托埃尔特设计海报，1907 年请奥布里奇绘新式车身（未投产）。",
+      "path": "terms/opel-tree-frog.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
           "role": "term_anchor"
         }
       ],
@@ -17524,6 +17986,39 @@
       "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
+      "id": "terms:rodchenko-workers-club",
+      "title": "工人俱乐部：一件家具的社会纲领",
+      "name_en": "Rodchenko's Workers' Club",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗德琴科",
+        "家具",
+        "1925"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年巴黎艺术装饰和现代工业国际博览会上，罗德琴科为苏联展馆设计工人俱乐部模型。俱乐部内部是可供成员放松和学习的空间，设游戏区、阅读区、观影区与交流区；朴实的风格与法国展馆的奢华形成鲜明对比，书桌贯穿阅览室，雕刻集中在装饰板、浮雕与建筑细节。",
+      "path": "terms/rodchenko-workers-club.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:rogers-centaur",
       "title": "布鲁斯·罗杰斯与杉多尔体",
       "name_en": "Bruce Rogers and the Centaur type",
@@ -17716,6 +18211,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:rosta-windows",
+      "title": "罗斯塔之窗：把橱窗做成连环画",
+      "name_en": "the ROSTA Windows",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "海报",
+        "马雅科夫斯基",
+        "文盲"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "内战期间最成功的海报宣传活动之一由罗斯塔通讯社指导，1919 年末开始，起初单色，后来出现蜡纸版与亚麻油毡版等多种版本。海报陈列在通讯社办公室的窗户与公共场所，大部分在莫斯科，也随通讯社办事处分布到各城市。",
+      "path": "terms/rosta-windows.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
           "role": "term_anchor"
         }
       ],
@@ -18656,6 +19184,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:stepanova-production-clothing",
+      "title": "斯捷潘诺娃的工作服：服装作为工业产品",
+      "name_en": "Stepanova's production clothing",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "服装",
+        "构成主义",
+        "工作服"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1923 年工业状况稳定后，《真理报》发文呼吁艺术家进纺织厂。斯捷潘诺娃与波波娃在莫斯科国立第一纺织品印花厂成立设计车间，她们此前在艺术文化学院已决定拒绝单纯绘画、要为工业服务。斯捷潘诺娃创作超过 150 种设计，约 24 种投产。",
+      "path": "terms/stepanova-production-clothing.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:stickley-craftsman",
       "title": "斯蒂克利与「布道」家具",
       "name_en": "Stickley and Mission furniture",
@@ -19130,6 +19691,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:tatlin-monument",
+      "title": "《第三国际纪念塔》：造不出来的纪念碑",
+      "name_en": "the Monument to the Third International",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "塔特林",
+        "构成主义",
+        "纪念建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "艺术部画家塔特林创作的《第三国际纪念塔》比同期任何方案都更有雄心，用来纪念推动世界革命的第三国际。1920 年 12 月模型在共产党第八届全国代表大会展出时广受关注；他与助手造出把直角脊柱与螺旋形状结合的木质结构，外部有三个玻璃构件，内部装引擎让它们以不同速度旋转。",
+      "path": "terms/tatlin-monument.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:teotihuacan-molds",
       "title": "特奥蒂瓦坎的模具陶器",
       "name_en": "Teotihuacan mould-made pottery",
@@ -19424,6 +20018,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:tschichold-new-typography",
+      "title": "新版式：十条准则与它的政治代价",
+      "name_en": "the New Typography",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奇肖尔德",
+        "新版式",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奇肖尔德原在莱比锡学书法与传统版式，1923 年在魏玛参观包豪斯展后转变风格，最强烈的影响来自莫霍利的版式尝试与利西茨基《关于两个正方形》《为了声音》。1925 年 10 月他在《版式传播》特刊公开十项准则。",
+      "path": "terms/tschichold-new-typography.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:u-boat-campaign",
@@ -20054,6 +20681,39 @@
       "topic_memberships": [
         {
           "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:vkhutemas",
+      "title": "莫斯科高等艺术暨技术学院：把画家送进车间",
+      "name_en": "Vkhutemas",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "构成主义",
+        "基础课程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920 年 11 月 29 日列宁签署法令建立莫斯科高等艺术暨技术学院（Vkhutemas），为一所培养工业艺术与设计人才的新式学校，由 1918 年合并的莫斯科绘画雕塑建筑学院与斯特罗加诺夫应用艺术学院（第一、第二自由艺术工作室）改建而来。",
+      "path": "terms/vkhutemas.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-21-soviet-union.md",
           "role": "term_anchor"
         }
       ],
@@ -27209,6 +27869,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:agit-train",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:al-jazari-water-clock",
       "target": "terms:philon-automaton",
       "relation_type": "related_to",
@@ -27488,6 +28157,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bauhaus-manifesto-feininger",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bauhaus-table-lamp",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bayer-universal-alphabet",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:beardsley-salome",
       "target": "terms:art-director",
       "relation_type": "related_to",
@@ -27587,6 +28283,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bolshevik-satirical-journals",
+      "target": "terms:cheret-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:bon-marche",
       "target": "terms:liberty-cymric",
       "relation_type": "related_to",
@@ -27625,6 +28330,15 @@
     {
       "source": "terms:brahmi-script",
       "target": "terms:phoenician-alphabet",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:breuer-wassily-chair",
+      "target": "terms:deutscher-werkbund",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28136,6 +28850,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:din-standards",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:disegno",
       "target": "terms:cathedral-building-team",
       "relation_type": "related_to",
@@ -28433,6 +29156,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:frankfurt-kitchen",
+      "target": "terms:beecher-stove",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:functional-dimensions",
       "target": "terms:static-anthropometry",
       "relation_type": "related_to",
@@ -28604,6 +29336,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:hammer-and-sickle-emblem",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:hand-design-parameters",
       "target": "terms:hand-injury-avoidance",
       "relation_type": "related_to",
@@ -28714,6 +29455,15 @@
     {
       "source": "terms:heal-machine",
       "target": "terms:wedgwood-machine-workers",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:heartfield-adolf-superman",
+      "target": "terms:kitchener-recruitment-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29387,6 +30137,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:lissitzky-about-two-squares",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:lissitzky-veesch-objet",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lobmeyr-glass",
       "target": "terms:biedermeier",
       "relation_type": "related_to",
@@ -29648,6 +30416,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:mosselprom-trademark",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:motion-classification",
       "target": "terms:motion-economy",
       "relation_type": "part_of",
@@ -29893,6 +30670,15 @@
     {
       "source": "terms:olivetti-mi",
       "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:opel-tree-frog",
+      "target": "terms:model-t-assembly-line",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30431,6 +31217,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:rodchenko-workers-club",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:rogers-centaur",
       "target": "terms:roman-type-jenson",
       "relation_type": "related_to",
@@ -30469,6 +31264,15 @@
     {
       "source": "terms:roman-type-jenson",
       "target": "terms:carolingian-minuscule",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:rosta-windows",
+      "target": "terms:bradley-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30773,6 +31577,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:stepanova-production-clothing",
+      "target": "terms:poiret-martine-pattern",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:stickley-craftsman",
       "target": "terms:morris-company",
       "relation_type": "related_to",
@@ -30962,6 +31775,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:tatlin-monument",
+      "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:teotihuacan-molds",
       "target": "terms:potters-wheel",
       "relation_type": "related_to",
@@ -31036,6 +31858,15 @@
     {
       "source": "terms:transformable-model",
       "target": "terms:mock-up-model",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:tschichold-new-typography",
+      "target": "terms:bradley-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31270,6 +32101,15 @@
     {
       "source": "terms:viswakarma-crafts",
       "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:vkhutemas",
+      "target": "terms:deutscher-werkbund",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -33584,6 +34424,32 @@
         "path": "topics/c3-20-first-world-war.md"
       },
       {
+        "id": "c3-21-soviet-union",
+        "code": "c3-21-soviet-union",
+        "title": "苏联：宣传国家与构成主义的设计实验",
+        "name_en": "The Soviet Union: The Propaganda State and Constructivist Experiment",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-21-soviet-union.md"
+      },
+      {
+        "id": "c3-22-weimar-germany",
+        "code": "c3-22-weimar-germany",
+        "title": "魏玛德国：包豪斯、标准化与新客观",
+        "name_en": "Weimar Germany: Bauhaus, Standardization and the New Objectivity",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-22-weimar-germany.md"
+      },
+      {
         "id": "c3-3-early-civilizations-craft-and-institutions",
         "code": "c3-3-early-civilizations-craft-and-institutions",
         "title": "早期文明：制度化的造物",
@@ -33835,31 +34701,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 686,
-    "total_links": 1074,
-    "relation_index_total": 3560,
-    "skipped_non_unit_relations": 2486,
+    "total_nodes": 706,
+    "total_links": 1094,
+    "relation_index_total": 3640,
+    "skipped_non_unit_relations": 2546,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 364,
+      "term": 384,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 686,
-      "dimension_assigned": 686,
-      "theme_assigned": 686,
-      "topic_assigned": 686
+      "domain_assigned": 706,
+      "dimension_assigned": 706,
+      "theme_assigned": 706,
+      "topic_assigned": 706
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 56
+      "topics": 58
     }
   }
 }

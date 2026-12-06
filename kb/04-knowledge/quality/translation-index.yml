@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 660
+total: 680
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -943,6 +943,12 @@ index:
   title: 给予性（AFFORDANCE）
   name_original: ''
   language_original: ''
+- slug: terms/agit-train
+  type: terms
+  name_en: '"the agit-train"'
+  title: 宣传列车：把媒介装上车
+  name_original: ''
+  language_original: ''
 - slug: terms/al-jazari-water-clock
   type: terms
   name_en: '"al-Jazari''s water clock"'
@@ -1069,6 +1075,24 @@ index:
   title: 曼谷的印刷所：无工业的现代性
   name_original: ''
   language_original: ''
+- slug: terms/bauhaus-manifesto-feininger
+  type: terms
+  name_en: '"the Bauhaus manifesto and Feininger''s woodcut"'
+  title: 包豪斯宣言：大教堂作为总纲
+  name_original: ''
+  language_original: ''
+- slug: terms/bauhaus-table-lamp
+  type: terms
+  name_en: '"the Bauhaus table lamp"'
+  title: 包豪斯台灯：几何语汇的第一件工业品
+  name_original: ''
+  language_original: ''
+- slug: terms/bayer-universal-alphabet
+  type: terms
+  name_en: '"Bayer''s Universal alphabet"'
+  title: 通用字母表：效率作为字体原则
+  name_original: ''
+  language_original: ''
 - slug: terms/beardsley-salome
   type: terms
   name_en: '"Beardsley''s Salome illustrations"'
@@ -1129,6 +1153,12 @@ index:
   title: 伯德伍德的「工业艺术」：把手工匠人浪漫化
   name_original: ''
   language_original: ''
+- slug: terms/bolshevik-satirical-journals
+  type: terms
+  name_en: '"the satirical journals of 1905"'
+  title: 1905 年的讽刺期刊：革命的平面预演
+  name_original: ''
+  language_original: ''
 - slug: terms/bon-marche
   type: terms
   name_en: '"the department store"'
@@ -1157,6 +1187,12 @@ index:
   type: terms
   name_en: '"Brahmi script"'
   title: 婆罗米文
+  name_original: ''
+  language_original: ''
+- slug: terms/breuer-wassily-chair
+  type: terms
+  name_en: '"Breuer''s Wassily chair"'
+  title: 瓦西里椅：钢管进入室内
   name_original: ''
   language_original: ''
 - slug: terms/bulletin
@@ -1453,6 +1489,12 @@ index:
   title: 迪多特的希腊字体
   name_original: ''
   language_original: ''
+- slug: terms/din-standards
+  type: terms
+  name_en: '"the DIN standards"'
+  title: DIN 标准：把设计问题变成组织问题
+  name_original: ''
+  language_original: ''
 - slug: terms/disegno
   type: terms
   name_en: '"disegno"'
@@ -1603,6 +1645,12 @@ index:
   title: 福克射击协调装置：让子弹穿过螺旋桨
   name_original: ''
   language_original: ''
+- slug: terms/frankfurt-kitchen
+  type: terms
+  name_en: '"the Frankfurt Kitchen"'
+  title: 法兰克福厨房：把家务当生产来设计
+  name_original: ''
+  language_original: ''
 - slug: terms/functional-dimensions
   type: terms
   name_en: '"Functional (Dynamic) Dimensions"'
@@ -1699,6 +1747,12 @@ index:
   title: 习惯分析
   name_original: ''
   language_original: ''
+- slug: terms/hammer-and-sickle-emblem
+  type: terms
+  name_en: '"the hammer and sickle emblem"'
+  title: 锤子与镰刀：国家标志的设计
+  name_original: ''
+  language_original: ''
 - slug: terms/hand-design-parameters
   type: terms
   name_en: '"Hand Parameters: Accuracy, Force, Range"'
@@ -1751,6 +1805,12 @@ index:
   type: terms
   name_en: '"Ambrose Heal on machinery"'
   title: 希尔的机器观
+  name_original: ''
+  language_original: ''
+- slug: terms/heartfield-adolf-superman
+  type: terms
+  name_en: '"Heartfield''s Adolf the Superman"'
+  title: 《超人阿道夫》：蒙太奇作为政治武器
   name_original: ''
   language_original: ''
 - slug: terms/heraldry-emblem
@@ -2071,6 +2131,18 @@ index:
   title: 意大利路线
   name_original: ''
   language_original: ''
+- slug: terms/lissitzky-about-two-squares
+  type: terms
+  name_en: '"About Two Squares"'
+  title: 《两个正方形的故事》：排版即叙事
+  name_original: ''
+  language_original: ''
+- slug: terms/lissitzky-veesch-objet
+  type: terms
+  name_en: '"Lissitzky''s Veshch/Gegenstand/Objet"'
+  title: 《物象》：把封面当结构来设计
+  name_original: ''
+  language_original: ''
 - slug: terms/lobmeyr-glass
   type: terms
   name_en: '"J. & L. Lobmeyr"'
@@ -2221,6 +2293,12 @@ index:
   title: 莫里斯商行
   name_original: ''
   language_original: ''
+- slug: terms/mosselprom-trademark
+  type: terms
+  name_en: '"the Mosselprom trademark"'
+  title: 莫塞普罗姆商标：把口号做成识别系统
+  name_original: ''
+  language_original: ''
 - slug: terms/motion-classification
   type: terms
   name_en: '"Classification of Motions"'
@@ -2327,6 +2405,12 @@ index:
   type: terms
   name_en: '"the Olivetti M1"'
   title: 奥利维蒂 M1：把打字机当文化产品
+  name_original: ''
+  language_original: ''
+- slug: terms/opel-tree-frog
+  type: terms
+  name_en: '"the Opel Tree Frog"'
+  title: 欧宝「树蛙」：德国第一辆流水线大众车
   name_original: ''
   language_original: ''
 - slug: terms/operation-psychology-five-steps
@@ -2533,6 +2617,12 @@ index:
   title: 洛可可风格
   name_original: ''
   language_original: ''
+- slug: terms/rodchenko-workers-club
+  type: terms
+  name_en: '"Rodchenko''s Workers'' Club"'
+  title: 工人俱乐部：一件家具的社会纲领
+  name_original: ''
+  language_original: ''
 - slug: terms/rogers-centaur
   type: terms
   name_en: '"Bruce Rogers and the Centaur type"'
@@ -2567,6 +2657,12 @@ index:
   type: terms
   name_en: '"Roman water mill"'
   title: 罗马直轮水磨
+  name_original: ''
+  language_original: ''
+- slug: terms/rosta-windows
+  type: terms
+  name_en: '"the ROSTA Windows"'
+  title: 罗斯塔之窗：把橱窗做成连环画
   name_original: ''
   language_original: ''
 - slug: terms/rover-safety-bicycle
@@ -2737,6 +2833,12 @@ index:
   title: 静态人体尺寸
   name_original: ''
   language_original: ''
+- slug: terms/stepanova-production-clothing
+  type: terms
+  name_en: '"Stepanova''s production clothing"'
+  title: 斯捷潘诺娃的工作服：服装作为工业产品
+  name_original: ''
+  language_original: ''
 - slug: terms/stickley-craftsman
   type: terms
   name_en: '"Stickley and Mission furniture"'
@@ -2821,6 +2923,12 @@ index:
   title: 霍塔与塔赛尔公馆
   name_original: ''
   language_original: ''
+- slug: terms/tatlin-monument
+  type: terms
+  name_en: '"the Monument to the Third International"'
+  title: 《第三国际纪念塔》：造不出来的纪念碑
+  name_original: ''
+  language_original: ''
 - slug: terms/teotihuacan-molds
   type: terms
   name_en: '"Teotihuacan mould-made pottery"'
@@ -2873,6 +2981,12 @@ index:
   type: terms
   name_en: '"Transformable-State Model"'
   title: 可变状态模型
+  name_original: ''
+  language_original: ''
+- slug: terms/tschichold-new-typography
+  type: terms
+  name_en: '"the New Typography"'
+  title: 新版式：十条准则与它的政治代价
   name_original: ''
   language_original: ''
 - slug: terms/u-boat-campaign
@@ -2987,6 +3101,12 @@ index:
   type: terms
   name_en: '"Vishwakarma craft communities"'
   title: 维什瓦卡玛工匠群体
+  name_original: ''
+  language_original: ''
+- slug: terms/vkhutemas
+  type: terms
+  name_en: '"Vkhutemas"'
+  title: 莫斯科高等艺术暨技术学院：把画家送进车间
   name_original: ''
   language_original: ''
 - slug: terms/wabi-sabi

@@ -1,4 +1,4 @@
-# total: 396
+# total: 416
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5949,6 +5949,306 @@
     - "04-knowledge/units/terms/german-war-posters.md"
   attachment: topic
   topic_ref: "c3-20-first-world-war.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bolshevik-satirical-journals
+  claim_type: interpretive_claim
+  statement_zh: "1905 年近 400 种讽刺期刊以寓言与手写刊头确立俄国政治平面语法。"
+  statement_en: "The 1905 satirical journals set Russia's political graphic grammar."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p020"
+  supported_by:
+    - "04-knowledge/units/terms/bolshevik-satirical-journals.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hammer-and-sickle-emblem
+  claim_type: interpretive_claim
+  statement_zh: "锤子镰刀为可复制性而设计，是第一个工业化复制的国家标志。"
+  statement_en: "The hammer and sickle was designed for replication."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p021"
+  supported_by:
+    - "04-knowledge/units/terms/hammer-and-sickle-emblem.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rosta-windows
+  claim_type: interpretive_claim
+  statement_zh: "罗斯塔之窗以固定角色与多格版面建立连续图像叙事。"
+  statement_en: "The ROSTA Windows built sequential visual narrative."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p024"
+  supported_by:
+    - "04-knowledge/units/terms/rosta-windows.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-agit-train
+  claim_type: interpretive_claim
+  statement_zh: "宣传列车把运输、放映、印刷与展示整合为移动宣传单元。"
+  statement_en: "The agit-train was a mobile propaganda unit."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p025"
+  supported_by:
+    - "04-knowledge/units/terms/agit-train.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lissitzky-about-two-squares
+  claim_type: interpretive_claim
+  statement_zh: "《两个正方形的故事》以字号对比与对角线布局同步文字与图形。"
+  statement_en: "About Two Squares synchronized text and image."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p027"
+  supported_by:
+    - "04-knowledge/units/terms/lissitzky-about-two-squares.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tatlin-monument
+  claim_type: interpretive_claim
+  statement_zh: "第三国际纪念塔构想超出国家制造能力，成为设计超越工艺的典型。"
+  statement_en: "Tatlin's tower exceeded the state's building capacity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p029"
+  supported_by:
+    - "04-knowledge/units/terms/tatlin-monument.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vkhutemas
+  claim_type: interpretive_claim
+  statement_zh: "Vkhutemas 以基础课统合艺术与工业，却因消费工业缺位而无处落地。"
+  statement_en: "Vkhutemas trained designers for absent industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p031"
+  supported_by:
+    - "04-knowledge/units/terms/vkhutemas.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rodchenko-workers-club
+  claim_type: interpretive_claim
+  statement_zh: "工人俱乐部以模块家具表达集体生活，落地受制于家具业私有化。"
+  statement_en: "The Workers' Club could not be industrialized."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p032"
+  supported_by:
+    - "04-knowledge/units/terms/rodchenko-workers-club.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-stepanova-production-clothing
+  claim_type: interpretive_claim
+  statement_zh: "斯捷潘诺娃把服装定义为受功能与量产约束的工业产品。"
+  statement_en: "Stepanova framed clothing as industrial product."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p033"
+  supported_by:
+    - "04-knowledge/units/terms/stepanova-production-clothing.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mosselprom-trademark
+  claim_type: interpretive_claim
+  statement_zh: "莫塞普罗姆以口号与抽象商标建立苏联版识别系统。"
+  statement_en: "Mosselprom built a Soviet identity system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p040"
+  supported_by:
+    - "04-knowledge/units/terms/mosselprom-trademark.md"
+  attachment: topic
+  topic_ref: "c3-21-soviet-union.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lissitzky-veesch-objet
+  claim_type: interpretive_claim
+  statement_zh: "利西茨基把封面当作结构设计，版式成为组织系统。"
+  statement_en: "Lissitzky designed covers as structures."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p059"
+  supported_by:
+    - "04-knowledge/units/terms/lissitzky-veesch-objet.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bauhaus-manifesto-feininger
+  claim_type: interpretive_claim
+  statement_zh: "包豪斯以「大教堂」统合手工艺起步，工业转向是内部修正。"
+  statement_en: "The Bauhaus began as a cathedral of crafts."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p062"
+  supported_by:
+    - "04-knowledge/units/terms/bauhaus-manifesto-feininger.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bauhaus-table-lamp
+  claim_type: interpretive_claim
+  statement_zh: "包豪斯台灯以标准几何件组成形态，最早被工业接住。"
+  statement_en: "The Bauhaus lamp used standard geometric parts."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p064"
+  supported_by:
+    - "04-knowledge/units/terms/bauhaus-table-lamp.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-din-standards
+  claim_type: interpretive_claim
+  statement_zh: "DIN 标准把设计问题转化为组织与互换问题。"
+  statement_en: "DIN turned design into organization."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p067"
+  supported_by:
+    - "04-knowledge/units/terms/din-standards.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-opel-tree-frog
+  claim_type: interpretive_claim
+  statement_zh: "欧宝树蛙以流水线低价定义德国大众车，形态问题随市场成立。"
+  statement_en: "The Tree Frog made form a mass-market question."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p069"
+  supported_by:
+    - "04-knowledge/units/terms/opel-tree-frog.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-breuer-wassily-chair
+  claim_type: interpretive_claim
+  statement_zh: "瓦西里椅把自行车钢管工艺移植进家具。"
+  statement_en: "The Wassily chair moved bicycle tubing indoors."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p071"
+  supported_by:
+    - "04-knowledge/units/terms/breuer-wassily-chair.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bayer-universal-alphabet
+  claim_type: interpretive_claim
+  statement_zh: "通用字母表以阅读效率取代历史风格作为字体依据。"
+  statement_en: "Bayer made efficiency the criterion of type."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p073"
+  supported_by:
+    - "04-knowledge/units/terms/bayer-universal-alphabet.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-frankfurt-kitchen
+  claim_type: interpretive_claim
+  statement_zh: "法兰克福厨房以动线与预制组件把家务工业化。"
+  statement_en: "The Frankfurt Kitchen industrialized housework."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p077"
+  supported_by:
+    - "04-knowledge/units/terms/frankfurt-kitchen.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tschichold-new-typography
+  claim_type: interpretive_claim
+  statement_zh: "新版式以无衬线、非对称与照片建立信息结构，并因政治被迫流亡。"
+  statement_en: "The New Typography structured information."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p081"
+  supported_by:
+    - "04-knowledge/units/terms/tschichold-new-typography.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-heartfield-adolf-superman
+  claim_type: interpretive_claim
+  statement_zh: "哈特菲尔德用蒙太奇劫持既有图像语境，把广告技术变为政治武器。"
+  statement_en: "Heartfield weaponized montage."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p090"
+  supported_by:
+    - "04-knowledge/units/terms/heartfield-adolf-superman.md"
+  attachment: topic
+  topic_ref: "c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

@@ -358,3 +358,37 @@
 | german-war-posters | p623 | 623 | 9 | PASS |
 
 一致 10/10。
+
+## 第20章 苏联（1905—1928） 自审（书内 = PDF + 18）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| bolshevik-satirical-journals | p020 | 20 | 2 | PASS |
+| hammer-and-sickle-emblem | p021 | 21 | 3 | PASS |
+| rosta-windows | p024 | 24 | 6 | PASS |
+| agit-train | p025 | 25 | 7 | PASS |
+| lissitzky-about-two-squares | p027 | 27 | 9 | PASS |
+| tatlin-monument | p029 | 29 | 11 | PASS |
+| vkhutemas | p031 | 31 | 13 | PASS |
+| rodchenko-workers-club | p032 | 32 | 14 | PASS |
+| stepanova-production-clothing | p033 | 33 | 15 | PASS |
+| mosselprom-trademark | p040 | 40 | 22 | PASS |
+
+一致 10/10。
+
+## 第21章 魏玛德国（1918—1933） 自审（书内 = PDF + 52）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| lissitzky-veesch-objet | p059 | 59 | 7 | PASS |
+| bauhaus-manifesto-feininger | p062 | 62 | 10 | PASS |
+| bauhaus-table-lamp | p064 | 64 | 12 | PASS |
+| din-standards | p067 | 67 | 15 | PASS |
+| opel-tree-frog | p069 | 69 | 17 | PASS |
+| breuer-wassily-chair | p071 | 71 | 19 | PASS |
+| bayer-universal-alphabet | p073 | 73 | 21 | PASS |
+| frankfurt-kitchen | p077 | 77 | 25 | PASS |
+| tschichold-new-typography | p081 | 81 | 29 | PASS |
+| heartfield-adolf-superman | p090 | 90 | 38 | PASS |
+
+一致 10/10。

@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3560
-# sources: {'inferred_by_rule': 1230, 'explicit': 2330}
+# total: 3640
+# sources: {'inferred_by_rule': 1250, 'explicit': 2390}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -12766,6 +12766,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/agit-train.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 铁路作为宣传与运输基础设施
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-agit-train
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/agit-train.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/al-jazari-water-clock.md
   source_type: term
   target: terms/philon-automaton.md
@@ -13541,6 +13566,81 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/bauhaus-manifesto-feininger.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 制造联盟争论的延续
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bauhaus-manifesto-feininger
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bauhaus-manifesto-feininger.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bauhaus-table-lamp.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 企业产品语言与标准件
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bauhaus-table-lamp
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bauhaus-table-lamp.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bayer-universal-alphabet.md
+  source_type: term
+  target: terms/london-underground-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 无衬线字体与公共识别
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bayer-universal-alphabet
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bayer-universal-alphabet.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/beardsley-salome.md
   source_type: term
   target: terms/art-director.md
@@ -13838,6 +13938,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/bolshevik-satirical-journals.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 石版海报与政治讽刺的同一技术基础
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bolshevik-satirical-journals
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bolshevik-satirical-journals.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/bon-marche.md
   source_type: term
   target: terms/liberty-cymric.md
@@ -13953,6 +14078,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/brahmi-script.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/breuer-wassily-chair.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 类型化与新材料
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-breuer-wassily-chair
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/breuer-wassily-chair.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -15484,6 +15634,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/din-standards.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 印刷工业的标准化前提
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-din-standards
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/din-standards.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/disegno.md
   source_type: term
   target: terms/cathedral-building-team.md
@@ -16353,6 +16528,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/frankfurt-kitchen.md
+  source_type: term
+  target: terms/beecher-stove.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 家务效率研究的直接延续
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-frankfurt-kitchen
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/frankfurt-kitchen.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/functional-dimensions.md
   source_type: term
   target: terms/static-anthropometry.md
@@ -16861,6 +17061,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/hammer-and-sickle-emblem.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 抽象几何作为可复制识别装置
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-hammer-and-sickle-emblem
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hammer-and-sickle-emblem.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/hand-design-parameters.md
   source_type: term
   target: terms/hand-injury-avoidance.md
@@ -17099,6 +17324,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/heal-machine.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/heartfield-adolf-superman.md
+  source_type: term
+  target: terms/kitchener-recruitment-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 海报动员语法的反转使用
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-heartfield-adolf-superman
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/heartfield-adolf-superman.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -19003,6 +19253,56 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/lissitzky-about-two-squares.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 排字技术决定版面可能
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-lissitzky-about-two-squares
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lissitzky-about-two-squares.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lissitzky-veesch-objet.md
+  source_type: term
+  target: terms/machine-aesthetics.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 构成主义版面与机器美学的同源
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-lissitzky-veesch-objet
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lissitzky-veesch-objet.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/lobmeyr-glass.md
   source_type: term
   target: terms/biedermeier.md
@@ -19761,6 +20061,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/mosselprom-trademark.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告作为竞争武器
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mosselprom-trademark
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mosselprom-trademark.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/motion-classification.md
   source_type: term
   target: terms/motion-economy.md
@@ -20418,6 +20743,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/olivetti-mi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/opel-tree-frog.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 流水线与大众车的德国版本
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-opel-tree-frog
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/opel-tree-frog.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -21782,6 +22132,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/rodchenko-workers-club.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 空间与家具作为行为组织
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rodchenko-workers-club
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rodchenko-workers-club.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/rogers-centaur.md
   source_type: term
   target: terms/roman-type-jenson.md
@@ -21947,6 +22322,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rosta-windows.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 版面与字体主导的海报
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rosta-windows
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rosta-windows.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -22732,6 +23132,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/stepanova-production-clothing.md
+  source_type: term
+  target: terms/poiret-martine-pattern.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 服装从装饰转向功能
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-stepanova-production-clothing
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stepanova-production-clothing.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/stickley-craftsman.md
   source_type: term
   target: terms/morris-company.md
@@ -23235,6 +23660,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/tatlin-monument.md
+  source_type: term
+  target: terms/vienna-secession.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 整体艺术作品的纪念碑化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-tatlin-monument
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tatlin-monument.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/teotihuacan-molds.md
   source_type: term
   target: terms/potters-wheel.md
@@ -23500,6 +23950,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tschichold-new-typography.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 版面与字体的功能化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-tschichold-new-typography
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tschichold-new-typography.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -24155,6 +24630,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/viswakarma-crafts.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vkhutemas.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 艺术与工业结合的同一命题
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vkhutemas
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vkhutemas.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -42988,6 +43488,526 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-german-war-posters -> terms/german-war-posters.md'
   evidence_ref: *id396
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bolshevik-satirical-journals.md
+  source_type: term
+  target: claim/c-bolshevik-satirical-journals
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bolshevik-satirical-journals -> terms/bolshevik-satirical-journals.md'
+  evidence_ref: &id397
+    doc_id: 2026-world-design-history
+    source_span: 书内 p020
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bolshevik-satirical-journals
+  source_type: claim
+  target: terms/bolshevik-satirical-journals.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bolshevik-satirical-journals -> terms/bolshevik-satirical-journals.md'
+  evidence_ref: *id397
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hammer-and-sickle-emblem.md
+  source_type: term
+  target: claim/c-hammer-and-sickle-emblem
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-hammer-and-sickle-emblem -> terms/hammer-and-sickle-emblem.md'
+  evidence_ref: &id398
+    doc_id: 2026-world-design-history
+    source_span: 书内 p021
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-hammer-and-sickle-emblem
+  source_type: claim
+  target: terms/hammer-and-sickle-emblem.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-hammer-and-sickle-emblem -> terms/hammer-and-sickle-emblem.md'
+  evidence_ref: *id398
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rosta-windows.md
+  source_type: term
+  target: claim/c-rosta-windows
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-rosta-windows -> terms/rosta-windows.md'
+  evidence_ref: &id399
+    doc_id: 2026-world-design-history
+    source_span: 书内 p024
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-rosta-windows
+  source_type: claim
+  target: terms/rosta-windows.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-rosta-windows -> terms/rosta-windows.md'
+  evidence_ref: *id399
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/agit-train.md
+  source_type: term
+  target: claim/c-agit-train
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-agit-train -> terms/agit-train.md'
+  evidence_ref: &id400
+    doc_id: 2026-world-design-history
+    source_span: 书内 p025
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-agit-train
+  source_type: claim
+  target: terms/agit-train.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-agit-train -> terms/agit-train.md'
+  evidence_ref: *id400
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lissitzky-about-two-squares.md
+  source_type: term
+  target: claim/c-lissitzky-about-two-squares
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-lissitzky-about-two-squares -> terms/lissitzky-about-two-squares.md'
+  evidence_ref: &id401
+    doc_id: 2026-world-design-history
+    source_span: 书内 p027
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-lissitzky-about-two-squares
+  source_type: claim
+  target: terms/lissitzky-about-two-squares.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-lissitzky-about-two-squares -> terms/lissitzky-about-two-squares.md'
+  evidence_ref: *id401
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tatlin-monument.md
+  source_type: term
+  target: claim/c-tatlin-monument
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-tatlin-monument -> terms/tatlin-monument.md'
+  evidence_ref: &id402
+    doc_id: 2026-world-design-history
+    source_span: 书内 p029
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-tatlin-monument
+  source_type: claim
+  target: terms/tatlin-monument.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-tatlin-monument -> terms/tatlin-monument.md'
+  evidence_ref: *id402
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vkhutemas.md
+  source_type: term
+  target: claim/c-vkhutemas
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vkhutemas -> terms/vkhutemas.md'
+  evidence_ref: &id403
+    doc_id: 2026-world-design-history
+    source_span: 书内 p031
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vkhutemas
+  source_type: claim
+  target: terms/vkhutemas.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vkhutemas -> terms/vkhutemas.md'
+  evidence_ref: *id403
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rodchenko-workers-club.md
+  source_type: term
+  target: claim/c-rodchenko-workers-club
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-rodchenko-workers-club -> terms/rodchenko-workers-club.md'
+  evidence_ref: &id404
+    doc_id: 2026-world-design-history
+    source_span: 书内 p032
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-rodchenko-workers-club
+  source_type: claim
+  target: terms/rodchenko-workers-club.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-rodchenko-workers-club -> terms/rodchenko-workers-club.md'
+  evidence_ref: *id404
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stepanova-production-clothing.md
+  source_type: term
+  target: claim/c-stepanova-production-clothing
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-stepanova-production-clothing -> terms/stepanova-production-clothing.md'
+  evidence_ref: &id405
+    doc_id: 2026-world-design-history
+    source_span: 书内 p033
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-stepanova-production-clothing
+  source_type: claim
+  target: terms/stepanova-production-clothing.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-stepanova-production-clothing -> terms/stepanova-production-clothing.md'
+  evidence_ref: *id405
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mosselprom-trademark.md
+  source_type: term
+  target: claim/c-mosselprom-trademark
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mosselprom-trademark -> terms/mosselprom-trademark.md'
+  evidence_ref: &id406
+    doc_id: 2026-world-design-history
+    source_span: 书内 p040
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mosselprom-trademark
+  source_type: claim
+  target: terms/mosselprom-trademark.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mosselprom-trademark -> terms/mosselprom-trademark.md'
+  evidence_ref: *id406
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lissitzky-veesch-objet.md
+  source_type: term
+  target: claim/c-lissitzky-veesch-objet
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-lissitzky-veesch-objet -> terms/lissitzky-veesch-objet.md'
+  evidence_ref: &id407
+    doc_id: 2026-world-design-history
+    source_span: 书内 p059
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-lissitzky-veesch-objet
+  source_type: claim
+  target: terms/lissitzky-veesch-objet.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-lissitzky-veesch-objet -> terms/lissitzky-veesch-objet.md'
+  evidence_ref: *id407
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bauhaus-manifesto-feininger.md
+  source_type: term
+  target: claim/c-bauhaus-manifesto-feininger
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bauhaus-manifesto-feininger -> terms/bauhaus-manifesto-feininger.md'
+  evidence_ref: &id408
+    doc_id: 2026-world-design-history
+    source_span: 书内 p062
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bauhaus-manifesto-feininger
+  source_type: claim
+  target: terms/bauhaus-manifesto-feininger.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bauhaus-manifesto-feininger -> terms/bauhaus-manifesto-feininger.md'
+  evidence_ref: *id408
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bauhaus-table-lamp.md
+  source_type: term
+  target: claim/c-bauhaus-table-lamp
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bauhaus-table-lamp -> terms/bauhaus-table-lamp.md'
+  evidence_ref: &id409
+    doc_id: 2026-world-design-history
+    source_span: 书内 p064
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bauhaus-table-lamp
+  source_type: claim
+  target: terms/bauhaus-table-lamp.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bauhaus-table-lamp -> terms/bauhaus-table-lamp.md'
+  evidence_ref: *id409
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/din-standards.md
+  source_type: term
+  target: claim/c-din-standards
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-din-standards -> terms/din-standards.md'
+  evidence_ref: &id410
+    doc_id: 2026-world-design-history
+    source_span: 书内 p067
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-din-standards
+  source_type: claim
+  target: terms/din-standards.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-din-standards -> terms/din-standards.md'
+  evidence_ref: *id410
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/opel-tree-frog.md
+  source_type: term
+  target: claim/c-opel-tree-frog
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-opel-tree-frog -> terms/opel-tree-frog.md'
+  evidence_ref: &id411
+    doc_id: 2026-world-design-history
+    source_span: 书内 p069
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-opel-tree-frog
+  source_type: claim
+  target: terms/opel-tree-frog.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-opel-tree-frog -> terms/opel-tree-frog.md'
+  evidence_ref: *id411
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/breuer-wassily-chair.md
+  source_type: term
+  target: claim/c-breuer-wassily-chair
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-breuer-wassily-chair -> terms/breuer-wassily-chair.md'
+  evidence_ref: &id412
+    doc_id: 2026-world-design-history
+    source_span: 书内 p071
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-breuer-wassily-chair
+  source_type: claim
+  target: terms/breuer-wassily-chair.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-breuer-wassily-chair -> terms/breuer-wassily-chair.md'
+  evidence_ref: *id412
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bayer-universal-alphabet.md
+  source_type: term
+  target: claim/c-bayer-universal-alphabet
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bayer-universal-alphabet -> terms/bayer-universal-alphabet.md'
+  evidence_ref: &id413
+    doc_id: 2026-world-design-history
+    source_span: 书内 p073
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bayer-universal-alphabet
+  source_type: claim
+  target: terms/bayer-universal-alphabet.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bayer-universal-alphabet -> terms/bayer-universal-alphabet.md'
+  evidence_ref: *id413
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/frankfurt-kitchen.md
+  source_type: term
+  target: claim/c-frankfurt-kitchen
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-frankfurt-kitchen -> terms/frankfurt-kitchen.md'
+  evidence_ref: &id414
+    doc_id: 2026-world-design-history
+    source_span: 书内 p077
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-frankfurt-kitchen
+  source_type: claim
+  target: terms/frankfurt-kitchen.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-frankfurt-kitchen -> terms/frankfurt-kitchen.md'
+  evidence_ref: *id414
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tschichold-new-typography.md
+  source_type: term
+  target: claim/c-tschichold-new-typography
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-tschichold-new-typography -> terms/tschichold-new-typography.md'
+  evidence_ref: &id415
+    doc_id: 2026-world-design-history
+    source_span: 书内 p081
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-tschichold-new-typography
+  source_type: claim
+  target: terms/tschichold-new-typography.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-tschichold-new-typography -> terms/tschichold-new-typography.md'
+  evidence_ref: *id415
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/heartfield-adolf-superman.md
+  source_type: term
+  target: claim/c-heartfield-adolf-superman
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-heartfield-adolf-superman -> terms/heartfield-adolf-superman.md'
+  evidence_ref: &id416
+    doc_id: 2026-world-design-history
+    source_span: 书内 p090
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-heartfield-adolf-superman
+  source_type: claim
+  target: terms/heartfield-adolf-superman.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-heartfield-adolf-superman -> terms/heartfield-adolf-superman.md'
+  evidence_ref: *id416
   confidence: high
   relation_source: explicit
   bidirectional_required: false
