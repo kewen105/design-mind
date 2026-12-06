@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 2835
-# sources: {'inferred_by_rule': 1034, 'explicit': 1801}
+# total: 2881
+# sources: {'inferred_by_rule': 1052, 'explicit': 1829}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -12961,6 +12961,42 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/ard-plough.md
+  source_type: term
+  target: terms/ubaid-culture.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 犁与奥贝德的定居农业同源
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ard-plough
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ard-plough.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ard-plough.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/art-deco.md
   source_type: term
   target: works/skyscraper-furniture.md
@@ -13758,6 +13794,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/craft-specialization.md
+  source_type: term
+  target: terms/stone-tool-five-modes.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 从工具制造到职业工匠，是同一造物线索的制度化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-craft-specialization
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/critical-design-theory.md
   source_type: term
   target: terms/planned-obsolescence.md
@@ -13850,6 +13900,64 @@
 - source: terms/critical-regionalism.md
   source_type: term
   target: structure/topics/c1-9-postmodern-design.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuneiform-script.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuneiform-script.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cylinder-seal.md
+  source_type: term
+  target: terms/cuneiform-script.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 印章与文字同为苏美尔的视觉表达系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cylinder-seal
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cylinder-seal.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cylinder-seal.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -14346,6 +14454,42 @@
 - source: terms/eco-community.md
   source_type: term
   target: structure/topics/d2-1-satoyama-and-eco-community.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/egyptian-folding-stool.md
+  source_type: term
+  target: terms/jomon-pottery.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 早期非工具造物：家具与容器并置
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-egyptian-folding-stool
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/egyptian-folding-stool.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/egyptian-folding-stool.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -16429,6 +16573,42 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/kaogongji.md
+  source_type: term
+  target: terms/craft-specialization.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 《考工记》把工匠分工写成可检验的规范
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kaogongji
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kaogongji.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kaogongji.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/lighting-environment.md
   source_type: term
   target: terms/work-environment.md
@@ -16521,6 +16701,42 @@
 - source: terms/linea-italiana.md
   source_type: term
   target: structure/topics/c1-12-italy-japan-nordic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lydian-coin.md
+  source_type: term
+  target: terms/cylinder-seal.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 硬币形制承自印章，同属价值符号
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-lydian-coin
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lydian-coin.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lydian-coin.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -17610,6 +17826,42 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/phoenician-alphabet.md
+  source_type: term
+  target: terms/cuneiform-script.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 两种文字系统：一为音节—语标，一为音标字母
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-phoenician-alphabet
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/phoenician-alphabet.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/phoenician-alphabet.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/photogrammetry-survey.md
   source_type: term
   target: terms/measurement-method.md
@@ -18028,6 +18280,42 @@
   claim_id: c-d3-observation-limits
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/potters-wheel.md
+  source_type: term
+  target: terms/ubaid-culture.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 陶轮出于奥贝德的制陶业
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-potters-wheel
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/potters-wheel.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/potters-wheel.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/prehistoric-cave-art.md
@@ -19326,6 +19614,28 @@
 - source: terms/transformable-model.md
   source_type: term
   target: structure/topics/d3-3-design-procedure-and-models.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ubaid-culture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ubaid-culture.md
+  source_type: term
+  target: structure/topics/c3-3-early-civilizations-craft-and-institutions.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -33782,6 +34092,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-cave-art-reading -> terms/prehistoric-cave-art.md'
   evidence_ref: *id218
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/craft-specialization.md
+  source_type: term
+  target: claim/c-craft-specialization
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-craft-specialization -> terms/craft-specialization.md'
+  evidence_ref: &id219
+    doc_id: 2026-world-design-history
+    source_span: 书内 p042
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-craft-specialization
+  source_type: claim
+  target: terms/craft-specialization.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-craft-specialization -> terms/craft-specialization.md'
+  evidence_ref: *id219
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ubaid-culture.md
+  source_type: term
+  target: claim/c-ubaid-culture
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ubaid-culture -> terms/ubaid-culture.md'
+  evidence_ref: &id220
+    doc_id: 2026-world-design-history
+    source_span: 书内 p042
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ubaid-culture
+  source_type: claim
+  target: terms/ubaid-culture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ubaid-culture -> terms/ubaid-culture.md'
+  evidence_ref: *id220
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/potters-wheel.md
+  source_type: term
+  target: claim/c-potters-wheel
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-potters-wheel -> terms/potters-wheel.md'
+  evidence_ref: &id221
+    doc_id: 2026-world-design-history
+    source_span: 书内 p043
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-potters-wheel
+  source_type: claim
+  target: terms/potters-wheel.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-potters-wheel -> terms/potters-wheel.md'
+  evidence_ref: *id221
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ard-plough.md
+  source_type: term
+  target: claim/c-ard-plough
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ard-plough -> terms/ard-plough.md'
+  evidence_ref: &id222
+    doc_id: 2026-world-design-history
+    source_span: 书内 p043
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ard-plough
+  source_type: claim
+  target: terms/ard-plough.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ard-plough -> terms/ard-plough.md'
+  evidence_ref: *id222
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuneiform-script.md
+  source_type: term
+  target: claim/c-cuneiform-script
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cuneiform-script -> terms/cuneiform-script.md'
+  evidence_ref: &id223
+    doc_id: 2026-world-design-history
+    source_span: 书内 p044
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cuneiform-script
+  source_type: claim
+  target: terms/cuneiform-script.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cuneiform-script -> terms/cuneiform-script.md'
+  evidence_ref: *id223
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cylinder-seal.md
+  source_type: term
+  target: claim/c-cylinder-seal
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cylinder-seal -> terms/cylinder-seal.md'
+  evidence_ref: &id224
+    doc_id: 2026-world-design-history
+    source_span: 书内 p045
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cylinder-seal
+  source_type: claim
+  target: terms/cylinder-seal.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cylinder-seal -> terms/cylinder-seal.md'
+  evidence_ref: *id224
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lydian-coin.md
+  source_type: term
+  target: claim/c-lydian-coin
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-lydian-coin -> terms/lydian-coin.md'
+  evidence_ref: &id225
+    doc_id: 2026-world-design-history
+    source_span: 书内 p045
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-lydian-coin
+  source_type: claim
+  target: terms/lydian-coin.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-lydian-coin -> terms/lydian-coin.md'
+  evidence_ref: *id225
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/phoenician-alphabet.md
+  source_type: term
+  target: claim/c-phoenician-alphabet
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-phoenician-alphabet -> terms/phoenician-alphabet.md'
+  evidence_ref: &id226
+    doc_id: 2026-world-design-history
+    source_span: 书内 p048
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-phoenician-alphabet
+  source_type: claim
+  target: terms/phoenician-alphabet.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-phoenician-alphabet -> terms/phoenician-alphabet.md'
+  evidence_ref: *id226
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/egyptian-folding-stool.md
+  source_type: term
+  target: claim/c-egyptian-folding-stool
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-egyptian-folding-stool -> terms/egyptian-folding-stool.md'
+  evidence_ref: &id227
+    doc_id: 2026-world-design-history
+    source_span: 书内 p050
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-egyptian-folding-stool
+  source_type: claim
+  target: terms/egyptian-folding-stool.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-egyptian-folding-stool -> terms/egyptian-folding-stool.md'
+  evidence_ref: *id227
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kaogongji.md
+  source_type: term
+  target: claim/c-kaogongji
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kaogongji -> terms/kaogongji.md'
+  evidence_ref: &id228
+    doc_id: 2026-world-design-history
+    source_span: 书内 p056
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kaogongji
+  source_type: claim
+  target: terms/kaogongji.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kaogongji -> terms/kaogongji.md'
+  evidence_ref: *id228
   confidence: high
   relation_source: explicit
   bidirectional_required: false

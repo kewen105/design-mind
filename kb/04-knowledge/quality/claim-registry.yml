@@ -1,4 +1,4 @@
-# total: 218
+# total: 228
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3279,6 +3279,156 @@
     - "04-knowledge/units/terms/prehistoric-cave-art.md"
   attachment: topic
   topic_ref: "topics/c3-1-prehistoric-tools-and-craft.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-craft-specialization
+  claim_type: interpretive_claim
+  statement_zh: "文明的出现把非正式劳动分工固化为社会分工，职业工匠成为可以全职从事手工艺制造的独立劳动者类型，由此产生新的培训与生产方式，工艺被纳入更大的经济体。"
+  statement_en: "Civilization formalized the division of labour: craft workers became a distinct full-time occupational type, bringing new training and production modes and drawing craft into a larger economy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p042"
+  supported_by:
+    - "04-knowledge/units/terms/craft-specialization.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ubaid-culture
+  claim_type: factual_claim
+  statement_zh: "奥贝德文明约公元前 5300 年至前 4000 年，是美索不达米亚南部早于苏美尔的定居社会，已有全年稳定农业与纺织、皮革、金属、陶器等行业及广泛贸易网络；当地黏土丰富而石木金属稀缺，彩陶因而成为主要日用器类。"
+  statement_en: "The Ubaid culture (c. 5300-4000 BCE) preceded Sumer in southern Mesopotamia, with year-round agriculture, textiles, leather, metal and pottery and long-distance trade; abundant clay made painted pottery the dominant ware."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p042"
+  supported_by:
+    - "04-knowledge/units/terms/ubaid-culture.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-potters-wheel
+  claim_type: factual_claim
+  statement_zh: "奥贝德人可能是最早使用陶轮的人；慢轮以手或脚转动，应用变速轮原理的快轮能储存并释放旋转动能，被一些学者看作第一个机械装置，也是机器与工具的分界。"
+  statement_en: "The Ubaid may have first used the potter's wheel; the fast wheel stored and released rotational energy and is treated by some scholars as the first machine, the dividing line between machine and tool."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p043"
+  supported_by:
+    - "04-knowledge/units/terms/potters-wheel.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ard-plough
+  claim_type: factual_claim
+  statement_zh: "犁可能是第一个由动物而非人类驱动的复合工具，最早可追溯至约 6000 年前，建立在驯化牛的基础上；公元前 3000 年苏美尔人加装青铜刀片以提高效率。"
+  statement_en: "The ard may be the first animal-driven composite tool, dating back some 6,000 years on the basis of cattle domestication; Sumerians added a bronze blade by 3000 BCE."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p043"
+  supported_by:
+    - "04-knowledge/units/terms/ard-plough.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cuneiform-script
+  claim_type: factual_claim
+  statement_zh: "楔形文字被视为最早有记载的文字，可追溯至公元前 3000 年前；它由象形符号抽象而来，符号数量缩减近三分之二，以芦苇笔刻于湿黏土板后晒干或烧制，主要服务商业与行政记录。"
+  statement_en: "Cuneiform is treated as the earliest recorded writing, reaching back before 3000 BCE; it abstracted from pictographs, lost nearly two-thirds of its signs, and was cut with a reed stylus into clay tablets for commercial and administrative records."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p044"
+  supported_by:
+    - "04-knowledge/units/terms/cuneiform-script.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cylinder-seal
+  claim_type: interpretive_claim
+  statement_zh: "约公元前 3400 年苏美尔神庙档案管理者把图章改为硬岩圆柱印章，滚动压印留下连续浮雕；印章以公众可辨识的图案证明物件官方性与所有权，是以图像承载政治或社会权威的早期例子。"
+  statement_en: "Around 3400 BCE Sumerian temple administrators redesigned seals as hard-stone cylinders rolled to leave continuous relief; seals certified authenticity and ownership through publicly legible images, an early case of visual authority."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p045"
+  supported_by:
+    - "04-knowledge/units/terms/cylinder-seal.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lydian-coin
+  claim_type: factual_claim
+  statement_zh: "公元前 7 世纪吕底亚人制出标准重量硬币，形制承自苏美尔印章；克利萨斯王（前 560–前 546）时期的金币铸有牛与狮相对的形象，货币作为价值符号系统把财富与实际货物分离。"
+  statement_en: "Lydians produced weighed coinage in the 7th century BCE in a form inherited from Sumerian seals; the Croesus coin (560-546 BCE) shows a bull and lion facing each other, and money separated wealth from goods."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p045"
+  supported_by:
+    - "04-knowledge/units/terms/lydian-coin.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-phoenician-alphabet
+  claim_type: factual_claim
+  statement_zh: "腓尼基人在北闪米特字母基础上造出被视为首个字母文字系统的音标字母；现存最早实例是比布鲁斯国王阿希雷姆石棺铭文（约公元前 11 世纪），它直接促成希腊与罗马字母。"
+  statement_en: "Phoenicians built what is treated as the first alphabetic system on North Semitic letters; the earliest surviving example is the Ahiram sarcophagus inscription (11th century BCE), which shaped Greek and Roman alphabets."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p048"
+  supported_by:
+    - "04-knowledge/units/terms/phoenician-alphabet.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egyptian-folding-stool
+  claim_type: interpretive_claim
+  statement_zh: "中王朝（约前 2040–前 1674）的埃及木质折椅由两个交叉相扣、带弧形支撑面的框架构成，被视为首个可折叠、便于携带的家具，也是最早把框架间零散空间纳入设计考虑的例子。"
+  statement_en: "The Middle Kingdom Egyptian folding stool, two interlocking frames with curved supports, is treated as the first collapsible portable furniture and an early case of designing with leftover space."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p050"
+  supported_by:
+    - "04-knowledge/units/terms/egyptian-folding-stool.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kaogongji
+  claim_type: factual_claim
+  statement_zh: "周代《考工记》被视为中国手工业史上最早的书籍，记载六大类三十种工匠工作，是检验与评估工匠的指南；书中显示原材料与工坊由地方政府提供、生产统一调度。"
+  statement_en: "The Zhou Kaogongji, treated as the earliest Chinese book on craft, lists thirty kinds of work in six categories and shows state provision of materials and workshops with coordinated production."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p056"
+  supported_by:
+    - "04-knowledge/units/terms/kaogongji.md"
+  attachment: topic
+  topic_ref: "topics/c3-3-early-civilizations-craft-and-institutions.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

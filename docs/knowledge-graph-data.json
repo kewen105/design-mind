@@ -8790,6 +8790,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:ard-plough",
+      "title": "犁（ard）",
+      "name_en": "ard plough",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "犁",
+        "复合工具",
+        "驯化牛"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥贝德人可能发明了犁：套在牲口上的木质框架加竖直木桩耕翻表土，是第一个由动物而非人力驱动的复合工具。",
+      "path": "terms/ard-plough.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:art-deco",
       "title": "装饰艺术运动",
       "name_en": "Art Deco",
@@ -9476,6 +9509,39 @@
       "hierarchy_scope_note": "不等同于单一标志设计；书中把它视为设计制度化的产物。"
     },
     {
+      "id": "terms:craft-specialization",
+      "title": "职业工匠与劳动分工",
+      "name_en": "occupational specialization of craft",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "职业工匠",
+        "劳动分工",
+        "早期文明"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "文明把非正式的劳动分工固化为社会分工：制陶、金属、纺织各成行业，工匠可以只靠手艺谋生，并因此产生新的培训与生产方式。",
+      "path": "terms/craft-specialization.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "concept",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "concept"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:critical-design-theory",
       "title": "批判设计理论",
       "name_en": "Critical Design Theory",
@@ -9541,6 +9607,72 @@
         }
       ],
       "hierarchy_scope_note": "后现代建筑理论反对批量生产建筑的主要依据之一。"
+    },
+    {
+      "id": "terms:cuneiform-script",
+      "title": "楔形文字（cuneiform）",
+      "name_en": "cuneiform",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "楔形文字",
+        "苏美尔",
+        "文字系统"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "苏美尔人发明的最早有记载的文字，由象形符号抽象化而来，以芦苇笔刻在湿黏土上晒干或烧制。",
+      "path": "terms/cuneiform-script.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cylinder-seal",
+      "title": "圆柱印章",
+      "name_en": "cylinder seal",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "圆柱印章",
+        "所有权",
+        "视觉权威"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "约公元前 3400 年神庙档案管理者把黏土图章改成硬岩圆柱，滚动压印留下连续浮雕，成为证明所有权与文件真实性的装置。",
+      "path": "terms/cylinder-seal.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:danish-modern",
@@ -10001,6 +10133,39 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:egyptian-folding-stool",
+      "title": "埃及折叠凳",
+      "name_en": "Egyptian folding stool",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "折叠家具",
+        "埃及",
+        "便携设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "中王朝（约前 2040–前 1674）出现的木质折椅：两个交叉相扣、带弧形支撑面的框架，是首个可折叠便携家具，也是最早把「零散空间」当作设计要素的器物之一。",
+      "path": "terms/egyptian-folding-stool.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:electric-vehicle",
@@ -11699,6 +11864,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:kaogongji",
+      "title": "《考工记》",
+      "name_en": "Kaogongji (Records of Examination of Craftsmen)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "考工记",
+        "周代",
+        "工艺规范"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "周代记录工匠检验与评估的手册，被视为中国手工业史上最早的书籍，描述六大类三十种工作，并显示官府对生产的统一调度。",
+      "path": "terms/kaogongji.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:lighting-environment",
       "title": "光环境",
       "name_en": "Lighting Environment",
@@ -11765,6 +11963,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:lydian-coin",
+      "title": "吕底亚硬币",
+      "name_en": "Lydian coinage",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "硬币",
+        "吕底亚",
+        "符号系统"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "公元前 7 世纪吕底亚人制出标准重量硬币，形制承自苏美尔印章；货币作为价值符号把财富与实际货物分离。",
+      "path": "terms/lydian-coin.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:machine-aesthetics",
@@ -12718,6 +12949,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:phoenician-alphabet",
+      "title": "腓尼基字母",
+      "name_en": "Phoenician alphabet",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "腓尼基字母",
+        "音标文字",
+        "地中海"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在叙利亚北闪米特字母基础上形成的首个字母（音标）文字系统，经商人传播为地中海通用文字，是希腊、罗马字母的直接源头。",
+      "path": "terms/phoenician-alphabet.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:photogrammetry-survey",
       "title": "摄影法",
       "name_en": "Photogrammetric Survey",
@@ -13003,6 +13267,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:potters-wheel",
+      "title": "陶轮（快轮）",
+      "name_en": "potter's wheel",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "陶轮",
+        "快轮",
+        "机械装置"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥贝德人可能最早使用陶轮；由慢轮（手或脚转动）到乌鲁克的应用变速轮原理的快轮，被视为最早的机械装置与储能装置。",
+      "path": "terms/potters-wheel.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:prehistoric-cave-art",
@@ -14085,6 +14382,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:ubaid-culture",
+      "title": "奥贝德文明（Ubaid）",
+      "name_en": "Ubaid culture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奥贝德",
+        "美索不达米亚",
+        "彩陶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美索不达米亚南部早于苏美尔的定居文明，约公元前 5300 年至前 4000 年，以全年稳定农业、多行业并立与彩陶著称。",
+      "path": "terms/ubaid-culture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:universal-design-priority",
@@ -21399,6 +21729,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ard-plough",
+      "target": "terms:ubaid-culture",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:art-deco",
       "target": "works:skyscraper-furniture",
       "relation_type": "exemplified_by",
@@ -21678,6 +22017,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:craft-specialization",
+      "target": "terms:stone-tool-five-modes",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:critical-design-theory",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
@@ -21707,6 +22055,15 @@
     {
       "source": "terms:critical-regionalism",
       "target": "terms:postmodern-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cylinder-seal",
+      "target": "terms:cuneiform-script",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -21842,6 +22199,15 @@
     {
       "source": "terms:dynamic-model",
       "target": "terms:human-machine-function-allocation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:egyptian-folding-stool",
+      "target": "terms:jomon-pottery",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -22596,6 +22962,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:kaogongji",
+      "target": "terms:craft-specialization",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lighting-environment",
       "target": "terms:work-environment",
       "relation_type": "related_to",
@@ -22626,6 +23001,15 @@
       "source": "terms:linea-italiana",
       "target": "persons:gio-ponti",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:lydian-coin",
+      "target": "terms:cylinder-seal",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -23037,6 +23421,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:phoenician-alphabet",
+      "target": "terms:cuneiform-script",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:photogrammetry-survey",
       "target": "terms:measurement-method",
       "relation_type": "related_to",
@@ -23201,6 +23594,15 @@
     {
       "source": "terms:posture-recording",
       "target": "terms:workplace-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:potters-wheel",
+      "target": "terms:ubaid-culture",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -25993,6 +26395,19 @@
         "path": "topics/c3-2-writing-world-design-history.md"
       },
       {
+        "id": "c3-3-early-civilizations-craft-and-institutions",
+        "code": "c3-3-early-civilizations-craft-and-institutions",
+        "title": "早期文明：制度化的造物",
+        "name_en": "Early Civilizations: Making as Institution",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-3-early-civilizations-craft-and-institutions.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -26153,31 +26568,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 507,
-    "total_links": 902,
-    "relation_index_total": 2835,
-    "skipped_non_unit_relations": 1933,
+    "total_nodes": 517,
+    "total_links": 910,
+    "relation_index_total": 2881,
+    "skipped_non_unit_relations": 1971,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 185,
+      "term": 195,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 507,
-      "dimension_assigned": 507,
-      "theme_assigned": 507,
-      "topic_assigned": 507
+      "domain_assigned": 517,
+      "dimension_assigned": 517,
+      "theme_assigned": 517,
+      "topic_assigned": 517
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 38
+      "topics": 39
     }
   }
 }

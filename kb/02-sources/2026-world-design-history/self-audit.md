@@ -35,3 +35,20 @@
 | prehistoric-cave-art | p039 | p039 | PASS |
 
 完全一致 10/10。
+
+## 第2章 自审（书内 = PDF + 40）
+
+| 单元 | 声明 | 结果 |
+|---|---|---|
+| craft-specialization | p042 | PASS |
+| ubaid-culture | p042 | PASS |
+| potters-wheel | p043 | PASS |
+| ard-plough | p043 | PASS |
+| cuneiform-script | p044 | PASS |
+| cylinder-seal | p045 | PASS |
+| lydian-coin | p045 | PASS |
+| phoenician-alphabet | p048 | PASS |
+| egyptian-folding-stool | p050 | PASS |
+| kaogongji | p056 | PASS |
+
+一致 10/10（第2章 offset 由 PDF p2 = 书内 042 确认为 +40）。

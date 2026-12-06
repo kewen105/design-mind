@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T14:59:40",
+  "timestamp": "2026-12-06T16:15:10",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 507,
+    "total_units": 517,
     "type_coverage": "7/8",
     "base_type_coverage": "7/8",
     "structure_node_coverage": "4/4",
@@ -23,19 +23,19 @@
     "domains": 1,
     "dimensions": 5,
     "themes": 12,
-    "topics": 38
+    "topics": 39
   },
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 507,
-    "complete_assignments": 507,
+    "total_units": 517,
+    "complete_assignments": 517,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "507/507",
-      "primary_dimension": "507/507",
-      "primary_theme": "507/507",
-      "topic_memberships": "507/507"
+      "primary_domain": "517/517",
+      "primary_dimension": "517/517",
+      "primary_theme": "517/517",
+      "topic_memberships": "517/517"
     }
   },
   "counts_by_type": {
@@ -44,7 +44,7 @@
     "places": 0,
     "works": 75,
     "publications": 16,
-    "terms": 185,
+    "terms": 195,
     "procedures": 2,
     "events": 24
   },
@@ -151,24 +151,24 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 507,
+    "sources_with_evidence_ref": 517,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 507,
+    "evidence_ref_resolvable": 517,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 218,
-    "claims_with_source": 218,
-    "claims_with_source_span": 218,
+    "total_claims": 228,
+    "claims_with_source": 228,
+    "claims_with_source_span": 228,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 218,
-    "claims_with_statement_en": 218
+    "claims_with_supported_by": 228,
+    "claims_with_statement_en": 228
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1801,
-    "explicit_relations_with_evidence": 1801
+    "explicit_relations": 1829,
+    "explicit_relations_with_evidence": 1829
   },
   "source_hash": {
     "total_sources": 0,
@@ -246,7 +246,7 @@
         "package": "03-processing/2026-world-design-history",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
-        "source_version": "sha256:d491694a124bec6ddc4374a8cf94b2a33b4c4c7878032ec6f2d25edebbfff8a6",
+        "source_version": "sha256:49287fe7d8eb3f0f14bf385157d7be77cdb158c721aa0cab6652b0898f4c6d9a",
         "omission_count": 2,
         "acceptance_boundary": "主编序、作者序、总论、第 1 章（书内 p010–p039）逐页读过；10 个单元逐条回原文比对引文与印刷页码，两轮自审 10/10 命中。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段的分布地域未逐条入笔记。"
       }
@@ -299,17 +299,17 @@
       }
     },
     "terms": {
-      "total": 185,
+      "total": 195,
       "coverage": {
-        "term_original": "185/185",
-        "term_zh": "185/185",
-        "academic_translation_status": "185/185"
+        "term_original": "195/195",
+        "term_zh": "195/195",
+        "academic_translation_status": "195/195"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 481,
+    "expected": 491,
     "indexed": 0,
     "declared_total": 0,
     "missing": [
@@ -545,6 +545,7 @@
       "terms/anthropometry",
       "terms/anti-design",
       "terms/anti-fashion",
+      "terms/ard-plough",
       "terms/art-deco",
       "terms/art-nouveau",
       "terms/arts-and-crafts-movement",
@@ -565,8 +566,11 @@
       "terms/consumerism",
       "terms/controller-selection",
       "terms/corporate-identity",
+      "terms/craft-specialization",
       "terms/critical-design-theory",
       "terms/critical-regionalism",
+      "terms/cuneiform-script",
+      "terms/cylinder-seal",
       "terms/danish-modern",
       "terms/de-stijl",
       "terms/design-as-communication",
@@ -581,6 +585,7 @@
       "terms/display-luminance-contrast",
       "terms/dynamic-model",
       "terms/eco-community",
+      "terms/egyptian-folding-stool",
       "terms/electric-vehicle",
       "terms/empire-style",
       "terms/emptiness",
@@ -631,8 +636,10 @@
       "terms/jomon-pottery",
       "terms/jugendstil",
       "terms/kansei-engineering",
+      "terms/kaogongji",
       "terms/lighting-environment",
       "terms/linea-italiana",
+      "terms/lydian-coin",
       "terms/machine-aesthetics",
       "terms/management-of-constraints",
       "terms/marketing-mix",
@@ -661,6 +668,7 @@
       "terms/organic-functionalism",
       "terms/parametricism",
       "terms/percentile",
+      "terms/phoenician-alphabet",
       "terms/photogrammetry-survey",
       "terms/pictorial-modernism",
       "terms/planned-obsolescence",
@@ -669,6 +677,7 @@
       "terms/postmodern-design",
       "terms/postmodernism",
       "terms/posture-recording",
+      "terms/potters-wheel",
       "terms/prehistoric-cave-art",
       "terms/premodern-design",
       "terms/psychological-test",
@@ -701,6 +710,7 @@
       "terms/three-age-system",
       "terms/trans-high-tech",
       "terms/transformable-model",
+      "terms/ubaid-culture",
       "terms/universal-design",
       "terms/universal-design-priority",
       "terms/universal-design-seven",
@@ -801,9 +811,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 2835,
-    "explicit_relation_count": 1801,
-    "inferred_relation_count": 1034,
+    "relation_index_total": 2881,
+    "explicit_relation_count": 1829,
+    "inferred_relation_count": 1052,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 504,
@@ -862,20 +872,20 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 507,
+    "total_units": 517,
     "source_count_distribution": {
       "multi_source": 32,
-      "single_source": 475
+      "single_source": 485
     },
     "confidence_distribution": {
       "high": 31,
-      "medium": 476
+      "medium": 486
     },
     "consensus_distribution": {
-      "tentative": 507
+      "tentative": 517
     },
     "evidence_status_distribution": {
-      "source_backed": 507
+      "source_backed": 517
     },
     "isolated_units": {
       "count": 0,
@@ -913,8 +923,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 475,
-      "tentative_units": 507,
+      "single_source_units": 485,
+      "tentative_units": 517,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -927,7 +937,7 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 9,
     "text_corruption": 0,
-    "title_format_issues": 470,
+    "title_format_issues": 477,
     "duplicate_titles": 0,
     "cross_type_same_name": 1,
     "body_verify_vs_fm": 0,
@@ -937,7 +947,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 507,
-    "total_findings": 480
+    "total_files": 517,
+    "total_findings": 487
   }
 }
