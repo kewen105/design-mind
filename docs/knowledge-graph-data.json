@@ -9431,6 +9431,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:colbert-manufacture",
+      "title": "柯尔贝尔的国家制造体系",
+      "name_en": "Colbert's state manufacture system",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "柯尔贝尔",
+        "重商主义",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "路易十四的财政部长柯尔贝尔把皇家工场办成扩大国际贸易的手段：招外籍工匠、扩大行会、为数百种产品发布精确指南并设监察组织执法；产量与贸易上升、永久性产业成型，但粗放体系难以孵化创新。",
+      "path": "terms/colbert-manufacture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:color-coding-display",
       "title": "显示色彩编码",
       "name_en": "Color Coding on Displays",
@@ -10264,6 +10297,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:disegno",
+      "title": "素描（disegno）",
+      "name_en": "disegno",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "素描",
+        "文艺复兴",
+        "设计能力"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "文艺复兴把素描（disegno）看作艺术天赋与专业的核心：它不只是绘画能力，而是通过对自然、人体与动植物的协调与比例进行观察而获得的心智力；这一概念把绘画、雕塑、建筑贯通为同一创造行为。",
+      "path": "terms/disegno.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:display-luminance-contrast",
       "title": "显示发光度与对比度",
       "name_en": "Display Luminance and Contrast",
@@ -10297,6 +10363,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:diwani-tughra",
+      "title": "迪瓦尼体与图格拉",
+      "name_en": "Diwani script and tughra",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奥斯曼",
+        "书法",
+        "权力标识"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥斯曼的公文草体「迪瓦尼」由胡萨姆·卢米发明、苏莱曼时期流行；图格拉（tughra）相当于玉玺或皇家印章，由专职 tughrakesh 为每份公文新设计，标志苏丹或受封官员的权威，出现在硬币、建筑与公文上。",
+      "path": "terms/diwani-tughra.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:dynamic-model",
@@ -11174,6 +11273,39 @@
       "topic_memberships": [
         {
           "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:gutenberg-system",
+      "title": "古腾堡印刷体系的三个问题",
+      "name_en": "Gutenberg's three-part problem",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古腾堡",
+        "活字",
+        "印刷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "古腾堡把活字印刷拆成三件事：可大量生产且非手工的耐用活字、能把纸均匀压到凸字上的强力机械、稳定稠厚的油墨；他以金匠手艺做钢凸模压铜凹模，用亚麻籽油加灯烟制墨，并把压榨机改造成印刷机。",
+      "path": "terms/gutenberg-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
           "role": "term_anchor"
         }
       ],
@@ -12157,6 +12289,72 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:italic-griffo",
+      "title": "格里夫的斜体字",
+      "name_en": "Griffo's italic",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斜体",
+        "阿尔丁出版社",
+        "口袋书"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "博洛尼亚的格里夫是斜体字设计与制作的第一人，字体源自教皇官邸的尚书院草体；阿尔都斯用它印一系列全斜体口袋书，可能因此成为口袋书的发明人——字母压缩后一页能容纳更多内容。",
+      "path": "terms/italic-griffo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:iznik-tiles",
+      "title": "伊兹尼克瓷砖",
+      "name_en": "Iznik tiles",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "伊兹尼克",
+        "瓷砖",
+        "奥斯曼"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "16 世纪安纳托利亚小镇伊兹尼克因陶瓷与搪瓷闻名；塞利姆一世送七百名工匠到伊斯坦布尔与伊兹尼克开发本土陶瓷，以对抗宫廷喜爱的中国与波斯瓷器；沙阿·库鲁的 saz 风格也上了瓷砖，色从松绿到珊瑚红与硬蓝。",
+      "path": "terms/iznik-tiles.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:japanese-modernism",
@@ -14231,6 +14429,39 @@
       "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
+      "id": "terms:romain-du-roi",
+      "title": "皇家罗马字体",
+      "name_en": "Romain du roi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "皇家罗马字体",
+        "网格",
+        "字体工程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1692 年路易十四召集学者由加宗领导设计新字体，委员会定下严格规则：用 48×48 网格规范每个字母，以求数学上的和谐；字模由格朗让刻制，他凭经验把纸上网格转成铜版，克服了原图的生硬。",
+      "path": "terms/romain-du-roi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:roman-glass-blowing",
       "title": "玻璃吹制",
       "name_en": "glass blowing",
@@ -14291,6 +14522,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:roman-type-jenson",
+      "title": "尼古拉·简森的罗马体",
+      "name_en": "Nicolas Jenson's roman type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗马体",
+        "字体设计",
+        "威尼斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国人简森 1470 年在威尼斯为尤西比乌斯《福音护教论》制作罗马字模，学者认为是有史以来最出众的字体之一；关键在于他按排版印刷的原则而非手抄本设计字形，使字体与排版从手抄传统中独立出来。",
+      "path": "terms/roman-type-jenson.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
           "role": "term_anchor"
         }
       ],
@@ -15045,6 +15309,39 @@
       "hierarchy_scope_note": "不等同于系统工程；书中强调的是「全局系统化、细节精确化」的设计方法。"
     },
     {
+      "id": "terms:tallboy-chest",
+      "title": "抽屉柜与高脚橱柜",
+      "name_en": "chest of drawers and tallboy",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家具",
+        "收纳",
+        "英国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1620 年英国出现简洁的抽屉柜：框架加高后插入带把手的长方形抽屉，扩大传统橱柜的储藏空间；到 1680 年代整个柜体全换成抽屉，并将高度翻倍，成为英国的高脚橱柜（tallboy）与美国的高脚抽屉柜（highboy）。",
+      "path": "terms/tallboy-chest.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:teotihuacan-molds",
       "title": "特奥蒂瓦坎的模具陶器",
       "name_en": "Teotihuacan mould-made pottery",
@@ -15509,6 +15806,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:venetian-arsenal",
+      "title": "威尼斯军械厂",
+      "name_en": "Venetian Arsenal",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "军械厂",
+        "流水线",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "威尼斯军械厂 1104 年建成、1320 年扩建新厂，采用劳动力分配、标准件与水道流水线：船体在水道中移动，依次完成框架、覆板与舾装；16 世纪早期雇 16,000 人，最高效时一天交付一艘船。",
+      "path": "terms/venetian-arsenal.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:victorian-style",
@@ -22953,6 +23283,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:colbert-manufacture",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:color-coding-display",
       "target": "terms:display-luminance-contrast",
       "relation_type": "related_to",
@@ -23223,6 +23562,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:disegno",
+      "target": "terms:cathedral-building-team",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:display-luminance-contrast",
       "target": "terms:lighting-environment",
       "relation_type": "related_to",
@@ -23234,6 +23582,15 @@
     {
       "source": "terms:display-luminance-contrast",
       "target": "terms:human-machine-interface",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:diwani-tughra",
+      "target": "terms:heraldry-emblem",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23540,6 +23897,15 @@
     {
       "source": "terms:guild-system",
       "target": "terms:cathedral-building-team",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:gutenberg-system",
+      "target": "terms:movable-type-bisheng",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23981,6 +24347,24 @@
     {
       "source": "terms:italian-neo-rationalism",
       "target": "terms:anti-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:italic-griffo",
+      "target": "terms:roman-type-jenson",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:iznik-tiles",
+      "target": "terms:roman-glass-blowing",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24942,6 +25326,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:romain-du-roi",
+      "target": "terms:ibn-muqlah-proportioned-script",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:roman-glass-blowing",
       "target": "terms:roman-water-mill",
       "relation_type": "related_to",
@@ -24953,6 +25346,15 @@
     {
       "source": "terms:roman-shop-signs",
       "target": "terms:cylinder-seal",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:roman-type-jenson",
+      "target": "terms:carolingian-minuscule",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -25257,6 +25659,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:tallboy-chest",
+      "target": "terms:egyptian-folding-stool",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:teotihuacan-molds",
       "target": "terms:potters-wheel",
       "relation_type": "related_to",
@@ -25466,6 +25877,15 @@
     {
       "source": "terms:user-composition-analysis",
       "target": "terms:anthropometry",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:venetian-arsenal",
+      "target": "terms:guild-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27662,6 +28082,19 @@
         "path": "topics/c3-6-asia-africa-americas.md"
       },
       {
+        "id": "c3-7-renaissance-and-ottoman",
+        "code": "c3-7-renaissance-and-ottoman",
+        "title": "文艺复兴与奥斯曼：素描、印刷与工场体系",
+        "name_en": "Renaissance and Ottoman Empire: Disegno, Printing and the Workshop System",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-7-renaissance-and-ottoman.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -27822,31 +28255,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 547,
-    "total_links": 935,
-    "relation_index_total": 3006,
-    "skipped_non_unit_relations": 2071,
+    "total_nodes": 557,
+    "total_links": 945,
+    "relation_index_total": 3046,
+    "skipped_non_unit_relations": 2101,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 225,
+      "term": 235,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 547,
-      "dimension_assigned": 547,
-      "theme_assigned": 547,
-      "topic_assigned": 547
+      "domain_assigned": 557,
+      "dimension_assigned": 557,
+      "theme_assigned": 557,
+      "topic_assigned": 557
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 42
+      "topics": 43
     }
   }
 }

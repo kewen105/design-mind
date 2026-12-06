@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3006
-# sources: {'inferred_by_rule': 1092, 'explicit': 1914}
+# total: 3046
+# sources: {'inferred_by_rule': 1102, 'explicit': 1944}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13666,6 +13666,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/colbert-manufacture.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家把行会纳入管制体系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-colbert-manufacture
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/colbert-manufacture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/color-coding-display.md
   source_type: term
   target: terms/display-luminance-contrast.md
@@ -14559,6 +14584,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/disegno.md
+  source_type: term
+  target: terms/cathedral-building-team.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 按图施工 → 素描成为设计能力
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-disegno
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/disegno.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/display-luminance-contrast.md
   source_type: term
   target: terms/lighting-environment.md
@@ -14585,6 +14635,31 @@
   claim_id: c-d3-display-contrast
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/diwani-tughra.md
+  source_type: term
+  target: terms/heraldry-emblem.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 权力标识：图格拉与徽章
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-diwani-tughra
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/diwani-tughra.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/dynamic-model.md
@@ -15548,6 +15623,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/guild-system.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/gutenberg-system.md
+  source_type: term
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 活字的两条独立技术路线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-gutenberg-system
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/gutenberg-system.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -16735,6 +16835,56 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/italic-griffo.md
+  source_type: term
+  target: terms/roman-type-jenson.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 罗马体与斜体的配套关系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-italic-griffo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/italic-griffo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/iznik-tiles.md
+  source_type: term
+  target: terms/roman-glass-blowing.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 高温窑业传统的两端
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-iznik-tiles
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/iznik-tiles.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19279,6 +19429,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/romain-du-roi.md
+  source_type: term
+  target: terms/ibn-muqlah-proportioned-script.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 以几何比例规范字形的两次尝试
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-romain-du-roi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/romain-du-roi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/roman-glass-blowing.md
   source_type: term
   target: terms/roman-water-mill.md
@@ -19347,6 +19522,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-type-jenson.md
+  source_type: term
+  target: terms/carolingian-minuscule.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 罗马体小写取自卡洛林小草书
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-roman-type-jenson
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-type-jenson.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -20132,6 +20332,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/tallboy-chest.md
+  source_type: term
+  target: terms/egyptian-folding-stool.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 家具的两条线：便携折叠 vs 分层收纳
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-tallboy-chest
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tallboy-chest.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/teotihuacan-molds.md
   source_type: term
   target: terms/potters-wheel.md
@@ -20695,6 +20920,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/venetian-arsenal.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 行会作坊与国家流水线的两种生产组织
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-venetian-arsenal
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/venetian-arsenal.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -35922,6 +36172,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-thule-igloo -> terms/thule-igloo.md'
   evidence_ref: *id258
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/disegno.md
+  source_type: term
+  target: claim/c-disegno
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-disegno -> terms/disegno.md'
+  evidence_ref: &id259
+    doc_id: 2026-world-design-history
+    source_span: 书内 p118
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-disegno
+  source_type: claim
+  target: terms/disegno.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-disegno -> terms/disegno.md'
+  evidence_ref: *id259
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/venetian-arsenal.md
+  source_type: term
+  target: claim/c-venetian-arsenal
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-venetian-arsenal -> terms/venetian-arsenal.md'
+  evidence_ref: &id260
+    doc_id: 2026-world-design-history
+    source_span: 书内 p121
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-venetian-arsenal
+  source_type: claim
+  target: terms/venetian-arsenal.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-venetian-arsenal -> terms/venetian-arsenal.md'
+  evidence_ref: *id260
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/colbert-manufacture.md
+  source_type: term
+  target: claim/c-colbert-manufacture
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-colbert-manufacture -> terms/colbert-manufacture.md'
+  evidence_ref: &id261
+    doc_id: 2026-world-design-history
+    source_span: 书内 p126
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-colbert-manufacture
+  source_type: claim
+  target: terms/colbert-manufacture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-colbert-manufacture -> terms/colbert-manufacture.md'
+  evidence_ref: *id261
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tallboy-chest.md
+  source_type: term
+  target: claim/c-tallboy-chest
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-tallboy-chest -> terms/tallboy-chest.md'
+  evidence_ref: &id262
+    doc_id: 2026-world-design-history
+    source_span: 书内 p129
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-tallboy-chest
+  source_type: claim
+  target: terms/tallboy-chest.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-tallboy-chest -> terms/tallboy-chest.md'
+  evidence_ref: *id262
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/gutenberg-system.md
+  source_type: term
+  target: claim/c-gutenberg-system
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-gutenberg-system -> terms/gutenberg-system.md'
+  evidence_ref: &id263
+    doc_id: 2026-world-design-history
+    source_span: 书内 p130
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-gutenberg-system
+  source_type: claim
+  target: terms/gutenberg-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-gutenberg-system -> terms/gutenberg-system.md'
+  evidence_ref: *id263
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-type-jenson.md
+  source_type: term
+  target: claim/c-roman-type-jenson
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-roman-type-jenson -> terms/roman-type-jenson.md'
+  evidence_ref: &id264
+    doc_id: 2026-world-design-history
+    source_span: 书内 p136
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-roman-type-jenson
+  source_type: claim
+  target: terms/roman-type-jenson.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-roman-type-jenson -> terms/roman-type-jenson.md'
+  evidence_ref: *id264
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/italic-griffo.md
+  source_type: term
+  target: claim/c-italic-griffo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-italic-griffo -> terms/italic-griffo.md'
+  evidence_ref: &id265
+    doc_id: 2026-world-design-history
+    source_span: 书内 p137
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-italic-griffo
+  source_type: claim
+  target: terms/italic-griffo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-italic-griffo -> terms/italic-griffo.md'
+  evidence_ref: *id265
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/romain-du-roi.md
+  source_type: term
+  target: claim/c-romain-du-roi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-romain-du-roi -> terms/romain-du-roi.md'
+  evidence_ref: &id266
+    doc_id: 2026-world-design-history
+    source_span: 书内 p142
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-romain-du-roi
+  source_type: claim
+  target: terms/romain-du-roi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-romain-du-roi -> terms/romain-du-roi.md'
+  evidence_ref: *id266
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/iznik-tiles.md
+  source_type: term
+  target: claim/c-iznik-tiles
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-iznik-tiles -> terms/iznik-tiles.md'
+  evidence_ref: &id267
+    doc_id: 2026-world-design-history
+    source_span: 书内 p148
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-iznik-tiles
+  source_type: claim
+  target: terms/iznik-tiles.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-iznik-tiles -> terms/iznik-tiles.md'
+  evidence_ref: *id267
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/diwani-tughra.md
+  source_type: term
+  target: claim/c-diwani-tughra
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-diwani-tughra -> terms/diwani-tughra.md'
+  evidence_ref: &id268
+    doc_id: 2026-world-design-history
+    source_span: 书内 p151
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-diwani-tughra
+  source_type: claim
+  target: terms/diwani-tughra.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-diwani-tughra -> terms/diwani-tughra.md'
+  evidence_ref: *id268
   confidence: high
   relation_source: explicit
   bidirectional_required: false

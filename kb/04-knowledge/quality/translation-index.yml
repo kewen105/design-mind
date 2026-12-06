@@ -1,2 +1,3189 @@
-# 新项目空翻译投影；使用 build_translation_index.py 重建。
-[]
+generated: '2026-12-06'
+total: 531
+index:
+- slug: persons/a-m-cassandre
+  type: persons
+  name_en: '"A. M. Cassandre"'
+  title: A.M.卡桑德拉
+  name_original: '"Adolphe Jean-Marie Mouron"'
+  language_original: '"法语"'
+- slug: persons/adolf-loos
+  type: persons
+  name_en: '"Adolf Loos"'
+  title: 阿道夫·卢斯
+  name_original: '"Adolf Loos"'
+  language_original: '"德语"'
+- slug: persons/alec-issigonis
+  type: persons
+  name_en: '"Alec Issigonis"'
+  title: 亚历克·伊西格尼斯
+  name_original: '"Alec Issigonis"'
+  language_original: '"英语"'
+- slug: persons/alessandro-mendini
+  type: persons
+  name_en: '"Alessandro Mendini"'
+  title: 亚历山德罗·门迪尼
+  name_original: '"Alessandro Mendini"'
+  language_original: '"英语"'
+- slug: persons/alexander-steinweiss
+  type: persons
+  name_en: '"Alexander Steinweiss"'
+  title: 阿列克斯·斯坦维斯
+  name_original: '"Alexander Steinweiss"'
+  language_original: '"英语"'
+- slug: persons/alfred-sloan
+  type: persons
+  name_en: '"Alfred Sloan"'
+  title: 阿尔弗雷德·斯隆
+  name_original: '"Alfred P. Sloan Jr."'
+  language_original: '"英语"'
+- slug: persons/alvar-aalto
+  type: persons
+  name_en: '"Alvar Aalto"'
+  title: 阿尔瓦·阿尔托
+  name_original: '"Hugo Alvar Henrik Aalto"'
+  language_original: '"芬兰语"'
+- slug: persons/antoni-gaudi
+  type: persons
+  name_en: '"Antoni Gaudí"'
+  title: 安东尼·高迪
+  name_original: '"Antoni Gaudí"'
+  language_original: '"西班牙语/加泰罗尼亚语"'
+- slug: persons/arne-jacobsen
+  type: persons
+  name_en: '"Arne Jacobsen"'
+  title: 阿纳·雅各布森
+  name_original: '"Arne Jacobsen"'
+  language_original: '"英语"'
+- slug: persons/belle-kogan
+  type: persons
+  name_en: '"Belle Kogan"'
+  title: 贝莉·科根
+  name_original: '"Belle Kogan"'
+  language_original: '"英语"'
+- slug: persons/bill-moggridge
+  type: persons
+  name_en: '"Bill Moggridge"'
+  title: 比尔·莫格里奇
+  name_original: '"William Moggridge"'
+  language_original: '"英语"'
+- slug: persons/borge-mogensen
+  type: persons
+  name_en: '"Børge Mogensen"'
+  title: 博杰·摩根森
+  name_original: '"Børge Mogensen"'
+  language_original: '"英语"'
+- slug: persons/brooks-stevens
+  type: persons
+  name_en: '"Brooks Stevens"'
+  title: 布鲁克斯·史蒂文斯
+  name_original: '"Brooks Stevens"'
+  language_original: '"英语"'
+- slug: persons/carlo-mollino
+  type: persons
+  name_en: '"Carlo Mollino"'
+  title: 卡罗·莫利诺
+  name_original: '"Carlo Mollino"'
+  language_original: '"英语"'
+- slug: persons/charles-eames
+  type: persons
+  name_en: '"Charles Eames"'
+  title: 查尔斯·伊姆斯
+  name_original: '"Charles Eames"'
+  language_original: '"英语"'
+- slug: persons/charles-rennie-mackintosh
+  type: persons
+  name_en: '"Charles Rennie Mackintosh"'
+  title: 查尔斯·雷尼·马金托什
+  name_original: '"Charles Rennie Mackintosh"'
+  language_original: '"英语"'
+- slug: persons/chris-bangle
+  type: persons
+  name_en: '"Chris Bangle"'
+  title: 克里斯·班戈
+  name_original: '"Chris Bangle"'
+  language_original: '"英语"'
+- slug: persons/christopher-dresser
+  type: persons
+  name_en: '"Christopher Dresser"'
+  title: 克里斯托弗·德莱赛
+  name_original: '"Christopher Dresser"'
+  language_original: '"英语"'
+- slug: persons/david-kelley
+  type: persons
+  name_en: '"David Kelley"'
+  title: 戴维·克利
+  name_original: '"David Kelley"'
+  language_original: '"英语"'
+- slug: persons/dieter-rams
+  type: persons
+  name_en: '"Dieter Rams"'
+  title: 迪特·拉姆斯
+  name_original: '"Dieter Rams"'
+  language_original: '"英语"'
+- slug: persons/dino-dini
+  type: persons
+  name_en: '"Dino Dini"'
+  title: 迪诺·迪尼
+  name_original: '"Dino Dini"'
+  language_original: '"英语"'
+- slug: persons/donald-deskey
+  type: persons
+  name_en: '"Donald Deskey"'
+  title: 唐纳德·德斯基
+  name_original: '"Donald Deskey"'
+  language_original: '"英语"'
+- slug: persons/edward-welburn
+  type: persons
+  name_en: '"Edward T. Welburn Jr."'
+  title: 小爱德华·维尔本
+  name_original: '"Edward T. Welburn Jr."'
+  language_original: '"英语"'
+- slug: persons/eero-aarnio
+  type: persons
+  name_en: '"Eero Aarnio"'
+  title: 艾洛·阿尼奥
+  name_original: '"Eero Aarnio"'
+  language_original: '"英语"'
+- slug: persons/eero-saarinen
+  type: persons
+  name_en: '"Eero Saarinen"'
+  title: 埃罗·沙里宁
+  name_original: '"Eero Saarinen"'
+  language_original: '"英语"'
+- slug: persons/eileen-gray
+  type: persons
+  name_en: '"Eileen Gray"'
+  title: 艾琳·格雷
+  name_original: '"Eileen Gray"'
+  language_original: '"英语"'
+- slug: persons/erik-magnussen
+  type: persons
+  name_en: '"Erik Magnussen"'
+  title: 艾瑞克·玛格努森
+  name_original: '"Erik Magnussen"'
+  language_original: '"英语"'
+- slug: persons/ernest-race
+  type: persons
+  name_en: '"Ernest Race"'
+  title: 恩奈斯特·莱斯
+  name_original: '"Ernest Race"'
+  language_original: '"英语"'
+- slug: persons/ettore-sottsass
+  type: persons
+  name_en: '"Ettore Sottsass"'
+  title: 艾托尔·索扎斯
+  name_original: '"Ettore Sottsass"'
+  language_original: '"英语"'
+- slug: persons/finn-juhl
+  type: persons
+  name_en: '"Finn Juhl"'
+  title: 芬·祖尔
+  name_original: '"Finn Juhl"'
+  language_original: '"英语"'
+- slug: persons/florence-knoll
+  type: persons
+  name_en: '"Florence Knoll"'
+  title: 弗洛伦斯·诺尔
+  name_original: '"Florence Knoll (Florence Knoll Bassett)"'
+  language_original: '"英语"'
+- slug: persons/franco-albini
+  type: persons
+  name_en: '"Franco Albini"'
+  title: 佛朗哥·阿比尼
+  name_original: '"Franco Albini"'
+  language_original: '"英语"'
+- slug: persons/fujii-tamotsu
+  type: persons
+  name_en: '"Tamotsu Fujii"'
+  title: 藤井保
+  name_original: '"Tamotsu Fujii"'
+  language_original: '"日语"'
+- slug: persons/george-nelson
+  type: persons
+  name_en: '"George Nelson"'
+  title: 乔治·尼尔森
+  name_original: '"George Nelson"'
+  language_original: '"英语"'
+- slug: persons/gerrit-rietveld
+  type: persons
+  name_en: '"Gerrit Rietveld"'
+  title: 盖里·里特维德
+  name_original: '"Gerrit Thomas Rietveld"'
+  language_original: '"荷兰语"'
+- slug: persons/gilbert-rohde
+  type: persons
+  name_en: '"Gilbert Rohde"'
+  title: 吉尔伯特·罗德
+  name_original: '"Gilbert Rohde"'
+  language_original: '"英语"'
+- slug: persons/gio-ponti
+  type: persons
+  name_en: '"Gio Ponti"'
+  title: 吉奥·庞蒂
+  name_original: '"Gio Ponti"'
+  language_original: '"英语"'
+- slug: persons/giorgetto-giugiaro
+  type: persons
+  name_en: '"Giorgetto Giugiaro"'
+  title: 乔吉托·乔治亚罗
+  name_original: '"Giorgetto Giugiaro"'
+  language_original: '"英语"'
+- slug: persons/gorden-wagner
+  type: persons
+  name_en: '"Gorden Wagener"'
+  title: 哥顿·华格纳
+  name_original: '"Gorden Wagener"'
+  language_original: '"英语"'
+- slug: persons/hans-gugelot
+  type: persons
+  name_en: '"Hans Gugelot"'
+  title: 汉斯·古格洛特
+  name_original: '"Hans Gugelot"'
+  language_original: '"英语"'
+- slug: persons/hans-wegner
+  type: persons
+  name_en: '"Hans Wegner"'
+  title: 汉斯·华格纳
+  name_original: '"Hans Wegner"'
+  language_original: '"英语"'
+- slug: persons/harley-earl
+  type: persons
+  name_en: '"Harley Earl"'
+  title: 哈利·厄尔
+  name_original: '"Harley Earl"'
+  language_original: '"英语"'
+- slug: persons/harry-bertoia
+  type: persons
+  name_en: '"Harry Bertoia"'
+  title: 哈里·别尔托亚
+  name_original: '"Harry Bertoia"'
+  language_original: '"英语"'
+- slug: persons/hartmut-esslinger
+  type: persons
+  name_en: '"Hartmut Esslinger"'
+  title: 哈特穆德·艾斯林格
+  name_original: '"Hartmut Esslinger"'
+  language_original: '"英语"'
+- slug: persons/henry-cole
+  type: persons
+  name_en: '"Henry Cole"'
+  title: 亨利·科尔
+  name_original: '"Henry Cole"'
+  language_original: '"英语"'
+- slug: persons/henry-dreyfuss
+  type: persons
+  name_en: '"Henry Dreyfuss"'
+  title: 亨利·德雷夫斯
+  name_original: '"Henry Dreyfuss"'
+  language_original: '"英语"'
+- slug: persons/henry-van-de-velde
+  type: persons
+  name_en: '"Henry van de Velde"'
+  title: 亨利·凡·德·威尔德
+  name_original: '"Henry van de Velde"'
+  language_original: '"荷兰语/法语"'
+- slug: persons/hermann-muthesius
+  type: persons
+  name_en: '"Hermann Muthesius"'
+  title: 赫尔曼·穆特修斯
+  name_original: '"Hermann Muthesius"'
+  language_original: '"德语"'
+- slug: persons/ian-callum
+  type: persons
+  name_en: '"Ian Callum"'
+  title: 伊安·卡伦
+  name_original: '"Ian Callum"'
+  language_original: '"英语"'
+- slug: persons/ichimura-tsugio
+  type: persons
+  name_en: '"Tsugio Ichimura"'
+  title: 市村次夫
+  name_original: '"Tsugio Ichimura"'
+  language_original: '"日语"'
+- slug: persons/ingvar-kamprad
+  type: persons
+  name_en: '"Ingvar Kamprad"'
+  title: 英格瓦·坎普拉德
+  name_original: '"Ingvar Kamprad"'
+  language_original: '"英语"'
+- slug: persons/isamu-kenmochi
+  type: persons
+  name_en: '"Isamu Kenmochi"'
+  title: 剑持勇
+  name_original: '"Isamu Kenmochi"'
+  language_original: '"英语"'
+- slug: persons/isamu-noguchi
+  type: persons
+  name_en: '"Isamu Noguchi"'
+  title: 野口勇
+  name_original: '"Isamu Noguchi"'
+  language_original: '"英语"'
+- slug: persons/ishii-ikuko
+  type: persons
+  name_en: '"Ikuko Ishii"'
+  title: 石冈瑛子
+  name_original: '"Ikuko Ishii"'
+  language_original: '"日语"'
+- slug: persons/j-mays
+  type: persons
+  name_en: '"J Mays"'
+  title: J. 梅斯
+  name_original: '"J Mays"'
+  language_original: '"英语"'
+- slug: persons/jacques-emile-ruhlmann
+  type: persons
+  name_en: '"Jacques-Emile Ruhlmann"'
+  title: 雅克-埃米尔·鲁赫曼
+  name_original: '"Jacques-Emile Ruhlmann"'
+  language_original: '"法语"'
+- slug: persons/james-dyson
+  type: persons
+  name_en: '"James Dyson"'
+  title: 詹姆斯·戴森
+  name_original: '"James Dyson"'
+  language_original: '"英语"'
+- slug: persons/jasper-morrison
+  type: persons
+  name_en: '"Jasper Morrison"'
+  title: 贾斯帕·莫里逊
+  name_original: '"Jasper Morrison"'
+  language_original: '"英语"'
+- slug: persons/jil-sander
+  type: persons
+  name_en: '"Jil Sander"'
+  title: 吉尔·桑德
+  name_original: '"Jil Sander"'
+  language_original: '"英语"'
+- slug: persons/johannes-gutenberg
+  type: persons
+  name_en: '"Johannes Gutenberg"'
+  title: 约翰内斯·古腾堡
+  name_original: '"Johannes Gutenberg"'
+  language_original: '"德语"'
+- slug: persons/johannes-itten
+  type: persons
+  name_en: '"Johannes Itten"'
+  title: 约翰尼斯·伊顿
+  name_original: '"Johannes Itten"'
+  language_original: '"德语"'
+- slug: persons/john-ruskin
+  type: persons
+  name_en: John Ruskin
+  title: 约翰·拉斯金（John Ruskin）
+  name_original: '"John Ruskin"'
+  language_original: '"英语"'
+- slug: persons/jonathan-ive
+  type: persons
+  name_en: '"Jonathan Ive"'
+  title: 乔纳森·艾佛
+  name_original: '"Sir Jonathan Paul Ive"'
+  language_original: '"英语"'
+- slug: persons/josef-muller-brockmann
+  type: persons
+  name_en: '"Josef Müller-Brockmann"'
+  title: 约瑟夫·穆勒—布鲁克曼
+  name_original: '"Josef Müller-Brockmann"'
+  language_original: '"英语"'
+- slug: persons/joseph-paxton
+  type: persons
+  name_en: '"Joseph Paxton"'
+  title: 约瑟夫·潘克星顿
+  name_original: '"Joseph Paxton"'
+  language_original: '"英语"'
+- slug: persons/joseph-sinel
+  type: persons
+  name_en: '"Joseph Claude Sinel"'
+  title: 约瑟夫·克劳德·西内尔
+  name_original: '"Joseph Claude Sinel"'
+  language_original: '"英语"'
+- slug: persons/josiah-wedgwood
+  type: persons
+  name_en: '"Josiah Wedgwood"'
+  title: 约西亚·韦其伍德
+  name_original: '"Josiah Wedgwood"'
+  language_original: '"英语"'
+- slug: persons/kamekura-yusaku
+  type: persons
+  name_en: '"Yusaku Kamekura"'
+  title: 龟仓雄策
+  name_original: '"Yusaku Kamekura"'
+  language_original: '"日语"'
+- slug: persons/kaoru-mende
+  type: persons
+  name_en: Kaoru Mende
+  title: 面出薰（Kaoru Mende）
+  name_original: '"Kaoru Mende"'
+  language_original: '"日语"'
+- slug: persons/kengo-kuma
+  type: persons
+  name_en: Kengo Kuma
+  title: 隈研吾（Kengo Kuma）
+  name_original: '"Kengo Kuma"'
+  language_original: '"日语"'
+- slug: persons/kenji-ekuan
+  type: persons
+  name_en: '"Kenji Ekuan"'
+  title: 荣久庵宪司
+  name_original: '"Kenji Ekuan"'
+  language_original: '"英语"'
+- slug: persons/kenya-hara
+  type: persons
+  name_en: Kenya Hara
+  title: 原研哉（Kenya Hara）
+  name_original: '"Kenya Hara"'
+  language_original: '"日语"'
+- slug: persons/koichi-sato
+  type: persons
+  name_en: '"Koichi Sato"'
+  title: 佐藤晃一
+  name_original: '"Koichi Sato"'
+  language_original: '"英语"'
+- slug: persons/koike-kazuko
+  type: persons
+  name_en: '"Kazuko Koike"'
+  title: 小池一子
+  name_original: '"Kazuko Koike"'
+  language_original: '"日语"'
+- slug: persons/konstantin-grcic
+  type: persons
+  name_en: '"Konstantin Grcic"'
+  title: 康斯坦丁·格里克
+  name_original: '"Konstantin Grcic"'
+  language_original: '"英语"'
+- slug: persons/kousuke-tsumura
+  type: persons
+  name_en: Kosuke Tsumura
+  title: 津村耕佑（Kosuke Tsumura）
+  name_original: '"Kosuke Tsumura"'
+  language_original: '"日语"'
+- slug: persons/laszlo-moholy-nagy
+  type: persons
+  name_en: László Moholy-Nagy
+  title: 莫霍利·纳吉（László Moholy-Nagy）
+  name_original: '"László Moholy-Nagy"'
+  language_original: '"匈牙利语"'
+- slug: persons/le-corbusier
+  type: persons
+  name_en: '"Le Corbusier"'
+  title: 勒·柯布西耶
+  name_original: '"Charles-Edouard Jeanneret"'
+  language_original: '"法语"'
+- slug: persons/maija-isola
+  type: persons
+  name_en: '"Maija Isola"'
+  title: 迈亚·伊索拉
+  name_original: '"Maija Isola"'
+  language_original: '"英语"'
+- slug: persons/marc-harrison
+  type: persons
+  name_en: '"Marc Harrison"'
+  title: 马克·哈里森
+  name_original: '"Marc Harrison"'
+  language_original: '"英语"'
+- slug: persons/marcel-breuer
+  type: persons
+  name_en: '"Marcel Breuer"'
+  title: 马谢·布鲁尔
+  name_original: '"Marcel Lajos Breuer"'
+  language_original: '"匈牙利语"'
+- slug: persons/marcello-gandini
+  type: persons
+  name_en: '"Marcello Gandini"'
+  title: 马赛罗·甘蒂尼
+  name_original: '"Marcello Gandini"'
+  language_original: '"英语"'
+- slug: persons/marcello-nizzoli
+  type: persons
+  name_en: '"Marcello Nizzoli"'
+  title: 马赛罗·尼佐里
+  name_original: '"Marcello Nizzoli"'
+  language_original: '"英语"'
+- slug: persons/marco-zanuso
+  type: persons
+  name_en: '"Marco Zanuso"'
+  title: 玛柯·扎努索
+  name_original: '"Marco Zanuso"'
+  language_original: '"英语"'
+- slug: persons/mario-bellini
+  type: persons
+  name_en: '"Mario Bellini"'
+  title: 玛利奥·贝里尼
+  name_original: '"Mario Bellini"'
+  language_original: '"英语"'
+- slug: persons/mary-quant
+  type: persons
+  name_en: '"Mary Quant"'
+  title: 玛丽·匡特
+  name_original: '"Mary Quant"'
+  language_original: '"英语"'
+- slug: persons/masahiko-sato
+  type: persons
+  name_en: Masahiko Sato
+  title: 佐藤雅彦（Masahiko Sato）
+  name_original: '"Masahiko Sato"'
+  language_original: '"日语"'
+- slug: persons/max-bill
+  type: persons
+  name_en: Max Bill
+  title: 马克斯·比尔（Max Bill）
+  name_original: '"Max Bill"'
+  language_original: '"德语"'
+- slug: persons/mcluhan
+  type: persons
+  name_en: '"Marshall McLuhan"'
+  title: 马歇尔·麦克卢汉
+  name_original: '"Marshall McLuhan"'
+  language_original: '"日语"'
+- slug: persons/michael-graves
+  type: persons
+  name_en: '"Michael Graves"'
+  title: 迈克·格雷夫斯
+  name_original: '"Michael Graves"'
+  language_original: '"英语"'
+- slug: persons/michael-thonet
+  type: persons
+  name_en: '"Michael Thonet"'
+  title: 迈克尔·桑纳
+  name_original: '"Michael Thonet"'
+  language_original: '"德语"'
+- slug: persons/mies-van-der-rohe
+  type: persons
+  name_en: '"Ludwig Mies van der Rohe"'
+  title: 密斯·凡·德·洛
+  name_original: '"Ludwig Mies van der Rohe"'
+  language_original: '"德语"'
+- slug: persons/nakazawa-shinichi
+  type: persons
+  name_en: '"Shinichi Nakazawa"'
+  title: 中泽新一
+  name_original: '"Shinichi Nakazawa"'
+  language_original: '"日语"'
+- slug: persons/naoto-fukasawa
+  type: persons
+  name_en: Naoto Fukasawa
+  title: 深泽直人（Naoto Fukasawa）
+  name_original: '"Naoto Fukasawa"'
+  language_original: '"日语"'
+- slug: persons/nicolas-hayek
+  type: persons
+  name_en: '"Nicolas Hayek"'
+  title: 尼古拉斯·哈耶克
+  name_original: '"Nicolas Hayek"'
+  language_original: '"英语"'
+- slug: persons/nishiyama-umezo
+  type: persons
+  name_en: '"Umezo Nishiyama"'
+  title: 西山卯三
+  name_original: '"Umezo Nishiyama"'
+  language_original: '"日语"'
+- slug: persons/norman-bel-geddes
+  type: persons
+  name_en: '"Norman Bel Geddes"'
+  title: 诺尔曼·贝尔·盖迪斯
+  name_original: '"Norman Bel Geddes"'
+  language_original: '"英语"'
+- slug: persons/norman-foster
+  type: persons
+  name_en: '"Norman Foster"'
+  title: 诺尔曼·福斯特
+  name_original: '"Norman Robert Foster"'
+  language_original: '"英语"'
+- slug: persons/ohnuki-takuya
+  type: persons
+  name_en: '"Takuya Ohnuki"'
+  title: 大贯卓也
+  name_original: '"Takuya Ohnuki"'
+  language_original: '"日语"'
+- slug: persons/otl-aicher
+  type: persons
+  name_en: '"Otl Aicher"'
+  title: 奥托·艾舍
+  name_original: '"Otl Aicher"'
+  language_original: '"英语"'
+- slug: persons/paul-rand
+  type: persons
+  name_en: '"Paul Rand"'
+  title: 保罗·兰德
+  name_original: '"Paul Rand"'
+  language_original: '"英语"'
+- slug: persons/peter-behrens
+  type: persons
+  name_en: '"Peter Behrens"'
+  title: 彼得·贝伦斯
+  name_original: '"Peter Behrens"'
+  language_original: '"德语"'
+- slug: persons/peter-blake
+  type: persons
+  name_en: '"Peter Blake"'
+  title: 彼得·布莱克
+  name_original: '"Peter Blake"'
+  language_original: '"英语"'
+- slug: persons/philip-johnson
+  type: persons
+  name_en: '"Philip Johnson"'
+  title: 菲利普·约翰逊
+  name_original: '"Philip Johnson"'
+  language_original: '"英语"'
+- slug: persons/poul-henningsen
+  type: persons
+  name_en: '"Poul Henningsen"'
+  title: 保罗·海宁森
+  name_original: '"Poul Henningsen"'
+  language_original: '"英语"'
+- slug: persons/ralph-gilles
+  type: persons
+  name_en: '"Ralph Gilles"'
+  title: 拉尔夫·吉勒斯
+  name_original: '"Ralph Gilles"'
+  language_original: '"英语"'
+- slug: persons/ray-eames
+  type: persons
+  name_en: '"Ray Eames"'
+  title: 雷·伊姆斯
+  name_original: '"Ray Kaiser Eames"'
+  language_original: '"英语"'
+- slug: persons/raymond-loewy
+  type: persons
+  name_en: '"Raymond Loewy"'
+  title: 雷蒙德·罗维
+  name_original: '"Raymond Loewy"'
+  language_original: '"法语"'
+- slug: persons/rei-kawakubo
+  type: persons
+  name_en: '"Rei Kawakubo"'
+  title: 川久保玲
+  name_original: '"Rei Kawakubo"'
+  language_original: '"英语"'
+- slug: persons/renzo-piano
+  type: persons
+  name_en: '"Renzo Piano"'
+  title: 伦佐·皮埃诺
+  name_original: '"Renzo Piano"'
+  language_original: '"英语"'
+- slug: persons/richard-riemerschmid
+  type: persons
+  name_en: '"Richard Riemerschmid"'
+  title: 理查德·莱姆斯密特
+  name_original: '"Richard Riemerschmid"'
+  language_original: '"英语"'
+- slug: persons/richard-rogers
+  type: persons
+  name_en: '"Richard Rogers"'
+  title: 理查德·罗杰斯
+  name_original: '"Richard George Rogers"'
+  language_original: '"英语"'
+- slug: persons/riki-watanabe
+  type: persons
+  name_en: '"Riki Watanabe"'
+  title: 渡边力
+  name_original: '"Riki Watanabe"'
+  language_original: '"英语"'
+- slug: persons/robert-venturi
+  type: persons
+  name_en: '"Robert Venturi"'
+  title: 罗伯特·文丘里
+  name_original: '"Robert Venturi"'
+  language_original: '"英语"'
+- slug: persons/robin-day
+  type: persons
+  name_en: '"Robin Day"'
+  title: 罗宾·戴
+  name_original: '"Robin Day"'
+  language_original: '"英语"'
+- slug: persons/ron-arad
+  type: persons
+  name_en: '"Ron Arad"'
+  title: 朗·阿拉德
+  name_original: '"Ron Arad"'
+  language_original: '"英语"'
+- slug: persons/russel-wright
+  type: persons
+  name_en: '"Russel Wright"'
+  title: 罗素·莱特
+  name_original: '"Russel Wright"'
+  language_original: '"英语"'
+- slug: persons/saul-bass
+  type: persons
+  name_en: '"Saul Bass"'
+  title: 索尔·巴斯
+  name_original: '"Saul Bass"'
+  language_original: '"英语"'
+- slug: persons/shigeo-fukuda
+  type: persons
+  name_en: '"Shigeo Fukuda"'
+  title: 福田繁雄
+  name_original: '"Shigeo Fukuda"'
+  language_original: '"英语"'
+- slug: persons/shigeru-ban
+  type: persons
+  name_en: Shigeru Ban
+  title: 坂茂（Shigeru Ban）
+  name_original: '"Shigeru Ban"'
+  language_original: '"日语"'
+- slug: persons/shiro-kuramata
+  type: persons
+  name_en: '"Shiro Kuramata"'
+  title: 仓俣史朗
+  name_original: '"Shiro Kuramata"'
+  language_original: '"英语"'
+- slug: persons/shiro-nakamura
+  type: persons
+  name_en: '"Shiro Nakamura"'
+  title: 中村史郎
+  name_original: '"Shiro Nakamura"'
+  language_original: '"英语"'
+- slug: persons/sonia-delaunay
+  type: persons
+  name_en: '"Sonia Delaunay"'
+  title: 索尼亚·德劳内
+  name_original: '"Sonia Delaunay"'
+  language_original: '"法语"'
+- slug: persons/sori-yanagi
+  type: persons
+  name_en: '"Sōri Yanagi"'
+  title: 柳宗理
+  name_original: '"Sōri Yanagi"'
+  language_original: '"英语"'
+- slug: persons/stefan-wewerka
+  type: persons
+  name_en: '"Stefan Wewerka"'
+  title: 斯蒂凡·维维卡
+  name_original: '"Stefan Wewerka"'
+  language_original: '"英语"'
+- slug: persons/stefano-giovannoni
+  type: persons
+  name_en: '"Stefano Giovannoni"'
+  title: 斯蒂凡诺·吉奥凡诺尼
+  name_original: '"Stefano Giovannoni"'
+  language_original: '"英语"'
+- slug: persons/tadanori-yokoo
+  type: persons
+  name_en: '"Tadanori Yokoo"'
+  title: 横尾忠则
+  name_original: '"Tadanori Yokoo"'
+  language_original: '"英语"'
+- slug: persons/tajima-takeo
+  type: persons
+  name_en: '"Takeo Tajima"'
+  title: 田岛健夫
+  name_original: '"Takeo Tajima"'
+  language_original: '"日语"'
+- slug: persons/takagi-shunzan
+  type: persons
+  name_en: '"Shunzan Takagi"'
+  title: 高木春山
+  name_original: '"Shunzan Takagi"'
+  language_original: '"日语"'
+- slug: persons/takano-takeshi
+  type: persons
+  name_en: '"Takeshi Takano"'
+  title: 高野孟
+  name_original: '"Takeshi Takano"'
+  language_original: '"日语"'
+- slug: persons/takeyama-sei
+  type: persons
+  name_en: '"Sei Takeyama"'
+  title: 竹山圣
+  name_original: '"Sei Takeyama"'
+  language_original: '"日语"'
+- slug: persons/tanaka-ikko
+  type: persons
+  name_en: '"Ikko Tanaka"'
+  title: 田中一光
+  name_original: '"Ikko Tanaka"'
+  language_original: '"日语"'
+- slug: persons/tanizaki-junichiro
+  type: persons
+  name_en: '"Junichiro Tanizaki"'
+  title: 谷崎润一郎
+  name_original: '"Junichiro Tanizaki"'
+  language_original: '"日语"'
+- slug: persons/terence-conran
+  type: persons
+  name_en: '"Terence Conran"'
+  title: 特伦斯·科兰
+  name_original: '"Terence Conran"'
+  language_original: '"英语"'
+- slug: persons/theo-van-doesburg
+  type: persons
+  name_en: '"Theo van Doesburg"'
+  title: 西奥·凡·杜斯伯格
+  name_original: '"Theo van Doesburg"'
+  language_original: '"荷兰语"'
+- slug: persons/thomas-maldonado
+  type: persons
+  name_en: '"Thomas Maldonado"'
+  title: 托马斯·马尔多纳多
+  name_original: '"Tomás Maldonado"'
+  language_original: '"英语"'
+- slug: persons/tom-dixon
+  type: persons
+  name_en: '"Tom Dixon"'
+  title: 汤姆·迪克森
+  name_original: '"Tom Dixon"'
+  language_original: '"英语"'
+- slug: persons/toshiyuki-kita
+  type: persons
+  name_en: '"Toshiyuki Kita"'
+  title: 喜多俊之
+  name_original: '"Toshiyuki Kita"'
+  language_original: '"英语"'
+- slug: persons/tsutsumi-seiji
+  type: persons
+  name_en: '"Seiji Tsutsumi"'
+  title: 堤清二
+  name_original: '"Seiji Tsutsumi"'
+  language_original: '"日语"'
+- slug: persons/verner-panton
+  type: persons
+  name_en: '"Verner Panton"'
+  title: 维纳·潘顿
+  name_original: '"Verner Panton"'
+  language_original: '"英语"'
+- slug: persons/victor-horta
+  type: persons
+  name_en: '"Victor Horta"'
+  title: 维克多·霍塔
+  name_original: '"Victor Horta"'
+  language_original: '"法语"'
+- slug: persons/victor-papanek
+  type: persons
+  name_en: '"Victor Papanek"'
+  title: 维克多·帕帕纳克
+  name_original: '"Victor Papanek"'
+  language_original: '"英语"'
+- slug: persons/vivienne-westwood
+  type: persons
+  name_en: '"Vivienne Westwood"'
+  title: 薇薇恩·韦斯特伍德
+  name_original: '"Vivienne Westwood"'
+  language_original: '"英语"'
+- slug: persons/vladimir-tatlin
+  type: persons
+  name_en: '"Vladimir Tatlin"'
+  title: 佛拉基米尔·塔特林
+  name_original: '"Vladimir Tatlin"'
+  language_original: '"俄语"'
+- slug: persons/walter-de-silva
+  type: persons
+  name_en: '"Walter de Silva"'
+  title: 沃尔特·德·席尔瓦
+  name_original: '"Walter de Silva"'
+  language_original: '"英语"'
+- slug: persons/walter-gropius
+  type: persons
+  name_en: Walter Gropius
+  title: 沃尔特·格罗比乌斯（Walter Gropius）
+  name_original: '"Walter Gropius"'
+  language_original: '"德语"'
+- slug: persons/walter-teague
+  type: persons
+  name_en: '"Walter Dorwin Teague"'
+  title: 沃尔特·提格
+  name_original: '"Walter Dorwin Teague"'
+  language_original: '"英语"'
+- slug: persons/william-addison-dwiggins
+  type: persons
+  name_en: '"William Addison Dwiggins"'
+  title: 威廉·德威金斯
+  name_original: '"William Addison Dwiggins"'
+  language_original: '"英语"'
+- slug: persons/william-morris
+  type: persons
+  name_en: William Morris
+  title: 威廉·莫里斯（William Morris）
+  name_original: '"William Morris"'
+  language_original: '"英语"'
+- slug: persons/yohji-yamamoto
+  type: persons
+  name_en: '"Yohji Yamamoto"'
+  title: 山本耀司
+  name_original: '"Yohji Yamamoto"'
+  language_original: '"英语"'
+- slug: terms/accidental-activation-prevention
+  type: terms
+  name_en: '"Preventing Accidental Activation"'
+  title: 防意外激活
+  name_original: ''
+  language_original: ''
+- slug: terms/accommodation-range
+  type: terms
+  name_en: '"Accommodation Range"'
+  title: 适应域
+  name_original: ''
+  language_original: ''
+- slug: terms/acheulean-industry
+  type: terms
+  name_en: '"Acheulean industry"'
+  title: 阿舍利文化（Mode 2）
+  name_original: ''
+  language_original: ''
+- slug: terms/adjustable-range
+  type: terms
+  name_en: '"Adjustment Range"'
+  title: 可调尺寸的调节范围
+  name_original: ''
+  language_original: ''
+- slug: terms/aeolipile
+  type: terms
+  name_en: '"aeolipile"'
+  title: 汽转球（aeolipile）
+  name_original: ''
+  language_original: ''
+- slug: terms/affordance
+  type: terms
+  name_en: '"Affordance"'
+  title: 给予性（AFFORDANCE）
+  name_original: ''
+  language_original: ''
+- slug: terms/al-jazari-water-clock
+  type: terms
+  name_en: '"al-Jazari''s water clock"'
+  title: 艾尔·加扎利的水钟
+  name_original: ''
+  language_original: ''
+- slug: terms/analysis-method
+  type: terms
+  name_en: '"Analysis Method"'
+  title: 分析法
+  name_original: ''
+  language_original: ''
+- slug: terms/anthropometric-data-sources
+  type: terms
+  name_en: '"Sources of Anthropometric Data"'
+  title: 人体数据资料来源
+  name_original: ''
+  language_original: ''
+- slug: terms/anthropometric-measurement-types
+  type: terms
+  name_en: '"Three Categories of Anthropometric Measurement"'
+  title: 人体测量内容三类
+  name_original: ''
+  language_original: ''
+- slug: terms/anthropometry
+  type: terms
+  name_en: '"Anthropometry"'
+  title: 人体测量学
+  name_original: ''
+  language_original: ''
+- slug: terms/anti-design
+  type: terms
+  name_en: '"Anti-Design"'
+  title: 反设计
+  name_original: ''
+  language_original: ''
+- slug: terms/anti-fashion
+  type: terms
+  name_en: '"Anti-fashion"'
+  title: 反时装
+  name_original: ''
+  language_original: ''
+- slug: terms/ard-plough
+  type: terms
+  name_en: '"ard plough"'
+  title: 犁（ard）
+  name_original: ''
+  language_original: ''
+- slug: terms/art-deco
+  type: terms
+  name_en: '"Art Deco"'
+  title: 装饰艺术运动
+  name_original: ''
+  language_original: ''
+- slug: terms/art-nouveau
+  type: terms
+  name_en: Art Nouveau
+  title: 新艺术运动（Art Nouveau）
+  name_original: ''
+  language_original: ''
+- slug: terms/arts-and-crafts-movement
+  type: terms
+  name_en: Arts and Crafts Movement
+  title: 工艺美术运动（Arts and Crafts Movement）
+  name_original: ''
+  language_original: ''
+- slug: terms/automotive-styling
+  type: terms
+  name_en: '"Automotive Styling"'
+  title: 汽车款式设计
+  name_original: ''
+  language_original: ''
+- slug: terms/banausoi
+  type: terms
+  name_en: '"banausoi"'
+  title: banausoi（希腊手工匠人阶层）
+  name_original: ''
+  language_original: ''
+- slug: terms/beauty-of-information
+  type: terms
+  name_en: '"beauty of information"'
+  title: 信息之美
+  name_original: ''
+  language_original: ''
+- slug: terms/behavior-pattern-analysis
+  type: terms
+  name_en: '"Behaviour Pattern Analysis"'
+  title: 行为方式分析
+  name_original: ''
+  language_original: ''
+- slug: terms/bel-design
+  type: terms
+  name_en: '"Bel Design"'
+  title: 美丽设计
+  name_original: ''
+  language_original: ''
+- slug: terms/book-of-kells
+  type: terms
+  name_en: '"Book of Kells"'
+  title: 《凯尔经》
+  name_original: ''
+  language_original: ''
+- slug: terms/brahmi-script
+  type: terms
+  name_en: '"Brahmi script"'
+  title: 婆罗米文
+  name_original: ''
+  language_original: ''
+- slug: terms/carolingian-minuscule
+  type: terms
+  name_en: '"Carolingian minuscule"'
+  title: 卡洛林小草书体
+  name_original: ''
+  language_original: ''
+- slug: terms/carrying-dimensions
+  type: terms
+  name_en: '"Carrying Dimensions, Center of Gravity and Handles"'
+  title: 携带尺寸、重心与提手柄
+  name_original: ''
+  language_original: ''
+- slug: terms/cathedral-building-team
+  type: terms
+  name_en: '"cathedral building team"'
+  title: 大教堂建造团队
+  name_original: ''
+  language_original: ''
+- slug: terms/city-car
+  type: terms
+  name_en: '"City Car"'
+  title: 城市车
+  name_original: ''
+  language_original: ''
+- slug: terms/classic-revival
+  type: terms
+  name_en: '"Classic Revival / Neoclassicism"'
+  title: 新古典主义设计运动
+  name_original: ''
+  language_original: ''
+- slug: terms/clothing-correction
+  type: terms
+  name_en: '"Clothing and Equipment Correction"'
+  title: 人体尺寸的衣着与装备修正
+  name_original: ''
+  language_original: ''
+- slug: terms/colbert-manufacture
+  type: terms
+  name_en: '"Colbert''s state manufacture system"'
+  title: 柯尔贝尔的国家制造体系
+  name_original: ''
+  language_original: ''
+- slug: terms/color-coding-display
+  type: terms
+  name_en: '"Color Coding on Displays"'
+  title: 显示色彩编码
+  name_original: ''
+  language_original: ''
+- slug: terms/communication-design
+  type: terms
+  name_en: '"communication design"'
+  title: 传达设计
+  name_original: ''
+  language_original: ''
+- slug: terms/computer-simulation
+  type: terms
+  name_en: '"Computer Simulation"'
+  title: 计算机仿真法
+  name_original: ''
+  language_original: ''
+- slug: terms/concept-car
+  type: terms
+  name_en: '"Concept Car"'
+  title: 概念车
+  name_original: ''
+  language_original: ''
+- slug: terms/constraint-conditions
+  type: terms
+  name_en: '"Constraints of the Human-Machine System"'
+  title: 限制条件
+  name_original: ''
+  language_original: ''
+- slug: terms/constructivism
+  type: terms
+  name_en: '"Constructivism"'
+  title: 构成主义
+  name_original: ''
+  language_original: ''
+- slug: terms/consumerism
+  type: terms
+  name_en: '"Consumerism"'
+  title: 消费主义
+  name_original: ''
+  language_original: ''
+- slug: terms/controller-selection
+  type: terms
+  name_en: '"Control Selection"'
+  title: 控制器选型
+  name_original: ''
+  language_original: ''
+- slug: terms/corporate-identity
+  type: terms
+  name_en: '"Corporate Identity"'
+  title: 企业形象
+  name_original: ''
+  language_original: ''
+- slug: terms/craft-specialization
+  type: terms
+  name_en: '"occupational specialization of craft"'
+  title: 职业工匠与劳动分工
+  name_original: ''
+  language_original: ''
+- slug: terms/critical-design-theory
+  type: terms
+  name_en: '"Critical Design Theory"'
+  title: 批判设计理论
+  name_original: ''
+  language_original: ''
+- slug: terms/critical-regionalism
+  type: terms
+  name_en: '"Critical Regionalism"'
+  title: 批判性地域主义
+  name_original: ''
+  language_original: ''
+- slug: terms/cuneiform-script
+  type: terms
+  name_en: '"cuneiform"'
+  title: 楔形文字（cuneiform）
+  name_original: ''
+  language_original: ''
+- slug: terms/cylinder-seal
+  type: terms
+  name_en: '"cylinder seal"'
+  title: 圆柱印章
+  name_original: ''
+  language_original: ''
+- slug: terms/danish-modern
+  type: terms
+  name_en: '"Danish Modern"'
+  title: 丹麦现代
+  name_original: ''
+  language_original: ''
+- slug: terms/de-stijl
+  type: terms
+  name_en: '"De Stijl"'
+  title: 风格派
+  name_original: ''
+  language_original: ''
+- slug: terms/design-as-communication
+  type: terms
+  name_en: Design as a Way of Knowing the World
+  title: 设计：通过创造与交流认识世界（design as a way of knowing the world）
+  name_original: ''
+  language_original: ''
+- slug: terms/design-as-use-bound
+  type: terms
+  name_en: '"design is defined by use"'
+  title: 设计必须被使用
+  name_original: ''
+  language_original: ''
+- slug: terms/design-classification
+  type: terms
+  name_en: '"design categories"'
+  title: 设计的分类与范畴
+  name_original: ''
+  language_original: ''
+- slug: terms/design-definition
+  type: terms
+  name_en: '"definition of design"'
+  title: 设计的定义
+  name_original: ''
+  language_original: ''
+- slug: terms/design-ergonomics-principles
+  type: terms
+  name_en: '"Guiding Principles for Designers Using Ergonomics"'
+  title: 应用人机工程学的指导思想
+  name_original: ''
+  language_original: ''
+- slug: terms/design-lowercase-uppercase
+  type: terms
+  name_en: '"design (lowercase) / Design (uppercase)"'
+  title: 小写 d 的设计与大写 D 的设计
+  name_original: ''
+  language_original: ''
+- slug: terms/design-philosophy
+  type: terms
+  name_en: '"design philosophy"'
+  title: 设计哲学
+  name_original: ''
+  language_original: ''
+- slug: terms/design-sketch
+  type: terms
+  name_en: '"Design Sketch as Concept Medium"'
+  title: 设计方案草图
+  name_original: ''
+  language_original: ''
+- slug: terms/designer-as-applier
+  type: terms
+  name_en: '"Designer as Applier"'
+  title: 设计师作为应用者
+  name_original: ''
+  language_original: ''
+- slug: terms/disegno
+  type: terms
+  name_en: '"disegno"'
+  title: 素描（disegno）
+  name_original: ''
+  language_original: ''
+- slug: terms/display-luminance-contrast
+  type: terms
+  name_en: '"Display Luminance and Contrast"'
+  title: 显示发光度与对比度
+  name_original: ''
+  language_original: ''
+- slug: terms/diwani-tughra
+  type: terms
+  name_en: '"Diwani script and tughra"'
+  title: 迪瓦尼体与图格拉
+  name_original: ''
+  language_original: ''
+- slug: terms/dynamic-model
+  type: terms
+  name_en: '"Dynamic Model"'
+  title: 动态模型
+  name_original: ''
+  language_original: ''
+- slug: terms/eco-community
+  type: terms
+  name_en: '"eco-community"'
+  title: 生态共同体
+  name_original: ''
+  language_original: ''
+- slug: terms/egyptian-folding-stool
+  type: terms
+  name_en: '"Egyptian folding stool"'
+  title: 埃及折叠凳
+  name_original: ''
+  language_original: ''
+- slug: terms/electric-vehicle
+  type: terms
+  name_en: '"Electric Vehicle"'
+  title: 电动车
+  name_original: ''
+  language_original: ''
+- slug: terms/empire-style
+  type: terms
+  name_en: '"Empire Style"'
+  title: 帝国风格
+  name_original: ''
+  language_original: ''
+- slug: terms/emptiness
+  type: terms
+  name_en: '"EMPTINESS"'
+  title: 虚无（EMPTINESS）
+  name_original: ''
+  language_original: ''
+- slug: terms/ems
+  type: terms
+  name_en: '"Electronic Manufacturing Service"'
+  title: 电子专业制造服务（EMS）
+  name_original: ''
+  language_original: ''
+- slug: terms/ergonomic-design-procedure
+  type: terms
+  name_en: '"Ergonomic Design Procedure"'
+  title: 人机工程学设计程序
+  name_original: ''
+  language_original: ''
+- slug: terms/ergonomics-in-industrial-design
+  type: terms
+  name_en: '"Human Engineering in Design"'
+  title: 工业设计应用人机工程学
+  name_original: ''
+  language_original: ''
+- slug: terms/ergonomics
+  type: terms
+  name_en: '"Ergonomics / Human Factors"'
+  title: 人体工程学
+  name_original: ''
+  language_original: ''
+- slug: terms/experience-design
+  type: terms
+  name_en: '"Experience Design"'
+  title: 体验设计
+  name_original: ''
+  language_original: ''
+- slug: terms/experiment-method
+  type: terms
+  name_en: '"Experiment Method"'
+  title: 试验法
+  name_original: ''
+  language_original: ''
+- slug: terms/eye-tracking-device
+  type: terms
+  name_en: '"Eye Tracker"'
+  title: 眼动仪
+  name_original: ''
+  language_original: ''
+- slug: terms/family-sedan
+  type: terms
+  name_en: '"Family Sedan"'
+  title: 家庭轿车
+  name_original: ''
+  language_original: ''
+- slug: terms/five-senses
+  type: terms
+  name_en: '"five senses"'
+  title: 五感
+  name_original: ''
+  language_original: ''
+- slug: terms/functional-dimensions
+  type: terms
+  name_en: '"Functional (Dynamic) Dimensions"'
+  title: 功能尺寸
+  name_original: ''
+  language_original: ''
+- slug: terms/genius-loci
+  type: terms
+  name_en: '"Genius Loci"'
+  title: 场所精神
+  name_original: ''
+  language_original: ''
+- slug: terms/george-style
+  type: terms
+  name_en: '"George Style"'
+  title: 乔治风格
+  name_original: ''
+  language_original: ''
+- slug: terms/glasgow-four
+  type: terms
+  name_en: '"Glasgow Four"'
+  title: 格拉斯哥四人
+  name_original: ''
+  language_original: ''
+- slug: terms/good-design-ten-principles
+  type: terms
+  name_en: '"ten principles of good design"'
+  title: 好设计十原则
+  name_original: ''
+  language_original: ''
+- slug: terms/graphic-design
+  type: terms
+  name_en: '"graphic design"'
+  title: 平面设计
+  name_original: ''
+  language_original: ''
+- slug: terms/graphical-symbol-principles
+  type: terms
+  name_en: '"Nine Principles of Graphical Symbols"'
+  title: 图形符号九原则
+  name_original: ''
+  language_original: ''
+- slug: terms/greek-alphabet-adoption
+  type: terms
+  name_en: '"Greek alphabet"'
+  title: 希腊字母表的改制
+  name_original: ''
+  language_original: ''
+- slug: terms/grip-and-pinch-force
+  type: terms
+  name_en: '"Grip and Pinch Strength"'
+  title: 握力与捏握力
+  name_original: ''
+  language_original: ''
+- slug: terms/guidance-of-consumption-desire
+  type: terms
+  name_en: '"guidance of consumption desire"'
+  title: 对消费欲望的引导
+  name_original: ''
+  language_original: ''
+- slug: terms/guild-system
+  type: terms
+  name_en: '"craft guild"'
+  title: 手工业行会
+  name_original: ''
+  language_original: ''
+- slug: terms/gutenberg-system
+  type: terms
+  name_en: '"Gutenberg''s three-part problem"'
+  title: 古腾堡印刷体系的三个问题
+  name_original: ''
+  language_original: ''
+- slug: terms/habit-analysis
+  type: terms
+  name_en: '"Habitual-Behavior Analysis"'
+  title: 习惯分析
+  name_original: ''
+  language_original: ''
+- slug: terms/hand-design-parameters
+  type: terms
+  name_en: '"Hand Parameters: Accuracy, Force, Range"'
+  title: 手的三参数与参考姿势
+  name_original: ''
+  language_original: ''
+- slug: terms/hand-injury-avoidance
+  type: terms
+  name_en: '"Hand Injury Avoidance"'
+  title: 手部伤害避免
+  name_original: ''
+  language_original: ''
+- slug: terms/handheld-weight-limits
+  type: terms
+  name_en: '"Handheld Product Weight Limits"'
+  title: 手持式产品重量限值
+  name_original: ''
+  language_original: ''
+- slug: terms/handle-design-parameters
+  type: terms
+  name_en: '"Handle Design Parameters"'
+  title: 手柄设计参数
+  name_original: ''
+  language_original: ''
+- slug: terms/hatchback
+  type: terms
+  name_en: '"Hatchback"'
+  title: 掀背车
+  name_original: ''
+  language_original: ''
+- slug: terms/heraldry-emblem
+  type: terms
+  name_en: '"heraldry and emblem"'
+  title: 纹章与徽章
+  name_original: ''
+  language_original: ''
+- slug: terms/high-street
+  type: terms
+  name_en: '"High Street"'
+  title: 高街
+  name_original: ''
+  language_original: ''
+- slug: terms/high-tech-style
+  type: terms
+  name_en: '"High Tech"'
+  title: 高科技风格
+  name_original: ''
+  language_original: ''
+- slug: terms/horse-collar
+  type: terms
+  name_en: '"horse collar"'
+  title: 马颈圈
+  name_original: ''
+  language_original: ''
+- slug: terms/human-factors-engineering
+  type: terms
+  name_en: '"Human Factors Engineering"'
+  title: 人机工程学
+  name_original: ''
+  language_original: ''
+- slug: terms/human-factors
+  type: terms
+  name_en: '"Human Factors"'
+  title: 人的因素
+  name_original: ''
+  language_original: ''
+- slug: terms/human-machine-environment-system
+  type: terms
+  name_en: '"Human–Machine–Environment System"'
+  title: 人—机—环境系统
+  name_original: ''
+  language_original: ''
+- slug: terms/human-machine-function-allocation
+  type: terms
+  name_en: '"Function Allocation"'
+  title: 人机功能分配
+  name_original: ''
+  language_original: ''
+- slug: terms/human-machine-goal-system
+  type: terms
+  name_en: '"Human-Product-Goal System"'
+  title: 人—机—工作目标系统
+  name_original: ''
+  language_original: ''
+- slug: terms/human-machine-interface
+  type: terms
+  name_en: '"Human–Machine Interface"'
+  title: 人机界面
+  name_original: ''
+  language_original: ''
+- slug: terms/human-model-verification
+  type: terms
+  name_en: '"Human Model Verification"'
+  title: 人体模型与计算机验证
+  name_original: ''
+  language_original: ''
+- slug: terms/human-reliability
+  type: terms
+  name_en: '"Human Reliability"'
+  title: 人的可靠性
+  name_original: ''
+  language_original: ''
+- slug: terms/hybrid-electric-vehicle
+  type: terms
+  name_en: '"Hybrid Electric Vehicle"'
+  title: 油电混合动力车
+  name_original: ''
+  language_original: ''
+- slug: terms/ibn-muqlah-proportioned-script
+  type: terms
+  name_en: '"Ibn Muqlah''s proportioned script"'
+  title: 伊本·穆格莱的比例书写
+  name_original: ''
+  language_original: ''
+- slug: terms/igbo-ukwu-bronze
+  type: terms
+  name_en: '"Igbo-Ukwu bronze casting"'
+  title: 伊博乌科渥青铜铸造
+  name_original: ''
+  language_original: ''
+- slug: terms/iki
+  type: terms
+  name_en: '"Iki"'
+  title: 粹
+  name_original: ''
+  language_original: ''
+- slug: terms/inclusive-user-testing
+  type: terms
+  name_en: '"Inclusive User Testing"'
+  title: 弱势使用者测试
+  name_original: ''
+  language_original: ''
+- slug: terms/industrial-design
+  type: terms
+  name_en: '"industrial design"'
+  title: 工业设计
+  name_original: ''
+  language_original: ''
+- slug: terms/information-architecture
+  type: terms
+  name_en: '"the building of information"'
+  title: 信息的构筑
+  name_original: ''
+  language_original: ''
+- slug: terms/information-sculpture
+  type: terms
+  name_en: '"information sculpture"'
+  title: 信息的雕刻
+  name_original: ''
+  language_original: ''
+- slug: terms/international-style
+  type: terms
+  name_en: '"International Style"'
+  title: 国际主义风格
+  name_original: ''
+  language_original: ''
+- slug: terms/invention-as-design
+  type: terms
+  name_en: '"invention as the design of the new"'
+  title: 发明作为设计新事物的活动
+  name_original: ''
+  language_original: ''
+- slug: terms/italian-neo-rationalism
+  type: terms
+  name_en: '"Italian Neo-Rationalism"'
+  title: 意大利新理性主义
+  name_original: ''
+  language_original: ''
+- slug: terms/italic-griffo
+  type: terms
+  name_en: '"Griffo''s italic"'
+  title: 格里夫的斜体字
+  name_original: ''
+  language_original: ''
+- slug: terms/iznik-tiles
+  type: terms
+  name_en: '"Iznik tiles"'
+  title: 伊兹尼克瓷砖
+  name_original: ''
+  language_original: ''
+- slug: terms/japanese-modernism
+  type: terms
+  name_en: '"Japanese Modern Design"'
+  title: 日本现代设计的基本特色
+  name_original: ''
+  language_original: ''
+- slug: terms/jo-ha-kyu
+  type: terms
+  name_en: '"Jo-ha-kyū"'
+  title: 序破急
+  name_original: ''
+  language_original: ''
+- slug: terms/jomon-pottery
+  type: terms
+  name_en: '"Jomon pottery"'
+  title: 绳文陶器
+  name_original: ''
+  language_original: ''
+- slug: terms/jugendstil
+  type: terms
+  name_en: '"Jugendstil"'
+  title: 青年风格
+  name_original: ''
+  language_original: ''
+- slug: terms/kana-syllabaries
+  type: terms
+  name_en: '"kana syllabaries"'
+  title: 假名（平假名与片假名）
+  name_original: ''
+  language_original: ''
+- slug: terms/kansei-engineering
+  type: terms
+  name_en: '"Kansei Engineering"'
+  title: 感性工学
+  name_original: ''
+  language_original: ''
+- slug: terms/kaogongji
+  type: terms
+  name_en: '"Kaogongji (Records of Examination of Craftsmen)"'
+  title: 《考工记》
+  name_original: ''
+  language_original: ''
+- slug: terms/kismos-chair
+  type: terms
+  name_en: '"kismos"'
+  title: 克里斯莫斯椅（kismos）
+  name_original: ''
+  language_original: ''
+- slug: terms/lighting-environment
+  type: terms
+  name_en: '"Lighting Environment"'
+  title: 光环境
+  name_original: ''
+  language_original: ''
+- slug: terms/linea-italiana
+  type: terms
+  name_en: '"Linea Italiana"'
+  title: 意大利路线
+  name_original: ''
+  language_original: ''
+- slug: terms/lydian-coin
+  type: terms
+  name_en: '"Lydian coinage"'
+  title: 吕底亚硬币
+  name_original: ''
+  language_original: ''
+- slug: terms/machine-aesthetics
+  type: terms
+  name_en: '"Machine Aesthetics"'
+  title: 机械美学
+  name_original: ''
+  language_original: ''
+- slug: terms/management-of-constraints
+  type: terms
+  name_en: '"the management of constraints"'
+  title: 限度的管理
+  name_original: ''
+  language_original: ''
+- slug: terms/marketing-mix
+  type: terms
+  name_en: '"Marketing Mix"'
+  title: 市场组合
+  name_original: ''
+  language_original: ''
+- slug: terms/material-tactility
+  type: terms
+  name_en: '"Material Tactility"'
+  title: 材料触感
+  name_original: ''
+  language_original: ''
+- slug: terms/mean-median-mode
+  type: terms
+  name_en: '"Mean, Median and Mode"'
+  title: 平均值·中值·众数
+  name_original: ''
+  language_original: ''
+- slug: terms/measurement-method
+  type: terms
+  name_en: '"Measurement Method"'
+  title: 实测法
+  name_original: ''
+  language_original: ''
+- slug: terms/mechanical-clock
+  type: terms
+  name_en: '"mechanical clock"'
+  title: 机械钟
+  name_original: ''
+  language_original: ''
+- slug: terms/mingei-movement
+  type: terms
+  name_en: Mingei Movement
+  title: 民艺运动（Mingei Movement）
+  name_original: ''
+  language_original: ''
+- slug: terms/mock-up-model
+  type: terms
+  name_en: '"Mock-up Model"'
+  title: 草模型
+  name_original: ''
+  language_original: ''
+- slug: terms/model-testing
+  type: terms
+  name_en: '"Model Testing"'
+  title: 模型试验法
+  name_original: ''
+  language_original: ''
+- slug: terms/modernism
+  type: terms
+  name_en: Modernism
+  title: 现代主义（Modernism）
+  name_original: ''
+  language_original: ''
+- slug: terms/mono-no-aware
+  type: terms
+  name_en: '"Mono no aware"'
+  title: 物哀
+  name_original: ''
+  language_original: ''
+- slug: terms/motion-classification
+  type: terms
+  name_en: '"Classification of Motions"'
+  title: 动作分类：必要·辅助·多余
+  name_original: ''
+  language_original: ''
+- slug: terms/motion-economy
+  type: terms
+  name_en: '"Principles of Motion Economy"'
+  title: 动作经济原则
+  name_original: ''
+  language_original: ''
+- slug: terms/movable-type-bisheng
+  type: terms
+  name_en: '"Bi Sheng''s movable type"'
+  title: 毕昇活字印刷
+  name_original: ''
+  language_original: ''
+- slug: terms/mpv
+  type: terms
+  name_en: '"MPV / SUV / Crossover"'
+  title: 多用途车与跨界车
+  name_original: ''
+  language_original: ''
+- slug: terms/mukayu-no-sato
+  type: terms
+  name_en: '"無何有の郷"'
+  title: 无何有之乡
+  name_original: ''
+  language_original: ''
+- slug: terms/muscle-car
+  type: terms
+  name_en: '"Muscle Car / Pony Car"'
+  title: 肌肉车与马驹车
+  name_original: ''
+  language_original: ''
+- slug: terms/neomodernism
+  type: terms
+  name_en: '"Neomodern"'
+  title: 新现代
+  name_original: ''
+  language_original: ''
+- slug: terms/new-german-design
+  type: terms
+  name_en: '"Neue Deutsche Design"'
+  title: 新德国设计
+  name_original: ''
+  language_original: ''
+- slug: terms/new-york-school
+  type: terms
+  name_en: '"The New York School"'
+  title: 纽约平面设计派
+  name_original: ''
+  language_original: ''
+- slug: terms/noise-environment
+  type: terms
+  name_en: '"Noise Environment"'
+  title: 噪声环境
+  name_original: ''
+  language_original: ''
+- slug: terms/normal-distribution
+  type: terms
+  name_en: '"Normal Distribution of Body Dimensions"'
+  title: 人体尺寸的正态分布
+  name_original: ''
+  language_original: ''
+- slug: terms/observation-method
+  type: terms
+  name_en: '"Observation Method"'
+  title: 观察法
+  name_original: ''
+  language_original: ''
+- slug: terms/older-wheelchair-anthropometry
+  type: terms
+  name_en: '"Anthropometry of Older Adults and Wheelchair Users"'
+  title: 老年人与轮椅使用者人体尺寸
+  name_original: ''
+  language_original: ''
+- slug: terms/oldowan-industry
+  type: terms
+  name_en: '"Oldowan industry"'
+  title: 奥杜韦文化（Mode 1）
+  name_original: ''
+  language_original: ''
+- slug: terms/operation-psychology-five-steps
+  type: terms
+  name_en: '"Five Psychological Steps of Operation"'
+  title: 操作的五心理过程
+  name_original: ''
+  language_original: ''
+- slug: terms/ordinator
+  type: terms
+  name_en: '"ordinator"'
+  title: 造字师（ordinator）
+  name_original: ''
+  language_original: ''
+- slug: terms/organic-functionalism
+  type: terms
+  name_en: '"Organic Functionalism"'
+  title: 有机功能主义
+  name_original: ''
+  language_original: ''
+- slug: terms/parametricism
+  type: terms
+  name_en: '"Parametricism"'
+  title: 参数化设计
+  name_original: ''
+  language_original: ''
+- slug: terms/percentile
+  type: terms
+  name_en: '"Percentile"'
+  title: 百分位
+  name_original: ''
+  language_original: ''
+- slug: terms/philon-automaton
+  type: terms
+  name_en: '"Philon''s automaton"'
+  title: 菲隆的自动装置
+  name_original: ''
+  language_original: ''
+- slug: terms/phoenician-alphabet
+  type: terms
+  name_en: '"Phoenician alphabet"'
+  title: 腓尼基字母
+  name_original: ''
+  language_original: ''
+- slug: terms/photogrammetry-survey
+  type: terms
+  name_en: '"Photogrammetric Survey"'
+  title: 摄影法
+  name_original: ''
+  language_original: ''
+- slug: terms/pictorial-modernism
+  type: terms
+  name_en: '"Pictorial Modernism"'
+  title: 图画现代主义
+  name_original: ''
+  language_original: ''
+- slug: terms/planned-obsolescence
+  type: terms
+  name_en: '"planned obsolescence"'
+  title: 有计划废止制
+  name_original: ''
+  language_original: ''
+- slug: terms/pop-design
+  type: terms
+  name_en: '"Pop Design"'
+  title: 波普设计
+  name_original: ''
+  language_original: ''
+- slug: terms/portable-load-limits
+  type: terms
+  name_en: '"Portable and Carry Load Limits"'
+  title: 便携与可携带重量限值
+  name_original: ''
+  language_original: ''
+- slug: terms/postmodern-design
+  type: terms
+  name_en: '"Postmodern Design"'
+  title: 后现代主义设计
+  name_original: ''
+  language_original: ''
+- slug: terms/postmodernism
+  type: terms
+  name_en: Postmodernism
+  title: 后现代主义（Postmodernism）
+  name_original: ''
+  language_original: ''
+- slug: terms/posture-recording
+  type: terms
+  name_en: '"Posture Recording"'
+  title: 作业姿势的记录与测量
+  name_original: ''
+  language_original: ''
+- slug: terms/potters-wheel
+  type: terms
+  name_en: '"potter''s wheel"'
+  title: 陶轮（快轮）
+  name_original: ''
+  language_original: ''
+- slug: terms/prehistoric-cave-art
+  type: terms
+  name_en: '"prehistoric cave and rock art"'
+  title: 史前洞穴与岩画
+  name_original: ''
+  language_original: ''
+- slug: terms/premodern-design
+  type: terms
+  name_en: '"Premodern Design"'
+  title: 前现代设计
+  name_original: ''
+  language_original: ''
+- slug: terms/psychological-test
+  type: terms
+  name_en: '"Psychological Test"'
+  title: 心理测验法
+  name_original: ''
+  language_original: ''
+- slug: terms/pushbutton-dimensions
+  type: terms
+  name_en: '"Pushbutton Dimensions and Spacing"'
+  title: 按钮尺寸与间距
+  name_original: ''
+  language_original: ''
+- slug: terms/radical-design
+  type: terms
+  name_en: '"Radical Design"'
+  title: 激进设计
+  name_original: ''
+  language_original: ''
+- slug: terms/re-design
+  type: terms
+  name_en: '"Re-design (RE-DESIGN)"'
+  title: 再设计（RE-DESIGN）
+  name_original: ''
+  language_original: ''
+- slug: terms/response-feel
+  type: terms
+  name_en: '"Response Feel"'
+  title: 应答感
+  name_original: ''
+  language_original: ''
+- slug: terms/rococo
+  type: terms
+  name_en: '"Rococo"'
+  title: 洛可可风格
+  name_original: ''
+  language_original: ''
+- slug: terms/romain-du-roi
+  type: terms
+  name_en: '"Romain du roi"'
+  title: 皇家罗马字体
+  name_original: ''
+  language_original: ''
+- slug: terms/roman-glass-blowing
+  type: terms
+  name_en: '"glass blowing"'
+  title: 玻璃吹制
+  name_original: ''
+  language_original: ''
+- slug: terms/roman-shop-signs
+  type: terms
+  name_en: '"Roman shop signs"'
+  title: 罗马店铺标识
+  name_original: ''
+  language_original: ''
+- slug: terms/roman-type-jenson
+  type: terms
+  name_en: '"Nicolas Jenson''s roman type"'
+  title: 尼古拉·简森的罗马体
+  name_original: ''
+  language_original: ''
+- slug: terms/roman-water-mill
+  type: terms
+  name_en: '"Roman water mill"'
+  title: 罗马直轮水磨
+  name_original: ''
+  language_original: ''
+- slug: terms/royal-patronage
+  type: terms
+  name_en: '"Royal Patronage System"'
+  title: 御用设计体系
+  name_original: ''
+  language_original: ''
+- slug: terms/sampling-survey
+  type: terms
+  name_en: '"Sampling Survey"'
+  title: 抽样调查
+  name_original: ''
+  language_original: ''
+- slug: terms/satisfaction-rate
+  type: terms
+  name_en: '"Accommodation Rate (Satisfaction Percentage)"'
+  title: 满足度
+  name_original: ''
+  language_original: ''
+- slug: terms/satori-nature
+  type: terms
+  name_en: '"Nature''s Wisdom"'
+  title: 自然的睿智
+  name_original: ''
+  language_original: ''
+- slug: terms/satoyama
+  type: terms
+  name_en: '"satoyama"'
+  title: 里山
+  name_original: ''
+  language_original: ''
+- slug: terms/scandinavian-design
+  type: terms
+  name_en: '"Scandinavian Design"'
+  title: 斯堪的纳维亚设计
+  name_original: ''
+  language_original: ''
+- slug: terms/second-empire-style
+  type: terms
+  name_en: '"Second Empire Style"'
+  title: 第二帝国风格
+  name_original: ''
+  language_original: ''
+- slug: terms/semantic-differential
+  type: terms
+  name_en: '"Semantic Differential Technique"'
+  title: 语意差异法
+  name_original: ''
+  language_original: ''
+- slug: terms/sensory-evaluation
+  type: terms
+  name_en: '"Sensory Evaluation"'
+  title: 感觉评价法
+  name_original: ''
+  language_original: ''
+- slug: terms/shibumi
+  type: terms
+  name_en: '"Shibumi"'
+  title: 涩
+  name_original: ''
+  language_original: ''
+- slug: terms/skeleton-infill
+  type: terms
+  name_en: '"Skeleton / Infill"'
+  title: 骨架与室内空间（Skeleton / Infill）
+  name_original: ''
+  language_original: ''
+- slug: terms/song-paper-money
+  type: terms
+  name_en: '"Song paper money"'
+  title: 宋代纸币（交子）
+  name_original: ''
+  language_original: ''
+- slug: terms/standard-deviation
+  type: terms
+  name_en: '"Standard Deviation"'
+  title: 标准差
+  name_original: ''
+  language_original: ''
+- slug: terms/static-anthropometry
+  type: terms
+  name_en: '"Static Anthropometry"'
+  title: 静态人体尺寸
+  name_original: ''
+  language_original: ''
+- slug: terms/stone-tool-five-modes
+  type: terms
+  name_en: '"five modes of stone tool technology"'
+  title: 石器五阶段（Mode 1–5）
+  name_original: ''
+  language_original: ''
+- slug: terms/streamlined-design
+  type: terms
+  name_en: Streamlined Design
+  title: 流线型设计（Streamlined Design）
+  name_original: ''
+  language_original: ''
+- slug: terms/styling
+  type: terms
+  name_en: '"Styling"'
+  title: 式样化
+  name_original: ''
+  language_original: ''
+- slug: terms/survey-method
+  type: terms
+  name_en: '"Survey Method"'
+  title: 调查法
+  name_original: ''
+  language_original: ''
+- slug: terms/sustainable-design
+  type: terms
+  name_en: '"Sustainable Design"'
+  title: 可持续设计
+  name_original: ''
+  language_original: ''
+- slug: terms/swiss-style
+  type: terms
+  name_en: '"Swiss Style / International Typographic Style"'
+  title: 瑞士国际主义平面设计风格
+  name_original: ''
+  language_original: ''
+- slug: terms/system-design
+  type: terms
+  name_en: '"System Design"'
+  title: 系统设计
+  name_original: ''
+  language_original: ''
+- slug: terms/tallboy-chest
+  type: terms
+  name_en: '"chest of drawers and tallboy"'
+  title: 抽屉柜与高脚橱柜
+  name_original: ''
+  language_original: ''
+- slug: terms/teotihuacan-molds
+  type: terms
+  name_en: '"Teotihuacan mould-made pottery"'
+  title: 特奥蒂瓦坎的模具陶器
+  name_original: ''
+  language_original: ''
+- slug: terms/terracotta-army-modules
+  type: terms
+  name_en: '"modular production of the Terracotta Army"'
+  title: 兵马俑的模块化生产
+  name_original: ''
+  language_original: ''
+- slug: terms/thermal-environment
+  type: terms
+  name_en: '"Thermal Environment"'
+  title: 温度环境
+  name_original: ''
+  language_original: ''
+- slug: terms/three-age-system
+  type: terms
+  name_en: '"three-age system"'
+  title: 三时代体系
+  name_original: ''
+  language_original: ''
+- slug: terms/thule-igloo
+  type: terms
+  name_en: '"Thule igloo"'
+  title: 图勒人的冰屋
+  name_original: ''
+  language_original: ''
+- slug: terms/trans-high-tech
+  type: terms
+  name_en: '"Trans High Tech"'
+  title: 调侃高科技
+  name_original: ''
+  language_original: ''
+- slug: terms/transformable-model
+  type: terms
+  name_en: '"Transformable-State Model"'
+  title: 可变状态模型
+  name_original: ''
+  language_original: ''
+- slug: terms/ubaid-culture
+  type: terms
+  name_en: '"Ubaid culture"'
+  title: 奥贝德文明（Ubaid）
+  name_original: ''
+  language_original: ''
+- slug: terms/universal-design-priority
+  type: terms
+  name_en: '"Priority Order in Universal Design"'
+  title: 共用性的优先次序
+  name_original: ''
+  language_original: ''
+- slug: terms/universal-design-seven
+  type: terms
+  name_en: '"Seven Principles of Universal Design"'
+  title: 共用性设计七原则
+  name_original: ''
+  language_original: ''
+- slug: terms/universal-design
+  type: terms
+  name_en: '"Universal Design"'
+  title: 全设计
+  name_original: ''
+  language_original: ''
+- slug: terms/use-process-analysis
+  type: terms
+  name_en: '"Use-Process Analysis"'
+  title: 使用过程分析
+  name_original: ''
+  language_original: ''
+- slug: terms/user-analysis-five-surveys
+  type: terms
+  name_en: '"Five Surveys of User Analysis"'
+  title: 使用者分析五项调查
+  name_original: ''
+  language_original: ''
+- slug: terms/user-composition-analysis
+  type: terms
+  name_en: '"User Composition Analysis"'
+  title: 使用者构成分析（90% 原则）
+  name_original: ''
+  language_original: ''
+- slug: terms/venetian-arsenal
+  type: terms
+  name_en: '"Venetian Arsenal"'
+  title: 威尼斯军械厂
+  name_original: ''
+  language_original: ''
+- slug: terms/victorian-style
+  type: terms
+  name_en: '"Victorian Style"'
+  title: 维多利亚风格
+  name_original: ''
+  language_original: ''
+- slug: terms/vienna-secession
+  type: terms
+  name_en: '"Vienna Secession"'
+  title: 维也纳分离派
+  name_original: ''
+  language_original: ''
+- slug: terms/villard-sketchbook
+  type: terms
+  name_en: '"Villard de Honnecourt''s portfolio"'
+  title: 维拉尔·德·奥内库尔的画册
+  name_original: ''
+  language_original: ''
+- slug: terms/virtual-human-model
+  type: terms
+  name_en: '"Virtual Human Model"'
+  title: 虚拟人体数模
+  name_original: ''
+  language_original: ''
+- slug: terms/visual-communication
+  type: terms
+  name_en: '"visual communication"'
+  title: 视觉传达
+  name_original: ''
+  language_original: ''
+- slug: terms/visualogue
+  type: terms
+  name_en: '"VISUALOGUE"'
+  title: 视觉对话（VISUALOGUE）
+  name_original: ''
+  language_original: ''
+- slug: terms/viswakarma-crafts
+  type: terms
+  name_en: '"Vishwakarma craft communities"'
+  title: 维什瓦卡玛工匠群体
+  name_original: ''
+  language_original: ''
+- slug: terms/wabi-sabi
+  type: terms
+  name_en: '"Wabi-sabi"'
+  title: 侘寂
+  name_original: ''
+  language_original: ''
+- slug: terms/wang-zhen-rotary-typeset
+  type: terms
+  name_en: '"Wang Zhen''s rotary typecase"'
+  title: 王祯的转轮排字盘
+  name_original: ''
+  language_original: ''
+- slug: terms/whiplash-curve
+  type: terms
+  name_en: '"Whiplash Curve"'
+  title: 鞭痕曲线
+  name_original: ''
+  language_original: ''
+- slug: terms/work-environment
+  type: terms
+  name_en: '"Work Environment"'
+  title: 作业环境
+  name_original: ''
+  language_original: ''
+- slug: terms/work-study
+  type: terms
+  name_en: '"Work Study"'
+  title: 作业研究
+  name_original: ''
+  language_original: ''
+- slug: terms/workplace-design
+  type: terms
+  name_en: '"Workplace Design"'
+  title: 作业场所设计
+  name_original: ''
+  language_original: ''
+- slug: terms/world-design-history-scope
+  type: terms
+  name_en: '"scope of a world design history"'
+  title: 世界设计史的范围设定
+  name_original: ''
+  language_original: ''
+- slug: terms/world-rational-value
+  type: terms
+  name_en: '"WORLD RATIONAL VALUE"'
+  title: 世界合理价值（「这样就好」）
+  name_original: ''
+  language_original: ''
+- slug: publications/bosoni-antonelli-italian-design-2008
+  type: publications
+  name_en: '"Italian Design"'
+  title: 《意大利设计》（MoMA）
+  name_original: ''
+  language_original: ''
+- slug: publications/design-of-design
+  type: publications
+  name_en: Design of Design
+  title: 《设计中的设计》（Design of Design）
+  name_original: ''
+  language_original: ''
+- slug: publications/domus-magazine
+  type: publications
+  name_en: '"Domus"'
+  title: 《多姆斯》
+  name_original: ''
+  language_original: ''
+- slug: publications/ergonomics-gb-standards
+  type: publications
+  name_en: '"Appendix B: Chinese National Standards for Ergonomic Design"'
+  title: 附录B 人机工程学设计主要国家标准
+  name_original: ''
+  language_original: ''
+- slug: publications/ergonomics-glossary-appendix
+  type: publications
+  name_en: '"Appendix A: Glossary of Ergonomics Terms"'
+  title: 附录A 人机工程学术语表
+  name_original: ''
+  language_original: ''
+- slug: publications/fiell-scandinavian-design-2002
+  type: publications
+  name_en: '"Scandinavian Design"'
+  title: 《斯堪的纳维亚设计》
+  name_original: ''
+  language_original: ''
+- slug: publications/honzo-zusetsu
+  type: publications
+  name_en: '"Honzō Zusetsu"'
+  title: 《本草图说》
+  name_original: ''
+  language_original: ''
+- slug: publications/in-praise-of-shadows
+  type: publications
+  name_en: '"In''ei Raisan"'
+  title: 《阴翳礼赞》
+  name_original: ''
+  language_original: ''
+- slug: publications/jidpo-good-design-japan-2007
+  type: publications
+  name_en: '"Good Design Japan: 50 Years of Design with the Good Design Awards"'
+  title: 《Good Design Japan：G-mark 50 年》
+  name_original: ''
+  language_original: ''
+- slug: publications/kunkel-digital-dreams-1999
+  type: publications
+  name_en: '"Digital Dreams: The Work of the Sony Design Center"'
+  title: 《数字梦想：索尼设计中心》
+  name_original: ''
+  language_original: ''
+- slug: publications/made-in-italy-2014
+  type: publications
+  name_en: '"Made in Italy"'
+  title: 《意大利制造》
+  name_original: ''
+  language_original: ''
+- slug: publications/mayeda-time-space-2006
+  type: publications
+  name_en: '"Time, Space and Ethics in the Philosophy of Watsuji Tetsurō, Kuki Shūzō and Martin Heidegger"'
+  title: 《时间、空间与伦理：和辻哲郎、九鬼周造与海德格尔》
+  name_original: ''
+  language_original: ''
+- slug: publications/ponti-complete-work-1990
+  type: publications
+  name_en: '"Gio Ponti: The Complete Work 1923–1978"'
+  title: 《庞蒂作品全集 1923–1978》
+  name_original: ''
+  language_original: ''
+- slug: publications/sommar-scandinavian-style-2003
+  type: publications
+  name_en: '"Scandinavian Style"'
+  title: 《北欧风格》
+  name_original: ''
+  language_original: ''
+- slug: publications/sparke-italian-design-1988
+  type: publications
+  name_en: '"Italian Design"'
+  title: 《意大利设计》
+  name_original: ''
+  language_original: ''
+- slug: publications/wa-essence-japanese-design-2014
+  type: publications
+  name_en: '"Wa: The Essence of Japanese Design"'
+  title: 《WA：日本设计的精髓》
+  name_original: ''
+  language_original: ''
+- slug: works/antelope-chair
+  type: works
+  name_en: '"Antelope Chair"'
+  title: 安特洛普椅
+  name_original: ''
+  language_original: ''
+- slug: works/apple-imac
+  type: works
+  name_en: '"Apple iMac G3"'
+  title: iMac（1998）
+  name_original: ''
+  language_original: ''
+- slug: works/apple-iphone
+  type: works
+  name_en: '"Apple iPhone"'
+  title: iPhone
+  name_original: ''
+  language_original: ''
+- slug: works/apple-ipod
+  type: works
+  name_en: '"Apple iPod"'
+  title: iPod
+  name_original: ''
+  language_original: ''
+- slug: works/att-building
+  type: works
+  name_en: '"AT&T Building"'
+  title: AT&T 大楼（原美国电报电话公司大楼）
+  name_original: ''
+  language_original: ''
+- slug: works/ball-chair
+  type: works
+  name_en: '"Ball Chair"'
+  title: 球椅
+  name_original: ''
+  language_original: ''
+- slug: works/ban-toilet-paper-roll
+  type: works
+  name_en: '"Toilet Paper Roll with a Square Core"'
+  title: 四角形卷筒卫生纸
+  name_original: ''
+  language_original: ''
+- slug: works/barcelona-pavilion
+  type: works
+  name_en: '"German Pavilion, Barcelona"'
+  title: 巴塞罗那德国馆
+  name_original: ''
+  language_original: ''
+- slug: works/bauhaus-dessau-building
+  type: works
+  name_en: '"Bauhaus Building, Dessau"'
+  title: 德绍包豪斯校舍
+  name_original: ''
+  language_original: ''
+- slug: works/braun-sk4
+  type: works
+  name_en: '"Braun SK4"'
+  title: 布劳恩 SK4 收音机/电唱机组合
+  name_original: ''
+  language_original: ''
+- slug: works/buick-y-job
+  type: works
+  name_en: '"Buick Y-Job"'
+  title: 别克 Y-Job
+  name_original: ''
+  language_original: ''
+- slug: works/butterfly-stool
+  type: works
+  name_en: '"Butterfly Stool"'
+  title: 蝴蝶凳
+  name_original: ''
+  language_original: ''
+- slug: works/carlton-bookcase
+  type: works
+  name_en: '"Carlton Bookcase"'
+  title: 卡尔顿书架
+  name_original: ''
+  language_original: ''
+- slug: works/case-bus-seat
+  type: works
+  name_en: '"Student Project: Bus Seat"'
+  title: 课题范例：公交车座椅
+  name_original: ''
+  language_original: ''
+- slug: works/case-nail-clipper
+  type: works
+  name_en: '"Student Project: Nail Clipper"'
+  title: 课题范例：指甲刀
+  name_original: ''
+  language_original: ''
+- slug: works/case-pregnant-audio
+  type: works
+  name_en: '"Student Project: Audio Player for Pregnant Users"'
+  title: 课题范例：孕妇用音响
+  name_original: ''
+  language_original: ''
+- slug: works/case-public-trash-bin
+  type: works
+  name_en: '"Student Project: Public Trash Bin"'
+  title: 课题范例：公共垃圾桶
+  name_original: ''
+  language_original: ''
+- slug: works/case-supermarket-scanner
+  type: works
+  name_en: '"Student Project: Supermarket Barcode Scanner"'
+  title: 课题范例：超市扫码枪
+  name_original: ''
+  language_original: ''
+- slug: works/chair-one
+  type: works
+  name_en: '"Chair One"'
+  title: 一号椅子
+  name_original: ''
+  language_original: ''
+- slug: works/citroen-2cv
+  type: works
+  name_en: '"Citroën 2CV"'
+  title: 雪铁龙 2CV
+  name_original: ''
+  language_original: ''
+- slug: works/coldspot-refrigerator
+  type: works
+  name_en: '"Coldspot Refrigerator"'
+  title: 冷点冰箱
+  name_original: ''
+  language_original: ''
+- slug: works/crystal-palace
+  type: works
+  name_en: '"The Crystal Palace"'
+  title: 水晶宫
+  name_original: ''
+  language_original: ''
+- slug: works/cuisinart-food-processor
+  type: works
+  name_en: '"Cuisinart Food Processor"'
+  title: Cuisinart 食品加工器
+  name_original: ''
+  language_original: ''
+- slug: works/diamond-chair
+  type: works
+  name_en: '"Diamond Chair"'
+  title: 钻石椅
+  name_original: ''
+  language_original: ''
+- slug: works/dyson-dc01
+  type: works
+  name_en: '"Dyson DC01"'
+  title: 戴森 DC01 吸尘器
+  name_original: ''
+  language_original: ''
+- slug: works/eames-lounge-chair
+  type: works
+  name_en: '"Eames Lounge Chair and Ottoman"'
+  title: 伊姆斯躺椅与脚凳
+  name_original: ''
+  language_original: ''
+- slug: works/egg-chair
+  type: works
+  name_en: '"Egg Chair"'
+  title: 蛋椅
+  name_original: ''
+  language_original: ''
+- slug: works/fagus-factory
+  type: works
+  name_en: '"Fagus Factory"'
+  title: 法格斯工厂
+  name_original: ''
+  language_original: ''
+- slug: works/fiat-500
+  type: works
+  name_en: '"Fiat 500"'
+  title: 菲亚特 500
+  name_original: ''
+  language_original: ''
+- slug: works/ford-model-t
+  type: works
+  name_en: '"Ford Model T"'
+  title: 福特 T 型车
+  name_original: ''
+  language_original: ''
+- slug: works/ford-mustang
+  type: works
+  name_en: '"Ford Mustang"'
+  title: 福特野马
+  name_original: ''
+  language_original: ''
+- slug: works/fukasawa-tea-bag
+  type: works
+  name_en: '"Tea Bag with a Colored Loop"'
+  title: 环状提线茶包与提线木偶茶包
+  name_original: ''
+  language_original: ''
+- slug: works/glasgow-school-of-art
+  type: works
+  name_en: '"Glasgow School of Art"'
+  title: 格拉斯哥艺术学院
+  name_original: ''
+  language_original: ''
+- slug: works/graves-kettle
+  type: works
+  name_en: '"Kettle with Bird Whistle"'
+  title: 格雷夫斯鸟哨水壶
+  name_original: ''
+  language_original: ''
+- slug: works/horizon-campaign
+  type: works
+  name_en: '"Horizon Campaign"'
+  title: 地平线广告
+  name_original: ''
+  language_original: ''
+- slug: works/how-high-the-moon
+  type: works
+  name_en: '"How High the Moon"'
+  title: 月亮有多高
+  name_original: ''
+  language_original: ''
+- slug: works/kikkoman-soy-sauce-bottle
+  type: works
+  name_en: '"Kikkoman Soy Sauce Bottle"'
+  title: 龟甲万酱油瓶
+  name_original: ''
+  language_original: ''
+- slug: works/kuma-cockroach-tube
+  type: works
+  name_en: '"Cockroach Trap as an Adhesive Tube"'
+  title: 管状捕蟑盒
+  name_original: ''
+  language_original: ''
+- slug: works/lady-chair
+  type: works
+  name_en: '"Lady Chair"'
+  title: 女士椅子
+  name_original: ''
+  language_original: ''
+- slug: works/lamborghini-countach
+  type: works
+  name_en: '"Lamborghini Countach"'
+  title: 兰博基尼 Countach
+  name_original: ''
+  language_original: ''
+- slug: works/lamborghini-miura
+  type: works
+  name_en: '"Lamborghini Miura"'
+  title: 兰博基尼 Miura
+  name_original: ''
+  language_original: ''
+- slug: works/lexicon-80
+  type: works
+  name_en: '"Lexicon 80 Typewriter"'
+  title: 列克辛康 80 型打字机
+  name_original: ''
+  language_original: ''
+- slug: works/matsuya-ginza-rebrand
+  type: works
+  name_en: '"Matsuya Ginza Rebranding"'
+  title: 松屋银座二次设计（白色松屋）
+  name_original: ''
+  language_original: ''
+- slug: works/mende-anniversary-match
+  type: works
+  name_en: '"Matches for Anniversaries"'
+  title: 「为了纪念日的火柴」（树枝火柴）
+  name_original: ''
+  language_original: ''
+- slug: works/mini
+  type: works
+  name_en: '"Mini"'
+  title: Mini
+  name_original: ''
+  language_original: ''
+- slug: works/moka-express
+  type: works
+  name_en: '"Moka Express"'
+  title: 摩卡咖啡壶
+  name_original: ''
+  language_original: ''
+- slug: works/nagano-olympics-program
+  type: works
+  name_en: '"Nagano Winter Olympics Programme"'
+  title: 长野冬季奥运会节目册
+  name_original: ''
+  language_original: ''
+- slug: works/noguchi-coffee-table
+  type: works
+  name_en: '"Noguchi Coffee Table"'
+  title: 野口勇咖啡桌
+  name_original: ''
+  language_original: ''
+- slug: works/panton-chair
+  type: works
+  name_en: '"Panton Chair"'
+  title: 潘顿椅
+  name_original: ''
+  language_original: ''
+- slug: works/ph-lamp
+  type: works
+  name_en: '"PH Lamp"'
+  title: PH 灯
+  name_original: ''
+  language_original: ''
+- slug: works/polypropylene-chair
+  type: works
+  name_en: '"Polypropylene Chair"'
+  title: 聚丙烯椅
+  name_original: ''
+  language_original: ''
+- slug: works/portland-building
+  type: works
+  name_en: '"Portland Municipal Services Building"'
+  title: 波特兰市政服务大楼
+  name_original: ''
+  language_original: ''
+- slug: works/pratone
+  type: works
+  name_en: '"Pratone"'
+  title: 普拉通椅
+  name_original: ''
+  language_original: ''
+- slug: works/proust-chair
+  type: works
+  name_en: '"Proust Chair"'
+  title: 普鲁斯特椅子
+  name_original: ''
+  language_original: ''
+- slug: works/red-blue-chair
+  type: works
+  name_en: '"Red and Blue Chair"'
+  title: 红蓝椅
+  name_original: ''
+  language_original: ''
+- slug: works/red-house
+  type: works
+  name_en: '"Red House"'
+  title: 红屋
+  name_original: ''
+  language_original: ''
+- slug: works/sato-passport-stamp
+  type: works
+  name_en: '"Passport Stamp with Directional Planes"'
+  title: 出入境印章（左右飞的飞机）
+  name_original: ''
+  language_original: ''
+- slug: works/sgt-pepper-cover
+  type: works
+  name_en: '"Sgt. Pepper''s Lonely Hearts Club Band Cover"'
+  title: 《佩珀中士》唱片封套
+  name_original: ''
+  language_original: ''
+- slug: works/sky-forest
+  type: works
+  name_en: '"Sky Forest"'
+  title: 天空的森林
+  name_original: ''
+  language_original: ''
+- slug: works/skyscraper-furniture
+  type: works
+  name_en: '"Skyscraper Furniture"'
+  title: 摩天大楼家具
+  name_original: ''
+  language_original: ''
+- slug: works/smart-fortwo
+  type: works
+  name_en: '"Smart Fortwo"'
+  title: Smart Fortwo
+  name_original: ''
+  language_original: ''
+- slug: works/superleggera-chair
+  type: works
+  name_en: '"Superleggera Chair"'
+  title: 超级光椅
+  name_original: ''
+  language_original: ''
+- slug: works/the-round-chair
+  type: works
+  name_en: '"The Round Chair"'
+  title: 圆椅
+  name_original: ''
+  language_original: ''
+- slug: works/thonet-chair-no-14
+  type: works
+  name_en: '"Thonet Chair No. 14 (Konsumstuhl Nr. 14)"'
+  title: 桑纳14号椅
+  name_original: ''
+  language_original: ''
+- slug: works/toyota-prius
+  type: works
+  name_en: '"Toyota Prius"'
+  title: 丰田普锐斯
+  name_original: ''
+  language_original: ''
+- slug: works/tsumura-adult-diaper
+  type: works
+  name_en: '"Adult Diaper as T-shirt and Shorts"'
+  title: 成人尿不湿（T 恤与短裤系列）
+  name_original: ''
+  language_original: ''
+- slug: works/tulip-chair
+  type: works
+  name_en: '"Tulip Chair / Pedestal Chair"'
+  title: 郁金香椅子
+  name_original: ''
+  language_original: ''
+- slug: works/umeda-hospital-signage
+  type: works
+  name_en: '"Umeda Hospital Signage"'
+  title: 梅田医院标识系统
+  name_original: ''
+  language_original: ''
+- slug: works/vanna-venturi-house
+  type: works
+  name_en: '"Vanna Venturi House"'
+  title: 范娜·文丘里住宅
+  name_original: ''
+  language_original: ''
+- slug: works/vespa-scooter
+  type: works
+  name_en: '"Vespa Scooter"'
+  title: 伟士牌小摩托车
+  name_original: ''
+  language_original: ''
+- slug: works/villa-savoye
+  type: works
+  name_en: '"Villa Savoye"'
+  title: 萨沃伊住宅
+  name_original: ''
+  language_original: ''
+- slug: works/vitra-design-museum
+  type: works
+  name_en: '"Vitra Design Museum"'
+  title: 维特拉设计博物馆
+  name_original: ''
+  language_original: ''
+- slug: works/volkswagen-beetle
+  type: works
+  name_en: '"Volkswagen Beetle"'
+  title: 大众甲壳虫（Type 1）
+  name_original: ''
+  language_original: ''
+- slug: works/volkswagen-golf
+  type: works
+  name_en: '"Volkswagen Golf"'
+  title: 大众高尔夫
+  name_original: ''
+  language_original: ''
+- slug: works/wassily-chair
+  type: works
+  name_en: '"Wassily Chair"'
+  title: 瓦西里椅
+  name_original: ''
+  language_original: ''
+- slug: institutions/alchimia-studio
+  type: institutions
+  name_en: '"Studio Alchimia"'
+  title: 阿基米亚工作室
+  name_original: '"Studio Alchimia"'
+  language_original: ''
+- slug: institutions/alessi
+  type: institutions
+  name_en: '"Alessi"'
+  title: 阿列西公司
+  name_original: '"Alessi"'
+  language_original: ''
+- slug: institutions/apple-inc
+  type: institutions
+  name_en: '"Apple Inc."'
+  title: 苹果公司
+  name_original: '"Apple Inc."'
+  language_original: ''
+- slug: institutions/bang-olufsen
+  type: institutions
+  name_en: '"Bang & Olufsen"'
+  title: B&O
+  name_original: '"Bang & Olufsen"'
+  language_original: ''
+- slug: institutions/bauhaus
+  type: institutions
+  name_en: Bauhaus
+  title: 包豪斯（Bauhaus）
+  name_original: '"Bauhaus"'
+  language_original: ''
+- slug: institutions/bcg
+  type: institutions
+  name_en: '"Chermayeff & Geismar & Haviv (BCG)"'
+  title: 谢玛耶夫—盖斯玛设计事务所
+  name_original: '"Chermayeff & Geismar & Haviv (BCG)"'
+  language_original: ''
+- slug: institutions/bertone
+  type: institutions
+  name_en: '"Bertone"'
+  title: 博通集团
+  name_original: '"Groupe Bertone"'
+  language_original: ''
+- slug: institutions/bmc
+  type: institutions
+  name_en: '"British Motor Corporation"'
+  title: 英国汽车公司（BMC）
+  name_original: '"British Motor Corporation"'
+  language_original: ''
+- slug: institutions/bmw
+  type: institutions
+  name_en: '"BMW"'
+  title: 宝马汽车公司
+  name_original: '"Bayerische Motoren Werke AG"'
+  language_original: ''
+- slug: institutions/braun
+  type: institutions
+  name_en: '"Braun GmbH"'
+  title: 布劳恩公司
+  name_original: '"Braun GmbH"'
+  language_original: ''
+- slug: institutions/cassina
+  type: institutions
+  name_en: '"Cassina"'
+  title: 卡西那
+  name_original: '"Cassina"'
+  language_original: ''
+- slug: institutions/chrysler
+  type: institutions
+  name_en: '"Chrysler Group"'
+  title: 克莱斯勒集团
+  name_original: '"Chrysler Group LLC"'
+  language_original: ''
+- slug: institutions/design-council-uk
+  type: institutions
+  name_en: '"Design Council"'
+  title: 英国设计委员会
+  name_original: '"Design Council"'
+  language_original: ''
+- slug: institutions/design-history-society
+  type: institutions
+  name_en: '"Design History Society"'
+  title: 设计史学会
+  name_original: '"Design History Society"'
+  language_original: ''
+- slug: institutions/design-research-unit
+  type: institutions
+  name_en: '"Design Research Unit"'
+  title: 设计研究部
+  name_original: '"Design Research Unit"'
+  language_original: ''
+- slug: institutions/deutscher-werkbund
+  type: institutions
+  name_en: '"Deutscher Werkbund"'
+  title: 德国工业同盟
+  name_original: '"Deutscher Werkbund"'
+  language_original: ''
+- slug: institutions/ergonomi-design-gruppen
+  type: institutions
+  name_en: '"Ergonomi Design Gruppen"'
+  title: 人体工学设计集团
+  name_original: '"Ergonomi Design Gruppen"'
+  language_original: ''
+- slug: institutions/fiat
+  type: institutions
+  name_en: '"Fiat"'
+  title: 菲亚特
+  name_original: '"Fiat"'
+  language_original: ''
+- slug: institutions/ford-motor-company
+  type: institutions
+  name_en: '"Ford Motor Company"'
+  title: 福特汽车公司
+  name_original: '"Ford Motor Company"'
+  language_original: ''
+- slug: institutions/fritz-hansen
+  type: institutions
+  name_en: '"Fritz Hansen"'
+  title: 弗里茨·汉森
+  name_original: '"Fritz Hansen"'
+  language_original: ''
+- slug: institutions/frog-design
+  type: institutions
+  name_en: '"Frog Design"'
+  title: 青蛙设计
+  name_original: '"Frog Design"'
+  language_original: ''
+- slug: institutions/general-motors
+  type: institutions
+  name_en: '"General Motors"'
+  title: 通用汽车公司
+  name_original: '"General Motors"'
+  language_original: ''
+- slug: institutions/gk-design
+  type: institutions
+  name_en: '"GK Design Group"'
+  title: GK 设计集团
+  name_original: '"GK Design Group"'
+  language_original: ''
+- slug: institutions/habitat
+  type: institutions
+  name_en: '"Habitat"'
+  title: 哈比塔特（Habitat）
+  name_original: '"Habitat"'
+  language_original: ''
+- slug: institutions/herman-miller
+  type: institutions
+  name_en: '"Herman Miller"'
+  title: 赫尔曼·米勒公司
+  name_original: '"Herman Miller"'
+  language_original: ''
+- slug: institutions/hfg-ulm
+  type: institutions
+  name_en: Hochschule für Gestaltung Ulm
+  title: 乌尔姆设计学院（HfG Ulm）
+  name_original: '"Hochschule für Gestaltung Ulm"'
+  language_original: ''
+- slug: institutions/ideo
+  type: institutions
+  name_en: '"IDEO"'
+  title: IDEO
+  name_original: '"IDEO"'
+  language_original: ''
+- slug: institutions/idsa
+  type: institutions
+  name_en: '"Industrial Designers Society of America"'
+  title: 美国工业设计师协会
+  name_original: '"Industrial Designers Society of America"'
+  language_original: ''
+- slug: institutions/if-design-forum
+  type: institutions
+  name_en: '"iF Industrie Forum Design"'
+  title: iF 工业设计论坛
+  name_original: '"iF Industrie Forum Design"'
+  language_original: ''
+- slug: institutions/ikea
+  type: institutions
+  name_en: '"IKEA"'
+  title: 宜家
+  name_original: '"IKEA"'
+  language_original: ''
+- slug: institutions/italdesign
+  type: institutions
+  name_en: '"Italdesign"'
+  title: 意大利设计公司
+  name_original: '"Italdesign-Giugiaro S.p.A."'
+  language_original: ''
+- slug: institutions/kartell
+  type: institutions
+  name_en: '"Kartell"'
+  title: 卡特尔
+  name_original: '"Kartell"'
+  language_original: ''
+- slug: institutions/knoll
+  type: institutions
+  name_en: '"Knoll"'
+  title: 诺尔公司
+  name_original: '"Knoll"'
+  language_original: ''
+- slug: institutions/kobushido
+  type: institutions
+  name_en: '"Kobushido"'
+  title: 小布施堂
+  name_original: '"Kobushido"'
+  language_original: ''
+- slug: institutions/lamborghini
+  type: institutions
+  name_en: '"Automobili Lamborghini"'
+  title: 兰博基尼汽车公司
+  name_original: '"Automobili Lamborghini S.p.A."'
+  language_original: ''
+- slug: institutions/lego
+  type: institutions
+  name_en: '"LEGO"'
+  title: 乐高
+  name_original: '"LEGO"'
+  language_original: ''
+- slug: institutions/manufacture-des-gobelins
+  type: institutions
+  name_en: '"Manufacture des Gobelins"'
+  title: 戈别林皇家制造局
+  name_original: '"Manufacture des Gobelins"'
+  language_original: ''
+- slug: institutions/marimekko
+  type: institutions
+  name_en: '"Marimekko"'
+  title: 玛丽美歌
+  name_original: '"Marimekko"'
+  language_original: ''
+- slug: institutions/meissen-porcelain
+  type: institutions
+  name_en: '"Meissen Porcelain Manufactory"'
+  title: 迈森瓷厂
+  name_original: '"Meissener Porzellan-Manufaktur"'
+  language_original: ''
+- slug: institutions/memphis-group
+  type: institutions
+  name_en: '"The Memphis Group"'
+  title: 孟菲斯集团
+  name_original: '"The Memphis Group"'
+  language_original: ''
+- slug: institutions/mercedes-benz
+  type: institutions
+  name_en: '"Mercedes-Benz"'
+  title: 梅赛德斯-奔驰
+  name_original: '"Mercedes-Benz"'
+  language_original: ''
+- slug: institutions/morris-and-company
+  type: institutions
+  name_en: '"Morris & Company"'
+  title: 莫里斯公司
+  name_original: '"Morris, Marshall, Faulkner & Co."'
+  language_original: ''
+- slug: institutions/muji
+  type: institutions
+  name_en: '"MUJI"'
+  title: 无印良品
+  name_original: '"MUJI"'
+  language_original: ''
+- slug: institutions/mukayu
+  type: institutions
+  name_en: '"Mukayu"'
+  title: 无何有
+  name_original: '"Mukayu"'
+  language_original: ''
+- slug: institutions/nokia
+  type: institutions
+  name_en: '"Nokia"'
+  title: 诺基亚
+  name_original: '"Nokia"'
+  language_original: ''
+- slug: institutions/olivetti
+  type: institutions
+  name_en: '"Olivetti"'
+  title: 奥利维蒂
+  name_original: '"Olivetti"'
+  language_original: ''
+- slug: institutions/pininfarina
+  type: institutions
+  name_en: '"Pininfarina"'
+  title: 平尼法里纳
+  name_original: '"Pininfarina S.p.A."'
+  language_original: ''
+- slug: institutions/rat-fur-formgebung
+  type: institutions
+  name_en: '"Rat für Formgebung"'
+  title: 德国设计委员会
+  name_original: '"Rat für Formgebung"'
+  language_original: ''
+- slug: institutions/sony
+  type: institutions
+  name_en: '"Sony"'
+  title: 索尼
+  name_original: '"Sony"'
+  language_original: ''
+- slug: institutions/toyota
+  type: institutions
+  name_en: '"Toyota Motor Corporation"'
+  title: 丰田汽车公司
+  name_original: '"Toyota Motor Corporation"'
+  language_original: ''
+- slug: institutions/umeda-hospital
+  type: institutions
+  name_en: '"Umeda Hospital"'
+  title: 梅田医院
+  name_original: '"Umeda Hospital"'
+  language_original: ''
+- slug: institutions/vitra
+  type: institutions
+  name_en: '"Vitra"'
+  title: 维特拉
+  name_original: '"Vitra"'
+  language_original: ''
+- slug: institutions/vkhutemas
+  type: institutions
+  name_en: '"Vkhutemas"'
+  title: 佛库特玛斯
+  name_original: '"Vkhutemas"'
+  language_original: ''
+- slug: institutions/volkswagen
+  type: institutions
+  name_en: '"Volkswagen"'
+  title: 大众汽车
+  name_original: '"Volkswagen"'
+  language_original: ''
+- slug: institutions/yoshuku
+  type: institutions
+  name_en: '"Yoshuku"'
+  title: 雅叙苑
+  name_original: '"Yoshuku"'
+  language_original: ''

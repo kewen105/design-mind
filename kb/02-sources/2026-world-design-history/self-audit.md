@@ -120,3 +120,20 @@
 | thule-igloo | p111 | 111 | 17 | PASS |
 
 一致 10/10。
+
+## 第6章 欧洲文艺复兴与奥斯曼帝国 自审（书内 = PDF + 114）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| disegno | p118 | 118 | 4 | PASS |
+| venetian-arsenal | p121 | 121 | 7 | PASS |
+| colbert-manufacture | p126 | 126 | 12 | PASS |
+| tallboy-chest | p129 | 129 | 15 | PASS |
+| gutenberg-system | p130 | 130 | 16 | PASS |
+| roman-type-jenson | p136 | 136 | 22 | PASS |
+| italic-griffo | p137 | 137 | 23 | PASS |
+| romain-du-roi | p142 | 142 | 28 | PASS |
+| iznik-tiles | p148 | 148 | 34 | PASS |
+| diwani-tughra | p151 | 151 | 37 | PASS |
+
+一致 10/10。

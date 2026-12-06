@@ -1,4 +1,4 @@
-# total: 258
+# total: 268
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3879,6 +3879,156 @@
     - "04-knowledge/units/terms/thule-igloo.md"
   attachment: topic
   topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-disegno
+  claim_type: interpretive_claim
+  statement_zh: "文艺复兴以 disegno 为核心能力，定义为对自然与人体比例的观察所获的心智力，使绘画、雕塑、建筑贯通为同一创造行为。"
+  statement_en: "Renaissance disegno was an intellectual faculty of proportion uniting the arts as one creative act."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p118"
+  supported_by:
+    - "04-knowledge/units/terms/disegno.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-venetian-arsenal
+  claim_type: interpretive_claim
+  statement_zh: "威尼斯军械厂以标准件与水道流水线三步组织生产，雇工 16,000，最高效时一天交船一艘，生产线早于福特数个世纪。"
+  statement_en: "The Venetian Arsenal used standardized parts and a waterway assembly line, delivering a ship a day at peak."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p121"
+  supported_by:
+    - "04-knowledge/units/terms/venetian-arsenal.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-colbert-manufacture
+  claim_type: interpretive_claim
+  statement_zh: "柯尔贝尔以标准、指南与监察把法国工场纳入国家制造体系，产量与贸易上升却压制创新与中产市场，英国靠中产市场后来反超。"
+  statement_en: "Colbert's state standards raised output but suppressed innovation, while Britain's middle-class market later prevailed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p126"
+  supported_by:
+    - "04-knowledge/units/terms/colbert-manufacture.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tallboy-chest
+  claim_type: factual_claim
+  statement_zh: "1620 年英国出现抽屉柜，1680 年代全抽屉并加倍高度成为 tallboy；收纳由堆叠转为分层，舒适成为新判据。"
+  statement_en: "The chest of drawers and tallboy layered storage, with comfort emerging as a design criterion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p129"
+  supported_by:
+    - "04-knowledge/units/terms/tallboy-chest.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gutenberg-system
+  claim_type: interpretive_claim
+  statement_zh: "古腾堡把活字印刷拆为活字、施压机械与油墨三问题，分别以制模铸字、螺杆压榨机与油性墨解决，早期印刷书因此模仿手抄本。"
+  statement_en: "Gutenberg split printing into type, press and ink, solved with punch-matrix casting, a screw press and oil ink."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p130"
+  supported_by:
+    - "04-knowledge/units/terms/gutenberg-system.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-roman-type-jenson
+  claim_type: interpretive_claim
+  statement_zh: "简森按排版原则而非手抄本设计罗马体，结合罗马大写与卡洛林小草书，使字体与版面从手抄传统独立。"
+  statement_en: "Jenson designed roman type from printing principles, freeing typography from scribal convention."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p136"
+  supported_by:
+    - "04-knowledge/units/terms/roman-type-jenson.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-italic-griffo
+  claim_type: factual_claim
+  statement_zh: "格里夫首创斜体字，源自尚书院草体；阿尔都斯以全斜体印口袋书，压缩字宽换取页数与便携。"
+  statement_en: "Griffo created the first italic from chancery cursive, used by Aldus for pocket editions."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p137"
+  supported_by:
+    - "04-knowledge/units/terms/italic-griffo.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-romain-du-roi
+  claim_type: factual_claim
+  statement_zh: "1692 年皇家罗马字体用 48×48 网格规范字母，标志字体从临摹书法转向按规则构造。"
+  statement_en: "The Romain du roi built letters on a 48×48 grid, shifting type design to rule-based construction."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p142"
+  supported_by:
+    - "04-knowledge/units/terms/romain-du-roi.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iznik-tiles
+  claim_type: factual_claim
+  statement_zh: "伊兹尼克 16 世纪以陶瓷瓷砖闻名，混合 saz 风格与几何花纹，盛于苏丹艾哈迈德清真寺，后因工坊迁走而衰落。"
+  statement_en: "Iznik tiles mixed saz style with geometry and declined after its workshops were moved."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p148"
+  supported_by:
+    - "04-knowledge/units/terms/iznik-tiles.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-diwani-tughra
+  claim_type: interpretive_claim
+  statement_zh: "奥斯曼以迪瓦尼体写公文，图格拉相当于玉玺并逐件新设计，其装饰化体现「宁愿装饰而非简化」的书法取向。"
+  statement_en: "Diwani served documents and the tughra acted as a seal, ornamented rather than simplified."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p151"
+  supported_by:
+    - "04-knowledge/units/terms/diwani-tughra.md"
+  attachment: topic
+  topic_ref: "c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
