@@ -1,4 +1,4 @@
-# total: 288
+# total: 298
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -4329,6 +4329,156 @@
     - "04-knowledge/units/terms/american-system.md"
   attachment: topic
   topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-design-school-system
+  claim_type: interpretive_claim
+  statement_zh: "1835 年特选委员会催生英国设计学校体系，目标是把设计师与艺术家分开培养，却因制造商抵制退化为仿制训练。"
+  statement_en: "The schools of design aimed to train designers but lapsed into copying drills."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p229"
+  supported_by:
+    - "04-knowledge/units/terms/design-school-system.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-summerly-art-manufactures
+  claim_type: interpretive_claim
+  statement_zh: "科尔以萨默利艺术产品公司中介艺术家与制造商，延续威治伍德模式，以简约对抗混搭复古。"
+  statement_en: "Cole's Summerly's Art Manufactures brokered artists to manufacturers against eclectic revivalism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p230"
+  supported_by:
+    - "04-knowledge/units/terms/summerly-art-manufactures.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-pugin-gothic-revival
+  claim_type: interpretive_claim
+  statement_zh: "普金主张哥特整体复兴，核心是结构与装饰的整体关系，而非样式挪借。"
+  statement_en: "Pugin's Gothic revival centered on structural integrity, not stylistic pastiche."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p230"
+  supported_by:
+    - "04-knowledge/units/terms/pugin-gothic-revival.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-crystal-palace
+  claim_type: factual_claim
+  statement_zh: "1851 年水晶宫由帕克斯顿以预制铁与玻璃九个月建成，展出十万余件展品，首次向欧洲呈现美国制造体系。"
+  statement_en: "The Crystal Palace housed over 100,000 objects and introduced the American system to Europe."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p233"
+  supported_by:
+    - "04-knowledge/units/terms/crystal-palace.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-semper-science-industry-art
+  claim_type: interpretive_claim
+  statement_zh: "森佩尔把低质工业品归因于机器误用，主张形式由功能原型与时空风俗演化，教育应扎根车间。"
+  statement_en: "Semper blamed misuse of machines and grounded form in functional prototypes."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p235"
+  supported_by:
+    - "04-knowledge/units/terms/semper-science-industry-art.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jones-grammar-of-ornament
+  claim_type: interpretive_claim
+  statement_zh: "琼斯《装饰法则》以 112 幅彩页与 37 条原则把世界装饰系统化，主张装饰源自建筑与几何。"
+  statement_en: "Jones's Grammar of Ornament systematized world ornament under 37 principles."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p235"
+  supported_by:
+    - "04-knowledge/units/terms/jones-grammar-of-ornament.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-dresser-art-botanist
+  claim_type: interpretive_claim
+  statement_zh: "德雷瑟以植物学为设计根基，把装饰与结构分离却肯定其价值，并以功能决定把手角度。"
+  statement_en: "Dresser based design on botanical study and functional detailing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p237"
+  supported_by:
+    - "04-knowledge/units/terms/dresser-art-botanist.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rover-safety-bicycle
+  claim_type: factual_claim
+  statement_zh: "1885 年「安全漫游者」以相近轮径与链传动取代便士法辛车，成为现代自行车原型。"
+  statement_en: "The 1885 Rover Safety became the prototype of the modern bicycle."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p238"
+  supported_by:
+    - "04-knowledge/units/terms/rover-safety-bicycle.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-illustrated-london-news
+  claim_type: interpretive_claim
+  statement_zh: "《伦敦新闻画报》首次大规模同印图文，催生雕版组装线与艺术总监职位。"
+  statement_en: "The Illustrated London News industrialized picture journalism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p241"
+  supported_by:
+    - "04-knowledge/units/terms/illustrated-london-news.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-art-director
+  claim_type: interpretive_claim
+  statement_zh: "艺术总监随插图周刊而生，标志设计职能从绘制转向流程管理。"
+  statement_en: "The art director marks a shift from drawing to workflow management."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p241"
+  supported_by:
+    - "04-knowledge/units/terms/art-director.md"
+  attachment: topic
+  topic_ref: "c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

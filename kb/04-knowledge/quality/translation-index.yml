@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 551
+total: 561
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -997,6 +997,12 @@ index:
   title: 装饰艺术运动
   name_original: ''
   language_original: ''
+- slug: terms/art-director
+  type: terms
+  name_en: '"the art director"'
+  title: 艺术总监
+  name_original: ''
+  language_original: ''
 - slug: terms/art-nouveau
   type: terms
   name_en: Art Nouveau
@@ -1219,6 +1225,12 @@ index:
   title: 克伦伯格的墨西哥印刷厂
   name_original: ''
   language_original: ''
+- slug: terms/crystal-palace
+  type: terms
+  name_en: '"the Crystal Palace"'
+  title: 水晶宫
+  name_original: ''
+  language_original: ''
 - slug: terms/cuneiform-script
   type: terms
   name_en: '"cuneiform"'
@@ -1285,6 +1297,12 @@ index:
   title: 设计哲学
   name_original: ''
   language_original: ''
+- slug: terms/design-school-system
+  type: terms
+  name_en: '"the British schools of design"'
+  title: 英国公立设计学校体系
+  name_original: ''
+  language_original: ''
 - slug: terms/design-sketch
   type: terms
   name_en: '"Design Sketch as Concept Medium"'
@@ -1313,6 +1331,12 @@ index:
   type: terms
   name_en: '"Diwani script and tughra"'
   title: 迪瓦尼体与图格拉
+  name_original: ''
+  language_original: ''
+- slug: terms/dresser-art-botanist
+  type: terms
+  name_en: '"Christopher Dresser, the art-botanist"'
+  title: 德雷瑟：艺术界的植物学家
   name_original: ''
   language_original: ''
 - slug: terms/dynamic-model
@@ -1633,6 +1657,12 @@ index:
   title: 粹
   name_original: ''
   language_original: ''
+- slug: terms/illustrated-london-news
+  type: terms
+  name_en: '"The Illustrated London News"'
+  title: 《伦敦新闻画报》
+  name_original: ''
+  language_original: ''
 - slug: terms/inclusive-user-testing
   type: terms
   name_en: '"Inclusive User Testing"'
@@ -1715,6 +1745,12 @@ index:
   type: terms
   name_en: '"Jomon pottery"'
   title: 绳文陶器
+  name_original: ''
+  language_original: ''
+- slug: terms/jones-grammar-of-ornament
+  type: terms
+  name_en: '"Jones''s The Grammar of Ornament"'
+  title: 琼斯的《装饰法则》
   name_original: ''
   language_original: ''
 - slug: terms/jugendstil
@@ -2041,6 +2077,12 @@ index:
   title: 心理测验法
   name_original: ''
   language_original: ''
+- slug: terms/pugin-gothic-revival
+  type: terms
+  name_en: '"Pugin''s Gothic revival"'
+  title: 普金的哥特整体复兴
+  name_original: ''
+  language_original: ''
 - slug: terms/pushbutton-dimensions
   type: terms
   name_en: '"Pushbutton Dimensions and Spacing"'
@@ -2107,6 +2149,12 @@ index:
   title: 罗马直轮水磨
   name_original: ''
   language_original: ''
+- slug: terms/rover-safety-bicycle
+  type: terms
+  name_en: '"the Rover Safety bicycle"'
+  title: 「安全漫游者」自行车
+  name_original: ''
+  language_original: ''
 - slug: terms/royal-patronage
   type: terms
   name_en: '"Royal Patronage System"'
@@ -2153,6 +2201,12 @@ index:
   type: terms
   name_en: '"Semantic Differential Technique"'
   title: 语意差异法
+  name_original: ''
+  language_original: ''
+- slug: terms/semper-science-industry-art
+  type: terms
+  name_en: '"Semper''s Wissenschaft, Industrie und Kunst"'
+  title: 森佩尔的《科学、工业与艺术》
   name_original: ''
   language_original: ''
 - slug: terms/sen-no-rikyu-tea-room
@@ -2213,6 +2267,12 @@ index:
   type: terms
   name_en: '"Styling"'
   title: 式样化
+  name_original: ''
+  language_original: ''
+- slug: terms/summerly-art-manufactures
+  type: terms
+  name_en: '"Summerly''s Art Manufactures"'
+  title: 萨默利艺术产品公司
   name_original: ''
   language_original: ''
 - slug: terms/survey-method

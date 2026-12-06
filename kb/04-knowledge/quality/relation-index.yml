@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3126
-# sources: {'inferred_by_rule': 1122, 'explicit': 2004}
+# total: 3166
+# sources: {'inferred_by_rule': 1132, 'explicit': 2034}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13133,6 +13133,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/art-director.md
+  source_type: term
+  target: terms/ordinator.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 出版流程中的设计职能：造字师与艺术总监
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-art-director
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-director.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/art-nouveau.md
   source_type: term
   target: terms/vienna-secession.md
@@ -14380,6 +14405,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/crystal-palace.md
+  source_type: term
+  target: terms/venetian-arsenal.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 预制标准件＋现场装配的两次极致
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-crystal-palace
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/crystal-palace.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/cuneiform-script.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
@@ -14762,6 +14812,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/design-school-system.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 师徒制 → 公立学校：设计教育的制度替换
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-design-school-system
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-school-system.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/design-sketch.md
   source_type: term
   target: terms/design-ergonomics-principles.md
@@ -14902,6 +14977,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/diwani-tughra.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/dresser-art-botanist.md
+  source_type: term
+  target: terms/guanmaoyi-chair.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 东亚简练形式对英国设计的回流
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-dresser-art-botanist
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/dresser-art-botanist.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -16926,6 +17026,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/illustrated-london-news.md
+  source_type: term
+  target: terms/cathedral-building-team.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 多工种协同：石匠团队与雕版流水线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-illustrated-london-news
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/illustrated-london-news.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/inclusive-user-testing.md
   source_type: term
   target: terms/user-composition-analysis.md
@@ -17435,6 +17560,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jones-grammar-of-ornament.md
+  source_type: term
+  target: terms/iznik-tiles.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 世界装饰被采集、分类与再利用
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jones-grammar-of-ornament
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jones-grammar-of-ornament.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19528,6 +19678,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/pugin-gothic-revival.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 中世纪行会理想作为工业批判的参照
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-pugin-gothic-revival
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/pugin-gothic-revival.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/pushbutton-dimensions.md
   source_type: term
   target: terms/controller-selection.md
@@ -20023,6 +20198,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/rover-safety-bicycle.md
+  source_type: term
+  target: terms/axe-improvement.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 使用者与机械师驱动的渐进改良
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rover-safety-bicycle
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rover-safety-bicycle.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/royal-patronage.md
   source_type: term
   target: persons/josiah-wedgwood.md
@@ -20271,6 +20471,31 @@
   claim_id: c-d3-sd-requires-form-mapping
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/semper-science-industry-art.md
+  source_type: term
+  target: terms/design-as-use-bound.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 以使用与功能原型界定形式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-semper-science-industry-art
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/semper-science-industry-art.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/sen-no-rikyu-tea-room.md
@@ -20614,6 +20839,31 @@
   confidence: medium
   relation_source: explicit
   bidirectional_required: true
+  review_status: auto_validated
+- source: terms/summerly-art-manufactures.md
+  source_type: term
+  target: terms/wedgwood-machine-workers.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 艺术家—工厂协作的两次尝试
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-summerly-art-manufactures
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/summerly-art-manufactures.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
   review_status: auto_validated
 - source: terms/survey-method.md
   source_type: term
@@ -37452,6 +37702,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-american-system -> terms/american-system.md'
   evidence_ref: *id288
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/design-school-system.md
+  source_type: term
+  target: claim/c-design-school-system
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-design-school-system -> terms/design-school-system.md'
+  evidence_ref: &id289
+    doc_id: 2026-world-design-history
+    source_span: 书内 p229
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-design-school-system
+  source_type: claim
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-design-school-system -> terms/design-school-system.md'
+  evidence_ref: *id289
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/summerly-art-manufactures.md
+  source_type: term
+  target: claim/c-summerly-art-manufactures
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-summerly-art-manufactures -> terms/summerly-art-manufactures.md'
+  evidence_ref: &id290
+    doc_id: 2026-world-design-history
+    source_span: 书内 p230
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-summerly-art-manufactures
+  source_type: claim
+  target: terms/summerly-art-manufactures.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-summerly-art-manufactures -> terms/summerly-art-manufactures.md'
+  evidence_ref: *id290
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/pugin-gothic-revival.md
+  source_type: term
+  target: claim/c-pugin-gothic-revival
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-pugin-gothic-revival -> terms/pugin-gothic-revival.md'
+  evidence_ref: &id291
+    doc_id: 2026-world-design-history
+    source_span: 书内 p230
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-pugin-gothic-revival
+  source_type: claim
+  target: terms/pugin-gothic-revival.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-pugin-gothic-revival -> terms/pugin-gothic-revival.md'
+  evidence_ref: *id291
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/crystal-palace.md
+  source_type: term
+  target: claim/c-crystal-palace
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-crystal-palace -> terms/crystal-palace.md'
+  evidence_ref: &id292
+    doc_id: 2026-world-design-history
+    source_span: 书内 p233
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-crystal-palace
+  source_type: claim
+  target: terms/crystal-palace.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-crystal-palace -> terms/crystal-palace.md'
+  evidence_ref: *id292
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/semper-science-industry-art.md
+  source_type: term
+  target: claim/c-semper-science-industry-art
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-semper-science-industry-art -> terms/semper-science-industry-art.md'
+  evidence_ref: &id293
+    doc_id: 2026-world-design-history
+    source_span: 书内 p235
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-semper-science-industry-art
+  source_type: claim
+  target: terms/semper-science-industry-art.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-semper-science-industry-art -> terms/semper-science-industry-art.md'
+  evidence_ref: *id293
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jones-grammar-of-ornament.md
+  source_type: term
+  target: claim/c-jones-grammar-of-ornament
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jones-grammar-of-ornament -> terms/jones-grammar-of-ornament.md'
+  evidence_ref: &id294
+    doc_id: 2026-world-design-history
+    source_span: 书内 p235
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jones-grammar-of-ornament
+  source_type: claim
+  target: terms/jones-grammar-of-ornament.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jones-grammar-of-ornament -> terms/jones-grammar-of-ornament.md'
+  evidence_ref: *id294
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/dresser-art-botanist.md
+  source_type: term
+  target: claim/c-dresser-art-botanist
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-dresser-art-botanist -> terms/dresser-art-botanist.md'
+  evidence_ref: &id295
+    doc_id: 2026-world-design-history
+    source_span: 书内 p237
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-dresser-art-botanist
+  source_type: claim
+  target: terms/dresser-art-botanist.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-dresser-art-botanist -> terms/dresser-art-botanist.md'
+  evidence_ref: *id295
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rover-safety-bicycle.md
+  source_type: term
+  target: claim/c-rover-safety-bicycle
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-rover-safety-bicycle -> terms/rover-safety-bicycle.md'
+  evidence_ref: &id296
+    doc_id: 2026-world-design-history
+    source_span: 书内 p238
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-rover-safety-bicycle
+  source_type: claim
+  target: terms/rover-safety-bicycle.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-rover-safety-bicycle -> terms/rover-safety-bicycle.md'
+  evidence_ref: *id296
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/illustrated-london-news.md
+  source_type: term
+  target: claim/c-illustrated-london-news
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-illustrated-london-news -> terms/illustrated-london-news.md'
+  evidence_ref: &id297
+    doc_id: 2026-world-design-history
+    source_span: 书内 p241
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-illustrated-london-news
+  source_type: claim
+  target: terms/illustrated-london-news.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-illustrated-london-news -> terms/illustrated-london-news.md'
+  evidence_ref: *id297
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/art-director.md
+  source_type: term
+  target: claim/c-art-director
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-art-director -> terms/art-director.md'
+  evidence_ref: &id298
+    doc_id: 2026-world-design-history
+    source_span: 书内 p241
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-art-director
+  source_type: claim
+  target: terms/art-director.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-art-director -> terms/art-director.md'
+  evidence_ref: *id298
   confidence: high
   relation_source: explicit
   bidirectional_required: false

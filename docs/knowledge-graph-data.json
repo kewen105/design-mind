@@ -8956,6 +8956,39 @@
       "hierarchy_scope_note": "作为运动与风格的总条目，国别分支见各国设计师条目。"
     },
     {
+      "id": "terms:art-director",
+      "title": "艺术总监",
+      "name_en": "the art director",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "出版",
+        "流程",
+        "职业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "每周画报的出版需要艺术师、木刻工、排版工、排字工与出版人等多工种协作，由此引出「艺术总监」——负责整个出版流程的新职位。1848 年已有匿名英国出版商以此职名招聘全职员工，职责是「监督指导出版社的图片准备工作」。",
+      "path": "terms/art-director.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:art-nouveau",
       "title": "新艺术运动（Art Nouveau）",
       "name_en": "Art Nouveau",
@@ -10203,6 +10236,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:crystal-palace",
+      "title": "水晶宫",
+      "name_en": "the Crystal Palace",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世博会",
+        "预制",
+        "铁与玻璃"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1851 年 5 月万国工业博览会在伦敦海德公园开幕，场馆水晶宫由造园师帕克斯顿（1801–1865）依温室经验设计，铁与玻璃预制件运至工地，建造历时九个月；会场长八英里，展出十万多件展品、约 14,000 名参展商，半数来自外国。",
+      "path": "terms/crystal-palace.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:cuneiform-script",
       "title": "楔形文字（cuneiform）",
       "name_en": "cuneiform",
@@ -10560,6 +10626,39 @@
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
     },
     {
+      "id": "terms:design-school-system",
+      "title": "英国公立设计学校体系",
+      "name_en": "the British schools of design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "特选委员会",
+        "科尔"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1835 年英国因法国出口威胁成立艺术与制造特选委员会，调查「设计」问题；其最重要的成果是设计学校——目的在培养设计师而非艺术家。1837 年第一所开学，教绘画、以有历史价值的产品代替人体模特；1840 年起分校进入工业城市，1843 年设女子设计学校（麦克兰任校长），1842–1852 年共 21 所公办分校建于曼彻斯特、伯明翰、谢菲尔德等地。",
+      "path": "terms/design-school-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:design-sketch",
       "title": "设计方案草图",
       "name_en": "Design Sketch as Concept Medium",
@@ -10722,6 +10821,39 @@
       "topic_memberships": [
         {
           "topic": "c3-7-renaissance-and-ottoman.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:dresser-art-botanist",
+      "title": "德雷瑟：艺术界的植物学家",
+      "name_en": "Christopher Dresser, the art-botanist",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德雷瑟",
+        "植物学",
+        "电镀"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德雷瑟（1834–1904）13 岁入伦敦老艺术学校，靠植物学图谱获得奖学金与耶拿大学荣誉博士，被称为「艺术界的植物学家」；他把植物学知识转入陶器、铁艺、玻璃花瓶与电镀茶具设计，客户是面向中产的小型制造商。",
+      "path": "terms/dresser-art-botanist.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
           "role": "term_anchor"
         }
       ],
@@ -12515,6 +12647,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:illustrated-london-news",
+      "title": "《伦敦新闻画报》",
+      "name_en": "The Illustrated London News",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "画报",
+        "木刻",
+        "图片新闻"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1842 年起每周发行的《伦敦新闻画报》是伦敦第一份带插图周刊，也是大西洋两岸图片新闻业的标杆：第一次大规模以木刻印版与木刻活字同时印制多幅图像与文字。它把艺术家派往世界各地采集新闻，成为研究 19 世纪英国人如何看世界的视觉档案。",
+      "path": "terms/illustrated-london-news.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:inclusive-user-testing",
       "title": "弱势使用者测试",
       "name_en": "Inclusive User Testing",
@@ -12978,6 +13143,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:jones-grammar-of-ornament",
+      "title": "琼斯的《装饰法则》",
+      "name_en": "Jones's The Grammar of Ornament",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "欧文·琼斯",
+        "装饰法则",
+        "彩色印刷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "欧文•琼斯 1856 年出版《装饰法则》：112 幅平版彩页、逾 2,400 例装饰，先读 37 条原则再看世界各地插图。他把装饰需求看作所有社会共有的属性，拒绝以国别与文化排出等级，也是最早从太平洋岛屿原住民装饰中发现价值的人。",
+      "path": "terms/jones-grammar-of-ornament.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
           "role": "term_anchor"
         }
       ],
@@ -14820,6 +15018,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:pugin-gothic-revival",
+      "title": "普金的哥特整体复兴",
+      "name_en": "Pugin's Gothic revival",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "普金",
+        "哥特",
+        "结构"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "普金（1812–1852）反对制造商把复兴风格当装饰贴上去，主张哥特风格的整体回归：哥特建筑形式蕴含精神内涵，形式与内涵的联系恒久不变。他强调建筑结构的重要性，装饰应丰富结构而非充当装饰本身；1836 年《对照》以蚀刻版画对比中世纪城镇与工业城市，1841 年《尖顶或基督教建筑的真正原理》确立中世纪形式作为当代源泉。",
+      "path": "terms/pugin-gothic-revival.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:pushbutton-dimensions",
       "title": "按钮尺寸与间距",
       "name_en": "Pushbutton Dimensions and Spacing",
@@ -15188,6 +15419,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:rover-safety-bicycle",
+      "title": "「安全漫游者」自行车",
+      "name_en": "the Rover Safety bicycle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "自行车",
+        "标准化",
+        "安全"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "高轮车因巨轮高座而不安全，斯塔里叔侄先做三轮车与「便士法辛车」，1885 年考文垂斯塔里与萨顿公司推出「安全漫游者」：前后轮相近、靠背座椅、车把与连接前后轮的链条，取代便士法辛车；雷利公司的宝石型车架沿用至今，1888 年邓禄普充气轮胎进一步改良。",
+      "path": "terms/rover-safety-bicycle.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:royal-patronage",
       "title": "御用设计体系",
       "name_en": "Royal Patronage System",
@@ -15456,6 +15720,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:semper-science-industry-art",
+      "title": "森佩尔的《科学、工业与艺术》",
+      "name_en": "Semper's Wissenschaft, Industrie und Kunst",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "森佩尔",
+        "功能原型",
+        "设计教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "森佩尔（1803–1879）1849 年因革命活动被逐出德国，在伦敦转向应用艺术，为科尔圈子授课、主持世博会四国场馆。1852 年德文小书《科学、工业与艺术》批评水晶宫的风格混杂：低质量工业产品的原因不在机器，而在机器的用法对错之分。",
+      "path": "terms/semper-science-industry-art.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:sen-no-rikyu-tea-room",
@@ -15797,6 +16094,39 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖美国汽车业的用法，不扩展到一般造型活动。"
+    },
+    {
+      "id": "terms:summerly-art-manufactures",
+      "title": "萨默利艺术产品公司",
+      "name_en": "Summerly's Art Manufactures",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "科尔",
+        "设计中介",
+        "量产艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "亨利•科尔 1847 年创办英国最早的设计公司之一「萨默利艺术产品公司」（化名费列克斯•萨默利），把戴斯、瑞德格瑞福、贝尔等学院派艺术家与顶尖制造商对接，生产花瓶、面包盘、台灯、洗礼杯具、书信架等；他更像设计推动者而非制造商。",
+      "path": "terms/summerly-art-manufactures.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:survey-method",
@@ -23763,6 +24093,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:art-director",
+      "target": "terms:ordinator",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:art-nouveau",
       "target": "terms:vienna-secession",
       "relation_type": "contains",
@@ -24204,6 +24543,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:crystal-palace",
+      "target": "terms:venetian-arsenal",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:cylinder-seal",
       "target": "terms:cuneiform-script",
       "relation_type": "related_to",
@@ -24294,6 +24642,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:design-school-system",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:design-sketch",
       "target": "terms:design-ergonomics-principles",
       "relation_type": "related_to",
@@ -24341,6 +24698,15 @@
     {
       "source": "terms:diwani-tughra",
       "target": "terms:heraldry-emblem",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:dresser-art-botanist",
+      "target": "terms:guanmaoyi-chair",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -25077,6 +25443,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:illustrated-london-news",
+      "target": "terms:cathedral-building-team",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:inclusive-user-testing",
       "target": "terms:user-composition-analysis",
       "relation_type": "related_to",
@@ -25223,6 +25598,15 @@
     {
       "source": "terms:jomon-pottery",
       "target": "terms:prehistoric-cave-art",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:jones-grammar-of-ornament",
+      "target": "terms:iznik-tiles",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -25986,6 +26370,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:pugin-gothic-revival",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:pushbutton-dimensions",
       "target": "terms:controller-selection",
       "relation_type": "related_to",
@@ -26184,6 +26577,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:rover-safety-bicycle",
+      "target": "terms:axe-improvement",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:royal-patronage",
       "target": "persons:josiah-wedgwood",
       "relation_type": "exemplified_by",
@@ -26267,6 +26669,15 @@
     {
       "source": "terms:semantic-differential",
       "target": "terms:sensory-evaluation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:semper-science-industry-art",
+      "target": "terms:design-as-use-bound",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -26403,6 +26814,15 @@
       "source": "terms:styling",
       "target": "works:coldspot-refrigerator",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:summerly-art-manufactures",
+      "target": "terms:wedgwood-machine-workers",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -28857,6 +29277,19 @@
         "path": "topics/c3-1-prehistoric-tools-and-craft.md"
       },
       {
+        "id": "c3-10-exhibition-age-britain",
+        "code": "c3-10-exhibition-age-britain",
+        "title": "博览会时代：设计教育、装饰理论与大众图像",
+        "name_en": "The Age of Exhibitions: Design Education, Ornament Theory and Mass Imagery",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-10-exhibition-age-britain.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -29121,31 +29554,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 577,
-    "total_links": 965,
-    "relation_index_total": 3126,
-    "skipped_non_unit_relations": 2161,
+    "total_nodes": 587,
+    "total_links": 975,
+    "relation_index_total": 3166,
+    "skipped_non_unit_relations": 2191,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 255,
+      "term": 265,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 577,
-      "dimension_assigned": 577,
-      "theme_assigned": 577,
-      "topic_assigned": 577
+      "domain_assigned": 587,
+      "dimension_assigned": 587,
+      "theme_assigned": 587,
+      "topic_assigned": 587
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 45
+      "topics": 46
     }
   }
 }

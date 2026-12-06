@@ -171,3 +171,20 @@
 | american-system | p218 | 218 | 30 | PASS |
 
 一致 10/10。
+
+## 第9章 博览会时代：英国 自审（书内 = PDF + 226）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| design-school-system | p229 | 229 | 3 | PASS |
+| summerly-art-manufactures | p230 | 230 | 4 | PASS |
+| pugin-gothic-revival | p230 | 230 | 4 | PASS |
+| crystal-palace | p233 | 233 | 7 | PASS |
+| semper-science-industry-art | p235 | 235 | 9 | PASS |
+| jones-grammar-of-ornament | p235 | 235 | 9 | PASS |
+| dresser-art-botanist | p237 | 237 | 11 | PASS |
+| rover-safety-bicycle | p238 | 238 | 12 | PASS |
+| illustrated-london-news | p241 | 241 | 15 | PASS |
+| art-director | p241 | 241 | 15 | PASS |
+
+一致 10/10。
