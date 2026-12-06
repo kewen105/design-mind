@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3086
-# sources: {'inferred_by_rule': 1112, 'explicit': 1974}
+# total: 3126
+# sources: {'inferred_by_rule': 1122, 'explicit': 2004}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -12766,6 +12766,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/american-system.md
+  source_type: term
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 可替换单元：活字与美国制造系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-american-system
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/american-system.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/analysis-method.md
   source_type: term
   target: terms/motion-economy.md
@@ -13513,6 +13538,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/biedermeier.md
+  source_type: term
+  target: terms/tallboy-chest.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 中产家具的两种节制
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-biedermeier
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/biedermeier.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/birchbark-canoe.md
   source_type: term
   target: terms/thule-igloo.md
@@ -13553,6 +13603,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/book-of-kells.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/boulton-ormolu.md
+  source_type: term
+  target: terms/colbert-manufacture.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家制造体系与市场驱动的两种规模化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-boulton-ormolu
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/boulton-ormolu.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -13639,6 +13714,31 @@
   claim_id: c-d3-cog-handle-position
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/caslon-type.md
+  source_type: term
+  target: terms/roman-type-jenson.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 罗马体的两次定型：简森与卡斯隆
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-caslon-type
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/caslon-type.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/cathedral-building-team.md
@@ -13764,6 +13864,31 @@
   claim_id: c-d3-clothing-correction
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/coke-smelting.md
+  source_type: term
+  target: terms/venetian-arsenal.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 规模生产的两大前提：能源与标准件
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-coke-smelting
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/coke-smelting.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/colbert-manufacture.md
@@ -14895,6 +15020,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/egyptian-type.md
+  source_type: term
+  target: terms/caslon-type.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 从书本字体中分化出的展示字体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-egyptian-type
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/egyptian-type.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/electric-vehicle.md
   source_type: term
   target: terms/hybrid-electric-vehicle.md
@@ -15377,6 +15527,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/five-designer-types.md
+  source_type: term
+  target: terms/disegno.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 设计者身份：素描的心智力 → 五种专业
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-five-designer-types
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/five-designer-types.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -17167,6 +17342,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/jenny-spinning.md
+  source_type: term
+  target: terms/terracotta-army-modules.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 分工与批量：古代模块化 → 工厂多锭
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jenny-spinning
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jenny-spinning.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/jo-ha-kyu.md
   source_type: term
   target: terms/wabi-sabi.md
@@ -18918,6 +19118,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/playfair-bar-chart.md
+  source_type: term
+  target: terms/quipu.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 数据记录与图形呈现的两端
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-playfair-bar-chart
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/playfair-bar-chart.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -21452,6 +21677,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/wang-zhen-rotary-typeset.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wedgwood-machine-workers.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 行会纪律 → 工厂纪律
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wedgwood-machine-workers
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wedgwood-machine-workers.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -36942,6 +37192,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-hangul -> terms/hangul.md'
   evidence_ref: *id278
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/coke-smelting.md
+  source_type: term
+  target: claim/c-coke-smelting
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-coke-smelting -> terms/coke-smelting.md'
+  evidence_ref: &id279
+    doc_id: 2026-world-design-history
+    source_span: 书内 p190
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-coke-smelting
+  source_type: claim
+  target: terms/coke-smelting.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-coke-smelting -> terms/coke-smelting.md'
+  evidence_ref: *id279
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jenny-spinning.md
+  source_type: term
+  target: claim/c-jenny-spinning
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jenny-spinning -> terms/jenny-spinning.md'
+  evidence_ref: &id280
+    doc_id: 2026-world-design-history
+    source_span: 书内 p190
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jenny-spinning
+  source_type: claim
+  target: terms/jenny-spinning.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jenny-spinning -> terms/jenny-spinning.md'
+  evidence_ref: *id280
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/five-designer-types.md
+  source_type: term
+  target: claim/c-five-designer-types
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-five-designer-types -> terms/five-designer-types.md'
+  evidence_ref: &id281
+    doc_id: 2026-world-design-history
+    source_span: 书内 p191
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-five-designer-types
+  source_type: claim
+  target: terms/five-designer-types.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-five-designer-types -> terms/five-designer-types.md'
+  evidence_ref: *id281
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/boulton-ormolu.md
+  source_type: term
+  target: claim/c-boulton-ormolu
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-boulton-ormolu -> terms/boulton-ormolu.md'
+  evidence_ref: &id282
+    doc_id: 2026-world-design-history
+    source_span: 书内 p196
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-boulton-ormolu
+  source_type: claim
+  target: terms/boulton-ormolu.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-boulton-ormolu -> terms/boulton-ormolu.md'
+  evidence_ref: *id282
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wedgwood-machine-workers.md
+  source_type: term
+  target: claim/c-wedgwood-machine-workers
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-wedgwood-machine-workers -> terms/wedgwood-machine-workers.md'
+  evidence_ref: &id283
+    doc_id: 2026-world-design-history
+    source_span: 书内 p197
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-wedgwood-machine-workers
+  source_type: claim
+  target: terms/wedgwood-machine-workers.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-wedgwood-machine-workers -> terms/wedgwood-machine-workers.md'
+  evidence_ref: *id283
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/caslon-type.md
+  source_type: term
+  target: claim/c-caslon-type
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-caslon-type -> terms/caslon-type.md'
+  evidence_ref: &id284
+    doc_id: 2026-world-design-history
+    source_span: 书内 p199
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-caslon-type
+  source_type: claim
+  target: terms/caslon-type.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-caslon-type -> terms/caslon-type.md'
+  evidence_ref: *id284
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/egyptian-type.md
+  source_type: term
+  target: claim/c-egyptian-type
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-egyptian-type -> terms/egyptian-type.md'
+  evidence_ref: &id285
+    doc_id: 2026-world-design-history
+    source_span: 书内 p203
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-egyptian-type
+  source_type: claim
+  target: terms/egyptian-type.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-egyptian-type -> terms/egyptian-type.md'
+  evidence_ref: *id285
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/playfair-bar-chart.md
+  source_type: term
+  target: claim/c-playfair-bar-chart
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-playfair-bar-chart -> terms/playfair-bar-chart.md'
+  evidence_ref: &id286
+    doc_id: 2026-world-design-history
+    source_span: 书内 p206
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-playfair-bar-chart
+  source_type: claim
+  target: terms/playfair-bar-chart.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-playfair-bar-chart -> terms/playfair-bar-chart.md'
+  evidence_ref: *id286
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/biedermeier.md
+  source_type: term
+  target: claim/c-biedermeier
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-biedermeier -> terms/biedermeier.md'
+  evidence_ref: &id287
+    doc_id: 2026-world-design-history
+    source_span: 书内 p213
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-biedermeier
+  source_type: claim
+  target: terms/biedermeier.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-biedermeier -> terms/biedermeier.md'
+  evidence_ref: *id287
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/american-system.md
+  source_type: term
+  target: claim/c-american-system
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-american-system -> terms/american-system.md'
+  evidence_ref: &id288
+    doc_id: 2026-world-design-history
+    source_span: 书内 p218
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-american-system
+  source_type: claim
+  target: terms/american-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-american-system -> terms/american-system.md'
+  evidence_ref: *id288
   confidence: high
   relation_source: explicit
   bidirectional_required: false

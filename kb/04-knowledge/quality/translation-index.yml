@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 541
+total: 551
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -943,6 +943,12 @@ index:
   title: 艾尔·加扎利的水钟
   name_original: ''
   language_original: ''
+- slug: terms/american-system
+  type: terms
+  name_en: '"American system of manufacture"'
+  title: 美国制造系统
+  name_original: ''
+  language_original: ''
 - slug: terms/analysis-method
   type: terms
   name_en: '"Analysis Method"'
@@ -1051,6 +1057,12 @@ index:
   title: 贝宁王国的工匠行会
   name_original: ''
   language_original: ''
+- slug: terms/biedermeier
+  type: terms
+  name_en: '"Biedermeier"'
+  title: 比德迈厄风格
+  name_original: ''
+  language_original: ''
 - slug: terms/birchbark-canoe
   type: terms
   name_en: '"birchbark canoe"'
@@ -1061,6 +1073,12 @@ index:
   type: terms
   name_en: '"Book of Kells"'
   title: 《凯尔经》
+  name_original: ''
+  language_original: ''
+- slug: terms/boulton-ormolu
+  type: terms
+  name_en: '"Boulton''s ormolu production"'
+  title: 博尔顿的镀金批量生产
   name_original: ''
   language_original: ''
 - slug: terms/brahmi-script
@@ -1079,6 +1097,12 @@ index:
   type: terms
   name_en: '"Carrying Dimensions, Center of Gravity and Handles"'
   title: 携带尺寸、重心与提手柄
+  name_original: ''
+  language_original: ''
+- slug: terms/caslon-type
+  type: terms
+  name_en: '"Caslon type"'
+  title: 卡斯隆体
   name_original: ''
   language_original: ''
 - slug: terms/cathedral-building-team
@@ -1103,6 +1127,12 @@ index:
   type: terms
   name_en: '"Clothing and Equipment Correction"'
   title: 人体尺寸的衣着与装备修正
+  name_original: ''
+  language_original: ''
+- slug: terms/coke-smelting
+  type: terms
+  name_en: '"coke smelting"'
+  title: 焦炭炼铁
   name_original: ''
   language_original: ''
 - slug: terms/colbert-manufacture
@@ -1303,6 +1333,12 @@ index:
   title: 埃及折叠凳
   name_original: ''
   language_original: ''
+- slug: terms/egyptian-type
+  type: terms
+  name_en: '"Egyptian (slab-serif) display types"'
+  title: 埃及体与展示字体
+  name_original: ''
+  language_original: ''
 - slug: terms/electric-vehicle
   type: terms
   name_en: '"Electric Vehicle"'
@@ -1367,6 +1403,12 @@ index:
   type: terms
   name_en: '"Family Sedan"'
   title: 家庭轿车
+  name_original: ''
+  language_original: ''
+- slug: terms/five-designer-types
+  type: terms
+  name_en: '"five types of early industrial designers"'
+  title: 工业化早期的五类设计者
   name_original: ''
   language_original: ''
 - slug: terms/five-senses
@@ -1657,6 +1699,12 @@ index:
   title: 日本现代设计的基本特色
   name_original: ''
   language_original: ''
+- slug: terms/jenny-spinning
+  type: terms
+  name_en: '"spinning jenny"'
+  title: 珍妮纺纱机
+  name_original: ''
+  language_original: ''
 - slug: terms/jo-ha-kyu
   type: terms
   name_en: '"Jo-ha-kyū"'
@@ -1931,6 +1979,12 @@ index:
   type: terms
   name_en: '"planned obsolescence"'
   title: 有计划废止制
+  name_original: ''
+  language_original: ''
+- slug: terms/playfair-bar-chart
+  type: terms
+  name_en: '"Playfair''s statistical graphics"'
+  title: 普莱费尔的统计图表
   name_original: ''
   language_original: ''
 - slug: terms/pop-design
@@ -2333,6 +2387,12 @@ index:
   type: terms
   name_en: '"Wang Zhen''s rotary typecase"'
   title: 王祯的转轮排字盘
+  name_original: ''
+  language_original: ''
+- slug: terms/wedgwood-machine-workers
+  type: terms
+  name_en: '"Wedgwood''s ''machines of men that cannot err''"'
+  title: 威治伍德的「不会犯错的机器工人」
   name_original: ''
   language_original: ''
 - slug: terms/whiplash-curve

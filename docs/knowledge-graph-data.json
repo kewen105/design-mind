@@ -8653,6 +8653,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:american-system",
+      "title": "美国制造系统",
+      "name_en": "American system of manufacture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "标准化",
+        "可替换零件",
+        "美国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "惠特尼 1798 年为美军造一万支步枪时，用机械工具让非熟练工生产精度可控的通用部件，可在生产与更换中任意替换；这种使用通用零部件制造的方法后来被称为「美国制造系统」，其精度并不完全一致，也并非最早的标准化实践（1729 年瑞典钟表、1782 年法国步枪已有先例）。",
+      "path": "terms/american-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:analysis-method",
       "title": "分析法",
       "name_en": "Analysis Method",
@@ -9262,6 +9295,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:biedermeier",
+      "title": "比德迈厄风格",
+      "name_en": "Biedermeier",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "中产家具",
+        "节制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1815–1848 年德国本土家具的比德迈厄风格，名称意为「朴实谦逊的迈厄」；它不像洛可可那样效仿贵族奢华，而体现节制克己，第一阶段（1815–1830）最朴素、第二阶段装饰增多，结构上令人想起希腊家具的精干却不受其装饰影响。",
+      "path": "terms/biedermeier.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:birchbark-canoe",
       "title": "桦树皮独木舟",
       "name_en": "birchbark canoe",
@@ -9322,6 +9388,39 @@
       "topic_memberships": [
         {
           "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:boulton-ormolu",
+      "title": "博尔顿的镀金批量生产",
+      "name_en": "Boulton's ormolu production",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "博尔顿",
+        "镀金",
+        "规模化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伯明翰的博尔顿与福瑟吉尔 1762 年合伙，1766 年把水车驱动的省力机械与劳动分工结合，组织 600 多名工人协同作业；他是英国以仿金镀金（ormolu）大规模生产镀金装饰底座的第一人，产品从花瓶、烛台到汤锅，靠「掺杂匹配不同部件与装饰」扩充品种。",
+      "path": "terms/boulton-ormolu.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
           "role": "term_anchor"
         }
       ],
@@ -9426,6 +9525,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:caslon-type",
+      "title": "卡斯隆体",
+      "name_en": "Caslon type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "卡斯隆",
+        "字体",
+        "英国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "卡斯隆 1722 年左右设计的「古体字」把英国图书印刷从早期手工印书的影响中解放出来——这是卡克斯顿没能完成的功绩；1734 年他印出十四种字号的样张，此后六十年间英国几乎全部图书印刷都用他的字体，并广泛应用于美洲殖民地。",
+      "path": "terms/caslon-type.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:cathedral-building-team",
@@ -9561,6 +9693,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:coke-smelting",
+      "title": "焦炭炼铁",
+      "name_en": "coke smelting",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "焦炭",
+        "达比",
+        "钢铁"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1709 年什罗普郡煤溪谷的铁匠达比从烧红的炭中制得焦炭，使钢铁生产成本更低、效率更高，桥梁、车皮与机器等工业化关键设施得以大量用铁；蒸汽机最初正是为从煤矿排水、满足焦炭需求而发明。",
+      "path": "terms/coke-smelting.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:colbert-manufacture",
@@ -10663,6 +10828,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:egyptian-type",
+      "title": "埃及体与展示字体",
+      "name_en": "Egyptian (slab-serif) display types",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "展示字体",
+        "埃及体",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "海报要求字体「更适合鼓噪宣传」，于是从书本字体中分化出展示字体：科特罗先以沙模铸出两英寸高的字母，索恩 1803 年做出粗黑体（Fat Face），费金斯 1815 年样本首现埃及体——厚实衬线、线条粗而均匀、上下出头短，名字可能源自拿破仑 1798–1799 年远征埃及。",
+      "path": "terms/egyptian-type.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:electric-vehicle",
       "title": "电动车",
       "name_en": "Electric Vehicle",
@@ -11033,6 +11231,39 @@
         }
       ],
       "hierarchy_scope_note": "其下再分出 MPV、SUV、轿跑车与紧凑型车，构成战后车型谱系的主干。"
+    },
+    {
+      "id": "terms:five-designer-types",
+      "title": "工业化早期的五类设计者",
+      "name_en": "five types of early industrial designers",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计职业",
+        "分工",
+        "工业革命"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工厂体系没有立刻取代行会手工艺，但创造了另一种生产：由不同的专家而非工匠来构思和设计新产品，而且不是一位设计师，而是许多具备不同技能的人共同完成。工业化起始阶段至少可辨认五类：发明家、训练有素的工程师、技工、建筑师和艺术家。",
+      "path": "terms/five-designer-types.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:five-senses",
@@ -12655,6 +12886,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:jenny-spinning",
+      "title": "珍妮纺纱机",
+      "name_en": "spinning jenny",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "纺织",
+        "哈格里夫斯",
+        "省力"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "哈格里夫斯 1764 年发明的珍妮纺纱机，意义不在于转轮上多了几根纺锤，而在于不需要机械动力就能让一个工人完成此前数人的工作；随后阿克莱特的水力纺纱机更高效，1787 年瓦特与博尔顿的蒸汽机开始为棉纺织厂提供动力。",
+      "path": "terms/jenny-spinning.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:jo-ha-kyu",
       "title": "序破急",
       "name_en": "Jo-ha-kyū",
@@ -14215,6 +14479,39 @@
         }
       ],
       "hierarchy_scope_note": "既是第一章的概念界定，也是第六章的产业机制史；不作设计学一般理论的定论。"
+    },
+    {
+      "id": "terms:playfair-bar-chart",
+      "title": "普莱费尔的统计图表",
+      "name_en": "Playfair's statistical graphics",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "信息设计",
+        "图表",
+        "普莱费尔"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "受普利斯特里 1765 年时间线图影响，曾为瓦特做蒸汽机绘图员的普莱费尔在 1786 年《商业与政治图解》中用「线性算法」柱形图表现各国进出口；柱形图是第一种图形量化方法，用于纯数据比较而非时空定位，他后来还发明饼状图与扇形图。",
+      "path": "terms/playfair-bar-chart.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:pop-design",
@@ -16465,6 +16762,39 @@
       "topic_memberships": [
         {
           "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:wedgwood-machine-workers",
+      "title": "威治伍德的「不会犯错的机器工人」",
+      "name_en": "Wedgwood's 'machines of men that cannot err",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "威治伍德",
+        "陶器",
+        "生产纪律"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "威治伍德沿袭斯塔福德陶厂的分工传统并进一步细化流程，目标是「把人造成不会犯错的机器」；他靠公关取得夏洛特王后资助，把米色陶器做成「王后御用陶器」，以结实耐用打开英国与海外市场。",
+      "path": "terms/wedgwood-machine-workers.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-9-industrial-revolution.md",
           "role": "term_anchor"
         }
       ],
@@ -23289,6 +23619,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:american-system",
+      "target": "terms:movable-type-bisheng",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:analysis-method",
       "target": "terms:motion-economy",
       "relation_type": "related_to",
@@ -23550,6 +23889,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:biedermeier",
+      "target": "terms:tallboy-chest",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:birchbark-canoe",
       "target": "terms:thule-igloo",
       "relation_type": "related_to",
@@ -23561,6 +23909,15 @@
     {
       "source": "terms:book-of-kells",
       "target": "terms:roman-shop-signs",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:boulton-ormolu",
+      "target": "terms:colbert-manufacture",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23597,6 +23954,15 @@
     {
       "source": "terms:carrying-dimensions",
       "target": "terms:handle-design-parameters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:caslon-type",
+      "target": "terms:roman-type-jenson",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23642,6 +24008,15 @@
     {
       "source": "terms:clothing-correction",
       "target": "terms:inclusive-user-testing",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:coke-smelting",
+      "target": "terms:venetian-arsenal",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24000,6 +24375,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:egyptian-type",
+      "target": "terms:caslon-type",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:electric-vehicle",
       "target": "terms:hybrid-electric-vehicle",
       "relation_type": "related_to",
@@ -24164,6 +24548,15 @@
     {
       "source": "terms:family-sedan",
       "target": "terms:mpv",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:five-designer-types",
+      "target": "terms:disegno",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24810,6 +25203,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:jenny-spinning",
+      "target": "terms:terracotta-army-modules",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:jo-ha-kyu",
       "target": "terms:wabi-sabi",
       "relation_type": "related_to",
@@ -25416,6 +25818,15 @@
       "source": "terms:planned-obsolescence",
       "target": "persons:dieter-rams",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:playfair-bar-chart",
+      "target": "terms:quipu",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -26369,6 +26780,15 @@
     {
       "source": "terms:wang-zhen-rotary-typeset",
       "target": "terms:movable-type-bisheng",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wedgwood-machine-workers",
+      "target": "terms:guild-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28528,6 +28948,19 @@
         "path": "topics/c3-8-cross-cultural-encounters.md"
       },
       {
+        "id": "c3-9-industrial-revolution",
+        "code": "c3-9-industrial-revolution",
+        "title": "工业革命：能源、工厂与设计职业的分化",
+        "name_en": "The Industrial Revolution: Energy, the Factory and the Division of Design Labour",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-9-industrial-revolution.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -28688,31 +29121,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 567,
-    "total_links": 955,
-    "relation_index_total": 3086,
-    "skipped_non_unit_relations": 2131,
+    "total_nodes": 577,
+    "total_links": 965,
+    "relation_index_total": 3126,
+    "skipped_non_unit_relations": 2161,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 245,
+      "term": 255,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 567,
-      "dimension_assigned": 567,
-      "theme_assigned": 567,
-      "topic_assigned": 567
+      "domain_assigned": 577,
+      "dimension_assigned": 577,
+      "theme_assigned": 577,
+      "topic_assigned": 577
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 44
+      "topics": 45
     }
   }
 }

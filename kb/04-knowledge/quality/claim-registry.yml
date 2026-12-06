@@ -1,4 +1,4 @@
-# total: 278
+# total: 288
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -4179,6 +4179,156 @@
     - "04-knowledge/units/terms/hangul.md"
   attachment: topic
   topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-coke-smelting
+  claim_type: factual_claim
+  statement_zh: "达比 1709 年以焦炭炼铁，使铁更廉价，桥梁车皮机器因此大量用铁；蒸汽机最初为煤矿排水而发明。"
+  statement_en: "Darby's 1709 coke smelting cheapened iron; steam engines first drained coal mines."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p190"
+  supported_by:
+    - "04-knowledge/units/terms/coke-smelting.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jenny-spinning
+  claim_type: interpretive_claim
+  statement_zh: "珍妮纺纱机的关键是无需机械动力让一人完成数人工作量；阿克莱特以水力机与多厂经营推动产业化。"
+  statement_en: "The jenny multiplied one worker's output without mechanical power."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p190"
+  supported_by:
+    - "04-knowledge/units/terms/jenny-spinning.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-five-designer-types
+  claim_type: interpretive_claim
+  statement_zh: "工业化早期设计由发明家、工程师、技工、建筑师、艺术家五类人分担，而非单一工匠。"
+  statement_en: "Early industrial design was divided among inventors, engineers, mechanics, architects and artists."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p191"
+  supported_by:
+    - "04-knowledge/units/terms/five-designer-types.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-boulton-ormolu
+  claim_type: interpretive_claim
+  statement_zh: "博尔顿以水车机械＋600 人分工批量生产 ormolu 镀金器物，用部件组合覆盖不同品位，后转向蒸汽机。"
+  statement_en: "Boulton mass-produced ormolu goods with 600 workers and modular ornament."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p196"
+  supported_by:
+    - "04-knowledge/units/terms/boulton-ormolu.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wedgwood-machine-workers
+  claim_type: interpretive_claim
+  statement_zh: "威治伍德细化制陶流程至「不会犯错的机器工人」，并以目录接单＋工厂装配＋艺术家图样重构设计生产营销。"
+  statement_en: "Wedgwood divided labour to make 'machines of men that cannot err' and reorganized design, production and sales."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p197"
+  supported_by:
+    - "04-knowledge/units/terms/wedgwood-machine-workers.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-caslon-type
+  claim_type: factual_claim
+  statement_zh: "卡斯隆古体字（约1722）解放英国图书印刷，1734 年样张确立声誉，通行英美六十年直至《独立宣言》。"
+  statement_en: "Caslon's old-style types dominated British and colonial printing for sixty years."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p199"
+  supported_by:
+    - "04-knowledge/units/terms/caslon-type.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egyptian-type
+  claim_type: interpretive_claim
+  statement_zh: "海报宣传催生展示字体：沙模大字、粗黑体（1803）、埃及体（1815），并以字号竖轴堆叠排版。"
+  statement_en: "Poster advertising produced display types from Fat Face to the 1815 Egyptian."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p203"
+  supported_by:
+    - "04-knowledge/units/terms/egyptian-type.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-playfair-bar-chart
+  claim_type: interpretive_claim
+  statement_zh: "普莱费尔 1786 年柱形图是第一种纯数据量化图形，后又发明饼状图与扇形图。"
+  statement_en: "Playfair's bar charts were the first pure quantitative graphics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p206"
+  supported_by:
+    - "04-knowledge/units/terms/playfair-bar-chart.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-biedermeier
+  claim_type: interpretive_claim
+  statement_zh: "比德迈厄以节制克己取代贵族奢华，丹豪瑟只做自己设计的整条产品线。"
+  statement_en: "Biedermeier embodied restraint; Danhauser produced a single designed line."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p213"
+  supported_by:
+    - "04-knowledge/units/terms/biedermeier.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-american-system
+  claim_type: interpretive_claim
+  statement_zh: "惠特尼以可替换部件与专用机械建立「美国制造系统」，把标准化变成可复制的产业方法。"
+  statement_en: "Whitney's interchangeable parts became the American system of manufacture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p218"
+  supported_by:
+    - "04-knowledge/units/terms/american-system.md"
+  attachment: topic
+  topic_ref: "c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

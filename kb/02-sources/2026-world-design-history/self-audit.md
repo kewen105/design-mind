@@ -154,3 +154,20 @@
 | hangul | p184 | 184 | 26 | PASS |
 
 一致 10/10。
+
+## 第8章 欧洲与美国的工业革命 自审（书内 = PDF + 188）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| coke-smelting | p190 | 190 | 2 | PASS |
+| jenny-spinning | p190 | 190 | 2 | PASS |
+| five-designer-types | p191 | 191 | 3 | PASS |
+| boulton-ormolu | p196 | 196 | 8 | PASS |
+| wedgwood-machine-workers | p197 | 197 | 9 | PASS |
+| caslon-type | p199 | 199 | 11 | PASS |
+| egyptian-type | p203 | 203 | 15 | PASS |
+| playfair-bar-chart | p206 | 206 | 18 | PASS |
+| biedermeier | p213 | 213 | 25 | PASS |
+| american-system | p218 | 218 | 30 | PASS |
+
+一致 10/10。
