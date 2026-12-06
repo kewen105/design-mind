@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 610
+total: 620
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1171,6 +1171,12 @@ index:
   title: 谢雷特与现代海报
   name_original: ''
   language_original: ''
+- slug: terms/cigar-label
+  type: terms
+  name_en: '"the Cuban cigar label"'
+  title: 古巴雪茄商标：十一色的石版
+  name_original: ''
+  language_original: ''
 - slug: terms/city-car
   type: terms
   name_en: '"City Car"'
@@ -1837,6 +1843,12 @@ index:
   title: 珍妮纺纱机
   name_original: ''
   language_original: ''
+- slug: terms/jinrikisha
+  type: terms
+  name_en: '"the jinrikisha"'
+  title: 人力车：明治的混血器物
+  name_original: ''
+  language_original: ''
 - slug: terms/jo-ha-kyu
   type: terms
   name_en: '"Jo-ha-kyū"'
@@ -1873,6 +1885,12 @@ index:
   title: 假名（平假名与片假名）
   name_original: ''
   language_original: ''
+- slug: terms/kanban-kamon
+  type: terms
+  name_en: '"from kamon to kanban"'
+  title: 从家纹到看板：日本招牌的谱系
+  name_original: ''
+  language_original: ''
 - slug: terms/kansei-engineering
   type: terms
   name_en: '"Kansei Engineering"'
@@ -1883,6 +1901,12 @@ index:
   type: terms
   name_en: '"Kaogongji (Records of Examination of Craftsmen)"'
   title: 《考工记》
+  name_original: ''
+  language_original: ''
+- slug: terms/kawaraban
+  type: terms
+  name_en: '"kawaraban and the Meiji print"'
+  title: 瓦版画与明治版画的政治用法
   name_original: ''
   language_original: ''
 - slug: terms/kelmscott-golden
@@ -2113,6 +2137,12 @@ index:
   title: 人体尺寸的正态分布
   name_original: ''
   language_original: ''
+- slug: terms/notomi-kaijiro
+  type: terms
+  name_en: '"Notomi Kaijiro and the Kanazawa industrial school"'
+  title: 纳富介次郎与金沢工业学校
+  name_original: ''
+  language_original: ''
 - slug: terms/nz-design-schools
   type: terms
   name_en: '"why the art schools missed industry"'
@@ -2153,6 +2183,12 @@ index:
   type: terms
   name_en: '"Organic Functionalism"'
   title: 有机功能主义
+  name_original: ''
+  language_original: ''
+- slug: terms/ottoman-carpet
+  type: terms
+  name_en: '"Anatolian carpets for export"'
+  title: 安那托利亚织毯：出口决定图案
   name_original: ''
   language_original: ''
 - slug: terms/parametricism
@@ -2213,6 +2249,12 @@ index:
   type: terms
   name_en: '"Portable and Carry Load Limits"'
   title: 便携与可携带重量限值
+  name_original: ''
+  language_original: ''
+- slug: terms/posada-calavera
+  type: terms
+  name_en: '"Posada and the calavera"'
+  title: 波萨达与骷髅版画
   name_original: ''
   language_original: ''
 - slug: terms/postmodern-design
@@ -2395,6 +2437,12 @@ index:
   title: 第二帝国风格
   name_original: ''
   language_original: ''
+- slug: terms/semana-ilustrada
+  type: terms
+  name_en: '"Semana Ilustrada and the Brazilian illustrated press"'
+  title: 《图画周刊》与巴西画报
+  name_original: ''
+  language_original: ''
 - slug: terms/semantic-differential
   type: terms
   name_en: '"Semantic Differential Technique"'
@@ -2423,6 +2471,12 @@ index:
   type: terms
   name_en: '"the settler colony and the place of design"'
   title: 开拓型殖民地与设计的位置
+  name_original: ''
+  language_original: ''
+- slug: terms/shenbao-dianshizhai
+  type: terms
+  name_en: '"Shenbao and the Dianshizhai Pictorial"'
+  title: 《申报》与《点石斋画报》
   name_original: ''
   language_original: ''
 - slug: terms/shibumi
@@ -2783,6 +2837,12 @@ index:
   type: terms
   name_en: '"the Skrivekugle (writing ball)"'
   title: 「写作球」打字机
+  name_original: ''
+  language_original: ''
+- slug: terms/yuefenpai
+  type: terms
+  name_en: '"the yuefenpai calendar poster"'
+  title: 月份牌：从灶君到广告
   name_original: ''
   language_original: ''
 - slug: publications/bosoni-antonelli-italian-design-2008

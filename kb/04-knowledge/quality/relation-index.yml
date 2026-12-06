@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3360
-# sources: {'inferred_by_rule': 1180, 'explicit': 2180}
+# total: 3400
+# sources: {'inferred_by_rule': 1190, 'explicit': 2210}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -14002,6 +14002,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/cigar-label.md
+  source_type: term
+  target: terms/caslon-type.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 装饰字体与美术拼贴
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cigar-label
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cigar-label.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/city-car.md
   source_type: term
   target: works/smart-fortwo.md
@@ -17920,6 +17945,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/jinrikisha.md
+  source_type: term
+  target: terms/five-designer-types.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 无名发明者的混合物
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-jinrikisha
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jinrikisha.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/jo-ha-kyu.md
   source_type: term
   target: terms/wabi-sabi.md
@@ -18103,6 +18153,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/kanban-kamon.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 字与图同体的招牌传统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kanban-kamon
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kanban-kamon.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/kansei-engineering.md
   source_type: term
   target: terms/sensory-evaluation.md
@@ -18163,6 +18238,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kawaraban.md
+  source_type: term
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 木版印刷的新闻形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kawaraban
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kawaraban.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19511,6 +19611,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/notomi-kaijiro.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 日本设计教育的制度起点
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-notomi-kaijiro
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/notomi-kaijiro.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/nz-design-schools.md
   source_type: term
   target: terms/central-school-lethaby.md
@@ -19727,6 +19852,31 @@
   confidence: medium
   relation_source: explicit
   bidirectional_required: true
+  review_status: auto_validated
+- source: terms/ottoman-carpet.md
+  source_type: term
+  target: terms/crystal-palace.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 出口手工艺在博览会中的定价
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ottoman-carpet
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ottoman-carpet.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
   review_status: auto_validated
 - source: terms/parametricism.md
   source_type: term
@@ -20154,6 +20304,31 @@
   claim_id: c-d3-carrying-limits
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/posada-calavera.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 石版大众图像的两条路线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-posada-calavera
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/posada-calavera.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/postmodern-design.md
@@ -21273,6 +21448,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/semana-ilustrada.md
+  source_type: term
+  target: terms/illustrated-london-news.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 画报模式的南美变体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-semana-ilustrada
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/semana-ilustrada.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/semantic-differential.md
   source_type: term
   target: terms/material-tactility.md
@@ -21394,6 +21594,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/settler-colony.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/shenbao-dianshizhai.md
+  source_type: term
+  target: terms/wang-zhen-rotary-typeset.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 中国印刷的机械化前史
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-shenbao-dianshizhai
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/shenbao-dianshizhai.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -23388,6 +23613,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/write-ball.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/yuefenpai.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业美人图像的两种传统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-yuefenpai
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/yuefenpai.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -40438,6 +40688,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-maori-craft -> terms/maori-craft.md'
   evidence_ref: *id346
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/posada-calavera.md
+  source_type: term
+  target: claim/c-posada-calavera
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-posada-calavera -> terms/posada-calavera.md'
+  evidence_ref: &id347
+    doc_id: 2026-world-design-history
+    source_span: 书内 p475
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-posada-calavera
+  source_type: claim
+  target: terms/posada-calavera.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-posada-calavera -> terms/posada-calavera.md'
+  evidence_ref: *id347
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/semana-ilustrada.md
+  source_type: term
+  target: claim/c-semana-ilustrada
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-semana-ilustrada -> terms/semana-ilustrada.md'
+  evidence_ref: &id348
+    doc_id: 2026-world-design-history
+    source_span: 书内 p477
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-semana-ilustrada
+  source_type: claim
+  target: terms/semana-ilustrada.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-semana-ilustrada -> terms/semana-ilustrada.md'
+  evidence_ref: *id348
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cigar-label.md
+  source_type: term
+  target: claim/c-cigar-label
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cigar-label -> terms/cigar-label.md'
+  evidence_ref: &id349
+    doc_id: 2026-world-design-history
+    source_span: 书内 p479
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cigar-label
+  source_type: claim
+  target: terms/cigar-label.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cigar-label -> terms/cigar-label.md'
+  evidence_ref: *id349
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/jinrikisha.md
+  source_type: term
+  target: claim/c-jinrikisha
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-jinrikisha -> terms/jinrikisha.md'
+  evidence_ref: &id350
+    doc_id: 2026-world-design-history
+    source_span: 书内 p481
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-jinrikisha
+  source_type: claim
+  target: terms/jinrikisha.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-jinrikisha -> terms/jinrikisha.md'
+  evidence_ref: *id350
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kawaraban.md
+  source_type: term
+  target: claim/c-kawaraban
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kawaraban -> terms/kawaraban.md'
+  evidence_ref: &id351
+    doc_id: 2026-world-design-history
+    source_span: 书内 p483
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kawaraban
+  source_type: claim
+  target: terms/kawaraban.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kawaraban -> terms/kawaraban.md'
+  evidence_ref: *id351
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/notomi-kaijiro.md
+  source_type: term
+  target: claim/c-notomi-kaijiro
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-notomi-kaijiro -> terms/notomi-kaijiro.md'
+  evidence_ref: &id352
+    doc_id: 2026-world-design-history
+    source_span: 书内 p482
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-notomi-kaijiro
+  source_type: claim
+  target: terms/notomi-kaijiro.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-notomi-kaijiro -> terms/notomi-kaijiro.md'
+  evidence_ref: *id352
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kanban-kamon.md
+  source_type: term
+  target: claim/c-kanban-kamon
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kanban-kamon -> terms/kanban-kamon.md'
+  evidence_ref: &id353
+    doc_id: 2026-world-design-history
+    source_span: 书内 p484
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kanban-kamon
+  source_type: claim
+  target: terms/kanban-kamon.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kanban-kamon -> terms/kanban-kamon.md'
+  evidence_ref: *id353
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/shenbao-dianshizhai.md
+  source_type: term
+  target: claim/c-shenbao-dianshizhai
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-shenbao-dianshizhai -> terms/shenbao-dianshizhai.md'
+  evidence_ref: &id354
+    doc_id: 2026-world-design-history
+    source_span: 书内 p489
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-shenbao-dianshizhai
+  source_type: claim
+  target: terms/shenbao-dianshizhai.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-shenbao-dianshizhai -> terms/shenbao-dianshizhai.md'
+  evidence_ref: *id354
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/yuefenpai.md
+  source_type: term
+  target: claim/c-yuefenpai
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-yuefenpai -> terms/yuefenpai.md'
+  evidence_ref: &id355
+    doc_id: 2026-world-design-history
+    source_span: 书内 p489
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-yuefenpai
+  source_type: claim
+  target: terms/yuefenpai.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-yuefenpai -> terms/yuefenpai.md'
+  evidence_ref: *id355
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ottoman-carpet.md
+  source_type: term
+  target: claim/c-ottoman-carpet
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ottoman-carpet -> terms/ottoman-carpet.md'
+  evidence_ref: &id356
+    doc_id: 2026-world-design-history
+    source_span: 书内 p492
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ottoman-carpet
+  source_type: claim
+  target: terms/ottoman-carpet.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ottoman-carpet -> terms/ottoman-carpet.md'
+  evidence_ref: *id356
   confidence: high
   relation_source: explicit
   bidirectional_required: false

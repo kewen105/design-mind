@@ -1,4 +1,4 @@
-# total: 346
+# total: 356
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5199,6 +5199,156 @@
     - "04-knowledge/units/terms/maori-craft.md"
   attachment: topic
   topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-posada-calavera
+  claim_type: interpretive_claim
+  statement_zh: "波萨达把亡灵节骷髅转成政治讽刺语法，在无设计教育处建立大众图像传统。"
+  statement_en: "Posada turned the calavera into political satire."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p475"
+  supported_by:
+    - "04-knowledge/units/terms/posada-calavera.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-semana-ilustrada
+  claim_type: interpretive_claim
+  statement_zh: "巴西画报把城市生活变成可复制图像，为公共与商业图像做准备。"
+  statement_en: "Brazilian weeklies made city life reproducible."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p477"
+  supported_by:
+    - "04-knowledge/units/terms/semana-ilustrada.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cigar-label
+  claim_type: interpretive_claim
+  statement_zh: "古巴雪茄以十一色石版把美术史拼进包装。"
+  statement_en: "Cuban cigar labels assembled art history into packaging."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p479"
+  supported_by:
+    - "04-knowledge/units/terms/cigar-label.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jinrikisha
+  claim_type: interpretive_claim
+  statement_zh: "人力车显示器物形态由要素价格决定。"
+  statement_en: "The rickshaw shows form following factor prices."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p481"
+  supported_by:
+    - "04-knowledge/units/terms/jinrikisha.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kawaraban
+  claim_type: interpretive_claim
+  statement_zh: "明治版画同时介绍西方生活与动员战争。"
+  statement_en: "Meiji prints introduced the West and mobilized war."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p483"
+  supported_by:
+    - "04-knowledge/units/terms/kawaraban.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-notomi-kaijiro
+  claim_type: interpretive_claim
+  statement_zh: "纳富把设计教育拆成绘画应用、装饰工艺与日用品三支。"
+  statement_en: "Notomi split design education into three branches."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p482"
+  supported_by:
+    - "04-knowledge/units/terms/notomi-kaijiro.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kanban-kamon
+  claim_type: interpretive_claim
+  statement_zh: "日本企业识别由家纹直接转为商标与看板。"
+  statement_en: "Japanese identity began as crests turned into shop signs."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p484"
+  supported_by:
+    - "04-knowledge/units/terms/kanban-kamon.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-shenbao-dianshizhai
+  claim_type: interpretive_claim
+  statement_zh: "《点石斋画报》建立中国第一份定期大众图像刊物并孕育月份牌画家。"
+  statement_en: "Dianshizhai built China's first pictorial and its poster painters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p489"
+  supported_by:
+    - "04-knowledge/units/terms/shenbao-dianshizhai.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-yuefenpai
+  claim_type: interpretive_claim
+  statement_zh: "月份牌由灶君年画改造为商品广告，早于设计教育。"
+  statement_en: "The calendar poster grew out of the stove-god print."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p489"
+  supported_by:
+    - "04-knowledge/units/terms/yuefenpai.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ottoman-carpet
+  claim_type: interpretive_claim
+  statement_zh: "安那托利亚织毯保留手工却把图案决策权让给买家。"
+  statement_en: "Anatolian carpets lost design authority to export buyers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p492"
+  supported_by:
+    - "04-knowledge/units/terms/ottoman-carpet.md"
+  attachment: topic
+  topic_ref: "c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

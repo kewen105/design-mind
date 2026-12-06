@@ -273,3 +273,20 @@
 | maori-craft | p459 | 459 | 25 | PASS |
 
 一致 10/10。
+
+## 第15章 其他各个地区的初步工业化（1750—1900） 自审（书内 = PDF + 470）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| posada-calavera | p475 | 475 | 5 | PASS |
+| semana-ilustrada | p477 | 477 | 7 | PASS |
+| cigar-label | p479 | 479 | 9 | PASS |
+| jinrikisha | p481 | 481 | 11 | PASS |
+| kawaraban | p483 | 483 | 13 | PASS |
+| notomi-kaijiro | p482 | 482 | 12 | PASS |
+| kanban-kamon | p484 | 484 | 14 | PASS |
+| shenbao-dianshizhai | p489 | 489 | 19 | PASS |
+| yuefenpai | p489 | 489 | 19 | PASS |
+| ottoman-carpet | p492 | 492 | 22 | PASS |
+
+一致 10/10。

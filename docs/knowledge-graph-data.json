@@ -9921,6 +9921,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:cigar-label",
+      "title": "古巴雪茄商标：十一色的石版",
+      "name_en": "the Cuban cigar label",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "商标",
+        "石版",
+        "包装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "蔗糖是古巴主要出口品，雪茄则是最成功的工业产品，其商标设计登峰造极：平版商标使用 11 种色彩，每种都需单独一块巴伐利亚石灰石；商标贴在雪松木盒上，成为标准包装。1830 年阿普曼的公司开始把雪茄封存在雪松木盒里运往伦敦，并把公司徽标印在盒上；阿隆尼 1837 年起在自己的品牌上使用多彩平版标志，其他厂商纷纷效法。",
+      "path": "terms/cigar-label.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:city-car",
       "title": "城市车",
       "name_en": "City Car",
@@ -13642,6 +13675,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:jinrikisha",
+      "title": "人力车：明治的混血器物",
+      "name_en": "the jinrikisha",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人力车",
+        "移植",
+        "廉价劳力"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "明治时代也出现过一些发明，但与西方产品形态不是一回事，最突出的是 1869 年发明、随后风靡日本的人力车（jinrikisha，即「黄包车」）。其设计受西式马车启示；一说由美国浸信会传教士戈布尔为拉病妻而设计，一说由和泉要助、铃木笃次郎与高山幸助三人发明。",
+      "path": "terms/jinrikisha.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:jo-ha-kyu",
       "title": "序破急",
       "name_en": "Jo-ha-kyū",
@@ -13840,6 +13906,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:kanban-kamon",
+      "title": "从家纹到看板：日本招牌的谱系",
+      "name_en": "from kamon to kanban",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家纹",
+        "招牌",
+        "商标"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "家纹是 1100 年左右形成的身份标志，江户时代出现在庆典旗幡上代表家族谱系，图像范围扩展到清酒、钥匙、鸟兽、云彩星星与稻米。18–19 世纪商贾阶层崛起，家纹被用作商标：先前代表家庭与个人的标志，转而代表企业与产品，也用在包装上。",
+      "path": "terms/kanban-kamon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:kansei-engineering",
       "title": "感性工学",
       "name_en": "Kansei Engineering",
@@ -13901,6 +14000,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:kawaraban",
+      "title": "瓦版画与明治版画的政治用法",
+      "name_en": "kawaraban and the Meiji print",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瓦版",
+        "浮世绘",
+        "新闻图像"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "江户时代木版画是记录日常生活的主要视觉手段，浮世绘画家如春信、广重、歌磨、北斋先作画稿，刻工转木，印刷工套色。佩里来访后，画家们做出名为瓦版画（kawaraban）的宽幅印刷品，以喜剧方式描绘有新闻价值的事件；明治初年有了现代报刊，读卖瓦版实为其先声。",
+      "path": "terms/kawaraban.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
           "role": "term_anchor"
         }
       ],
@@ -15182,6 +15314,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:notomi-kaijiro",
+      "title": "纳富介次郎与金沢工业学校",
+      "name_en": "Notomi Kaijiro and the Kanazawa industrial school",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "日本",
+        "工艺与设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "明治初期艺术与设计的区别模糊，正如「美术」（bijutsu）一词的引入所显示：它指西方视觉艺术概念，与固有的「工艺」（kogei，技能学习）相对，后者的意思接近实用艺术。第一所艺术学校建立仅数年就不再以实用艺术教学生，回归更严格的纯艺术诠释。",
+      "path": "terms/notomi-kaijiro.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:nz-design-schools",
       "title": "新西兰设计教育的三重错位",
       "name_en": "why the art schools missed industry",
@@ -15413,6 +15578,39 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖阿尔托及其北欧语境。"
+    },
+    {
+      "id": "terms:ottoman-carpet",
+      "title": "安那托利亚织毯：出口决定图案",
+      "name_en": "Anatolian carpets for export",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "织毯",
+        "出口",
+        "图案外包"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "织毯是奥斯曼帝国少数在与欧洲竞争中占上风的产业，主要在安那托利亚。尽管在西方被当作独特的手工精品销售，大多数毯子实际是批量生产的；到 1850 年代产量剧增以满足国外需求，持续到世纪末。",
+      "path": "terms/ottoman-carpet.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:parametricism",
@@ -15762,6 +15960,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:posada-calavera",
+      "title": "波萨达与骷髅版画",
+      "name_en": "Posada and the calavera",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "版画",
+        "大众图像",
+        "骷髅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "波萨达（1852–1913）的媒介是图画而非文字：从石版开始，转木刻与锌版，最后归于锌版蚀刻——用耐酸蜡笔在锌版上飞快作画，再由酸腐蚀其余部分。他的生涯主要在阿罗约的印刷企业度过，从名刻工马尼拉处学到锌版技术，为廉价书籍设计封面，也为时事宽幅报纸画插图。",
+      "path": "terms/posada-calavera.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:postmodern-design",
@@ -16770,6 +17001,39 @@
       "hierarchy_scope_note": "只按书中 1855–1880 的流行区间界定。"
     },
     {
+      "id": "terms:semana-ilustrada",
+      "title": "《图画周刊》与巴西画报",
+      "name_en": "Semana Ilustrada and the Brazilian illustrated press",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "画报",
+        "巴西",
+        "漫画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国出生的弗洛伊斯 1858 年到巴西，与兄长及林德建立平版印刷所，1860 年创办《图画周刊》——巴西首批重要画报之一，很大程度上在步《伦敦新闻画报》的后尘。有评论家称它是「里约日常生活的博物馆」，记述城市发展与其居民风俗。",
+      "path": "terms/semana-ilustrada.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:semantic-differential",
       "title": "语意差异法",
       "name_en": "Semantic Differential Technique",
@@ -16931,6 +17195,39 @@
       "topic_memberships": [
         {
           "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:shenbao-dianshizhai",
+      "title": "《申报》与《点石斋画报》",
+      "name_en": "Shenbao and the Dianshizhai Pictorial",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "画报",
+        "石版",
+        "上海"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1872 年英国梅杰兄弟与中国员工创办《申报》，成为中国首屈一指的报纸；五年后发行中国第一份画刊《寰瀛画报》，每期八到十张平版图像，很可能受《伦敦新闻画报》启示。梅杰兄弟随后收购几家中国书籍公司，以照相平版印中文书；弗雷德里克·梅杰通过点石斋推行《点石斋画报》。",
+      "path": "terms/shenbao-dianshizhai.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
           "role": "term_anchor"
         }
       ],
@@ -18934,6 +19231,39 @@
       "topic_memberships": [
         {
           "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:yuefenpai",
+      "title": "月份牌：从灶君到广告",
+      "name_en": "the yuefenpai calendar poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "月份牌",
+        "广告",
+        "上海"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "通商口岸洋货增多，制造了对广告的需求，促使艺术家设计包装、标签与广告，尽管清代尚无艺术学校、无法培训设计师。《南京条约》后口岸居民不愿买洋货，为 market 定制的洋广告应运而生：最初依赖外国主题而不成功，各公司费力创造出面向中国公众的新广告类型。",
+      "path": "terms/yuefenpai.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-16-early-industrialization-elsewhere.md",
           "role": "term_anchor"
         }
       ],
@@ -26000,6 +26330,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:cigar-label",
+      "target": "terms:caslon-type",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:city-car",
       "target": "works:smart-fortwo",
       "relation_type": "exemplified_by",
@@ -27359,6 +27698,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:jinrikisha",
+      "target": "terms:five-designer-types",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:jo-ha-kyu",
       "target": "terms:wabi-sabi",
       "relation_type": "related_to",
@@ -27413,6 +27761,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:kanban-kamon",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:kansei-engineering",
       "target": "terms:sensory-evaluation",
       "relation_type": "related_to",
@@ -27433,6 +27790,15 @@
     {
       "source": "terms:kaogongji",
       "target": "terms:craft-specialization",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:kawaraban",
+      "target": "terms:movable-type-bisheng",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27908,6 +28274,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:notomi-kaijiro",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:nz-design-schools",
       "target": "terms:central-school-lethaby",
       "relation_type": "related_to",
@@ -27992,6 +28367,15 @@
       "source": "terms:organic-functionalism",
       "target": "persons:alvar-aalto",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ottoman-carpet",
+      "target": "terms:crystal-palace",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -28153,6 +28537,15 @@
     {
       "source": "terms:portable-load-limits",
       "target": "terms:user-composition-analysis",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:posada-calavera",
+      "target": "terms:cheret-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28574,6 +28967,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:semana-ilustrada",
+      "target": "terms:illustrated-london-news",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:semantic-differential",
       "target": "terms:material-tactility",
       "relation_type": "related_to",
@@ -28630,6 +29032,15 @@
     {
       "source": "terms:settler-colony",
       "target": "terms:american-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:shenbao-dianshizhai",
+      "target": "terms:wang-zhen-rotary-typeset",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29323,6 +29734,15 @@
     {
       "source": "terms:wright-machine-arts-crafts",
       "target": "terms:ruskin-gothic-labour",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:yuefenpai",
+      "target": "terms:mucha-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31406,6 +31826,19 @@
         "path": "topics/c3-15-settler-colonies.md"
       },
       {
+        "id": "c3-16-early-industrialization-elsewhere",
+        "code": "c3-16-early-industrialization-elsewhere",
+        "title": "边缘的工业化：进口技术、出口图像",
+        "name_en": "Industrialization on the Periphery: Imported Machines, Exported Images",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-16-early-industrialization-elsewhere.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -31670,31 +32103,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 636,
-    "total_links": 1024,
-    "relation_index_total": 3360,
-    "skipped_non_unit_relations": 2336,
+    "total_nodes": 646,
+    "total_links": 1034,
+    "relation_index_total": 3400,
+    "skipped_non_unit_relations": 2366,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 314,
+      "term": 324,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 636,
-      "dimension_assigned": 636,
-      "theme_assigned": 636,
-      "topic_assigned": 636
+      "domain_assigned": 646,
+      "dimension_assigned": 646,
+      "theme_assigned": 646,
+      "topic_assigned": 646
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 51
+      "topics": 52
     }
   }
 }
