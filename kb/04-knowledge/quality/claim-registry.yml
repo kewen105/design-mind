@@ -1,4 +1,4 @@
-# total: 298
+# total: 316
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3045,7 +3045,7 @@
   statement_en: "Ergonomics and human-factors engineering are the same discipline; the source states the alternative Chinese name."
   source:
     doc_id: "2026-wang-modern-design-history"
-    source_span: "书内 p264"
+    source_span: "书内 p265"
   supported_by:
     - "04-knowledge/units/terms/ergonomics.md"
     - "04-knowledge/units/terms/human-factors-engineering.md"
@@ -4479,6 +4479,276 @@
     - "04-knowledge/units/terms/art-director.md"
   attachment: topic
   topic_ref: "c3-10-exhibition-age-britain.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ruskin-gothic-labour
+  claim_type: interpretive_claim
+  statement_zh: "拉斯金把风格问题转为劳动问题：分工侵害自尊，完美抑制精神的不确定性，并提出三条手工艺规则。"
+  statement_en: "Ruskin reframed style as a question of labour and craft ethics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p251"
+  supported_by:
+    - "04-knowledge/units/terms/ruskin-gothic-labour.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-red-house
+  claim_type: interpretive_claim
+  statement_zh: "红屋以朴素红砖与裸露构造取代历史样式，催生莫里斯商行。"
+  statement_en: "The Red House replaced historical style with plain brick and exposed construction."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p253"
+  supported_by:
+    - "04-knowledge/units/terms/red-house.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sussex-chair
+  claim_type: interpretive_claim
+  statement_zh: "萨塞克斯椅靠通用部件小批量生产，是最便宜品类却仍超出工人购买力。"
+  statement_en: "The Sussex chair used shared components yet stayed beyond workers' means."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p257"
+  supported_by:
+    - "04-knowledge/units/terms/sussex-chair.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ashbee-guild
+  claim_type: interpretive_claim
+  statement_zh: "阿什比以技工个性重组学徒制与设计教育，科茨沃尔德共同体六年后因经济不可行终止。"
+  statement_en: "Ashbee's guild reorganized craft training around the workman's individuality and failed economically."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p265"
+  supported_by:
+    - "04-knowledge/units/terms/ashbee-guild.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-heal-machine
+  claim_type: interpretive_claim
+  statement_zh: "希尔主张机器只提供速度、解放工匠于单调劳动并降低价格，据此把机器家具卖给中产。"
+  statement_en: "Heal argued machinery frees the craftsman from drudgery and lowers prices."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p268"
+  supported_by:
+    - "04-knowledge/units/terms/heal-machine.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-liberty-cymric
+  claim_type: interpretive_claim
+  statement_zh: "利伯提把亚洲进口与手工艺风格转成批量商品，Cymric／Tudric 以凯尔特纹样营销。"
+  statement_en: "Liberty commercialized craft style at department-store scale."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p268"
+  supported_by:
+    - "04-knowledge/units/terms/liberty-cymric.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kelmscott-golden
+  claim_type: interpretive_claim
+  statement_zh: "「金色」字体取法简森体并减小粗细反差，在纸墨、页边与字距的整体架构中设计书籍。"
+  statement_en: "The Kelmscott Golden type adapted Jenson with reduced contrast inside a total book design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p271"
+  supported_by:
+    - "04-knowledge/units/terms/kelmscott-golden.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-beardsley-salome
+  claim_type: interpretive_claim
+  statement_zh: "比亚兹莱以黑块与细线的平衡开创插图语言，《莎乐美》把日本版画与惠斯勒转成色情展示。"
+  statement_en: "Beardsley balanced blacks against fine lines, turning Japonisme into erotic display."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p263"
+  supported_by:
+    - "04-knowledge/units/terms/beardsley-salome.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-central-school-lethaby
+  claim_type: interpretive_claim
+  statement_zh: "莱斯比把执业设计师与车间实践纳入课程，使手工艺理想转为产业设计师训练基础。"
+  statement_en: "Lethaby put workshop practice at the centre of design training."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p277"
+  supported_by:
+    - "04-knowledge/units/terms/central-school-lethaby.md"
+  attachment: topic
+  topic_ref: "c3-11-arts-and-crafts.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-haussmann-paris
+  claim_type: interpretive_claim
+  statement_zh: "奥斯曼以林荫大道与阶层分区重写巴黎，城市尺度本身成为国家设计对象。"
+  statement_en: "Haussmann remade Paris at the scale of the city itself."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p285"
+  supported_by:
+    - "04-knowledge/units/terms/haussmann-paris.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bon-marche
+  claim_type: interpretive_claim
+  statement_zh: "百货商店把购物变成文化场所，中产借风格选择确认身份，设计转向可复制样式。"
+  statement_en: "Department stores turned style choice into middle-class identity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p285"
+  supported_by:
+    - "04-knowledge/units/terms/bon-marche.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-eiffel-tower
+  claim_type: interpretive_claim
+  statement_zh: "埃菲尔铁塔与机械馆把工程做成国家展品，但技术—装饰的隔离未弥合。"
+  statement_en: "The 1889 tower made engineering the national exhibit."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p286"
+  supported_by:
+    - "04-knowledge/units/terms/eiffel-tower.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cheret-poster
+  claim_type: interpretive_claim
+  statement_zh: "谢雷特直接在石板上作画，界定现代海报语言；字体由印厂后加。"
+  statement_en: "Cheret defined the modern poster by drawing directly on stone."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p289"
+  supported_by:
+    - "04-knowledge/units/terms/cheret-poster.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-krupp-cannon
+  claim_type: interpretive_claim
+  statement_zh: "克虏伯以钢代铁、军售＋无缝钢轮双线，并用常设研发部维持设计优势。"
+  statement_en: "Krupp paired steel cannon with seamless wheels and a permanent R&D department."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p295"
+  supported_by:
+    - "04-knowledge/units/terms/krupp-cannon.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lobmeyr-glass
+  claim_type: interpretive_claim
+  statement_zh: "罗伯麦把维也纳历史主义落进玻璃套件，靠王室与出口市场建立产品策略。"
+  statement_en: "Lobmeyr turned Viennese historicism into glassware lines."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p299"
+  supported_by:
+    - "04-knowledge/units/terms/lobmeyr-glass.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-write-ball
+  claim_type: interpretive_claim
+  statement_zh: "写作球为失聪失明者设计却成为通用办公机器，是无障碍反哺主流的早期案例。"
+  statement_en: "The writing ball moved from accessibility device to office machine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p306"
+  supported_by:
+    - "04-knowledge/units/terms/write-ball.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ericsson-telephone
+  claim_type: interpretive_claim
+  statement_zh: "爱立信以工艺与装饰把电话做成可识别产品，并反向输出质量标准。"
+  statement_en: "Ericsson exported its quality standard to competitors."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p308"
+  supported_by:
+    - "04-knowledge/units/terms/ericsson-telephone.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-didot-greek-type
+  claim_type: interpretive_claim
+  statement_zh: "迪多 1805 年希腊体在抄写传统与理性主义之间取得中和，通行一个世纪。"
+  statement_en: "Didot's Greek type mediated scribal tradition and rationalism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p311"
+  supported_by:
+    - "04-knowledge/units/terms/didot-greek-type.md"
+  attachment: topic
+  topic_ref: "c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

@@ -188,3 +188,37 @@
 | art-director | p241 | 241 | 15 | PASS |
 
 一致 10/10。
+
+## 第10章 手工艺理想与艺术运动：英国及其他地区 自审（书内 = PDF + 248）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| ruskin-gothic-labour | p251 | 251 | 3 | PASS |
+| red-house | p253 | 253 | 5 | PASS |
+| morris-company | p254 | 254 | 6 | PASS |
+| sussex-chair | p257 | 257 | 9 | PASS |
+| ashbee-guild | p265 | 265 | 17 | PASS |
+| heal-machine | p267 | 267 | 19 | PASS |
+| liberty-cymric | p268 | 268 | 20 | PASS |
+| kelmscott-golden | p271 | 271 | 23 | PASS |
+| beardsley-salome | p263 | 263 | 15 | PASS |
+| central-school-lethaby | p277 | 277 | 29 | PASS |
+
+一致 10/10。
+
+## 第11章 博览会时代：英国之外的欧洲 自审（书内 = PDF + 282）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| haussmann-paris | p285 | 285 | 3 | PASS |
+| bon-marche | p285 | 285 | 3 | PASS |
+| eiffel-tower | p286 | 286 | 4 | PASS |
+| cheret-poster | p289 | 289 | 7 | PASS |
+| krupp-cannon | p295 | 295 | 13 | PASS |
+| thonet-no14 | p298 | 298 | 16 | PASS |
+| lobmeyr-glass | p299 | 299 | 17 | PASS |
+| write-ball | p306 | 306 | 24 | PASS |
+| ericsson-telephone | p308 | 308 | 26 | PASS |
+| didot-greek-type | p311 | 311 | 29 | PASS |
+
+一致 10/10。

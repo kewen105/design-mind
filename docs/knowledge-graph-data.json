@@ -9062,6 +9062,37 @@
       "hierarchy_scope_note": "主导航 A.1；日本民艺运动的类比线索归入 C.1.2。"
     },
     {
+      "id": "terms:ashbee-guild",
+      "title": "阿什比的手工艺行会与学校",
+      "name_en": "Ashbee's Guild and School of Handicraft",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第10章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿什比（1863–1942）在汤恩比大厦组织小组读拉斯金、学装饰与制图，1888 年创办「手工艺行会与学校」。他批评传统行会学徒制与设计学校的呆板课程，坚信技工的个性，主张教育从设计创造开始，让学生学会应对不同材料；行会生产家具、壁纸、钟表、金属与玻璃，最著名的是碗、杯、刀具与银饰。",
+      "path": "terms/ashbee-guild.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:asipim-chair",
       "title": "阿桑特的埃斯皮孟座椅",
       "name_en": "asipim stool",
@@ -9189,6 +9220,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:beardsley-salome",
+      "title": "比亚兹莱与《莎乐美》插图",
+      "name_en": "Beardsley's Salome illustrations",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "比亚兹莱",
+        "插图",
+        "黑白"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "比亚兹莱（1872–1898）受日本版画中修长女性形象刺激，为书籍、期刊与明信片作插图，是「紫色的十年」新色情的典型。1893 年为丹特版《亚瑟王之死》所作插图，以结实的黑色块与优雅细长线的平衡开创新形式，但整体设计仍是莫里斯雕版方法的模仿，激怒莫里斯几至诉讼。",
+      "path": "terms/beardsley-salome.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
           "role": "term_anchor"
         }
       ],
@@ -9388,6 +9452,39 @@
       "topic_memberships": [
         {
           "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bon-marche",
+      "title": "百货商店与中产生活方式",
+      "name_en": "the department store",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "百货",
+        "零售",
+        "中产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作为巴黎现代化的一部分，零售业发生革命：蓬马歇、罗浮宫、普兰当等百货开业，引领文化与商业的融合，通过成为商品汇集节点促成中产生活方式。为把顾客吸引进店，它们办音乐会、展览与活动；蓬马歇的钢铁玻璃室内由布洛瓦与埃菲尔合作设计。",
+      "path": "terms/bon-marche.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -9620,6 +9717,72 @@
       "topic_memberships": [
         {
           "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:central-school-lethaby",
+      "title": "中央工艺美术学校与莱斯比",
+      "name_en": "Lethaby and the Central School",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "莱斯比",
+        "车间"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1896 年莱斯比（1857–1931）被伦敦市议会选为中央工艺美术学校的联合校长，该校意在发展装饰艺术的工业化应用。他坚持所有员工都必须是执业设计师；在制图与绘画之外，把车间实践放进课程，这是英国设计教育的重大改变，也为欧洲大陆艺术学校改革指路。",
+      "path": "terms/central-school-lethaby.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cheret-poster",
+      "title": "谢雷特与现代海报",
+      "name_en": "Cheret and the modern poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "谢雷特",
+        "石印",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "谢雷特（1836–1932）直接在大石板上绘画，产生此前没见过的效果：概括性的点画法效果与清淡背景融合，而不是复现绘画全部细节；他被普遍认为第一次界定了现代海报的风格特征。他一生画了近 1,000 幅海报，笔下「可人儿」（cherettes）成为「美好年代」的热情代表。",
+      "path": "terms/cheret-poster.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -10726,6 +10889,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:didot-greek-type",
+      "title": "迪多特的希腊字体",
+      "name_en": "Didot's Greek type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "希腊字体",
+        "迪多",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "希腊本土几乎不产字体，动力来自出版古典文本：阿尔丁以希腊抄书吏罗斯塔特斯手迹为基，加拉蒙 1540 年代刻出三种尺寸的希腊体、主导到 18 世纪，主要障碍是复杂连体字母。迪多特 1805 年完成的希腊字体至少一个世纪里最为通行，传达出结实、开阔的感觉，是手写特征与现代希腊体理性主义的中和。",
+      "path": "terms/didot-greek-type.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:disegno",
       "title": "素描（disegno）",
       "name_en": "disegno",
@@ -10993,6 +11189,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:eiffel-tower",
+      "title": "埃菲尔铁塔与机器馆",
+      "name_en": "the Eiffel Tower and the Galerie des Machines",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "埃菲尔",
+        "工程",
+        "1889"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1889 年为纪念大革命百年办的博览会，以两座建筑宣示技术实力：埃菲尔构想的高塔由 15,000 个铁制构件构成、高 984 英尺，现场组装，保持世界最高建筑记录 40 年；杜特与康泰明合作的机械馆同样以铁与玻璃覆盖巨大跨度。电梯把公众送到不同高度，俯瞰巴黎。",
+      "path": "terms/eiffel-tower.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:electric-vehicle",
       "title": "电动车",
       "name_en": "Electric Vehicle",
@@ -11227,6 +11456,39 @@
         }
       ],
       "hierarchy_scope_note": "不是设计方法论的全部；书中把它作为设计必须引入的外部学科。"
+    },
+    {
+      "id": "terms:ericsson-telephone",
+      "title": "爱立信电话机",
+      "name_en": "Ericsson's telephone",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "爱立信",
+        "电话",
+        "工程师设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "爱立信（1846–1926）1878 年开始生产通讯设备，改进贝尔与西门子-哈尔斯克的电话机，以高标准处理与华丽装饰的样机区别于竞争者，设计被其他公司高度模仿；他是第一批认识到这种设计的价值并在世界市场推销的人之一。",
+      "path": "terms/ericsson-telephone.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:experience-design",
@@ -12109,6 +12371,72 @@
         }
       ],
       "hierarchy_scope_note": "它打破三段式车身划分，是「用包装换空间」的低成本解法。"
+    },
+    {
+      "id": "terms:haussmann-paris",
+      "title": "奥斯曼的巴黎改造",
+      "name_en": "Haussmann's Paris",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奥斯曼",
+        "巴黎",
+        "林荫大道"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "拿破仑三世（1852–1870 在位）把独裁政权与私营企业的有利局势结合，推动公共建设、铁路、贷款机构与巴黎重建。改造由奥斯曼（1809–1891）负责，以加尼叶歌剧院为标志建立现代都市：把各社会阶层隔离成不同居住区，引进可关闭干线的宽阔林荫大道系统以阻止民间骚乱。",
+      "path": "terms/haussmann-paris.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:heal-machine",
+      "title": "希尔的机器观",
+      "name_en": "Ambrose Heal on machinery",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "希尔",
+        "机器",
+        "中产家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "希尔（1872–1959）1896 年进入家族商行「希尔及其后代」，能做镶嵌复杂的高档橱柜，但更以「第一批向中产阶级推销机器生产的便宜家具」闻名。在小册子《工艺》里他反驳「工匠全手工才有神奇效果」：机器只是速度更快，把工匠从大量单调乏味的工作中解放出来，从而合理降低价格。",
+      "path": "terms/heal-machine.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:heraldry-emblem",
@@ -13316,6 +13644,37 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:kelmscott-golden",
+      "title": "凯尔姆斯哥特的「金色」字体",
+      "name_en": "the Kelmscott Golden type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第10章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "莫里斯 1891 年创办凯尔姆斯哥特印刷厂，第一种字体命名为「金色」，因为他想用它印《金色传说》。字体取法 15 世纪威尼斯的简森字体，直接来源是鲁伯斯 1476 年在威尼斯印阿尔蒂诺著作所用字体：他描画照片放大版字母，减小粗细反差，认为强反差妨碍易辨——因此他极不喜欢波多尼体。",
+      "path": "terms/kelmscott-golden.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:kismos-chair",
       "title": "克里斯莫斯椅（kismos）",
       "name_en": "kismos",
@@ -13343,6 +13702,72 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:krupp-cannon",
+      "title": "克虏伯的钢炮与无缝车轮",
+      "name_en": "Krupp's steel cannon and seamless wheel",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "克虏伯",
+        "钢",
+        "军工"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克虏伯始于 1812 年一家钢铁厂，阿尔弗雷德 1843 年开始造武器，六磅加农炮在水晶宫博览会轰动一时，1859 年普鲁士军方一次预订逾 300 门。他最成功的民用产品是无缝钢火车车轮，比当时铁轮更结实，弥补外轮与内沿焊接的不足；1850 年公司产品已成世界铁路与蒸汽船公司的抢手货。",
+      "path": "terms/krupp-cannon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:liberty-cymric",
+      "title": "利伯提与 Cymric／Tudric 系列",
+      "name_en": "Liberty & Co. and the Cymric/Tudric ranges",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "利伯提",
+        "百货",
+        "凯尔特"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "利伯提（1843–1917）1875 年开店时专营亚洲进口——印度丝绸、亚洲地毯、日本青花瓷，正合惠斯勒、王尔德与艺术运动口味；随后转向自产服装、家具与家用装饰。1884 年设服装部（戈德温指导）与「利伯提家具与装饰工作室」（韦伯德主持），把乡村小屋面貌做成产品线批量生产。",
+      "path": "terms/liberty-cymric.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
           "role": "term_anchor"
         }
       ],
@@ -13415,6 +13840,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:lobmeyr-glass",
+      "title": "罗伯麦的维也纳玻璃",
+      "name_en": "J. & L. Lobmeyr",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗伯麦",
+        "玻璃",
+        "历史主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "罗伯麦玻璃厂 1823 年由约瑟夫•罗伯麦创立，先为王室工作：1835 年为费迪南皇帝做巨型餐桌，1848 年获法兰茨•约瑟夫加冕宴会服务委托；1855 年后把玻璃枝形吊灯出口到土耳其、埃及、印度与美国的富裕客户。公司遵循埃特尔伯格「依赖历史风格」的建议，生产大量玻璃套件与独立产品。",
+      "path": "terms/lobmeyr-glass.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:lydian-coin",
@@ -13862,6 +14320,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:morris-company",
+      "title": "莫里斯商行",
+      "name_en": "Morris, Marshall, Faulkner & Co.",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "莫里斯",
+        "商行",
+        "彩绘玻璃"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1861 年成立的「莫里斯-马歇尔-福克纳公司」在招股说明中直言英国在装饰艺术上几乎没有明显成功，声称能承担「任何种类的装饰、壁画……一直到具有艺术美的最小作品」。头几年以私人委托的彩绘玻璃、家具与室内为主，彩绘玻璃最成功：韦伯规划窗与细节、莫里斯选色制框并核准玻璃，形成强色、精心形象与历史细节关注的独特风格。",
+      "path": "terms/morris-company.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:motion-classification",
@@ -15186,6 +15677,39 @@
       "hierarchy_scope_note": "与 C.1（流派谱系）无直接关系；与 D（可持续）只在「资源」一句相接。"
     },
     {
+      "id": "terms:red-house",
+      "title": "红屋",
+      "name_en": "the Red House",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "韦伯",
+        "莫里斯",
+        "住宅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1859 年韦伯在伦敦南部的贝克斯利希斯为莫里斯夫妇设计红屋：朴素红砖、避免过度装饰，巨大的橡木楼梯、红瓷砖大厅与大砖砌烟囱，为英国家庭建筑脱离当时主流时代风格指出新方向；它也让莫里斯与拉斐尔前派朋友按自己的品位设计简单定制家具。",
+      "path": "terms/red-house.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:response-feel",
       "title": "应答感",
       "name_en": "Response Feel",
@@ -15484,6 +16008,39 @@
         }
       ],
       "hierarchy_scope_note": "只在第二章历史叙述中使用，不作一般设计制度理论。"
+    },
+    {
+      "id": "terms:ruskin-gothic-labour",
+      "title": "拉斯金：哥特的天性与劳动分工批判",
+      "name_en": "Ruskin on the nature of Gothic and the division of labour",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "拉斯金",
+        "劳动分工",
+        "手工艺道德"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "拉斯金（1819–1900）承接卡莱尔对「机械时代」的批判，在《建筑的七盏灯》（1849）里提出手工艺的道德、材料的诚实与设计的简洁；《威尼斯之石》（1853）的「哥特的天性」一章越过风格，指向威尼斯建造者的劳动实践，赞扬手与眼之间的关系。他明确反对斯密《国富论》以扣针厂分工为优点的论证，认为劳动分工侵害了人类的自尊。",
+      "path": "terms/ruskin-gothic-labour.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:sampling-survey",
@@ -16164,6 +16721,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:sussex-chair",
+      "title": "萨塞克斯椅",
+      "name_en": "the Sussex chair",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家具",
+        "通用部件",
+        "小批量"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "商行最有经济价值的产品是简易乡村风格家具：从罗塞蒂构思的木制藤编扶手椅发展出「萨塞克斯椅」系列，从无扶手直背椅到三人座。「萨塞克斯」之名来自所仿的萨塞克斯乡村椅，设计其实基于摄政风格原型；藤条座给它乡村气质。靠共用轴、横架与腿等通用部件，它可小批量生产，是商行最便宜的品类——但仍便宜不到工人买得起。",
+      "path": "terms/sussex-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-11-arts-and-crafts.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:sustainable-design",
       "title": "可持续设计",
       "name_en": "Sustainable Design",
@@ -16396,6 +16986,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:thonet-no14",
+      "title": "索耐特第 14 号椅",
+      "name_en": "Thonet No. 14",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "索耐特",
+        "曲木",
+        "可互换件"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "索耐特（1796–1871）1830 年开始把木材弯成弧形以替代切割板材，1842 年已把椅子独立构件从 10 个减到 5 个。第 14 号椅（1859）被称为「第一把消费者的椅子」：6 块弯曲木板、10 个螺丝、2 个垫圈，易于生产、便宜销售，到 1890 年售出约 4,000 万把。",
+      "path": "terms/thonet-no14.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:three-age-system",
@@ -17328,6 +17951,39 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:write-ball",
+      "title": "「写作球」打字机",
+      "name_en": "the Skrivekugle (writing ball)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "打字机",
+        "办公",
+        "无障碍"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦牧师马林-汉森（1835–1890）开发的「写作球」通常被认为是最早的打字机，最早版本始于 1870 年；最初为失聪与失明者设计，实际作为适用于所有人的办公机器广泛出口。黄铜制造，含一堆带凸起字体的机械插入杆，注墨按压即在纸上印字。",
+      "path": "terms/write-ball.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "works:antelope-chair",
@@ -24138,6 +24794,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ashbee-guild",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:asipim-chair",
       "target": "terms:tallboy-chest",
       "relation_type": "related_to",
@@ -24176,6 +24841,15 @@
     {
       "source": "terms:banausoi",
       "target": "terms:invention-as-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:beardsley-salome",
+      "target": "terms:art-director",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24246,6 +24920,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bon-marche",
+      "target": "terms:liberty-cymric",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:book-of-kells",
       "target": "terms:roman-shop-signs",
       "relation_type": "related_to",
@@ -24302,6 +24985,24 @@
     {
       "source": "terms:caslon-type",
       "target": "terms:roman-type-jenson",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:central-school-lethaby",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cheret-poster",
+      "target": "terms:illustrated-london-news",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24669,6 +25370,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:didot-greek-type",
+      "target": "terms:roman-type-jenson",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:disegno",
       "target": "terms:cathedral-building-team",
       "relation_type": "related_to",
@@ -24743,6 +25453,15 @@
     {
       "source": "terms:egyptian-type",
       "target": "terms:caslon-type",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:eiffel-tower",
+      "target": "terms:crystal-palace",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24852,6 +25571,15 @@
       "source": "terms:ergonomics",
       "target": "persons:henry-dreyfuss",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ericsson-telephone",
+      "target": "terms:five-designer-types",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -25158,6 +25886,24 @@
       "source": "terms:hatchback",
       "target": "works:volkswagen-golf",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:haussmann-paris",
+      "target": "terms:colbert-manufacture",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:heal-machine",
+      "target": "terms:wedgwood-machine-workers",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -25659,8 +26405,35 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:kelmscott-golden",
+      "target": "terms:roman-type-jenson",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:kismos-chair",
       "target": "terms:egyptian-folding-stool",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:krupp-cannon",
+      "target": "terms:american-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:liberty-cymric",
+      "target": "terms:jones-grammar-of-ornament",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -25698,6 +26471,15 @@
       "source": "terms:linea-italiana",
       "target": "persons:gio-ponti",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:lobmeyr-glass",
+      "target": "terms:biedermeier",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -25851,6 +26633,15 @@
       "source": "terms:mono-no-aware",
       "target": "persons:koichi-sato",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:morris-company",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -26505,6 +27296,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:red-house",
+      "target": "terms:pugin-gothic-revival",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:response-feel",
       "target": "terms:material-tactility",
       "relation_type": "related_to",
@@ -26591,6 +27391,15 @@
       "relation_type": "exemplified_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ruskin-gothic-labour",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
     },
@@ -26847,6 +27656,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sussex-chair",
+      "target": "terms:american-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:sustainable-design",
       "target": "terms:universal-design",
       "relation_type": "related_to",
@@ -26939,6 +27757,15 @@
     {
       "source": "terms:thermal-environment",
       "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:thonet-no14",
+      "target": "terms:sussex-chair",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29290,6 +30117,32 @@
         "path": "topics/c3-10-exhibition-age-britain.md"
       },
       {
+        "id": "c3-11-arts-and-crafts",
+        "code": "c3-11-arts-and-crafts",
+        "title": "手工艺理想：拉斯金的道德批判与莫里斯的实践",
+        "name_en": "The Craft Ideal: Ruskin's Moral Critique and Morris's Practice",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-11-arts-and-crafts.md"
+      },
+      {
+        "id": "c3-12-exhibition-age-continental-europe",
+        "code": "c3-12-exhibition-age-continental-europe",
+        "title": "大陆的追赶：国家、百货与工程的美学",
+        "name_en": "Continental Catch-up: the State, the Department Store and the Aesthetics of Engineering",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-12-exhibition-age-continental-europe.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -29554,31 +30407,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 587,
-    "total_links": 975,
-    "relation_index_total": 3166,
-    "skipped_non_unit_relations": 2191,
+    "total_nodes": 607,
+    "total_links": 994,
+    "relation_index_total": 3242,
+    "skipped_non_unit_relations": 2248,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 265,
+      "term": 285,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 587,
-      "dimension_assigned": 587,
-      "theme_assigned": 587,
-      "topic_assigned": 587
+      "domain_assigned": 607,
+      "dimension_assigned": 607,
+      "theme_assigned": 607,
+      "topic_assigned": 607
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 46
+      "topics": 48
     }
   }
 }

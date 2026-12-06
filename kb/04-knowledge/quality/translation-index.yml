@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 561
+total: 581
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1015,6 +1015,12 @@ index:
   title: 工艺美术运动（Arts and Crafts Movement）
   name_original: ''
   language_original: ''
+- slug: terms/ashbee-guild
+  type: terms
+  name_en: '"Ashbee''s Guild and School of Handicraft"'
+  title: 阿什比的手工艺行会与学校
+  name_original: ''
+  language_original: ''
 - slug: terms/asipim-chair
   type: terms
   name_en: '"asipim stool"'
@@ -1037,6 +1043,12 @@ index:
   type: terms
   name_en: '"banausoi"'
   title: banausoi（希腊手工匠人阶层）
+  name_original: ''
+  language_original: ''
+- slug: terms/beardsley-salome
+  type: terms
+  name_en: '"Beardsley''s Salome illustrations"'
+  title: 比亚兹莱与《莎乐美》插图
   name_original: ''
   language_original: ''
 - slug: terms/beauty-of-information
@@ -1073,6 +1085,12 @@ index:
   type: terms
   name_en: '"birchbark canoe"'
   title: 桦树皮独木舟
+  name_original: ''
+  language_original: ''
+- slug: terms/bon-marche
+  type: terms
+  name_en: '"the department store"'
+  title: 百货商店与中产生活方式
   name_original: ''
   language_original: ''
 - slug: terms/book-of-kells
@@ -1115,6 +1133,18 @@ index:
   type: terms
   name_en: '"cathedral building team"'
   title: 大教堂建造团队
+  name_original: ''
+  language_original: ''
+- slug: terms/central-school-lethaby
+  type: terms
+  name_en: '"Lethaby and the Central School"'
+  title: 中央工艺美术学校与莱斯比
+  name_original: ''
+  language_original: ''
+- slug: terms/cheret-poster
+  type: terms
+  name_en: '"Cheret and the modern poster"'
+  title: 谢雷特与现代海报
   name_original: ''
   language_original: ''
 - slug: terms/city-car
@@ -1315,6 +1345,12 @@ index:
   title: 设计师作为应用者
   name_original: ''
   language_original: ''
+- slug: terms/didot-greek-type
+  type: terms
+  name_en: '"Didot''s Greek type"'
+  title: 迪多特的希腊字体
+  name_original: ''
+  language_original: ''
 - slug: terms/disegno
   type: terms
   name_en: '"disegno"'
@@ -1363,6 +1399,12 @@ index:
   title: 埃及体与展示字体
   name_original: ''
   language_original: ''
+- slug: terms/eiffel-tower
+  type: terms
+  name_en: '"the Eiffel Tower and the Galerie des Machines"'
+  title: 埃菲尔铁塔与机器馆
+  name_original: ''
+  language_original: ''
 - slug: terms/electric-vehicle
   type: terms
   name_en: '"Electric Vehicle"'
@@ -1403,6 +1445,12 @@ index:
   type: terms
   name_en: '"Ergonomics / Human Factors"'
   title: 人体工程学
+  name_original: ''
+  language_original: ''
+- slug: terms/ericsson-telephone
+  type: terms
+  name_en: '"Ericsson''s telephone"'
+  title: 爱立信电话机
   name_original: ''
   language_original: ''
 - slug: terms/experience-design
@@ -1559,6 +1607,18 @@ index:
   type: terms
   name_en: '"Hatchback"'
   title: 掀背车
+  name_original: ''
+  language_original: ''
+- slug: terms/haussmann-paris
+  type: terms
+  name_en: '"Haussmann''s Paris"'
+  title: 奥斯曼的巴黎改造
+  name_original: ''
+  language_original: ''
+- slug: terms/heal-machine
+  type: terms
+  name_en: '"Ambrose Heal on machinery"'
+  title: 希尔的机器观
   name_original: ''
   language_original: ''
 - slug: terms/heraldry-emblem
@@ -1777,10 +1837,28 @@ index:
   title: 《考工记》
   name_original: ''
   language_original: ''
+- slug: terms/kelmscott-golden
+  type: terms
+  name_en: '"the Kelmscott Golden type"'
+  title: 凯尔姆斯哥特的「金色」字体
+  name_original: ''
+  language_original: ''
 - slug: terms/kismos-chair
   type: terms
   name_en: '"kismos"'
   title: 克里斯莫斯椅（kismos）
+  name_original: ''
+  language_original: ''
+- slug: terms/krupp-cannon
+  type: terms
+  name_en: '"Krupp''s steel cannon and seamless wheel"'
+  title: 克虏伯的钢炮与无缝车轮
+  name_original: ''
+  language_original: ''
+- slug: terms/liberty-cymric
+  type: terms
+  name_en: '"Liberty & Co. and the Cymric/Tudric ranges"'
+  title: 利伯提与 Cymric／Tudric 系列
   name_original: ''
   language_original: ''
 - slug: terms/lighting-environment
@@ -1793,6 +1871,12 @@ index:
   type: terms
   name_en: '"Linea Italiana"'
   title: 意大利路线
+  name_original: ''
+  language_original: ''
+- slug: terms/lobmeyr-glass
+  type: terms
+  name_en: '"J. & L. Lobmeyr"'
+  title: 罗伯麦的维也纳玻璃
   name_original: ''
   language_original: ''
 - slug: terms/lydian-coin
@@ -1871,6 +1955,12 @@ index:
   type: terms
   name_en: '"Mono no aware"'
   title: 物哀
+  name_original: ''
+  language_original: ''
+- slug: terms/morris-company
+  type: terms
+  name_en: '"Morris, Marshall, Faulkner & Co."'
+  title: 莫里斯商行
   name_original: ''
   language_original: ''
 - slug: terms/motion-classification
@@ -2107,6 +2197,12 @@ index:
   title: 再设计（RE-DESIGN）
   name_original: ''
   language_original: ''
+- slug: terms/red-house
+  type: terms
+  name_en: '"the Red House"'
+  title: 红屋
+  name_original: ''
+  language_original: ''
 - slug: terms/response-feel
   type: terms
   name_en: '"Response Feel"'
@@ -2159,6 +2255,12 @@ index:
   type: terms
   name_en: '"Royal Patronage System"'
   title: 御用设计体系
+  name_original: ''
+  language_original: ''
+- slug: terms/ruskin-gothic-labour
+  type: terms
+  name_en: '"Ruskin on the nature of Gothic and the division of labour"'
+  title: 拉斯金：哥特的天性与劳动分工批判
   name_original: ''
   language_original: ''
 - slug: terms/sampling-survey
@@ -2281,6 +2383,12 @@ index:
   title: 调查法
   name_original: ''
   language_original: ''
+- slug: terms/sussex-chair
+  type: terms
+  name_en: '"the Sussex chair"'
+  title: 萨塞克斯椅
+  name_original: ''
+  language_original: ''
 - slug: terms/sustainable-design
   type: terms
   name_en: '"Sustainable Design"'
@@ -2321,6 +2429,12 @@ index:
   type: terms
   name_en: '"Thermal Environment"'
   title: 温度环境
+  name_original: ''
+  language_original: ''
+- slug: terms/thonet-no14
+  type: terms
+  name_en: '"Thonet No. 14"'
+  title: 索耐特第 14 号椅
   name_original: ''
   language_original: ''
 - slug: terms/three-age-system
@@ -2489,6 +2603,12 @@ index:
   type: terms
   name_en: '"WORLD RATIONAL VALUE"'
   title: 世界合理价值（「这样就好」）
+  name_original: ''
+  language_original: ''
+- slug: terms/write-ball
+  type: terms
+  name_en: '"the Skrivekugle (writing ball)"'
+  title: 「写作球」打字机
   name_original: ''
   language_original: ''
 - slug: publications/bosoni-antonelli-italian-design-2008
