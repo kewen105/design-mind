@@ -256,3 +256,20 @@
 | bradley-poster | p424 | 424 | 54 | PASS |
 
 一致 10/10。
+
+## 第14章 加拿大、澳大利亚和新西兰（1300—1900） 自审（书内 = PDF + 434）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| settler-colony | p436 | 436 | 2 | PASS |
+| cpr-tourism | p445 | 445 | 11 | PASS |
+| massey-harris | p439 | 439 | 5 | PASS |
+| stripper-harvester | p447 | 447 | 13 | PASS |
+| coolgardie-safe | p448 | 448 | 14 | PASS |
+| wolseley-shears | p449 | 449 | 15 | PASS |
+| lucien-henry | p453 | 453 | 19 | PASS |
+| bulletin | p456 | 456 | 22 | PASS |
+| nz-design-schools | p462 | 462 | 28 | PASS |
+| maori-craft | p459 | 459 | 25 | PASS |
+
+一致 10/10。

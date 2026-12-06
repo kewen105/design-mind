@@ -9689,6 +9689,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:bulletin",
+      "title": "《公报》与「白人的澳大利亚」",
+      "name_en": "The Bulletin and the white Australia",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "画报",
+        "民族主义",
+        "漫画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "《公报》1880 年由阿奇博尔德与海恩斯在悉尼创办，是 19 世纪对澳大利亚受众影响最大的周刊。最初几年强烈民族主义：主张脱离英国、支持各殖民地联邦、宣传本土工业与关税保护、颂扬内陆生活，因而得到「布须曼人的圣经」的绰号。",
+      "path": "terms/bulletin.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:carolingian-minuscule",
       "title": "卡洛林小草书体",
       "name_en": "Carolingian minuscule",
@@ -10330,6 +10363,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:coolgardie-safe",
+      "title": "库尔加迪保冷食柜",
+      "name_en": "the Coolgardie safe",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "保冷",
+        "本土器物",
+        "蒸发冷却"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用于冷冻肉类的库尔加迪保冷食柜源于当地而非欧洲，很可能改装自用袋鼠皮缝制的土著肉食柜。1892 年由麦考密克在西澳矿业城镇卡尔古利首次展示：木架加防蝇纱网，架下托盘为环绕食柜的潮湿材料供水；西部气候干旱，水迅速蒸发，冷却穿过食柜的空气。后来出现钢架版本，摆在内陆家庭的走廊上。",
+      "path": "terms/coolgardie-safe.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:corporate-identity",
       "title": "企业形象",
       "name_en": "Corporate Identity",
@@ -10363,6 +10429,39 @@
         }
       ],
       "hierarchy_scope_note": "不等同于单一标志设计；书中把它视为设计制度化的产物。"
+    },
+    {
+      "id": "terms:cpr-tourism",
+      "title": "加拿大太平洋铁路的宣传系统",
+      "name_en": "the CPR propaganda system",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "铁路",
+        "企业宣传",
+        "国家形象"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "加拿大太平洋铁路 1881 年开工、1885 年完工，为的是把分散省区连成一体、对抗美国扩张。为减少债务，公司 1883 年委托苏格兰船厂造三艘客货两用船，建立加拿大太平洋线，数年后可从加拿大直航欧洲与亚洲。总经理范·霍恩（1888 年任总裁）很早就把铁路预想为旅游业的核心：这是一个系统工程，意在把铁路旅行、海上旅行、饭店与西部国家公园捆在一起。",
+      "path": "terms/cpr-tourism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:craft-specialization",
@@ -14072,6 +14171,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:lucien-henry",
+      "title": "吕西安·亨利与本土植物装饰",
+      "name_en": "Lucien Henry and a native ornamental vocabulary",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "民族装饰",
+        "本土植物"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "悉尼技术学院工业艺术系教师、法国流亡者亨利（1850–1896）以别具一格的装饰柱式著称：采用澳大利亚原生动植物图样，拒绝希腊罗马传统，试图创造一种不委身于欧洲先例的民族艺术。他曾在巴黎师从维欧勒·勒·杜克，因参与巴黎公社被判死刑、流放至新喀里多尼亚，后到澳大利亚。",
+      "path": "terms/lucien-henry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:lydian-coin",
       "title": "吕底亚硬币",
       "name_en": "Lydian coinage",
@@ -14171,6 +14303,39 @@
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
     },
     {
+      "id": "terms:maori-craft",
+      "title": "毛利工艺与《怀唐伊条约》",
+      "name_en": "Maori craft and the Treaty of Waitangi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "毛利",
+        "工艺",
+        "殖民条约"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "毛利人约 1300 年自南太平洋波利尼西亚迁来，极善雕刻：坐空心双体独木舟「瓦卡奥拉」靠众多桨手行进，用新西兰亚麻织渔网、石与骨制鱼钩，造可飞出 5 英尺以上的长枪，设鸟兽陷阱，并以烧热石头做土灶「杭吉」。",
+      "path": "terms/maori-craft.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:marketing-mix",
       "title": "市场组合",
       "name_en": "Marketing Mix",
@@ -14203,6 +14368,37 @@
         }
       ],
       "hierarchy_scope_note": "不是营销学教材意义上的 4P 理论复述，只记书中用来定位设计的一组环节。"
+    },
+    {
+      "id": "terms:massey-harris",
+      "title": "梅西-哈里斯：并购代替研发",
+      "name_en": "Massey-Harris and growth by acquisition",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第14章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "加拿大农具公司起初多是铁匠铺，只做满足地方需求的小工具。梅西 1847 年建厂，靠购买两种美国产品的制造权（1851 年凯旋式割草机与伯劳尔收割机）起飞；1861 年加拿大已有 46 家农具公司，多数照此路径。1891 年梅西与主要对手哈里斯合并为梅西-哈里斯，随后连续收购帕特森-威斯纳（播种与耕耘机具）、维里蒂耕犁股份、贝恩（农用拖车与雪橇）。",
+      "path": "terms/massey-harris.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:material-tactility",
@@ -14984,6 +15180,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:nz-design-schools",
+      "title": "新西兰设计教育的三重错位",
+      "name_en": "why the art schools missed industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "南肯辛顿",
+        "错位"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "19 世纪新西兰的美术与设计教育几乎没有为工业化做出贡献，直到 1870 年奥塔哥艺术学校建立才改变。1879 年皇家教育委员会宣称艺术设计学校对制造业有很高实用价值，但既有学校太过模仿英国范例，没有实现这一目标。",
+      "path": "terms/nz-design-schools.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:observation-method",
@@ -16675,6 +16904,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:settler-colony",
+      "title": "开拓型殖民地与设计的位置",
+      "name_en": "the settler colony and the place of design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "殖民主义",
+        "开拓型殖民地",
+        "移植"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "研究殖民主义的学者区分开拓型与占领型殖民地：前者移民永久驻留并在当地建立政权，统治先于他们居住的土著；后者移民少，殖民政权建立政治架构以剥削当地人力与自然资源。加拿大、澳大利亚、新西兰都属开拓型，各有先于欧洲殖民的土著群落，也都因移民忠于新土而获得独立。",
+      "path": "terms/settler-colony.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:shibumi",
       "title": "涩",
       "name_en": "Shibumi",
@@ -17012,6 +17274,39 @@
         }
       ],
       "hierarchy_scope_note": "形态描述属 B 维度，本 KU 只记录其产业机制含义。"
+    },
+    {
+      "id": "terms:stripper-harvester",
+      "title": "小麦剥离机与殖民地机械",
+      "name_en": "the stripper harvester",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "农业机械",
+        "省力",
+        "本土发明"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "澳大利亚开拓者以善于发明著称。小麦剥离机由布尔与里德利等人独立构想，里德利的模型获官方认可，1843 年首次展示：它不切断小麦，而是把麦穗从麦秆上剥离，盛在一个巨大的水平梳理器上，大大缩短收割时间，改变了小麦生产的经济体制。机器结构相对简单，可用进口英国铁在小作坊就地生产。",
+      "path": "terms/stripper-harvester.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:styling",
@@ -18374,6 +18669,39 @@
       "topic_memberships": [
         {
           "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:wolseley-shears",
+      "title": "沃尔斯利剪毛机：发明在殖民地，生产在英国",
+      "name_en": "Wolseley's shearing machine",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "剪毛机",
+        "专利外流",
+        "产业化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "剪羊毛极其耗时。爱尔兰移民沃尔斯利与助手发明机械羊毛剪，能剪得更快、更贴近羊皮，从而增加可剪数量、减少时间；1877 年申请专利，十年后创业在澳大利亚生产。1889 年他把企业迁往英国伯明翰，建立沃尔斯利剪毛机有限公司，最终认识到只有在英国才能批量生产羊毛剪并向全球销售。",
+      "path": "terms/wolseley-shears.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-15-settler-colonies.md",
           "role": "term_anchor"
         }
       ],
@@ -25609,6 +25937,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bulletin",
+      "target": "terms:illustrated-london-news",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:carolingian-minuscule",
       "target": "terms:ordinator",
       "relation_type": "related_to",
@@ -25825,6 +26162,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:coolgardie-safe",
+      "target": "terms:five-designer-types",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:corporate-identity",
       "target": "terms:marketing-mix",
       "relation_type": "related_to",
@@ -25837,6 +26183,15 @@
       "source": "terms:corporate-identity",
       "target": "persons:paul-rand",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cpr-tourism",
+      "target": "terms:art-director",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -27175,6 +27530,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:lucien-henry",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lydian-coin",
       "target": "terms:cylinder-seal",
       "relation_type": "related_to",
@@ -27193,8 +27557,26 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:maori-craft",
+      "target": "terms:crystal-palace",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:marketing-mix",
       "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:massey-harris",
+      "target": "terms:vertical-integration",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27519,6 +27901,15 @@
     {
       "source": "terms:normal-distribution",
       "target": "terms:standard-deviation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:nz-design-schools",
+      "target": "terms:central-school-lethaby",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28237,6 +28628,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:settler-colony",
+      "target": "terms:american-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:shibumi",
       "target": "persons:sori-yanagi",
       "relation_type": "associated_person",
@@ -28348,6 +28748,15 @@
       "source": "terms:streamlined-design",
       "target": "persons:raymond-loewy",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:stripper-harvester",
+      "target": "terms:beecher-stove",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -28833,6 +29242,15 @@
     {
       "source": "terms:wiener-werkstatte",
       "target": "terms:liberty-cymric",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wolseley-shears",
+      "target": "terms:singer-sewing-machine",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30975,6 +31393,19 @@
         "path": "topics/c3-14-american-industry.md"
       },
       {
+        "id": "c3-15-settler-colonies",
+        "code": "c3-15-settler-colonies",
+        "title": "移民殖民地：移植的技术与缺席的设计",
+        "name_en": "Settler Colonies: Transplanted Technology, Absent Design",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-15-settler-colonies.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -31239,31 +31670,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 626,
-    "total_links": 1014,
-    "relation_index_total": 3320,
-    "skipped_non_unit_relations": 2306,
+    "total_nodes": 636,
+    "total_links": 1024,
+    "relation_index_total": 3360,
+    "skipped_non_unit_relations": 2336,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 304,
+      "term": 314,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 626,
-      "dimension_assigned": 626,
-      "theme_assigned": 626,
-      "topic_assigned": 626
+      "domain_assigned": 636,
+      "dimension_assigned": 636,
+      "theme_assigned": 636,
+      "topic_assigned": 636
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 50
+      "topics": 51
     }
   }
 }

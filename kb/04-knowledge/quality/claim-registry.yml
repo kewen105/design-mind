@@ -1,4 +1,4 @@
-# total: 336
+# total: 346
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5049,6 +5049,156 @@
     - "04-knowledge/units/terms/bradley-poster.md"
   attachment: topic
   topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-settler-colony
+  claim_type: interpretive_claim
+  statement_zh: "开拓型殖民地移植技术、出口原料，本土发明难成产业，设计停留在仿制与改良。"
+  statement_en: "Settler colonies transplanted technology; design stayed at copying."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p436"
+  supported_by:
+    - "04-knowledge/units/terms/settler-colony.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cpr-tourism
+  claim_type: interpretive_claim
+  statement_zh: "CPR 宣传部把风景打包成国家商品，顺手造出加拿大第一个全国画派。"
+  statement_en: "The CPR packaged landscape into a national visual system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p445"
+  supported_by:
+    - "04-knowledge/units/terms/cpr-tourism.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-massey-harris
+  claim_type: interpretive_claim
+  statement_zh: "梅西-哈里斯靠专利购买与并购扩张，而非内部研发。"
+  statement_en: "Massey-Harris grew by patents and acquisitions."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p439"
+  supported_by:
+    - "04-knowledge/units/terms/massey-harris.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-stripper-harvester
+  claim_type: interpretive_claim
+  statement_zh: "殖民地不缺省力发明，缺的是把发明留在本土的产业基础设施。"
+  statement_en: "Colonies lacked industrial infrastructure, not invention."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p447"
+  supported_by:
+    - "04-knowledge/units/terms/stripper-harvester.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-coolgardie-safe
+  claim_type: interpretive_claim
+  statement_zh: "库尔加迪保冷食柜把土著贮藏器改造成蒸发冷却器具。"
+  statement_en: "The Coolgardie safe adapted an Indigenous store into a cooler."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p448"
+  supported_by:
+    - "04-knowledge/units/terms/coolgardie-safe.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wolseley-shears
+  claim_type: interpretive_claim
+  statement_zh: "沃尔斯利剪毛机在殖民地发明、在英国量产。"
+  statement_en: "Wolseley invented locally and manufactured in Britain."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p449"
+  supported_by:
+    - "04-knowledge/units/terms/wolseley-shears.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lucien-henry
+  claim_type: interpretive_claim
+  statement_zh: "亨利以本土植物替代希腊罗马母题，建立可教的民族装饰。"
+  statement_en: "Henry built a national ornament from native flora."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p453"
+  supported_by:
+    - "04-knowledge/units/terms/lucien-henry.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bulletin
+  claim_type: interpretive_claim
+  statement_zh: "《公报》同时生产民族认同与种族边界。"
+  statement_en: "The Bulletin produced identity and racial boundary together."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p456"
+  supported_by:
+    - "04-knowledge/units/terms/bulletin.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nz-design-schools
+  claim_type: interpretive_claim
+  statement_zh: "新西兰设计教育失败于三重错位：装饰而非产业、女性化、工艺而非应用。"
+  statement_en: "New Zealand's design schools failed by ornament, gender and craft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p462"
+  supported_by:
+    - "04-knowledge/units/terms/nz-design-schools.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-maori-craft
+  claim_type: interpretive_claim
+  statement_zh: "条约保护土地却不保护工艺知识，毛利图像成为商标素材。"
+  statement_en: "The Treaty protected land, not craft knowledge."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p459"
+  supported_by:
+    - "04-knowledge/units/terms/maori-craft.md"
+  attachment: topic
+  topic_ref: "c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

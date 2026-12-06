@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3320
-# sources: {'inferred_by_rule': 1170, 'explicit': 2150}
+# total: 3360
+# sources: {'inferred_by_rule': 1180, 'explicit': 2180}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13838,6 +13838,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/bulletin.md
+  source_type: term
+  target: terms/illustrated-london-news.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 画报传统的殖民地变体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bulletin
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bulletin.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/carolingian-minuscule.md
   source_type: term
   target: terms/ordinator.md
@@ -14416,6 +14441,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/coolgardie-safe.md
+  source_type: term
+  target: terms/five-designer-types.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 发明者与制造者不分的类型
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-coolgardie-safe
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/coolgardie-safe.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/corporate-identity.md
   source_type: term
   target: terms/marketing-mix.md
@@ -14462,6 +14512,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cpr-tourism.md
+  source_type: term
+  target: terms/art-director.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 企业宣传部承担的视觉统筹
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cpr-tourism
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cpr-tourism.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -18353,6 +18428,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/lucien-henry.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 设计学校里的民族形式课程
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-lucien-henry
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lucien-henry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/lydian-coin.md
   source_type: term
   target: terms/cylinder-seal.md
@@ -18425,6 +18525,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/maori-craft.md
+  source_type: term
+  target: terms/crystal-palace.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 殖民地工艺在博览会中的位置
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-maori-craft
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/maori-craft.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/marketing-mix.md
   source_type: term
   target: terms/corporate-identity.md
@@ -18457,6 +18582,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/massey-harris.md
+  source_type: term
+  target: terms/vertical-integration.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 以并购完成的垂直整合
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-massey-harris
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/massey-harris.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19359,6 +19509,31 @@
   claim_id: c-d3-normal-distribution
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/nz-design-schools.md
+  source_type: term
+  target: terms/central-school-lethaby.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 南肯辛顿模式的两地变体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-nz-design-schools
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/nz-design-schools.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/observation-method.md
@@ -21204,6 +21379,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/settler-colony.md
+  source_type: term
+  target: terms/american-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 移植型工业化的另一条路径
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-settler-colony
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/settler-colony.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/shibumi.md
   source_type: term
   target: persons/sori-yanagi.md
@@ -21536,6 +21736,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stripper-harvester.md
+  source_type: term
+  target: terms/beecher-stove.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 以省力机器重写劳作节奏
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-stripper-harvester
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stripper-harvester.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -22902,6 +23127,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/wiener-werkstatte.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wolseley-shears.md
+  source_type: term
+  target: terms/singer-sewing-machine.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 机械替代手工的两种命运
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wolseley-shears
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wolseley-shears.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -39928,6 +40178,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-bradley-poster -> terms/bradley-poster.md'
   evidence_ref: *id336
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/settler-colony.md
+  source_type: term
+  target: claim/c-settler-colony
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-settler-colony -> terms/settler-colony.md'
+  evidence_ref: &id337
+    doc_id: 2026-world-design-history
+    source_span: 书内 p436
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-settler-colony
+  source_type: claim
+  target: terms/settler-colony.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-settler-colony -> terms/settler-colony.md'
+  evidence_ref: *id337
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cpr-tourism.md
+  source_type: term
+  target: claim/c-cpr-tourism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cpr-tourism -> terms/cpr-tourism.md'
+  evidence_ref: &id338
+    doc_id: 2026-world-design-history
+    source_span: 书内 p445
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cpr-tourism
+  source_type: claim
+  target: terms/cpr-tourism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cpr-tourism -> terms/cpr-tourism.md'
+  evidence_ref: *id338
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/massey-harris.md
+  source_type: term
+  target: claim/c-massey-harris
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-massey-harris -> terms/massey-harris.md'
+  evidence_ref: &id339
+    doc_id: 2026-world-design-history
+    source_span: 书内 p439
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-massey-harris
+  source_type: claim
+  target: terms/massey-harris.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-massey-harris -> terms/massey-harris.md'
+  evidence_ref: *id339
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stripper-harvester.md
+  source_type: term
+  target: claim/c-stripper-harvester
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-stripper-harvester -> terms/stripper-harvester.md'
+  evidence_ref: &id340
+    doc_id: 2026-world-design-history
+    source_span: 书内 p447
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-stripper-harvester
+  source_type: claim
+  target: terms/stripper-harvester.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-stripper-harvester -> terms/stripper-harvester.md'
+  evidence_ref: *id340
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/coolgardie-safe.md
+  source_type: term
+  target: claim/c-coolgardie-safe
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-coolgardie-safe -> terms/coolgardie-safe.md'
+  evidence_ref: &id341
+    doc_id: 2026-world-design-history
+    source_span: 书内 p448
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-coolgardie-safe
+  source_type: claim
+  target: terms/coolgardie-safe.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-coolgardie-safe -> terms/coolgardie-safe.md'
+  evidence_ref: *id341
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wolseley-shears.md
+  source_type: term
+  target: claim/c-wolseley-shears
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-wolseley-shears -> terms/wolseley-shears.md'
+  evidence_ref: &id342
+    doc_id: 2026-world-design-history
+    source_span: 书内 p449
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-wolseley-shears
+  source_type: claim
+  target: terms/wolseley-shears.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-wolseley-shears -> terms/wolseley-shears.md'
+  evidence_ref: *id342
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/lucien-henry.md
+  source_type: term
+  target: claim/c-lucien-henry
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-lucien-henry -> terms/lucien-henry.md'
+  evidence_ref: &id343
+    doc_id: 2026-world-design-history
+    source_span: 书内 p453
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-lucien-henry
+  source_type: claim
+  target: terms/lucien-henry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-lucien-henry -> terms/lucien-henry.md'
+  evidence_ref: *id343
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bulletin.md
+  source_type: term
+  target: claim/c-bulletin
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bulletin -> terms/bulletin.md'
+  evidence_ref: &id344
+    doc_id: 2026-world-design-history
+    source_span: 书内 p456
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bulletin
+  source_type: claim
+  target: terms/bulletin.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bulletin -> terms/bulletin.md'
+  evidence_ref: *id344
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/nz-design-schools.md
+  source_type: term
+  target: claim/c-nz-design-schools
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-nz-design-schools -> terms/nz-design-schools.md'
+  evidence_ref: &id345
+    doc_id: 2026-world-design-history
+    source_span: 书内 p462
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-nz-design-schools
+  source_type: claim
+  target: terms/nz-design-schools.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-nz-design-schools -> terms/nz-design-schools.md'
+  evidence_ref: *id345
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/maori-craft.md
+  source_type: term
+  target: claim/c-maori-craft
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-maori-craft -> terms/maori-craft.md'
+  evidence_ref: &id346
+    doc_id: 2026-world-design-history
+    source_span: 书内 p459
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-maori-craft
+  source_type: claim
+  target: terms/maori-craft.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-maori-craft -> terms/maori-craft.md'
+  evidence_ref: *id346
   confidence: high
   relation_source: explicit
   bidirectional_required: false

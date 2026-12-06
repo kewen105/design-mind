@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 600
+total: 610
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1129,6 +1129,12 @@ index:
   title: 婆罗米文
   name_original: ''
   language_original: ''
+- slug: terms/bulletin
+  type: terms
+  name_en: '"The Bulletin and the white Australia"'
+  title: 《公报》与「白人的澳大利亚」
+  name_original: ''
+  language_original: ''
 - slug: terms/carolingian-minuscule
   type: terms
   name_en: '"Carolingian minuscule"'
@@ -1243,10 +1249,22 @@ index:
   title: 控制器选型
   name_original: ''
   language_original: ''
+- slug: terms/coolgardie-safe
+  type: terms
+  name_en: '"the Coolgardie safe"'
+  title: 库尔加迪保冷食柜
+  name_original: ''
+  language_original: ''
 - slug: terms/corporate-identity
   type: terms
   name_en: '"Corporate Identity"'
   title: 企业形象
+  name_original: ''
+  language_original: ''
+- slug: terms/cpr-tourism
+  type: terms
+  name_en: '"the CPR propaganda system"'
+  title: 加拿大太平洋铁路的宣传系统
   name_original: ''
   language_original: ''
 - slug: terms/craft-specialization
@@ -1915,6 +1933,12 @@ index:
   title: 罗伯麦的维也纳玻璃
   name_original: ''
   language_original: ''
+- slug: terms/lucien-henry
+  type: terms
+  name_en: '"Lucien Henry and a native ornamental vocabulary"'
+  title: 吕西安·亨利与本土植物装饰
+  name_original: ''
+  language_original: ''
 - slug: terms/lydian-coin
   type: terms
   name_en: '"Lydian coinage"'
@@ -1933,10 +1957,22 @@ index:
   title: 限度的管理
   name_original: ''
   language_original: ''
+- slug: terms/maori-craft
+  type: terms
+  name_en: '"Maori craft and the Treaty of Waitangi"'
+  title: 毛利工艺与《怀唐伊条约》
+  name_original: ''
+  language_original: ''
 - slug: terms/marketing-mix
   type: terms
   name_en: '"Marketing Mix"'
   title: 市场组合
+  name_original: ''
+  language_original: ''
+- slug: terms/massey-harris
+  type: terms
+  name_en: '"Massey-Harris and growth by acquisition"'
+  title: 梅西-哈里斯：并购代替研发
   name_original: ''
   language_original: ''
 - slug: terms/material-tactility
@@ -2075,6 +2111,12 @@ index:
   type: terms
   name_en: '"Normal Distribution of Body Dimensions"'
   title: 人体尺寸的正态分布
+  name_original: ''
+  language_original: ''
+- slug: terms/nz-design-schools
+  type: terms
+  name_en: '"why the art schools missed industry"'
+  title: 新西兰设计教育的三重错位
   name_original: ''
   language_original: ''
 - slug: terms/observation-method
@@ -2377,6 +2419,12 @@ index:
   title: 感觉评价法
   name_original: ''
   language_original: ''
+- slug: terms/settler-colony
+  type: terms
+  name_en: '"the settler colony and the place of design"'
+  title: 开拓型殖民地与设计的位置
+  name_original: ''
+  language_original: ''
 - slug: terms/shibumi
   type: terms
   name_en: '"Shibumi"'
@@ -2435,6 +2483,12 @@ index:
   type: terms
   name_en: Streamlined Design
   title: 流线型设计（Streamlined Design）
+  name_original: ''
+  language_original: ''
+- slug: terms/stripper-harvester
+  type: terms
+  name_en: '"the stripper harvester"'
+  title: 小麦剥离机与殖民地机械
   name_original: ''
   language_original: ''
 - slug: terms/styling
@@ -2681,6 +2735,12 @@ index:
   type: terms
   name_en: '"the Wiener Werkstätte and Gitterwerk"'
   title: 维也纳工作室与「格子架」
+  name_original: ''
+  language_original: ''
+- slug: terms/wolseley-shears
+  type: terms
+  name_en: '"Wolseley''s shearing machine"'
+  title: 沃尔斯利剪毛机：发明在殖民地，生产在英国
   name_original: ''
   language_original: ''
 - slug: terms/work-environment
