@@ -137,3 +137,20 @@
 | diwani-tughra | p151 | 151 | 37 | PASS |
 
 一致 10/10。
+
+## 第7章 文化的交汇 自审（书内 = PDF + 158）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| benin-guilds | p160 | 160 | 2 | PASS |
+| asipim-chair | p162 | 162 | 4 | PASS |
+| quipu | p164 | 164 | 6 | PASS |
+| cromberger-press | p167 | 167 | 9 | PASS |
+| birchbark-canoe | p168 | 168 | 10 | PASS |
+| axe-improvement | p171 | 171 | 13 | PASS |
+| indo-european-furniture | p176 | 176 | 18 | PASS |
+| guanmaoyi-chair | p179 | 179 | 21 | PASS |
+| sen-no-rikyu-tea-room | p181 | 181 | 23 | PASS |
+| hangul | p184 | 184 | 26 | PASS |
+
+一致 10/10。

@@ -8996,6 +8996,39 @@
       "hierarchy_scope_note": "主导航 A.1；日本民艺运动的类比线索归入 C.1.2。"
     },
     {
+      "id": "terms:asipim-chair",
+      "title": "阿桑特的埃斯皮孟座椅",
+      "name_en": "asipim stool",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "阿桑特",
+        "座椅",
+        "权力象征"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1481 年葡萄牙人把「肘椅」引入加纳，非洲人立刻视其为名望与权力的象征并大量仿造；这种改造自文艺复兴风格、饰黄铜钉与皮革的椅子，可能是阿桑特王国埃斯皮孟（asipim）座椅的雏形，其名同时含「坚固的构造」与「稳定的政权」两义。",
+      "path": "terms/asipim-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:automotive-styling",
       "title": "汽车款式设计",
       "name_en": "Automotive Styling",
@@ -9028,6 +9061,39 @@
         }
       ],
       "hierarchy_scope_note": "与「有计划废止制」构成一对：前者是分工，后者是该分工被制度化后的产物。"
+    },
+    {
+      "id": "terms:axe-improvement",
+      "title": "新英格兰的斧与长柄镰刀改良",
+      "name_en": "New England axe and scythe improvements",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "工具改良",
+        "殖民地",
+        "实用性"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "新英格兰移民没有另造独木舟与帐篷，而是持续改良带来的欧洲工具：短柄斧在斧刃与钝头两端加重以更顺手精确，加第二面刃省去磨斧时间，斧柄加长加弯；镰刀同样加长加弯，让人站得更直、收割更久。",
+      "path": "terms/axe-improvement.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:banausoi",
@@ -9161,6 +9227,72 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:benin-guilds",
+      "title": "贝宁王国的工匠行会",
+      "name_en": "guilds of Benin",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "贝宁",
+        "行会",
+        "宫廷工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "西非贝宁王国（今尼日利亚南部）的工匠被编入行会，住在宫殿东侧的专门区域，为奥巴（Oba）及其扈从制造工艺品；象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠与绣工使贝宁闻名于世。",
+      "path": "terms/benin-guilds.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:birchbark-canoe",
+      "title": "桦树皮独木舟",
+      "name_en": "birchbark canoe",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "北美土著",
+        "材料知识",
+        "独木舟"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "东北海岸土著发现桦树皮柔韧防水，用来盖房，也紧密包裹木质船架造独木舟，用根须缝合、树脂填缝；典型船长约 15 英尺（4.57 米）用于运货与渔猎，战用轻舟可达 100 英尺（30.48 米）、载 20 名桨手。",
+      "path": "terms/birchbark-canoe.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:book-of-kells",
@@ -9871,6 +10003,39 @@
         }
       ],
       "hierarchy_scope_note": "后现代建筑理论反对批量生产建筑的主要依据之一。"
+    },
+    {
+      "id": "terms:cromberger-press",
+      "title": "克伦伯格的墨西哥印刷厂",
+      "name_en": "Cromberger press in Mexico",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "印刷",
+        "殖民地",
+        "传教"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1538 年塞维利亚印刷商胡安·克伦伯格在墨西哥成立新大陆第一家印刷企业，与改名为胡安·帕布洛的佩奥利签约经营；1539 年末帕布洛抵墨，建「卡萨·德·胡安·克伦伯格」出版公司，次年印出第一部书《成人手艺指南》。",
+      "path": "terms/cromberger-press.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:cuneiform-script",
@@ -11213,6 +11378,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:guanmaoyi-chair",
+      "title": "明式官帽椅",
+      "name_en": "guanmaoyi (official's hat) chair",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "明式家具",
+        "文人美学",
+        "中国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "明清家具的代表作官帽椅因靠背上沿的水平横杆形似明代官员帽子的两翼而得名：水平木座、竖直椅脚、略弧靠背与扶手；另一种靠背改为圆形曲面。其设计关注线条与平面，传达质朴与拒绝浮华。",
+      "path": "terms/guanmaoyi-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:guidance-of-consumption-desire",
       "title": "对消费欲望的引导",
       "name_en": "guidance of consumption desire",
@@ -11481,6 +11679,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:hangul",
+      "title": "谚文（Hangul）",
+      "name_en": "hangul",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "朝鲜",
+        "文字设计",
+        "世宗"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "为提高民众识字率，世宗大王（1418–1450 在位）召集学者简化书写，1446 年推广「朝鲜语字母表书写符」谚文；与希腊、罗马字母不同，它不线性书写，而以字块集合成音节，其后进入大众文化，在妇女与通俗小说作者中使用更多。",
+      "path": "terms/hangul.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:hatchback",
@@ -12085,6 +12316,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:indo-european-furniture",
+      "title": "印欧混合家具",
+      "name_en": "Indo-European hybrid furniture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "印度",
+        "混合风格",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "欧洲商人带回本国家具原型让印度工匠仿制，由此出现印欧混合风格：莫卧儿风格吸收葡萄牙的嵌骨象牙乌木，科罗曼德海岸受荷兰影响，18 世纪后转向英国（齐本德尔、谢拉顿）；作者评价这类「混血」家具突出手工精细，而非创造力与形式优雅。",
+      "path": "terms/indo-european-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:industrial-design",
@@ -14294,6 +14558,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:quipu",
+      "title": "印加结绳记事（Quipu）",
+      "name_en": "quipu",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "印加",
+        "记录技术",
+        "结绳"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "印加人用美洲驼或羊驼毛、棉纱捻成彩色结绳记事：绳结数量代表事件数量，颜色可能承载非数值信息；有学者认为绳结还含语义信息。编织与解码由「结绳官」（Quipucamayocs）负责，他们记录经济产出并统计全国人口。",
+      "path": "terms/quipu.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:radical-design",
       "title": "激进设计",
       "name_en": "Radical Design",
@@ -14862,6 +15159,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:sen-no-rikyu-tea-room",
+      "title": "千利休的茶室",
+      "name_en": "Sen no Rikyu's tea room",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "茶道",
+        "日本",
+        "极简"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "16 世纪茶道大师千利休构想独立茶室：内有清洗茶具的房间，两个入口分主人与客人，门楣低到客人须弯腰进入以示谦恭；他弃中国茶具，造极简、不对称的器具，请制瓦师朝次郎烧乐烧茶碗。",
+      "path": "terms/sen-no-rikyu-tea-room.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:sensory-evaluation",
@@ -23130,6 +23460,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:asipim-chair",
+      "target": "terms:tallboy-chest",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:automotive-styling",
       "target": "terms:planned-obsolescence",
       "relation_type": "related_to",
@@ -23141,6 +23480,15 @@
     {
       "source": "terms:automotive-styling",
       "target": "terms:family-sedan",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:axe-improvement",
+      "target": "terms:ard-plough",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23186,6 +23534,24 @@
     {
       "source": "terms:bel-design",
       "target": "terms:radical-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:benin-guilds",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:birchbark-canoe",
+      "target": "terms:thule-igloo",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23447,6 +23813,15 @@
     {
       "source": "terms:critical-regionalism",
       "target": "terms:postmodern-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cromberger-press",
+      "target": "terms:gutenberg-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23886,6 +24261,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:guanmaoyi-chair",
+      "target": "terms:egyptian-folding-stool",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:guidance-of-consumption-desire",
       "target": "persons:kenya-hara",
       "relation_type": "introduced_by",
@@ -23996,6 +24380,15 @@
     {
       "source": "terms:handle-design-parameters",
       "target": "terms:hand-injury-avoidance",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:hangul",
+      "target": "terms:kana-syllabaries",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24302,6 +24695,15 @@
     {
       "source": "terms:inclusive-user-testing",
       "target": "terms:human-reliability",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:indo-european-furniture",
+      "target": "terms:asipim-chair",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -25191,6 +25593,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:quipu",
+      "target": "terms:cuneiform-script",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:radical-design",
       "target": "terms:pop-design",
       "relation_type": "contains",
@@ -25445,6 +25856,15 @@
     {
       "source": "terms:semantic-differential",
       "target": "terms:sensory-evaluation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sen-no-rikyu-tea-room",
+      "target": "terms:iznik-tiles",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28095,6 +28515,19 @@
         "path": "topics/c3-7-renaissance-and-ottoman.md"
       },
       {
+        "id": "c3-8-cross-cultural-encounters",
+        "code": "c3-8-cross-cultural-encounters",
+        "title": "文化的交汇：殖民贸易、混合风格与文字移植",
+        "name_en": "Cross-Cultural Encounters: Colonial Trade, Hybrid Styles and Transplanted Scripts",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-8-cross-cultural-encounters.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -28255,31 +28688,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 557,
-    "total_links": 945,
-    "relation_index_total": 3046,
-    "skipped_non_unit_relations": 2101,
+    "total_nodes": 567,
+    "total_links": 955,
+    "relation_index_total": 3086,
+    "skipped_non_unit_relations": 2131,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 235,
+      "term": 245,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 557,
-      "dimension_assigned": 557,
-      "theme_assigned": 557,
-      "topic_assigned": 557
+      "domain_assigned": 567,
+      "dimension_assigned": 567,
+      "theme_assigned": 567,
+      "topic_assigned": 567
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 43
+      "topics": 44
     }
   }
 }

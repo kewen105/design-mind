@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 531
+total: 541
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1003,10 +1003,22 @@ index:
   title: 工艺美术运动（Arts and Crafts Movement）
   name_original: ''
   language_original: ''
+- slug: terms/asipim-chair
+  type: terms
+  name_en: '"asipim stool"'
+  title: 阿桑特的埃斯皮孟座椅
+  name_original: ''
+  language_original: ''
 - slug: terms/automotive-styling
   type: terms
   name_en: '"Automotive Styling"'
   title: 汽车款式设计
+  name_original: ''
+  language_original: ''
+- slug: terms/axe-improvement
+  type: terms
+  name_en: '"New England axe and scythe improvements"'
+  title: 新英格兰的斧与长柄镰刀改良
   name_original: ''
   language_original: ''
 - slug: terms/banausoi
@@ -1031,6 +1043,18 @@ index:
   type: terms
   name_en: '"Bel Design"'
   title: 美丽设计
+  name_original: ''
+  language_original: ''
+- slug: terms/benin-guilds
+  type: terms
+  name_en: '"guilds of Benin"'
+  title: 贝宁王国的工匠行会
+  name_original: ''
+  language_original: ''
+- slug: terms/birchbark-canoe
+  type: terms
+  name_en: '"birchbark canoe"'
+  title: 桦树皮独木舟
   name_original: ''
   language_original: ''
 - slug: terms/book-of-kells
@@ -1157,6 +1181,12 @@ index:
   type: terms
   name_en: '"Critical Regionalism"'
   title: 批判性地域主义
+  name_original: ''
+  language_original: ''
+- slug: terms/cromberger-press
+  type: terms
+  name_en: '"Cromberger press in Mexico"'
+  title: 克伦伯格的墨西哥印刷厂
   name_original: ''
   language_original: ''
 - slug: terms/cuneiform-script
@@ -1399,6 +1429,12 @@ index:
   title: 握力与捏握力
   name_original: ''
   language_original: ''
+- slug: terms/guanmaoyi-chair
+  type: terms
+  name_en: '"guanmaoyi (official''s hat) chair"'
+  title: 明式官帽椅
+  name_original: ''
+  language_original: ''
 - slug: terms/guidance-of-consumption-desire
   type: terms
   name_en: '"guidance of consumption desire"'
@@ -1445,6 +1481,12 @@ index:
   type: terms
   name_en: '"Handle Design Parameters"'
   title: 手柄设计参数
+  name_original: ''
+  language_original: ''
+- slug: terms/hangul
+  type: terms
+  name_en: '"hangul"'
+  title: 谚文（Hangul）
   name_original: ''
   language_original: ''
 - slug: terms/hatchback
@@ -1553,6 +1595,12 @@ index:
   type: terms
   name_en: '"Inclusive User Testing"'
   title: 弱势使用者测试
+  name_original: ''
+  language_original: ''
+- slug: terms/indo-european-furniture
+  type: terms
+  name_en: '"Indo-European hybrid furniture"'
+  title: 印欧混合家具
   name_original: ''
   language_original: ''
 - slug: terms/industrial-design
@@ -1945,6 +1993,12 @@ index:
   title: 按钮尺寸与间距
   name_original: ''
   language_original: ''
+- slug: terms/quipu
+  type: terms
+  name_en: '"quipu"'
+  title: 印加结绳记事（Quipu）
+  name_original: ''
+  language_original: ''
 - slug: terms/radical-design
   type: terms
   name_en: '"Radical Design"'
@@ -2045,6 +2099,12 @@ index:
   type: terms
   name_en: '"Semantic Differential Technique"'
   title: 语意差异法
+  name_original: ''
+  language_original: ''
+- slug: terms/sen-no-rikyu-tea-room
+  type: terms
+  name_en: '"Sen no Rikyu''s tea room"'
+  title: 千利休的茶室
   name_original: ''
   language_original: ''
 - slug: terms/sensory-evaluation

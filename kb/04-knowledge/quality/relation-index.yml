@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3046
-# sources: {'inferred_by_rule': 1102, 'explicit': 1944}
+# total: 3086
+# sources: {'inferred_by_rule': 1112, 'explicit': 1974}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13230,6 +13230,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/asipim-chair.md
+  source_type: term
+  target: terms/tallboy-chest.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 家具作为身份标识的两条路径
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-asipim-chair
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/asipim-chair.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/automotive-styling.md
   source_type: term
   target: terms/planned-obsolescence.md
@@ -13276,6 +13301,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/axe-improvement.md
+  source_type: term
+  target: terms/ard-plough.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 农具效率的渐进改良
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-axe-improvement
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/axe-improvement.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -13434,6 +13484,56 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/benin-guilds.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 跨大陆的宫廷行会组织：欧洲与贝宁
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-benin-guilds
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/benin-guilds.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/birchbark-canoe.md
+  source_type: term
+  target: terms/thule-igloo.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 本土材料知识：蒙皮与砌块
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-birchbark-canoe
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/birchbark-canoe.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -14126,6 +14226,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cromberger-press.md
+  source_type: term
+  target: terms/gutenberg-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 印刷术的跨大西洋移植
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cromberger-press
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cromberger-press.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -15572,6 +15697,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/guanmaoyi-chair.md
+  source_type: term
+  target: terms/egyptian-folding-stool.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 坐具与身份：从折叠凳到官帽椅
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-guanmaoyi-chair
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guanmaoyi-chair.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/guidance-of-consumption-desire.md
   source_type: term
   target: persons/kenya-hara.md
@@ -15818,6 +15968,31 @@
   claim_id: c-d3-handle-dimensions
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hangul.md
+  source_type: term
+  target: terms/kana-syllabaries.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 文字简化的东亚两例：假名与谚文
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-hangul
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hangul.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/hatchback.md
@@ -16622,6 +16797,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/indo-european-furniture.md
+  source_type: term
+  target: terms/asipim-chair.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 外来原型＋本地工艺的两种结果
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-indo-european-furniture
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/indo-european-furniture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19131,6 +19331,31 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/quipu.md
+  source_type: term
+  target: terms/cuneiform-script.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 记录技术的谱系：泥板 → 结绳
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-quipu
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/quipu.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/radical-design.md
   source_type: term
   target: terms/pop-design.md
@@ -19821,6 +20046,31 @@
   claim_id: c-d3-sd-requires-form-mapping
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sen-no-rikyu-tea-room.md
+  source_type: term
+  target: terms/iznik-tiles.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 仪式空间中的器物与装饰
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-sen-no-rikyu-tea-room
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sen-no-rikyu-tea-room.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/sensory-evaluation.md
@@ -36432,6 +36682,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-diwani-tughra -> terms/diwani-tughra.md'
   evidence_ref: *id268
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/benin-guilds.md
+  source_type: term
+  target: claim/c-benin-guilds
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-benin-guilds -> terms/benin-guilds.md'
+  evidence_ref: &id269
+    doc_id: 2026-world-design-history
+    source_span: 书内 p160
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-benin-guilds
+  source_type: claim
+  target: terms/benin-guilds.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-benin-guilds -> terms/benin-guilds.md'
+  evidence_ref: *id269
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/asipim-chair.md
+  source_type: term
+  target: claim/c-asipim-chair
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-asipim-chair -> terms/asipim-chair.md'
+  evidence_ref: &id270
+    doc_id: 2026-world-design-history
+    source_span: 书内 p162
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-asipim-chair
+  source_type: claim
+  target: terms/asipim-chair.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-asipim-chair -> terms/asipim-chair.md'
+  evidence_ref: *id270
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/quipu.md
+  source_type: term
+  target: claim/c-quipu
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-quipu -> terms/quipu.md'
+  evidence_ref: &id271
+    doc_id: 2026-world-design-history
+    source_span: 书内 p164
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-quipu
+  source_type: claim
+  target: terms/quipu.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-quipu -> terms/quipu.md'
+  evidence_ref: *id271
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cromberger-press.md
+  source_type: term
+  target: claim/c-cromberger-press
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cromberger-press -> terms/cromberger-press.md'
+  evidence_ref: &id272
+    doc_id: 2026-world-design-history
+    source_span: 书内 p167
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cromberger-press
+  source_type: claim
+  target: terms/cromberger-press.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cromberger-press -> terms/cromberger-press.md'
+  evidence_ref: *id272
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/birchbark-canoe.md
+  source_type: term
+  target: claim/c-birchbark-canoe
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-birchbark-canoe -> terms/birchbark-canoe.md'
+  evidence_ref: &id273
+    doc_id: 2026-world-design-history
+    source_span: 书内 p168
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-birchbark-canoe
+  source_type: claim
+  target: terms/birchbark-canoe.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-birchbark-canoe -> terms/birchbark-canoe.md'
+  evidence_ref: *id273
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/axe-improvement.md
+  source_type: term
+  target: claim/c-axe-improvement
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-axe-improvement -> terms/axe-improvement.md'
+  evidence_ref: &id274
+    doc_id: 2026-world-design-history
+    source_span: 书内 p171
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-axe-improvement
+  source_type: claim
+  target: terms/axe-improvement.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-axe-improvement -> terms/axe-improvement.md'
+  evidence_ref: *id274
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/indo-european-furniture.md
+  source_type: term
+  target: claim/c-indo-european-furniture
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-indo-european-furniture -> terms/indo-european-furniture.md'
+  evidence_ref: &id275
+    doc_id: 2026-world-design-history
+    source_span: 书内 p176
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-indo-european-furniture
+  source_type: claim
+  target: terms/indo-european-furniture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-indo-european-furniture -> terms/indo-european-furniture.md'
+  evidence_ref: *id275
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guanmaoyi-chair.md
+  source_type: term
+  target: claim/c-guanmaoyi-chair
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-guanmaoyi-chair -> terms/guanmaoyi-chair.md'
+  evidence_ref: &id276
+    doc_id: 2026-world-design-history
+    source_span: 书内 p179
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-guanmaoyi-chair
+  source_type: claim
+  target: terms/guanmaoyi-chair.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-guanmaoyi-chair -> terms/guanmaoyi-chair.md'
+  evidence_ref: *id276
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sen-no-rikyu-tea-room.md
+  source_type: term
+  target: claim/c-sen-no-rikyu-tea-room
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-sen-no-rikyu-tea-room -> terms/sen-no-rikyu-tea-room.md'
+  evidence_ref: &id277
+    doc_id: 2026-world-design-history
+    source_span: 书内 p181
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-sen-no-rikyu-tea-room
+  source_type: claim
+  target: terms/sen-no-rikyu-tea-room.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-sen-no-rikyu-tea-room -> terms/sen-no-rikyu-tea-room.md'
+  evidence_ref: *id277
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hangul.md
+  source_type: term
+  target: claim/c-hangul
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-hangul -> terms/hangul.md'
+  evidence_ref: &id278
+    doc_id: 2026-world-design-history
+    source_span: 书内 p184
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-hangul
+  source_type: claim
+  target: terms/hangul.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-hangul -> terms/hangul.md'
+  evidence_ref: *id278
   confidence: high
   relation_source: explicit
   bidirectional_required: false

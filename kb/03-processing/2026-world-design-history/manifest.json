@@ -6,10 +6,10 @@
   "source_assets": [
     {
       "path": "02-sources/2026-world-design-history/reading-notes.md",
-      "sha256": "sha256:38d1856c5464722e545dba45ef6c937107e69c1ad97c491706f0e0ca1a40b8fd"
+      "sha256": "sha256:49628d0bb2e6d97f48f063c44ce5e789ff5d017225fb459e89d198f5a5222da2"
     }
   ],
-  "input_fingerprint": "sha256:c54f059bdaefc632f6d92c3db52530fb379296468d689ffb2719bef252669499",
+  "input_fingerprint": "sha256:eca45451bc1cdc97f014d0a51f6ef9a4b3bc01b68b0e838159173d95fcb1b660",
   "processing_scope": {
     "mode": "full_asset",
     "assets": [
@@ -17,33 +17,33 @@
     ]
   },
   "coverage": {
-    "source_blocks_total": 43,
-    "source_blocks_reviewed": 43,
+    "source_blocks_total": 51,
+    "source_blocks_reviewed": 51,
     "unread_blocks": 0,
     "blocks_without_candidate_review": 0,
     "scope_assets_total": 1,
     "scope_assets_reviewed": 1,
-    "scope_lines_total": 130,
-    "scope_lines_reviewed": 130
+    "scope_lines_total": 146,
+    "scope_lines_reviewed": 146
   },
   "counts": {
-    "semantic_units": 36,
-    "candidates": 60
+    "semantic_units": 44,
+    "candidates": 70
   },
   "semantic_acceptance": {
     "reread_status": "accepted_with_findings",
     "reviewer_kind": "agent",
     "reviewer_id": "MainAgent",
     "reviewed_at": "2026-12-06",
-    "source_version": "sha256:c54f059bdaefc632f6d92c3db52530fb379296468d689ffb2719bef252669499",
+    "source_version": "sha256:eca45451bc1cdc97f014d0a51f6ef9a4b3bc01b68b0e838159173d95fcb1b660",
     "omission_count": 2,
-    "acceptance_boundary": "主编序、作者序、总论、第 1–4 章（书内 p010–p092）逐页读过；40 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10、第4章 10/10、第5章 10/10、第6章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单未逐条入笔记。"
+    "acceptance_boundary": "主编序、作者序、总论、第 1–4 章（书内 p010–p092）逐页读过；40 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10、第4章 10/10、第5章 10/10、第6章 10/10、第7章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节未逐条入笔记。"
   },
   "output_hashes": {
-    "source-map.jsonl": "sha256:0c9ab573c364929fdd2084bde0b16032e14e6d360796b3dc27a48c9df7516ca9",
-    "semantic-units.jsonl": "sha256:758dd8e206a19de71b16ed5c1c6d7fbbbe5086962682ca0817a59f5b2713894f",
-    "candidate-ledger.jsonl": "sha256:e321203bc1ada056934fa36b08b89923e9cea4e6cbf93ad350e6f22bb2bdfabb",
-    "summary.md": "sha256:14ed31435fa409a594d47b289b9fbca5cf78400fc75ddb6da5868c07577f8a32"
+    "source-map.jsonl": "sha256:2c059f0fb8204329d5a2874d79dd5d1e43ddca819cdf4fd96fc059a5c93b6d74",
+    "semantic-units.jsonl": "sha256:c50944b5f361da0952397840e241c5563512d32b7233888b8abe06a48efbcef4",
+    "candidate-ledger.jsonl": "sha256:877952fb55bb8fbdfce4dd126047fe817fcb4a2ac8f34ca44c87663186b8e84d",
+    "summary.md": "sha256:f79cdce1455257a1d37ffce6155aac4f229583479e74f6bc7ce53a91974f3a7f"
   },
   "created_at": "2026-12-06",
   "updated_at": "2026-12-06"

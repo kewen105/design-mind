@@ -1,4 +1,4 @@
-# total: 268
+# total: 278
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -4029,6 +4029,156 @@
     - "04-knowledge/units/terms/diwani-tughra.md"
   attachment: topic
   topic_ref: "c3-7-renaissance-and-ottoman.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-benin-guilds
+  claim_type: factual_claim
+  statement_zh: "贝宁把各类工匠编入宫殿东侧的行会，为奥巴生产且产品归王室，技艺世袭并配学徒制，宗教用品须授权制造。"
+  statement_en: "Benin's palace-side guilds produced for the Oba, with hereditary and apprentice training."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p160"
+  supported_by:
+    - "04-knowledge/units/terms/benin-guilds.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-asipim-chair
+  claim_type: interpretive_claim
+  statement_zh: "葡萄牙肘椅 1481 年入加纳后成为权力象征，演化出阿桑特埃斯皮孟座椅，其名兼指结构稳固与政权稳固。"
+  statement_en: "The Portuguese elbow chair became a West African status symbol and the asipim prototype."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p162"
+  supported_by:
+    - "04-knowledge/units/terms/asipim-chair.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-quipu
+  claim_type: factual_claim
+  statement_zh: "印加以彩色结绳记事，结数表数量、颜色承载其他信息，由结绳官管理；其被销毁源于宗教关联而非低效。"
+  statement_en: "Inca quipu encoded quantity and colour-coded data, kept by quipucamayocs, destroyed for religious reasons."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p164"
+  supported_by:
+    - "04-knowledge/units/terms/quipu.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cromberger-press
+  claim_type: factual_claim
+  statement_zh: "克伦伯格 1538 年在墨西哥城建新大陆第一家印刷厂，1540 年出《成人手艺指南》，早期以宗教读物为主。"
+  statement_en: "Cromberger's 1538 Mexico City press was the first in the Americas, printing religious texts."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p167"
+  supported_by:
+    - "04-knowledge/units/terms/cromberger-press.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-birchbark-canoe
+  claim_type: factual_claim
+  statement_zh: "北美东北部土著以桦树皮蒙木架、根须缝合、树脂填缝造独木舟，15 英尺至 100 英尺不等，后被改成帆布与铝制独木舟。"
+  statement_en: "Birchbark canoes from 15 to 100 feet were later adapted into canvas and aluminium canoes."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p168"
+  supported_by:
+    - "04-knowledge/units/terms/birchbark-canoe.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-axe-improvement
+  claim_type: interpretive_claim
+  statement_zh: "新英格兰移民持续改良斧与镰刀以提升效率，改良者是普通人，判据是功能与易用而非装饰。"
+  statement_en: "New England settlers improved axes and scythes for function rather than ornament."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p171"
+  supported_by:
+    - "04-knowledge/units/terms/axe-improvement.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-indo-european-furniture
+  claim_type: interpretive_claim
+  statement_zh: "印欧混合家具由欧洲原型与印度工艺合成，长于手工与材料，短于形式创造，宫廷工坊不利新设计与流水线。"
+  statement_en: "Indo-European hybrid furniture excelled in craft but not invention, under a court workshop system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p176"
+  supported_by:
+    - "04-knowledge/units/terms/indo-european-furniture.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-guanmaoyi-chair
+  claim_type: interpretive_claim
+  statement_zh: "明式官帽椅体现文人简约美学，注重线条与平面；清宫家具工坊由内务府管理，职能类似哥白林厂。"
+  statement_en: "The guanmaoyi chair embodies literati plainness; Qing palace workshops resembled the Gobelins."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p179"
+  supported_by:
+    - "04-knowledge/units/terms/guanmaoyi-chair.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sen-no-rikyu-tea-room
+  claim_type: interpretive_claim
+  statement_zh: "千利休以低门楣、双入口与不对称乐烧碗，把谦恭与反完美主义写成茶室的空间与器物规则。"
+  statement_en: "Sen no Rikyu's tea room encoded humility and anti-perfectionism in space and vessels."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p181"
+  supported_by:
+    - "04-knowledge/units/terms/sen-no-rikyu-tea-room.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hangul
+  claim_type: factual_claim
+  statement_zh: "世宗 1446 年推广谚文，以字块组合音节，动机是识字率，先在妇女与通俗读者中流行。"
+  statement_en: "Sejong promulgated hangul in 1446 with syllabic blocks to raise literacy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p184"
+  supported_by:
+    - "04-knowledge/units/terms/hangul.md"
+  attachment: topic
+  topic_ref: "c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
