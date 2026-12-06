@@ -9325,6 +9325,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:beecher-stove",
+      "title": "铸铁厨灶与《美国妇女的家》",
+      "name_en": "the cast-iron stove and Beecher's home",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "炉灶",
+        "家务",
+        "效率"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "居家度日的技术转变围绕铸铁厨灶展开：它取代壁炉，既能烧柴又能烧炭，灶顶开火眼可架锅，烤炉可烤面包与肉类。历史学家柯旺认为，铸铁厨灶是第一种规模化生产的民用产品；但它并未省力，反而提高了家人对饭菜质量的期待，用餐次数增加。",
+      "path": "terms/beecher-stove.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:behavior-pattern-analysis",
       "title": "行为方式分析",
       "name_en": "Behaviour Pattern Analysis",
@@ -9584,6 +9617,39 @@
       "topic_memberships": [
         {
           "topic": "c3-9-industrial-revolution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bradley-poster",
+      "title": "布拉德利：字体与图像等重",
+      "name_en": "Will Bradley and the American poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "布拉德利",
+        "海报",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "布拉德利是自学成才的绘图师，早年在印刷业受训，后来为《尹兰德印刷》设计封面：1894 至 1896 年间共 12 套，其中 1894 年 12 月一幅把比亚兹莱式的女性与一窄行粗重文字结合，字体启示一半来自女性面孔、一半来自德国黑体；美国铸字厂随即买下字体专利，以「布拉德利体」发行。",
+      "path": "terms/bradley-poster.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
           "role": "term_anchor"
         }
       ],
@@ -13806,6 +13872,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:kodak-brownie",
+      "title": "柯达与布朗尼：把相机做成服务",
+      "name_en": "Kodak, Brownie and the service camera",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "柯达",
+        "布朗尼",
+        "服务设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伊士曼创造了使用胶卷而非干片的大众相机。他与相机制造商沃克合作，先做胶卷盒替代干片盒，再开发出比电影胶片更耐久的特制纸胶卷，并为 1888 年上市的相机取名「柯达」。最初消费者买装有一百张底片的胶卷，拍完把整机寄回工厂，工厂卸卷、冲洗、再装新卷。",
+      "path": "terms/kodak-brownie.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:krupp-cannon",
       "title": "克虏伯的钢炮与无缝车轮",
       "name_en": "Krupp's steel cannon and seamless wheel",
@@ -14235,6 +14334,39 @@
       "topic_memberships": [
         {
           "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mergenthaler-linotype",
+      "title": "整行铸排机与《世纪词典》",
+      "name_en": "the Linotype and the Century Dictionary",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "铸排机",
+        "排印",
+        "信息图形"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马金撒勒 1886 年发明整行铸排机，以机器排字取代手工排字，使印刷工序大幅提速：他把铜制铸模与快干金属合金贴合，用打字机式键盘激活铸模排字，操作员一次排一整行。英国人蓝斯顿 1885 年获专利的自动铸字机效率略低，但能排单个字符，更适合含数学公式与化学式的复杂版面。",
+      "path": "terms/mergenthaler-linotype.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
           "role": "term_anchor"
         }
       ],
@@ -15909,6 +16041,39 @@
       "hierarchy_scope_note": "第二章范围内的条目，不越出书中叙述。"
     },
     {
+      "id": "terms:rogers-centaur",
+      "title": "布鲁斯·罗杰斯与杉多尔体",
+      "name_en": "Bruce Rogers and the Centaur type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗杰斯",
+        "字体",
+        "书籍设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "罗杰斯在波士顿为鲍尔斯的《现代艺术》做兼职版式设计，此前已见过凯姆斯克特印刷所的书，这完全改变了他对书籍设计的观念：书不能单纯靠美化，一本书是一个有机体，由纸张、字体、装饰、布局共同构成。1896 年他进入河畔印刷所，专攻有限版次。",
+      "path": "terms/rogers-centaur.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:romain-du-roi",
       "title": "皇家罗马字体",
       "name_en": "Romain du roi",
@@ -16544,6 +16709,72 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:sholes-remington-qwerty",
+      "title": "肖尔斯-雷明顿打字机与 QWERTY",
+      "name_en": "the Sholes-Remington typewriter and QWERTY",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "打字机",
+        "键盘",
+        "界面"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "第一架批量生产的打字机 1868 年获得专利，由肖尔斯与两位合伙人开发。它类似小型印刷机，由蘸墨的雕版字符击打纸面留下印记；打印杆由金属线与键盘相连，打字员敲键启动，还需操作回车机制进纸回位。最初的肖尔斯打字机只有大写字母。",
+      "path": "terms/sholes-remington-qwerty.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:singer-sewing-machine",
+      "title": "辛格缝纫机与家用机械的市场化",
+      "name_en": "Singer and the domestication of the machine",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "缝纫机",
+        "销售系统",
+        "分期付款"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "豪 1846 年获得专利的缝纫机同样带来双重期待：改善妇女生活，同时抬高居家生产的期望值。美国最早制造的缝纫机主要面向工业用途，随成本下降才打开家用市场；1850 年代惠勒-威尔森锁定家用，辛格随后成为首屈一指的生产商。早期设计只是机械加木质支架，后来的样本完全像一件家具：机械置于木桌之上，踏板两边都有抽屉。",
+      "path": "terms/singer-sewing-machine.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:skeleton-infill",
       "title": "骨架与室内空间（Skeleton / Infill）",
       "name_en": "Skeleton / Infill",
@@ -16676,6 +16907,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:stickley-craftsman",
+      "title": "斯蒂克利与「布道」家具",
+      "name_en": "Stickley and Mission furniture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斯蒂克利",
+        "布道风格",
+        "中产市场"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "斯蒂克利不像特里格斯那样激进，但同样把设计视为有社会责任的活动：他试图修正工艺美术的工坊理念，使其适应中产阶级市场的家具生产。1901 年自英国与欧陆回国后，他重建锡拉丘兹的公司，先叫「联合工艺」，很快改名「手艺人工坊」，声称要「推广莫里斯所建立的原则，无论是在艺术层面上，还是在社会主义层面上」。",
+      "path": "terms/stickley-craftsman.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:stone-tool-five-modes",
@@ -17651,6 +17915,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:vertical-integration",
+      "title": "垂直一体化与产品服务体系",
+      "name_en": "vertical integration and product service",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "垂直一体化",
+        "产品服务",
+        "企业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "内战结束到 20 世纪初，美国成为世界制造大国。驱动力包括技术革新提速、劳动力供给扩大、中产阶级兴起与全国市场成长，尤其是一种新型企业家：把生产单件或单一批次货品的工厂，改造成同时管理成百上千种产品的大型企业集团。它们实行垂直一体化，掌管从原材料购买到产品直销的全部环节。",
+      "path": "terms/vertical-integration.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:victorian-style",
       "title": "维多利亚风格",
       "name_en": "Victorian Style",
@@ -18247,6 +18544,39 @@
         }
       ],
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
+    },
+    {
+      "id": "terms:wright-machine-arts-crafts",
+      "title": "赖特《机器的工艺美术》",
+      "name_en": "Wright's 'The Art and Craft of the Machine",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "赖特",
+        "机器",
+        "现代美学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1901 年 3 月 6 日，赖特在霍尔馆对芝加哥工艺美术运动社团作题为「机器的工艺美术」的演讲。他并不关心机器的使用本身，而关心它常引起的家具品质下降；论点是：机器如果用得好，也可以创造出极具审美品质的东西。",
+      "path": "terms/wright-machine-arts-crafts.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:write-ball",
@@ -25171,6 +25501,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:beecher-stove",
+      "target": "terms:five-designer-types",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:behavior-pattern-analysis",
       "target": "terms:human-factors",
       "relation_type": "related_to",
@@ -25245,6 +25584,15 @@
     {
       "source": "terms:boulton-ormolu",
       "target": "terms:colbert-manufacture",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bradley-poster",
+      "target": "terms:beardsley-salome",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -26755,6 +27103,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:kodak-brownie",
+      "target": "terms:illustrated-london-news",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:krupp-cannon",
       "target": "terms:american-system",
       "relation_type": "related_to",
@@ -26901,6 +27258,15 @@
     {
       "source": "terms:mechanical-clock",
       "target": "terms:roman-water-mill",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mergenthaler-linotype",
+      "target": "terms:kelmscott-golden",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27682,6 +28048,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:rogers-centaur",
+      "target": "terms:roman-type-jenson",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:romain-du-roi",
       "target": "terms:ibn-muqlah-proportioned-script",
       "relation_type": "related_to",
@@ -27880,6 +28255,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sholes-remington-qwerty",
+      "target": "terms:write-ball",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:singer-sewing-machine",
+      "target": "terms:sussex-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:song-paper-money",
       "target": "terms:lydian-coin",
       "relation_type": "related_to",
@@ -27918,6 +28311,15 @@
     {
       "source": "terms:static-anthropometry",
       "target": "terms:functional-dimensions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:stickley-craftsman",
+      "target": "terms:morris-company",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28339,6 +28741,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:vertical-integration",
+      "target": "terms:american-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:vienna-secession",
       "target": "terms:art-nouveau",
       "relation_type": "part_of",
@@ -28485,6 +28896,15 @@
     {
       "source": "terms:world-design-history-scope",
       "target": "terms:design-lowercase-uppercase",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wright-machine-arts-crafts",
+      "target": "terms:ruskin-gothic-labour",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30542,6 +30962,19 @@
         "path": "topics/c3-13-art-nouveau.md"
       },
       {
+        "id": "c3-14-american-industry",
+        "code": "c3-14-american-industry",
+        "title": "美国：垂直一体化与「好设计就是好生意」",
+        "name_en": "America: Vertical Integration and Design as Business",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-14-american-industry.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -30806,31 +31239,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 616,
-    "total_links": 1004,
-    "relation_index_total": 3280,
-    "skipped_non_unit_relations": 2276,
+    "total_nodes": 626,
+    "total_links": 1014,
+    "relation_index_total": 3320,
+    "skipped_non_unit_relations": 2306,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 294,
+      "term": 304,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 616,
-      "dimension_assigned": 616,
-      "theme_assigned": 616,
-      "topic_assigned": 616
+      "domain_assigned": 626,
+      "dimension_assigned": 626,
+      "theme_assigned": 626,
+      "topic_assigned": 626
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 49
+      "topics": 50
     }
   }
 }

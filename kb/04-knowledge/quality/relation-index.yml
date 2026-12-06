@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3280
-# sources: {'inferred_by_rule': 1160, 'explicit': 2120}
+# total: 3320
+# sources: {'inferred_by_rule': 1170, 'explicit': 2150}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13527,6 +13527,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/beecher-stove.md
+  source_type: term
+  target: terms/five-designer-types.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 家用设备设计中的职业缺位
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-beecher-stove
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/beecher-stove.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/behavior-pattern-analysis.md
   source_type: term
   target: terms/human-factors.md
@@ -13753,6 +13778,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/boulton-ormolu.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bradley-poster.md
+  source_type: term
+  target: terms/beardsley-salome.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 黑块与线条的美国变体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bradley-poster
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bradley-poster.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -18103,6 +18153,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/kodak-brownie.md
+  source_type: term
+  target: terms/illustrated-london-news.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 图像的大众化与消费
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kodak-brownie
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kodak-brownie.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/krupp-cannon.md
   source_type: term
   target: terms/american-system.md
@@ -18507,6 +18582,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/mechanical-clock.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mergenthaler-linotype.md
+  source_type: term
+  target: terms/kelmscott-golden.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 机械排字与手工艺印刷的对峙
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mergenthaler-linotype
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mergenthaler-linotype.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -20557,6 +20657,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/rogers-centaur.md
+  source_type: term
+  target: terms/roman-type-jenson.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 詹森体的两百年回响
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rogers-centaur
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rogers-centaur.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/romain-du-roi.md
   source_type: term
   target: terms/ibn-muqlah-proportioned-script.md
@@ -21129,6 +21254,56 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/sholes-remington-qwerty.md
+  source_type: term
+  target: terms/write-ball.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 打字机的两条谱系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-sholes-remington-qwerty
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sholes-remington-qwerty.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/singer-sewing-machine.md
+  source_type: term
+  target: terms/sussex-chair.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 面向家庭的批量产品
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-singer-sewing-machine
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/singer-sewing-machine.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/skeleton-infill.md
   source_type: term
   target: structure/themes/d1-guidance-of-consumption.md
@@ -21230,6 +21405,31 @@
   claim_id: c-d3-static-vs-functional
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stickley-craftsman.md
+  source_type: term
+  target: terms/morris-company.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 莫里斯原则的美国改写
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-stickley-craftsman
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stickley-craftsman.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/stone-tool-five-modes.md
@@ -22327,6 +22527,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/vertical-integration.md
+  source_type: term
+  target: terms/american-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 从可互换零件到垂直一体化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vertical-integration
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vertical-integration.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/victorian-style.md
   source_type: term
   target: structure/themes/c1-movements-lineage.md
@@ -22869,6 +23094,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wright-machine-arts-crafts.md
+  source_type: term
+  target: terms/ruskin-gothic-labour.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 对机器态度的正面反转
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wright-machine-arts-crafts
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wright-machine-arts-crafts.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -39418,6 +39668,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-tiffany-favrile -> terms/tiffany-favrile.md'
   evidence_ref: *id326
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vertical-integration.md
+  source_type: term
+  target: claim/c-vertical-integration
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vertical-integration -> terms/vertical-integration.md'
+  evidence_ref: &id327
+    doc_id: 2026-world-design-history
+    source_span: 书内 p396
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vertical-integration
+  source_type: claim
+  target: terms/vertical-integration.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vertical-integration -> terms/vertical-integration.md'
+  evidence_ref: *id327
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/beecher-stove.md
+  source_type: term
+  target: claim/c-beecher-stove
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-beecher-stove -> terms/beecher-stove.md'
+  evidence_ref: &id328
+    doc_id: 2026-world-design-history
+    source_span: 书内 p401
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-beecher-stove
+  source_type: claim
+  target: terms/beecher-stove.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-beecher-stove -> terms/beecher-stove.md'
+  evidence_ref: *id328
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/singer-sewing-machine.md
+  source_type: term
+  target: claim/c-singer-sewing-machine
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-singer-sewing-machine -> terms/singer-sewing-machine.md'
+  evidence_ref: &id329
+    doc_id: 2026-world-design-history
+    source_span: 书内 p402
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-singer-sewing-machine
+  source_type: claim
+  target: terms/singer-sewing-machine.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-singer-sewing-machine -> terms/singer-sewing-machine.md'
+  evidence_ref: *id329
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sholes-remington-qwerty.md
+  source_type: term
+  target: claim/c-sholes-remington-qwerty
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-sholes-remington-qwerty -> terms/sholes-remington-qwerty.md'
+  evidence_ref: &id330
+    doc_id: 2026-world-design-history
+    source_span: 书内 p403
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-sholes-remington-qwerty
+  source_type: claim
+  target: terms/sholes-remington-qwerty.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-sholes-remington-qwerty -> terms/sholes-remington-qwerty.md'
+  evidence_ref: *id330
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kodak-brownie.md
+  source_type: term
+  target: claim/c-kodak-brownie
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kodak-brownie -> terms/kodak-brownie.md'
+  evidence_ref: &id331
+    doc_id: 2026-world-design-history
+    source_span: 书内 p398
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kodak-brownie
+  source_type: claim
+  target: terms/kodak-brownie.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kodak-brownie -> terms/kodak-brownie.md'
+  evidence_ref: *id331
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/stickley-craftsman.md
+  source_type: term
+  target: claim/c-stickley-craftsman
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-stickley-craftsman -> terms/stickley-craftsman.md'
+  evidence_ref: &id332
+    doc_id: 2026-world-design-history
+    source_span: 书内 p392
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-stickley-craftsman
+  source_type: claim
+  target: terms/stickley-craftsman.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-stickley-craftsman -> terms/stickley-craftsman.md'
+  evidence_ref: *id332
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wright-machine-arts-crafts.md
+  source_type: term
+  target: claim/c-wright-machine-arts-crafts
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-wright-machine-arts-crafts -> terms/wright-machine-arts-crafts.md'
+  evidence_ref: &id333
+    doc_id: 2026-world-design-history
+    source_span: 书内 p395
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-wright-machine-arts-crafts
+  source_type: claim
+  target: terms/wright-machine-arts-crafts.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-wright-machine-arts-crafts -> terms/wright-machine-arts-crafts.md'
+  evidence_ref: *id333
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mergenthaler-linotype.md
+  source_type: term
+  target: claim/c-mergenthaler-linotype
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mergenthaler-linotype -> terms/mergenthaler-linotype.md'
+  evidence_ref: &id334
+    doc_id: 2026-world-design-history
+    source_span: 书内 p405
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mergenthaler-linotype
+  source_type: claim
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mergenthaler-linotype -> terms/mergenthaler-linotype.md'
+  evidence_ref: *id334
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rogers-centaur.md
+  source_type: term
+  target: claim/c-rogers-centaur
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-rogers-centaur -> terms/rogers-centaur.md'
+  evidence_ref: &id335
+    doc_id: 2026-world-design-history
+    source_span: 书内 p417
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-rogers-centaur
+  source_type: claim
+  target: terms/rogers-centaur.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-rogers-centaur -> terms/rogers-centaur.md'
+  evidence_ref: *id335
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bradley-poster.md
+  source_type: term
+  target: claim/c-bradley-poster
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bradley-poster -> terms/bradley-poster.md'
+  evidence_ref: &id336
+    doc_id: 2026-world-design-history
+    source_span: 书内 p424
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bradley-poster
+  source_type: claim
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bradley-poster -> terms/bradley-poster.md'
+  evidence_ref: *id336
   confidence: high
   relation_source: explicit
   bidirectional_required: false

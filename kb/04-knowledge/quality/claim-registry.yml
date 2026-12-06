@@ -1,4 +1,4 @@
-# total: 326
+# total: 336
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -4899,6 +4899,156 @@
     - "04-knowledge/units/terms/tiffany-favrile.md"
   attachment: topic
   topic_ref: "c3-13-art-nouveau.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vertical-integration
+  claim_type: interpretive_claim
+  statement_zh: "垂直一体化建立产品服务体系，却把形态设计留在体系之外。"
+  statement_en: "Vertical integration built service systems but left form outside."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p396"
+  supported_by:
+    - "04-knowledge/units/terms/vertical-integration.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-beecher-stove
+  claim_type: interpretive_claim
+  statement_zh: "铸铁厨灶抬高家务期待，比切因此把厨房当作流程来组织。"
+  statement_en: "Beecher organized the kitchen as a workflow around the stove."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p401"
+  supported_by:
+    - "04-knowledge/units/terms/beecher-stove.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-singer-sewing-machine
+  claim_type: interpretive_claim
+  statement_zh: "辛格三点销售系统把机器送进家庭，却加固了劳动的性别分工。"
+  statement_en: "Singer domesticated the machine without changing gendered labor."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p402"
+  supported_by:
+    - "04-knowledge/units/terms/singer-sewing-machine.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sholes-remington-qwerty
+  claim_type: interpretive_claim
+  statement_zh: "QWERTY 起于机械妥协，因专利与习惯固化为人机界面标准。"
+  statement_en: "QWERTY hardened from mechanical fix into interface standard."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p403"
+  supported_by:
+    - "04-knowledge/units/terms/sholes-remington-qwerty.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kodak-brownie
+  claim_type: interpretive_claim
+  statement_zh: "柯达以胶卷与冲洗网络构成服务系统，形式长期缺位。"
+  statement_en: "Kodak designed a service system, not an object."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p398"
+  supported_by:
+    - "04-knowledge/units/terms/kodak-brownie.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-stickley-craftsman
+  claim_type: interpretive_claim
+  statement_zh: "斯蒂克利把工坊理想改造成可复制的产品系统，保留性别分工。"
+  statement_en: "Stickley made Arts and Crafts reproducible for the middle class."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p392"
+  supported_by:
+    - "04-knowledge/units/terms/stickley-craftsman.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wright-machine-arts-crafts
+  claim_type: interpretive_claim
+  statement_zh: "赖特把机器改写为新美学的条件，倒转了拉斯金-莫里斯路线。"
+  statement_en: "Wright inverted the Ruskin-Morris position on machines."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p395"
+  supported_by:
+    - "04-knowledge/units/terms/wright-machine-arts-crafts.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mergenthaler-linotype
+  claim_type: interpretive_claim
+  statement_zh: "铸排机使排字工业化，《世纪词典》使信息组织成为设计对象。"
+  statement_en: "The Linotype industrialized typesetting and information design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p405"
+  supported_by:
+    - "04-knowledge/units/terms/mergenthaler-linotype.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rogers-centaur
+  claim_type: interpretive_claim
+  statement_zh: "罗杰斯以书为有机体，以杉多尔体完成从装饰到比例的转向。"
+  statement_en: "Rogers moved American book design from ornament to proportion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p417"
+  supported_by:
+    - "04-knowledge/units/terms/rogers-centaur.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bradley-poster
+  claim_type: interpretive_claim
+  statement_zh: "布拉德利让字体与图像等重，确立自由设计师的工作方法。"
+  statement_en: "Bradley equalized type and image and founded the freelance role."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p424"
+  supported_by:
+    - "04-knowledge/units/terms/bradley-poster.md"
+  attachment: topic
+  topic_ref: "c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

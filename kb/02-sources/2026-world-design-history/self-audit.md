@@ -239,3 +239,20 @@
 | tiffany-favrile | p364 | 364 | 48 | PASS |
 
 一致 10/10。
+
+## 第13章 美国（1840—1900） 自审（书内 = PDF + 370）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| vertical-integration | p396 | 396 | 26 | PASS |
+| beecher-stove | p401 | 401 | 31 | PASS |
+| singer-sewing-machine | p402 | 402 | 32 | PASS |
+| sholes-remington-qwerty | p403 | 403 | 33 | PASS |
+| kodak-brownie | p398 | 398 | 28 | PASS |
+| stickley-craftsman | p392 | 392 | 22 | PASS |
+| wright-machine-arts-crafts | p395 | 395 | 25 | PASS |
+| mergenthaler-linotype | p405 | 405 | 35 | PASS |
+| rogers-centaur | p417 | 417 | 47 | PASS |
+| bradley-poster | p424 | 424 | 54 | PASS |
+
+一致 10/10。

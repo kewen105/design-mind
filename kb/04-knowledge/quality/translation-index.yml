@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 590
+total: 600
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1063,6 +1063,12 @@ index:
   title: 信息之美
   name_original: ''
   language_original: ''
+- slug: terms/beecher-stove
+  type: terms
+  name_en: '"the cast-iron stove and Beecher''s home"'
+  title: 铸铁厨灶与《美国妇女的家》
+  name_original: ''
+  language_original: ''
 - slug: terms/behavior-pattern-analysis
   type: terms
   name_en: '"Behaviour Pattern Analysis"'
@@ -1109,6 +1115,12 @@ index:
   type: terms
   name_en: '"Boulton''s ormolu production"'
   title: 博尔顿的镀金批量生产
+  name_original: ''
+  language_original: ''
+- slug: terms/bradley-poster
+  type: terms
+  name_en: '"Will Bradley and the American poster"'
+  title: 布拉德利：字体与图像等重
   name_original: ''
   language_original: ''
 - slug: terms/brahmi-script
@@ -1867,6 +1879,12 @@ index:
   title: 克里斯莫斯椅（kismos）
   name_original: ''
   language_original: ''
+- slug: terms/kodak-brownie
+  type: terms
+  name_en: '"Kodak, Brownie and the service camera"'
+  title: 柯达与布朗尼：把相机做成服务
+  name_original: ''
+  language_original: ''
 - slug: terms/krupp-cannon
   type: terms
   name_en: '"Krupp''s steel cannon and seamless wheel"'
@@ -1943,6 +1961,12 @@ index:
   type: terms
   name_en: '"mechanical clock"'
   title: 机械钟
+  name_original: ''
+  language_original: ''
+- slug: terms/mergenthaler-linotype
+  type: terms
+  name_en: '"the Linotype and the Century Dictionary"'
+  title: 整行铸排机与《世纪词典》
   name_original: ''
   language_original: ''
 - slug: terms/mingei-movement
@@ -2239,6 +2263,12 @@ index:
   title: 洛可可风格
   name_original: ''
   language_original: ''
+- slug: terms/rogers-centaur
+  type: terms
+  name_en: '"Bruce Rogers and the Centaur type"'
+  title: 布鲁斯·罗杰斯与杉多尔体
+  name_original: ''
+  language_original: ''
 - slug: terms/romain-du-roi
   type: terms
   name_en: '"Romain du roi"'
@@ -2353,6 +2383,18 @@ index:
   title: 涩
   name_original: ''
   language_original: ''
+- slug: terms/sholes-remington-qwerty
+  type: terms
+  name_en: '"the Sholes-Remington typewriter and QWERTY"'
+  title: 肖尔斯-雷明顿打字机与 QWERTY
+  name_original: ''
+  language_original: ''
+- slug: terms/singer-sewing-machine
+  type: terms
+  name_en: '"Singer and the domestication of the machine"'
+  title: 辛格缝纫机与家用机械的市场化
+  name_original: ''
+  language_original: ''
 - slug: terms/skeleton-infill
   type: terms
   name_en: '"Skeleton / Infill"'
@@ -2375,6 +2417,12 @@ index:
   type: terms
   name_en: '"Static Anthropometry"'
   title: 静态人体尺寸
+  name_original: ''
+  language_original: ''
+- slug: terms/stickley-craftsman
+  type: terms
+  name_en: '"Stickley and Mission furniture"'
+  title: 斯蒂克利与「布道」家具
   name_original: ''
   language_original: ''
 - slug: terms/stone-tool-five-modes
@@ -2551,6 +2599,12 @@ index:
   title: 威尼斯军械厂
   name_original: ''
   language_original: ''
+- slug: terms/vertical-integration
+  type: terms
+  name_en: '"vertical integration and product service"'
+  title: 垂直一体化与产品服务体系
+  name_original: ''
+  language_original: ''
 - slug: terms/victorian-style
   type: terms
   name_en: '"Victorian Style"'
@@ -2657,6 +2711,12 @@ index:
   type: terms
   name_en: '"WORLD RATIONAL VALUE"'
   title: 世界合理价值（「这样就好」）
+  name_original: ''
+  language_original: ''
+- slug: terms/wright-machine-arts-crafts
+  type: terms
+  name_en: '"Wright''s ''The Art and Craft of the Machine''"'
+  title: 赖特《机器的工艺美术》
   name_original: ''
   language_original: ''
 - slug: terms/write-ball
