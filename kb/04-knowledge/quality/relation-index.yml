@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 2929
-# sources: {'inferred_by_rule': 1072, 'explicit': 1857}
+# total: 2967
+# sources: {'inferred_by_rule': 1082, 'explicit': 1885}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -12741,6 +12741,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/al-jazari-water-clock.md
+  source_type: term
+  target: terms/philon-automaton.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 自动装置谱系：希腊化 → 伊斯兰黄金时代
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-al-jazari-water-clock
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/al-jazari-water-clock.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/analysis-method.md
   source_type: term
   target: terms/motion-economy.md
@@ -13413,6 +13438,56 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/book-of-kells.md
+  source_type: term
+  target: terms/roman-shop-signs.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 中世纪图像与标识传统的前后接续
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-book-of-kells
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/book-of-kells.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/carolingian-minuscule.md
+  source_type: term
+  target: terms/ordinator.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 字形规范：罗马碑刻 → 卡洛林小草书
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-carolingian-minuscule
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/carolingian-minuscule.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/carrying-dimensions.md
   source_type: term
   target: terms/portable-load-limits.md
@@ -13439,6 +13514,17 @@
   claim_id: c-d3-cog-handle-position
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cathedral-building-team.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/city-car.md
@@ -15422,6 +15508,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/guild-system.md
+  source_type: term
+  target: terms/cathedral-building-team.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 行会管城镇生产，教堂工地是跨行会的大型协作
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-guild-system
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guild-system.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/habit-analysis.md
   source_type: term
   target: terms/behavior-pattern-analysis.md
@@ -15620,6 +15731,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/heraldry-emblem.md
+  source_type: term
+  target: terms/cylinder-seal.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 以标记证明身份与所有权的长线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-heraldry-emblem
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/heraldry-emblem.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/high-street.md
   source_type: term
   target: persons/terence-conran.md
@@ -15730,6 +15866,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/horse-collar.md
+  source_type: term
+  target: terms/ard-plough.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 役畜与农具：从牛拉到马拉的效率跃迁
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-horse-collar
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/horse-collar.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -16186,6 +16347,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ibn-muqlah-proportioned-script.md
+  source_type: term
+  target: terms/carolingian-minuscule.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 两种书写规则化路径：几何比例 vs 行政改革
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ibn-muqlah-proportioned-script
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ibn-muqlah-proportioned-script.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -17101,6 +17287,31 @@
   claim_id: c-d3-self-measurement-needed
   confidence: medium
   relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mechanical-clock.md
+  source_type: term
+  target: terms/roman-water-mill.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 中世纪机械化的两条线索：计时与动力
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mechanical-clock
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mechanical-clock.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/mingei-movement.md
@@ -20356,6 +20567,17 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/villard-sketchbook.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -34944,6 +35166,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-philon-automaton -> terms/philon-automaton.md'
   evidence_ref: *id238
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guild-system.md
+  source_type: term
+  target: claim/c-guild-system
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-guild-system -> terms/guild-system.md'
+  evidence_ref: &id239
+    doc_id: 2026-world-design-history
+    source_span: 书内 p078
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-guild-system
+  source_type: claim
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-guild-system -> terms/guild-system.md'
+  evidence_ref: *id239
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/horse-collar.md
+  source_type: term
+  target: claim/c-horse-collar
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-horse-collar -> terms/horse-collar.md'
+  evidence_ref: &id240
+    doc_id: 2026-world-design-history
+    source_span: 书内 p077
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-horse-collar
+  source_type: claim
+  target: terms/horse-collar.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-horse-collar -> terms/horse-collar.md'
+  evidence_ref: *id240
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mechanical-clock.md
+  source_type: term
+  target: claim/c-mechanical-clock
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mechanical-clock -> terms/mechanical-clock.md'
+  evidence_ref: &id241
+    doc_id: 2026-world-design-history
+    source_span: 书内 p077
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mechanical-clock
+  source_type: claim
+  target: terms/mechanical-clock.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mechanical-clock -> terms/mechanical-clock.md'
+  evidence_ref: *id241
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cathedral-building-team.md
+  source_type: term
+  target: claim/c-cathedral-building-team
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cathedral-building-team -> terms/cathedral-building-team.md'
+  evidence_ref: &id242
+    doc_id: 2026-world-design-history
+    source_span: 书内 p083
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cathedral-building-team
+  source_type: claim
+  target: terms/cathedral-building-team.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cathedral-building-team -> terms/cathedral-building-team.md'
+  evidence_ref: *id242
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/villard-sketchbook.md
+  source_type: term
+  target: claim/c-villard-sketchbook
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-villard-sketchbook -> terms/villard-sketchbook.md'
+  evidence_ref: &id243
+    doc_id: 2026-world-design-history
+    source_span: 书内 p083
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-villard-sketchbook
+  source_type: claim
+  target: terms/villard-sketchbook.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-villard-sketchbook -> terms/villard-sketchbook.md'
+  evidence_ref: *id243
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/book-of-kells.md
+  source_type: term
+  target: claim/c-book-of-kells
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-book-of-kells -> terms/book-of-kells.md'
+  evidence_ref: &id244
+    doc_id: 2026-world-design-history
+    source_span: 书内 p085
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-book-of-kells
+  source_type: claim
+  target: terms/book-of-kells.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-book-of-kells -> terms/book-of-kells.md'
+  evidence_ref: *id244
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/carolingian-minuscule.md
+  source_type: term
+  target: claim/c-carolingian-minuscule
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-carolingian-minuscule -> terms/carolingian-minuscule.md'
+  evidence_ref: &id245
+    doc_id: 2026-world-design-history
+    source_span: 书内 p086
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-carolingian-minuscule
+  source_type: claim
+  target: terms/carolingian-minuscule.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-carolingian-minuscule -> terms/carolingian-minuscule.md'
+  evidence_ref: *id245
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/heraldry-emblem.md
+  source_type: term
+  target: claim/c-heraldry-emblem
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-heraldry-emblem -> terms/heraldry-emblem.md'
+  evidence_ref: &id246
+    doc_id: 2026-world-design-history
+    source_span: 书内 p087
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-heraldry-emblem
+  source_type: claim
+  target: terms/heraldry-emblem.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-heraldry-emblem -> terms/heraldry-emblem.md'
+  evidence_ref: *id246
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ibn-muqlah-proportioned-script.md
+  source_type: term
+  target: claim/c-ibn-muqlah-proportioned-script
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ibn-muqlah-proportioned-script -> terms/ibn-muqlah-proportioned-script.md'
+  evidence_ref: &id247
+    doc_id: 2026-world-design-history
+    source_span: 书内 p088
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ibn-muqlah-proportioned-script
+  source_type: claim
+  target: terms/ibn-muqlah-proportioned-script.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ibn-muqlah-proportioned-script -> terms/ibn-muqlah-proportioned-script.md'
+  evidence_ref: *id247
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/al-jazari-water-clock.md
+  source_type: term
+  target: claim/c-al-jazari-water-clock
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-al-jazari-water-clock -> terms/al-jazari-water-clock.md'
+  evidence_ref: &id248
+    doc_id: 2026-world-design-history
+    source_span: 书内 p092
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-al-jazari-water-clock
+  source_type: claim
+  target: terms/al-jazari-water-clock.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-al-jazari-water-clock -> terms/al-jazari-water-clock.md'
+  evidence_ref: *id248
   confidence: high
   relation_source: explicit
   bidirectional_required: false

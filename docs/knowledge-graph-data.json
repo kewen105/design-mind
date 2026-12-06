@@ -8620,6 +8620,39 @@
       "hierarchy_scope_note": "与 D（人因）最近，但本书用法偏认知而非人体测量。"
     },
     {
+      "id": "terms:al-jazari-water-clock",
+      "title": "艾尔·加扎利的水钟",
+      "name_en": "al-Jazari's water clock",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "艾尔·加扎利",
+        "水钟",
+        "自动装置"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "艾尔·加扎利（1136–1206）《精巧机械装置知识》1206 年出版，分类记述水钟、饮水器、水罐水盆、喷泉、提水机器等装置；城堡水钟除计时外还显示十二宫与日月轨道，暗门每整点自动开合、五个乐师奏乐。",
+      "path": "terms/al-jazari-water-clock.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:analysis-method",
       "title": "分析法",
       "name_en": "Analysis Method",
@@ -9130,6 +9163,72 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:book-of-kells",
+      "title": "《凯尔经》",
+      "name_en": "Book of Kells",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "凯尔经",
+        "泥金手抄本",
+        "书法"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "8 世纪可能在苏格兰爱奥那岛修道院编成的福音书，一个世纪后传入爱尔兰凯尔斯修道院；马太福音开篇 Chi Rho 页以极其复杂精巧的大写字母著称，复杂程度堪比伊斯兰地毯。",
+      "path": "terms/book-of-kells.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:carolingian-minuscule",
+      "title": "卡洛林小草书体",
+      "name_en": "Carolingian minuscule",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "卡洛林小草书体",
+        "字体",
+        "查理曼"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在查理曼大帝（750–900 年间统一中欧）推动下创造的易读字体，字母彼此分离、连写减少，罗马大写体只用于重要章节开头；它一度成为欧洲书写规范，是现今小写字母的鼻祖。",
+      "path": "terms/carolingian-minuscule.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:carrying-dimensions",
       "title": "携带尺寸、重心与提手柄",
       "name_en": "Carrying Dimensions, Center of Gravity and Handles",
@@ -9162,6 +9261,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:cathedral-building-team",
+      "title": "大教堂建造团队",
+      "name_en": "cathedral building team",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "大教堂",
+        "哥特式",
+        "项目组织"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "12 世纪起延续 150 余年的教堂建造潮中，设计团队按等级组织：建筑师居首，其后是雕刻家、泥瓦匠与石匠、设计师与彩色玻璃匠、木匠、建筑工、粉刷匠与搬运工；建筑师在铺石灰的地板上按原尺寸绘图。",
+      "path": "terms/cathedral-building-team.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:city-car",
@@ -10982,6 +11114,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:guild-system",
+      "title": "手工业行会",
+      "name_en": "craft guild",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "行会",
+        "中世纪",
+        "劳动分工"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "中世纪城镇的手工业行会是基础经营单元：由大师、雇佣工、学徒三级构成，制定从工资、工时到成员着装与公民职责的细则，既提升了手艺人地位，也限制了创新空间。",
+      "path": "terms/guild-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:habit-analysis",
       "title": "习惯分析",
       "name_en": "Habitual-Behavior Analysis",
@@ -11187,6 +11352,39 @@
       "hierarchy_scope_note": "它打破三段式车身划分，是「用包装换空间」的低成本解法。"
     },
     {
+      "id": "terms:heraldry-emblem",
+      "title": "纹章与徽章",
+      "name_en": "heraldry and emblem",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "徽章",
+        "纹章",
+        "标识"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "中世纪用纹章与徽章标识封建等级中的家族，从私人、家族扩展到行会、辖区、教堂与学院，进而催生公司公章与其他认证方式；客栈借用贵族家徽，出现「红狮」「绿龙」「国王的力量」等店名。",
+      "path": "terms/heraldry-emblem.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:high-street",
       "title": "高街",
       "name_en": "High Street",
@@ -11252,6 +11450,39 @@
         }
       ],
       "hierarchy_scope_note": "「高」指高品位而非技术含量，因此是非民主化的。"
+    },
+    {
+      "id": "terms:horse-collar",
+      "title": "马颈圈",
+      "name_en": "horse collar",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "马颈圈",
+        "农业技术",
+        "技术传播"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "胸部颈圈马具 8 世纪传入欧洲，与牛轭不同，它不压迫马的咽喉，让马能用全部力气拖拉，拖力因此达到公牛的 3–4 倍；作者指出它最早起源于中国。",
+      "path": "terms/horse-collar.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:human-factors-engineering",
@@ -11555,6 +11786,39 @@
         }
       ],
       "hierarchy_scope_note": "技术成熟与成本高企之间的落差，决定它能否成为核心产品。"
+    },
+    {
+      "id": "terms:ibn-muqlah-proportioned-script",
+      "title": "伊本·穆格莱的比例书写",
+      "name_en": "Ibn Muqlah's proportioned script",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "阿拉伯书法",
+        "伊本·穆格莱",
+        "规则化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "10 世纪书法家伊本·穆格莱（约 885–940）编定「六种笔法」，没有发明新字体，而是建立一套有序通用的规则取代私人化书风；其比例书写格式基于几何原理，成为阿拉伯语书写标准并延续至今。",
+      "path": "terms/ibn-muqlah-proportioned-script.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:iki",
@@ -12363,6 +12627,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:mechanical-clock",
+      "title": "机械钟",
+      "name_en": "mechanical clock",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "机械钟",
+        "时间量化",
+        "资本主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芒福德把时钟看作中世纪后期的重大发明：13 世纪晚期已有机械钟记录，1370 年巴黎制成现代时钟；时间的可量化使体力劳动可按非连续时段商品化。",
+      "path": "terms/mechanical-clock.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:mingei-movement",
@@ -15016,6 +15313,39 @@
         }
       ],
       "hierarchy_scope_note": "只覆盖 1897 年成立的分离派及其建筑与平面。"
+    },
+    {
+      "id": "terms:villard-sketchbook",
+      "title": "维拉尔·德·奥内库尔的画册",
+      "name_en": "Villard de Honnecourt's portfolio",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "维拉尔",
+        "素描",
+        "设计工具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "13 世纪艺术家维拉尔的画册保存了失传的建筑草图：从平面、立面、装饰、教会雕刻、家具到机械装置，还画出教堂里诵读福音书时转头望向执事的机械鹰，以及升降重物的螺丝杠杆机器与永动机。",
+      "path": "terms/villard-sketchbook.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:virtual-human-model",
@@ -21960,6 +22290,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:al-jazari-water-clock",
+      "target": "terms:philon-automaton",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:analysis-method",
       "target": "terms:motion-economy",
       "relation_type": "related_to",
@@ -22187,6 +22526,24 @@
     {
       "source": "terms:bel-design",
       "target": "terms:radical-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:book-of-kells",
+      "target": "terms:roman-shop-signs",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:carolingian-minuscule",
+      "target": "terms:ordinator",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -22842,6 +23199,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:guild-system",
+      "target": "terms:cathedral-building-team",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:habit-analysis",
       "target": "terms:behavior-pattern-analysis",
       "relation_type": "related_to",
@@ -22941,6 +23307,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:heraldry-emblem",
+      "target": "terms:cylinder-seal",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:high-street",
       "target": "persons:terence-conran",
       "relation_type": "associated_person",
@@ -22980,6 +23355,15 @@
       "source": "terms:high-tech-style",
       "target": "persons:norman-foster",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:horse-collar",
+      "target": "terms:ard-plough",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -23159,6 +23543,15 @@
     {
       "source": "terms:hybrid-electric-vehicle",
       "target": "terms:electric-vehicle",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ibn-muqlah-proportioned-script",
+      "target": "terms:carolingian-minuscule",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -23456,6 +23849,15 @@
     {
       "source": "terms:measurement-method",
       "target": "terms:anthropometric-data-sources",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mechanical-clock",
+      "target": "terms:roman-water-mill",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -26823,6 +27225,19 @@
         "path": "topics/c3-4-classical-and-byzantine.md"
       },
       {
+        "id": "c3-5-medieval-and-islamic-world",
+        "code": "c3-5-medieval-and-islamic-world",
+        "title": "中世纪与伊斯兰世界：行会、机械与书法",
+        "name_en": "Medieval Europe and the Islamic World: Guilds, Machines, Calligraphy",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-5-medieval-and-islamic-world.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -26983,31 +27398,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 527,
-    "total_links": 918,
-    "relation_index_total": 2929,
-    "skipped_non_unit_relations": 2011,
+    "total_nodes": 537,
+    "total_links": 926,
+    "relation_index_total": 2967,
+    "skipped_non_unit_relations": 2041,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 205,
+      "term": 215,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 527,
-      "dimension_assigned": 527,
-      "theme_assigned": 527,
-      "topic_assigned": 527
+      "domain_assigned": 537,
+      "dimension_assigned": 537,
+      "theme_assigned": 537,
+      "topic_assigned": 537
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 40
+      "topics": 41
     }
   }
 }

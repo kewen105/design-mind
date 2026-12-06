@@ -1,4 +1,4 @@
-# total: 238
+# total: 248
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3579,6 +3579,156 @@
     - "04-knowledge/units/terms/philon-automaton.md"
   attachment: topic
   topic_ref: "topics/c3-4-classical-and-byzantine.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-guild-system
+  claim_type: interpretive_claim
+  statement_zh: "中世纪手工业行会由大师、雇佣工、学徒三级构成，条例细到织物密度与成员行为，为手艺人提供了新的社会身份与酬金，但其僵化与对新思想的干预限制了创新。"
+  statement_en: "Medieval craft guilds were organized as masters, journeymen and apprentices and regulated work minutely, raising craftsmen's status while restraining innovation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p078"
+  supported_by:
+    - "04-knowledge/units/terms/guild-system.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-horse-collar
+  claim_type: factual_claim
+  statement_zh: "胸部马颈圈最早起源于中国，8 世纪传入欧洲；它把受力从咽喉移到胸肩，使马匹能用全部力气拖拉，拖力增至公牛的 3–4 倍。"
+  statement_en: "The breast horse collar originated in China and reached Europe in the 8th century, raising draught power to three or four times that of oxen."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p077"
+  supported_by:
+    - "04-knowledge/units/terms/horse-collar.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mechanical-clock
+  claim_type: interpretive_claim
+  statement_zh: "芒福德认为时钟是中世纪后期的重大发明，1370 年巴黎制成现代时钟；时间可量化使体力劳动按非连续时段商品化，成为资本主义发展的必要条件。"
+  statement_en: "Mumford treats the mechanical clock as the key late-medieval invention; quantifiable time made labour commodifiable and underpinned capitalism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p077"
+  supported_by:
+    - "04-knowledge/units/terms/mechanical-clock.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cathedral-building-team
+  claim_type: interpretive_claim
+  statement_zh: "大教堂建造按等级组织设计团队，建筑师在石灰地面按原尺寸绘图、木匠依图制模板；格罗皮乌斯把教堂当作匠人合作典范，这套管理技巧影响后世大型项目团队。"
+  statement_en: "Cathedral teams were ranked with the architect drawing full-scale on a plastered floor; Gropius cited the cathedral as a model of collaboration."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p083"
+  supported_by:
+    - "04-knowledge/units/terms/cathedral-building-team.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-villard-sketchbook
+  claim_type: interpretive_claim
+  statement_zh: "维拉尔的画册横跨建筑、机械、家具与自然写生，作者视其为把绘画当作表达思想的工具的先例，预示文艺复兴对素描的重视。"
+  statement_en: "Villard's portfolio spans architecture, machines and nature studies; Margolin reads it as drawing used as an instrument of thought."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p083"
+  supported_by:
+    - "04-knowledge/units/terms/villard-sketchbook.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-book-of-kells
+  claim_type: factual_claim
+  statement_zh: "《凯尔经》约 8 世纪编成于爱奥那岛修道院；缮写室分工为抄写员、饰稿员与兼管编辑排版的「作家」，11–12 世纪产量激增后开始雇佣非专业工匠。"
+  statement_en: "The Book of Kells was made on Iona in the 8th century; scriptoria divided work among scribes, illuminators and the scrittore."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p085"
+  supported_by:
+    - "04-knowledge/units/terms/book-of-kells.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-carolingian-minuscule
+  claim_type: factual_claim
+  statement_zh: "卡洛林小草书体在查理曼支持下创造，字母彼此分离、连写减少，罗马大写只用于章节开头；它一度成为欧洲书写规范，是现今小写字母的鼻祖。"
+  statement_en: "Carolingian minuscule, created under Charlemagne, separated letters and became the ancestor of modern lowercase."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p086"
+  supported_by:
+    - "04-knowledge/units/terms/carolingian-minuscule.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-heraldry-emblem
+  claim_type: interpretive_claim
+  statement_zh: "中世纪徽章从家族身份标记扩展为机构认证并催生公司公章；客栈借用贵族家徽命名挂标，标志绘制者成为城镇中的专业者。"
+  statement_en: "Medieval heraldry moved from family identity to institutional certification and seals; inns borrowed noble arms for signs."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p087"
+  supported_by:
+    - "04-knowledge/units/terms/heraldry-emblem.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ibn-muqlah-proportioned-script
+  claim_type: factual_claim
+  statement_zh: "伊本·穆格莱（约 885–940）编定六种笔法，建立基于几何比例的比例书写格式，把私人化书风变为可复制可教授的规则体系，成为阿拉伯语书写标准。"
+  statement_en: "Ibn Muqlah codified six scripts and a geometric proportional system that standardized Arabic writing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p088"
+  supported_by:
+    - "04-knowledge/units/terms/ibn-muqlah-proportioned-script.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-al-jazari-water-clock
+  claim_type: interpretive_claim
+  statement_zh: "艾尔·加扎利《精巧机械装置知识》（1206）详述水钟、饮水器、喷泉与提水机器，其水钟兼示十二宫与日月轨道并有自动乐师；学者视其为唯一能照书复造的技术文本。"
+  statement_en: "Al-Jazari's 1206 book details water clocks, fountains and pumps; his castle clock had automata, and the book is valued as a buildable manual."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p092"
+  supported_by:
+    - "04-knowledge/units/terms/al-jazari-water-clock.md"
+  attachment: topic
+  topic_ref: "c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

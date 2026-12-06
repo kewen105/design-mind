@@ -69,3 +69,20 @@
 | philon-automaton | p072 | 72 | 11 | PASS |
 
 一致 10/10（第3章 offset 由 PDF p2 = 书内 062 确认为 +60）。
+
+## 第4章 中世纪欧洲和伊斯兰世界 自审（书内 = PDF + 74）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| guild-system | p078 | 78 | 4 | PASS |
+| horse-collar | p077 | 77 | 3 | PASS |
+| mechanical-clock | p077 | 77 | 3 | PASS |
+| cathedral-building-team | p083 | 83 | 9 | PASS |
+| villard-sketchbook | p083 | 83 | 9 | PASS |
+| book-of-kells | p085 | 85 | 11 | PASS |
+| carolingian-minuscule | p086 | 86 | 12 | PASS |
+| heraldry-emblem | p087 | 87 | 13 | PASS |
+| ibn-muqlah-proportioned-script | p088 | 88 | 14 | PASS |
+| al-jazari-water-clock | p092 | 92 | 18 | PASS |
+
+一致 10/10。
