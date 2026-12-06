@@ -1,0 +1,54 @@
+{
+  "doc_id": "2026-hu-ergonomics-industry-design",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-hu-ergonomics-industry-design/reading-notes.md",
+      "sha256": "sha256:c15a6196f9551e96d2bddb9ef21dc67ae8642efe45656f33673cbbfcc8436f8d"
+    },
+    {
+      "path": "02-sources/2026-hu-ergonomics-industry-design/ergonomics-for-industrial-design-2012.pdf",
+      "sha256": "sha256:6e266df0677135634c35592f32aaea3c88035f480a17c45b5781d56b12c87abd"
+    }
+  ],
+  "input_fingerprint": "sha256:32aaa9b441a0c068e217c769782434454d6a7bddb7f01f6e13ccfc252eafc0ac",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-hu-ergonomics-industry-design/reading-notes.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 73,
+    "source_blocks_reviewed": 73,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 660,
+    "scope_lines_reviewed": 660
+  },
+  "counts": {
+    "semantic_units": 73,
+    "candidates": 170
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "MainAgent",
+    "reviewed_at": "2026-12-05",
+    "source_version": "sha256:32aaa9b441a0c068e217c769782434454d6a7bddb7f01f6e13ccfc252eafc0ac",
+    "omission_count": 3,
+    "acceptance_boundary": "覆盖全书：前言与第 1–7 章及附录 A/B（书内 p001–p133）；扫描件经渲染＋OCR 读取，第 5、6 章数据表与第 7 章学生作业版面残缺，数值未录入，附录 A/B 未逐条转录。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e5df639940fe576d7c51e1906e4677c9423ed9a669a79242e22c074f79a0ae9b",
+    "semantic-units.jsonl": "sha256:e98bfde656b85e37aac9baf845f8e6aa609a8910018b4eaa6e90d74426ebc35e",
+    "candidate-ledger.jsonl": "sha256:9ca29d56532a158a7d4fbb623efed8af489471c83407f11595835c4eb39036c2",
+    "summary.md": "sha256:0c362b2476fea554d4e1f0b69651bd1f281fefac4076cb511a6e7c5f2421d2de"
+  },
+  "created_at": "2026-12-05",
+  "updated_at": "2026-12-05"
+}

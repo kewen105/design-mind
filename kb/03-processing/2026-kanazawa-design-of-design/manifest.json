@@ -1,0 +1,54 @@
+{
+  "doc_id": "2026-kanazawa-design-of-design",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md",
+      "sha256": "sha256:be4afdd21eb639e864fdd48f6507aa63abadd9a369d7348e25a95379a846262a"
+    },
+    {
+      "path": "02-sources/2026-kanazawa-design-of-design/design-of-design-2006-zh.pdf",
+      "sha256": "sha256:4fc783ebaae93868ea9b69982f5994f08c36bcae92c5ecea61d632b3c01c9f16"
+    }
+  ],
+  "input_fingerprint": "sha256:588fe3e44e3bf9fd4b67dd1ef6e3af705bc7b7e406f0a93179ec7960b5fd6257",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-kanazawa-design-of-design/reading-notes-ch01.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 61,
+    "source_blocks_reviewed": 61,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 615,
+    "scope_lines_reviewed": 615
+  },
+  "counts": {
+    "semantic_units": 41,
+    "candidates": 92
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "MainAgent",
+    "reviewed_at": "2026-12-02",
+    "source_version": "sha256:588fe3e44e3bf9fd4b67dd1ef6e3af705bc7b7e406f0a93179ec7960b5fd6257",
+    "omission_count": 4,
+    "acceptance_boundary": "第一至八章＋后记全文通读；PDF 为无文字层扫描件，第三至八章经 Windows OCR 取得文本，个别专名可能误识，已在笔记与本包标注不确定项；编后记只作边界记录，不建元。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:217f267c98565f9b97f1d2581e9f7d90a929d452e3505110c03e02623b6b1fb7",
+    "semantic-units.jsonl": "sha256:38b8a0acee785cd7748bdbca76541322e57109ed461913bc34dbc43f988718fb",
+    "candidate-ledger.jsonl": "sha256:d5c94c9f18a0b1d51daa9c2b74f98fcc35e7c9351d2642bda42c98d8939ce0f3",
+    "summary.md": "sha256:8dcd0cc6d13f33207534c8dc4a9c7ab5b9ec1ad01716c968c767a963902cc8c1"
+  },
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02"
+}

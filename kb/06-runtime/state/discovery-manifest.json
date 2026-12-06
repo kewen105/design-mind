@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.1",
+  "generator": "scripts/build_discovery_index.py",
+  "parameters": [],
+  "baseline_input_fingerprint": "sha256:fba70e47082625755b1c2911d0e6262ed479f95cd600f3b74872dc82b63fd172",
+  "input_state": {
+    "03-processing/2026-kanazawa-design-of-design/candidate-ledger.jsonl": "sha256:90948c153aabd85e716f7b7bc8ab80f030d3fdd1f1599e9745cd50ee23b3000b",
+    "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
+  },
+  "source_counts": {
+    "03-processing/2026-kanazawa-design-of-design/candidate-ledger.jsonl": 26,
+    "04-knowledge/quality/relation-candidates.yml": 0
+  },
+  "candidate_transition_source_counts": {},
+  "applied_candidate_transition_counts": {},
+  "candidate_counts": {
+    "total": 26,
+    "by_origin_type": {
+      "semantic_unit": 18,
+      "structure_observation": 8
+    },
+    "by_candidate_type": {
+      "structure": 8,
+      "unit": 18
+    },
+    "by_state": {
+      "approved": 26
+    },
+    "by_lifecycle_class": {
+      "active": 26
+    }
+  },
+  "actionable_candidate_counts": {
+    "total": 26,
+    "by_origin_type": {
+      "semantic_unit": 18,
+      "structure_observation": 8
+    },
+    "by_candidate_type": {
+      "structure": 8,
+      "unit": 18
+    },
+    "by_state": {
+      "approved": 26
+    }
+  },
+  "legacy_projection_normalizations": {},
+  "issues": [
+    "s-theme-a1: invalid candidate_type",
+    "s-theme-a1: invalid origin_type",
+    "s-theme-a2: invalid candidate_type",
+    "s-theme-a2: invalid origin_type",
+    "s-theme-c1: invalid candidate_type",
+    "s-theme-c1: invalid origin_type",
+    "s-topic-a11: invalid candidate_type",
+    "s-topic-a11: invalid origin_type",
+    "s-topic-a21: invalid candidate_type",
+    "s-topic-a21: invalid origin_type",
+    "s-topic-a22: invalid candidate_type",
+    "s-topic-a22: invalid origin_type",
+    "s-topic-c11: invalid candidate_type",
+    "s-topic-c11: invalid origin_type",
+    "s-topic-c12: invalid candidate_type",
+    "s-topic-c12: invalid origin_type",
+    "u-art-nouveau: invalid origin_type",
+    "u-arts-and-crafts-movement: invalid origin_type",
+    "u-bauhaus-founded-1919: invalid origin_type",
+    "u-bauhaus: invalid origin_type",
+    "u-design-as-communication: invalid origin_type",
+    "u-design-of-design: invalid origin_type",
+    "u-great-exhibition-1851: invalid origin_type",
+    "u-hfg-ulm: invalid origin_type",
+    "u-john-ruskin: invalid origin_type",
+    "u-kenya-hara: invalid origin_type",
+    "u-laszlo-moholy-nagy: invalid origin_type",
+    "u-max-bill: invalid origin_type",
+    "u-mingei-movement: invalid origin_type",
+    "u-modernism: invalid origin_type",
+    "u-postmodernism: invalid origin_type",
+    "u-streamlined-design: invalid origin_type",
+    "u-walter-gropius: invalid origin_type",
+    "u-william-morris: invalid origin_type"
+  ],
+  "output_hashes": {
+    "06-runtime/state/candidate-index.jsonl": "sha256:e2e63821a04eb0e433f60885ab48dfc52f789d2e376366e9c2c4f1b1e9a592e8"
+  }
+}

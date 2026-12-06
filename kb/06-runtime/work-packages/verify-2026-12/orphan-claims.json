@@ -1,0 +1,1169 @@
+[
+  {
+    "claim": "c-redesign-exhibition-facts",
+    "statement": "2000 年 4 月，原研哉策划「RE-DESIGN——二十一世纪的日常用品再设计」展，作为竹尾纸业成立一百周年纪念活动的一部分；展览收集 32 名日本设计者的提案，每人一个量身定",
+    "units": [
+      {
+        "unit": "04-knowledge/units/events/re-design-exhibition-2000.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/re-design.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-design-social-not-self",
+    "statement": "本书主张艺术立足个体意志的表达，而设计基本上没有自我表现的动机，落脚点更侧重社会；解决多数人共同面临的问题是设计的本质。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/design-as-communication.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/re-design.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-six-default-settings",
+    "statement": "第二章详述的六个再设计提案，各自指向一条平时不被说出的默认设定：卫生纸的顺滑、出入境章的行政动作、捕蟑盒的房屋样式、火柴的工具性、尿不湿的护理属性、茶包的无参照。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/works/ban-toilet-paper-roll.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/sato-passport-stamp.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/kuma-cockroach-tube.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/mende-anniversary-match.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/tsumura-adult-diaper.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/fukasawa-tea-bag.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-information-is-designed-product",
+    "statement": "本书主张信息可以像产品一样被设计：设计师的任务不是装饰信息，而是给予用户理解与行动的力量；信息之美沿清晰、独创、幽默三条路径展开，三者分别解决「看得懂」「愿意看」「看得更深」。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/beauty-of-information.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/events/icograda-2003.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/communication-design.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-matsuya-touch-medium",
+    "statement": "松屋银座的二次设计把百货店本身当作「可以通过触摸而了解的媒介」：以「白」承载包容性的联想，以起鼓、布面、拉链等材质把触感变成可读的信息。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/works/matsuya-ginza-rebrand.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/information-architecture.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-muji-emptiness-container",
+    "statement": "无印良品的广告被作者设计为「空容器」：不写广告语、不规定解读，由受众填入意义；地平线影像是这一容器机制的极端化，用一条空无一物的线容纳人与地球的关系。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/emptiness.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/horizon-campaign.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/institutions/muji.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-omission-has-a-boundary",
+    "statement": "无印良品式「省略生产过程」的做法有明确边界：形状不完整但实用性能不变的品类可以省去讲究，而椅子、服装、家具依赖经验与熟练技巧，省略只会留下内在缺憾。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/institutions/muji.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/world-rational-value.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-negative-guidance-of-housing",
+    "statement": "「两室一厅」原为西山卯三研究出的合理生活空间标准，被房地产广告固化为单位记号后，压低了大众对住宅空间的欲望水准——本书称之为「负的消费欲望的引导」。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/skeleton-infill.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/persons/nishiyama-umezo.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/guidance-of-consumption-desire.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-expo-forest-not-realized",
+    "statement": "2005 年爱知世博会以「自然的睿智」为主题，作者参与的主题构想主张不砍森林、把会场嵌入里山，并以生态共同体给出能源减半、二氧化碳降至四分之一的预估；该构想最终未被完整实施。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/events/expo-2005-aichi.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/eco-community.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/satoyama.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-classic-revival-political",
+    "statement": "新古典复兴的主要动机是新生资产阶级以建筑与产品风格承载政治象征；庞贝发掘与比拉涅西的研究把古典之源从罗马前推到希腊与托斯坎尼，使「新希腊主义」成为资产阶级立场的表达。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/classic-revival.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-ruskin-morris-programme",
+    "statement": "拉斯金以《建筑七灯》《威尼斯之石》确立「中世纪手工艺优于机器生产、劳动应是快乐的」这一纲领；莫里斯把它变成红屋、莫里斯公司与凯尔姆斯科特出版社的实践，但高价使好设计只服务富裕阶层。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/persons/john-ruskin.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/persons/william-morris.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/works/red-house.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/institutions/morris-and-company.md",
+        "relations": [
+          {
+            "target": "persons/william-morris.md",
+            "claim": "c-morris-company",
+            "note": "莫里斯创办并主持公司设计与生产"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-art-nouveau-two-wings",
+    "statement": "新艺术运动在 1895–1910 年间分化为两翼：法国、比利时、西班牙以鞭痕曲线与有机形态为主；苏格兰、奥地利、德国转向直线与几何，后者直接通向现代主义。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/art-nouveau.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/whiplash-curve.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/glasgow-four.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/vienna-secession.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-art-deco-bourgeois",
+    "statement": "装饰艺术运动承认工业化与新材料，却延续法国为上层阶级服务的传统；它与为大众、带乌托邦色彩的现代主义几乎同时发生，但在意识形态上泾渭分明。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/art-deco.md",
+        "relations": [
+          {
+            "target": "works/skyscraper-furniture.md",
+            "claim": "c-art-deco-geometry",
+            "note": "佛兰克尔 1926 年的摩天大楼家具把阶梯式几何用于家具"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-exposition-1925",
+    "statement": "1925 年巴黎国际现代装饰和工业艺术展吸引 1600 万观众，法国占据大部分展台，鲁赫曼的「收藏家酒店」展馆成为运动标志；德、美缺席，但美国设计师赴展后推动了本国装饰艺术的兴起。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/events/exposition-1925-paris.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/persons/jacques-emile-ruhlmann.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/persons/donald-deskey.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-streamline-commercial-diffusion",
+    "statement": "流线型的科学依据来自欧洲（1914 年里克提、1921 年伦普勒与齐柏林风洞试验），但把空气动力学外形转成有商业价值的装饰语汇、并推向全产品类别的是美国企业家与设计师，于是才有 1",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/streamlined-design.md",
+        "relations": []
+      }
+    ]
+  },
+  {
+    "claim": "c-postwar-design-national-policy",
+    "statement": "战后设计出现两条制度化路径：西欧与日本在 1950–1960 年代通过国会立法把设计确立为国家政策（英国 1944 年成立设计协会最早），美国则几乎从不由政府主导，只靠专利与反垄断",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/marketing-mix.md",
+        "relations": [
+          {
+            "target": "terms/corporate-identity.md",
+            "claim": "c-design-institutionalization-marketing-mix",
+            "note": "CI 是市场组合中形象环节的制度化"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/institutions/braun.md",
+        "relations": [
+          {
+            "target": "institutions/hfg-ulm.md",
+            "claim": "c-ulm-braun-model",
+            "note": "1954 年起建立合作"
+          },
+          {
+            "target": "persons/hans-gugelot.md",
+            "claim": "c-ulm-braun-model",
+            "note": "设计顾问"
+          },
+          {
+            "target": "persons/dieter-rams.md",
+            "claim": "c-ulm-braun-model",
+            "note": "1961 年起任设计部主任"
+          },
+          {
+            "target": "works/braun-sk4.md",
+            "claim": "c-ulm-braun-model",
+            "note": "标志性产品"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/events/federal-design-improvement-program-1974.md",
+        "relations": [
+          {
+            "target": "terms/corporate-identity.md",
+            "claim": "c-design-institutionalization-marketing-mix",
+            "note": "把 CI 方法移入政府"
+          },
+          {
+            "target": "events/symbol-signs-1974.md",
+            "claim": "c-us-graphic-design-factors",
+            "note": "同一时期政府推动的设计项目"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-rams-ten-principles-braun",
+    "statement": "迪特·拉姆斯在布劳恩与乌尔姆的实践中提出「少，就是好」与好设计十原则（创造性、有用、美观、易懂、不唐突、诚实、耐用、细节精准、环保、尽可能少），并在 1970 年代指「有计划废止制",
+    "units": [
+      {
+        "unit": "04-knowledge/units/persons/dieter-rams.md",
+        "relations": []
+      },
+      {
+        "unit": "04-knowledge/units/terms/good-design-ten-principles.md",
+        "relations": [
+          {
+            "target": "persons/dieter-rams.md",
+            "claim": "c-rams-ten-principles",
+            "note": "Rams 提出好设计十原则"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/planned-obsolescence.md",
+        "relations": [
+          {
+            "target": "persons/alfred-sloan.md",
+            "claim": "c-sloan-planned-obsolescence",
+            "note": "Sloan 于 1923 年任通用总裁后推行逐年改型，被视为废止制的企业化推行者"
+          },
+          {
+            "target": "terms/styling.md",
+            "claim": "c-styling-vs-design",
+            "note": "式样化是废止制的技术手段"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-postmodern-decorated-shed",
+    "statement": "后现代的基本特征是在立面以装饰方式表达意义：斯特恩称之为「立面装饰主义」，波菲罗斯称之为「装饰的皮」（decorated shed）；现代主义用 elevations 指外部可见的",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/postmodern-design.md",
+        "relations": [
+          {
+            "target": "terms/international-style.md",
+            "claim": "c-postmodern-vs-international",
+            "note": "后现代以反国际主义为起点"
+          },
+          {
+            "target": "terms/postmodernism.md",
+            "claim": "c-postmodern-vs-international",
+            "note": "同一术语的两套判断"
+          },
+          {
+            "target": "persons/robert-venturi.md",
+            "claim": "c-postmodern-theory-of-meaning",
+            "note": "理论的发起者"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/persons/michael-graves.md",
+        "relations": [
+          {
+            "target": "works/portland-building.md",
+            "claim": "c-postmodern-organic-modernism",
+            "note": "历史符号的建筑实践"
+          },
+          {
+            "target": "works/graves-kettle.md",
+            "claim": "c-postmodern-organic-modernism",
+            "note": "后现代产品进入大众市场"
+          },
+          {
+            "target": "institutions/alessi.md",
+            "claim": "c-postmodern-organic-modernism",
+            "note": "长期合作厂商"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/works/portland-building.md",
+        "relations": [
+          {
+            "target": "persons/michael-graves.md",
+            "claim": "c-postmodern-theory-of-meaning",
+            "note": "格雷夫斯设计"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-postmodern-commercial-cycle",
+    "statement": "后现代的兴衰与商业周期同步：1980 年代富裕客户与「签名建筑」造就顶峰，商业集团把它当盈利噱头全面模仿，1980 年代中期泛滥成灾、1990 年代末全面消退。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/postmodern-design.md",
+        "relations": [
+          {
+            "target": "terms/international-style.md",
+            "claim": "c-postmodern-vs-international",
+            "note": "后现代以反国际主义为起点"
+          },
+          {
+            "target": "terms/postmodernism.md",
+            "claim": "c-postmodern-vs-international",
+            "note": "同一术语的两套判断"
+          },
+          {
+            "target": "persons/robert-venturi.md",
+            "claim": "c-postmodern-theory-of-meaning",
+            "note": "理论的发起者"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/works/portland-building.md",
+        "relations": [
+          {
+            "target": "persons/michael-graves.md",
+            "claim": "c-postmodern-theory-of-meaning",
+            "note": "格雷夫斯设计"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c9-planned-obsolescence-institution",
+    "statement": "有计划废止制在汽车业被制度化得最彻底：厄尔 1927 年设计 LaSalle 后，斯隆委任其统管通用各品牌并把「每年改型」写入公司制度，通过尾鳍、镀铬、色彩与年度换型让旧车在心理上",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/planned-obsolescence.md",
+        "relations": [
+          {
+            "target": "persons/alfred-sloan.md",
+            "claim": "c-sloan-planned-obsolescence",
+            "note": "Sloan 于 1923 年任通用总裁后推行逐年改型，被视为废止制的企业化推行者"
+          },
+          {
+            "target": "terms/styling.md",
+            "claim": "c-styling-vs-design",
+            "note": "式样化是废止制的技术手段"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/persons/harley-earl.md",
+        "relations": [
+          {
+            "target": "institutions/general-motors.md",
+            "claim": "c-styling-vs-design",
+            "note": "1927 年起主持通用艺术与色彩部、后任造型副总裁"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/institutions/general-motors.md",
+        "relations": [
+          {
+            "target": "terms/planned-obsolescence.md",
+            "claim": "c-planned-obsolescence-four-forms",
+            "note": "逐年改型把废止制做成企业制度"
+          },
+          {
+            "target": "persons/harley-earl.md",
+            "claim": "c-styling-vs-design",
+            "note": "1927 年起主持艺术与色彩部"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c10-american-dual-track",
+    "statement": "美国设计的基本结构是大众与精英并行：MoMA 1929 年建立设计部收藏工业产品，同时塔帕容器与蒂凡尼首饰并行不悖；由于没有权贵垄断文化与消费的阶段，美国设计一贯是大众消费化、市场",
+    "units": [
+      {
+        "unit": "04-knowledge/units/persons/raymond-loewy.md",
+        "relations": [
+          {
+            "target": "works/coldspot-refrigerator.md",
+            "claim": "c-styling-vs-design",
+            "note": "1935 年冷点冰箱是他最著名的家电设计"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/persons/norman-bel-geddes.md",
+        "relations": [
+          {
+            "target": "events/futurama-1939.md",
+            "claim": "c-us-design-market-logic",
+            "note": "通用汽车馆「未来世界」由他设计"
+          },
+          {
+            "target": "institutions/general-motors.md",
+            "claim": "c-us-design-market-logic",
+            "note": "受通用汽车委托设计世博展馆"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c11-japan-compact-features",
+    "statement": "日本的「便携、多功能、微型化」不是风格选择而是地理与社会条件的结果：国土狭小、资源匮乏、人口密集、住宅尺度小，使产品必须省空间、可携带、一物多用；书以折扇到索尼随身听为同一条线索，",
+    "units": [
+      {
+        "unit": "04-knowledge/units/institutions/sony.md",
+        "relations": [
+          {
+            "target": "terms/japanese-modernism.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "以技术品牌建立日本现代设计形象"
+          },
+          {
+            "target": "works/toyota-prius.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "书并列为日本为后来者树立标杆的产品"
+          },
+          {
+            "target": "institutions/nokia.md",
+            "claim": "c11-nordic-ergonomics",
+            "note": "同属「通信设备设计」的国际案例"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/japanese-modernism.md",
+        "relations": [
+          {
+            "target": "terms/wabi-sabi.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "传统审美是「基本特色」的第一根支柱"
+          },
+          {
+            "target": "terms/jo-ha-kyu.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "组织结构层面的传统原则"
+          },
+          {
+            "target": "institutions/gk-design.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "以「回归日本文化」为理念的独立事务所"
+          },
+          {
+            "target": "institutions/sony.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "企业设计部的国际化样本"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/works/kikkoman-soy-sauce-bottle.md",
+        "relations": [
+          {
+            "target": "persons/kenji-ekuan.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "荣久庵宪司 1961 年设计"
+          },
+          {
+            "target": "institutions/gk-design.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "GK 设计集团的代表作品"
+          },
+          {
+            "target": "works/lexicon-80.md",
+            "claim": "c11-italian-firm-designer",
+            "note": "同被 MoMA 收藏，分属意、日两条路线"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c11-bibliography-italy",
+    "statement": "书末参考书目意大利部分共 9 条，三条直接关于庞蒂（作品全集 1990、Minimum Design 2012、Rizzoli 2008 文集），另以 Sparke《Italian",
+    "units": [
+      {
+        "unit": "04-knowledge/units/publications/sparke-italian-design-1988.md",
+        "relations": [
+          {
+            "target": "terms/linea-italiana.md",
+            "claim": "c11-linea-italiana",
+            "note": "该书的叙述是「意大利路线」概念的英语来源"
+          },
+          {
+            "target": "persons/gio-ponti.md",
+            "claim": "c11-italian-design-ideology",
+            "note": "庞蒂是全书叙述的中心人物"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/ponti-complete-work-1990.md",
+        "relations": [
+          {
+            "target": "persons/gio-ponti.md",
+            "claim": "c11-italian-design-ideology",
+            "note": "作品全集是庞蒂条目的主要依据"
+          },
+          {
+            "target": "publications/domus-magazine.md",
+            "claim": "c11-italian-design-ideology",
+            "note": "编者长期主持《多姆斯》编辑"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/made-in-italy-2014.md",
+        "relations": [
+          {
+            "target": "terms/linea-italiana.md",
+            "claim": "c11-linea-italiana",
+            "note": "讨论国家品牌与「意大利路线」的关系"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/bosoni-antonelli-italian-design-2008.md",
+        "relations": [
+          {
+            "target": "events/italy-new-domestic-landscape-1972.md",
+            "claim": "c11-italian-radical-international",
+            "note": "同一机构的策展脉络"
+          },
+          {
+            "target": "works/pratone.md",
+            "claim": "c11-italian-radical-international",
+            "note": "1972 年展品的后续收藏与叙述"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c11-bibliography-japan",
+    "statement": "书末参考书目日本部分共 10 条，配比为：哲学 1 条（Mayeda 2006，对应九鬼周造的「粹」）、企业设计 1 条（Kunkel 1999，索尼设计中心）、图录 2 条（《W",
+    "units": [
+      {
+        "unit": "04-knowledge/units/publications/mayeda-time-space-2006.md",
+        "relations": [
+          {
+            "target": "terms/iki.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "「粹」的哲学脉络由该书处理"
+          },
+          {
+            "target": "terms/wabi-sabi.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "同属日本审美范畴的哲学解释"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/kunkel-digital-dreams-1999.md",
+        "relations": [
+          {
+            "target": "institutions/sony.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "索尼设计中心的专书"
+          },
+          {
+            "target": "institutions/gk-design.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "与企业内设计部并行的另一条路径"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/wa-essence-japanese-design-2014.md",
+        "relations": [
+          {
+            "target": "terms/japanese-modernism.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "为「八项特征」提供实物谱系"
+          },
+          {
+            "target": "terms/wabi-sabi.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "同一审美传统的物件化解释"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/jidpo-good-design-japan-2007.md",
+        "relations": [
+          {
+            "target": "persons/sori-yanagi.md",
+            "claim": "c11-japan-corporate-design",
+            "note": "G-mark 制度由其主持的评选标准而来"
+          },
+          {
+            "target": "terms/japanese-modernism.md",
+            "claim": "c11-japan-aesthetic-core",
+            "note": "制度化的「好设计」判断"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c11-bibliography-nordic",
+    "statement": "书末参考书目北欧部分只有 2 条（Fiell《Scandinavian Design》2002、Sommar《Scandinavian Style》2003），都是图录／风格读物，",
+    "units": [
+      {
+        "unit": "04-knowledge/units/publications/fiell-scandinavian-design-2002.md",
+        "relations": [
+          {
+            "target": "terms/scandinavian-design.md",
+            "claim": "c11-nordic-democratic-design",
+            "note": "三段定义的图录依据"
+          },
+          {
+            "target": "terms/danish-modern.md",
+            "claim": "c11-denmark-modern",
+            "note": "丹麦家具章节的参考"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/publications/sommar-scandinavian-style-2003.md",
+        "relations": [
+          {
+            "target": "terms/scandinavian-design.md",
+            "claim": "c11-nordic-democratic-design",
+            "note": "风格读物的通俗版本"
+          },
+          {
+            "target": "institutions/ikea.md",
+            "claim": "c11-sweden-welfare-ikea",
+            "note": "「北欧风格」商品化的对象"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-human-factors-six",
+    "statement": "本书把产品系统中人的因素列为六类：人体形态特征参数（静态与动态尺度）、人体机械力学功能与机制、劳动生理特征、人的可靠性、认知特性、心理特性；六类规律共同为系统设计与标准制定提供科学",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/human-factors.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "对应第①类形态参数"
+          },
+          {
+            "target": "terms/human-reliability.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "对应第④类可靠性"
+          },
+          {
+            "target": "terms/work-environment.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "心理与生理特性受环境影响"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/human-factors.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "为第①类形态参数提供数据"
+          },
+          {
+            "target": "terms/workplace-design.md",
+            "claim": "c-d3-discipline-three-contributions",
+            "note": "尺度参数直接支撑场所设计"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/human-reliability.md",
+        "relations": [
+          {
+            "target": "terms/human-factors.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "可靠性是六类因素之一"
+          },
+          {
+            "target": "terms/work-environment.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "环境负荷是失误的客观诱因"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-dont-copy-data",
+    "statement": "国家标准与人机工程学专著中的图表、数据表述的是「一般情况下的特征与适用条件」，而产品实际使用中这种标准状态并不多见，因此设计师不能照搬数据，还要能自己创造获取资料的方法。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/design-ergonomics-principles.md",
+        "relations": [
+          {
+            "target": "terms/ergonomics-in-industrial-design.md",
+            "claim": "c-d3-product-balanced-whole",
+            "note": "该方法的具体工作原则"
+          },
+          {
+            "target": "terms/designer-as-applier.md",
+            "claim": "c-d3-designer-vs-ergonomist",
+            "note": "应用者身份的展开"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/human-factors.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "为第①类形态参数提供数据"
+          },
+          {
+            "target": "terms/workplace-design.md",
+            "claim": "c-d3-discipline-three-contributions",
+            "note": "尺度参数直接支撑场所设计"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-comfort-not-ultimate",
+    "statement": "本书提醒短期舒适可能带来长期代价：空调削弱人体对气温的适应能力，自动化用滥会让人成为「坐着的动物」，汽车普及伴随肥胖与心脑血管疾病增加；因此「一味地求轻松、舒适不一定是人类的根本需",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/design-ergonomics-principles.md",
+        "relations": [
+          {
+            "target": "terms/ergonomics-in-industrial-design.md",
+            "claim": "c-d3-product-balanced-whole",
+            "note": "该方法的具体工作原则"
+          },
+          {
+            "target": "terms/designer-as-applier.md",
+            "claim": "c-d3-designer-vs-ergonomist",
+            "note": "应用者身份的展开"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-scale-not-lookup",
+    "statement": "人机尺度关系不能只靠查阅数据资料获得：人的生理尺度不是一成不变的，产品的使用方式也在变化，许多新的人机关系在已有书籍中找不到，因此设计程序的重心是实验方法与分析手段，而非既有数据。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/ergonomic-design-procedure.md",
+        "relations": [
+          {
+            "target": "terms/constraint-conditions.md",
+            "claim": "c-d3-five-survey-items",
+            "note": "程序第二步的调查含限制条件分析"
+          },
+          {
+            "target": "terms/use-process-analysis.md",
+            "claim": "c-d3-procedure-user-stance",
+            "note": "使用方式与操作界面的分析是程序起点"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/human-factors.md",
+            "claim": "c-d3-three-layers-of-definition",
+            "note": "为第①类形态参数提供数据"
+          },
+          {
+            "target": "terms/workplace-design.md",
+            "claim": "c-d3-discipline-three-contributions",
+            "note": "尺度参数直接支撑场所设计"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-method-diversity",
+    "statement": "人机工程学方法的多样性来自其多学科、交叉、边缘的性质；方法有三个来源——母学科沿用、相关学科借鉴，以及从应用目标出发的自我创造，作者把第三类视为主要来源。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/measurement-method.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-self-measurement-needed",
+            "note": "实测法是人体测量数据的获取手段"
+          },
+          {
+            "target": "terms/anthropometric-data-sources.md",
+            "claim": "c-d3-self-measurement-needed",
+            "note": "数据手册之外的补充路径"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/computer-simulation.md",
+        "relations": [
+          {
+            "target": "terms/virtual-human-model.md",
+            "claim": "c-d3-simulation-for-complex",
+            "note": "虚拟人机分析是仿真法在产品设计中的具体应用"
+          },
+          {
+            "target": "terms/ergonomic-design-procedure.md",
+            "claim": "c-d3-simulation-for-complex",
+            "note": "仿真位于程序的计算机辅助分析阶段"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-size-safety",
+    "statement": "人体尺寸是确定产品尺寸的重要依据：只有掌握各部分尺寸，才能预先确定使用者在相应位置的能见范围与活动范围，并从极限尺寸与可采取姿势作判断；这一判断同时影响操作效率、产品外形与安全（应",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/static-anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "静态尺寸是人体测量学最基础的一层"
+          },
+          {
+            "target": "terms/functional-dimensions.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "与功能尺寸构成一对分类"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/functional-dimensions.md",
+        "relations": [
+          {
+            "target": "terms/static-anthropometry.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "静态与功能两类尺寸互补"
+          },
+          {
+            "target": "terms/workplace-design.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "功能尺寸直接决定作业空间"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-data-caution",
+    "statement": "可参考的人体测量数据多来自军队或大学，相对更适合青年人；文献数据受测量误差、测量技术变化、对象性别、非典型取样与是否穿衣等因素限制，使用时必须十分谨慎。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/static-anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "静态尺寸是人体测量学最基础的一层"
+          },
+          {
+            "target": "terms/functional-dimensions.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "与功能尺寸构成一对分类"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/anthropometric-data-sources.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-data-local-check",
+            "note": "人体测量学提供参数类别，本章给出可查的资料出处"
+          },
+          {
+            "target": "terms/design-ergonomics-principles.md",
+            "claim": "c-d3-data-local-check",
+            "note": "「不要照搬数据」原则的延续"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-five-step-application",
+    "statement": "把人体测量数据用于产品设计有五个固定步骤：识别所有相关人体尺寸、确定预期用户人群、选择目标用户满足度、获取数据表并找出基本数据、确定影响因素并修正数据。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/percentile.md",
+        "relations": [
+          {
+            "target": "terms/accommodation-range.md",
+            "claim": "c-d3-percentile-reading",
+            "note": "百分位是表达适应域的工具"
+          },
+          {
+            "target": "terms/standard-deviation.md",
+            "claim": "c-d3-percentile-reading",
+            "note": "标准差可反算百分位"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/satisfaction-rate.md",
+        "relations": [
+          {
+            "target": "terms/accommodation-range.md",
+            "claim": "c-d3-satisfaction-level",
+            "note": "满足度决定适应域宽度"
+          },
+          {
+            "target": "terms/user-composition-analysis.md",
+            "claim": "c-d3-satisfaction-level",
+            "note": "90% 原则在此获得数值化表述"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-contact-parts",
+    "statement": "识别相关尺寸的关键判据是「直接接触」：需要穿戴、抓握、携带与坐的产品，其接触部位的尺寸特别重要；此外还要考虑预留尺寸（手宽、臀宽）与为安全舒适确定显示器、控制面板、工作面的合理尺寸",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/static-anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "静态尺寸是人体测量学最基础的一层"
+          },
+          {
+            "target": "terms/functional-dimensions.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "与功能尺寸构成一对分类"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/functional-dimensions.md",
+        "relations": [
+          {
+            "target": "terms/static-anthropometry.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "静态与功能两类尺寸互补"
+          },
+          {
+            "target": "terms/workplace-design.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "功能尺寸直接决定作业空间"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-gb-international",
+    "statement": "面向国内市场的产品主要依据 GB 10000—88《中国成年人人体尺寸》，该标准提供 7 类 47 项基本数据；人种差异同时体现在尺寸与比例上（1962 年身高数据：美国白人 17",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/anthropometric-data-sources.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-data-local-check",
+            "note": "人体测量学提供参数类别，本章给出可查的资料出处"
+          },
+          {
+            "target": "terms/design-ergonomics-principles.md",
+            "claim": "c-d3-data-local-check",
+            "note": "「不要照搬数据」原则的延续"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/static-anthropometry.md",
+        "relations": [
+          {
+            "target": "terms/anthropometry.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "静态尺寸是人体测量学最基础的一层"
+          },
+          {
+            "target": "terms/functional-dimensions.md",
+            "claim": "c-d3-static-vs-functional",
+            "note": "与功能尺寸构成一对分类"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-handedness",
+    "statement": "不论男女，90% 以上的人惯用右手握持工具，故大部分工具只适合右手；约 10% 惯用左手且左手有较好技术与较大力，因此必要时工具应明确为左手设计或做成左右手通用。",
+    "units": [
+      {
+        "unit": "04-knowledge/units/terms/hand-injury-avoidance.md",
+        "relations": [
+          {
+            "target": "terms/human-reliability.md",
+            "claim": "c-d3-force-safe-areas",
+            "note": "手部损伤直接降低操作可靠性"
+          },
+          {
+            "target": "terms/handle-design-parameters.md",
+            "claim": "c-d3-force-safe-areas",
+            "note": "手柄形状是防伤的第一道设计手段"
+          }
+        ]
+      },
+      {
+        "unit": "04-knowledge/units/terms/handle-design-parameters.md",
+        "relations": [
+          {
+            "target": "terms/hand-design-parameters.md",
+            "claim": "c-d3-handle-dimensions",
+            "note": "手柄参数服务于手的作业方式"
+          },
+          {
+            "target": "terms/hand-injury-avoidance.md",
+            "claim": "c-d3-handle-dimensions",
+            "note": "手柄形状引导正确握持"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "claim": "c-d3-course-three-abilities",
+    "statement": "作业考的是三项能力而非知识点：设计调研—设计分析能力（以人机问题的发现为切入点）、设计表现—物化表达能力（把分析结果组织成图面并精细塑造模型）、设计管理—流程控制能力（管理流程并做",
+    "units": [
+      {
+        "unit": "04-knowledge/units/procedure/ergonomics-course-assignment.md",
+        "relations": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,2914 @@
+# total: 192
+# 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
+# 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
+- claim_id: c-redesign-exhibition-facts
+  claim_type: factual_claim
+  statement_zh: "2000 年 4 月，原研哉策划「RE-DESIGN——二十一世纪的日常用品再设计」展，作为竹尾纸业成立一百周年纪念活动的一部分；展览收集 32 名日本设计者的提案，每人一个量身定制的命题，全部以成品实样制作。"
+  statement_en: "In April 2000, Kenya Hara curated the RE-DESIGN exhibition on everyday objects as part of Takeo's centenary; it gathered proposals from 32 Japanese designers, each given a tailored brief and realized as a physical sample."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p41–p42"
+  supported_by:
+    - "04-knowledge/units/events/re-design-exhibition-2000.md"
+    - "04-knowledge/units/terms/re-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-design-social-not-self
+  claim_type: interpretive_claim
+  statement_zh: "本书主张艺术立足个体意志的表达，而设计基本上没有自我表现的动机，落脚点更侧重社会；解决多数人共同面临的问题是设计的本质。"
+  statement_en: "The book argues that art rests on individual will, whereas design carries no motive of self-expression and lands on society; solving problems shared by many is the essence of design."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p40–p41"
+  supported_by:
+    - "04-knowledge/units/terms/design-as-communication.md"
+    - "04-knowledge/units/terms/re-design.md"
+  divergence_group: "design-as-self-expression"
+  stance_period: "2000s"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+  attachment: topic
+  topic_ref: "topics/a1-1-design-concept-formation.md"
+  attachment: topic
+  topic_ref: "topics/a1-1-design-concept-formation.md"
+
+- claim_id: c-six-default-settings
+  claim_type: synthetic_claim
+  statement_zh: "第二章详述的六个再设计提案，各自指向一条平时不被说出的默认设定：卫生纸的顺滑、出入境章的行政动作、捕蟑盒的房屋样式、火柴的工具性、尿不湿的护理属性、茶包的无参照。"
+  statement_en: "Each of the six re-design proposals detailed in chapter 2 surfaces one unspoken default: smoothness of tissue paper, the administrative act of a passport stamp, the box-like form of a cockroach trap, the toolness of a match, the care-giving identity of a diaper, and the reference-free tea bag."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p42–p68"
+  supported_by:
+    - "04-knowledge/units/works/ban-toilet-paper-roll.md"
+    - "04-knowledge/units/works/sato-passport-stamp.md"
+    - "04-knowledge/units/works/kuma-cockroach-tube.md"
+    - "04-knowledge/units/works/mende-anniversary-match.md"
+    - "04-knowledge/units/works/tsumura-adult-diaper.md"
+    - "04-knowledge/units/works/fukasawa-tea-bag.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-information-is-designed-product
+  claim_type: interpretive_claim
+  statement_zh: "本书主张信息可以像产品一样被设计：设计师的任务不是装饰信息，而是给予用户理解与行动的力量；信息之美沿清晰、独创、幽默三条路径展开，三者分别解决「看得懂」「愿意看」「看得更深」。"
+  statement_en: "The book treats information as a designed product: the designer's job is to empower users to understand and act, and the beauty of information unfolds along three routes - clarity, originality and humor - each fixing a different failure of communication."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p189–p199"
+  supported_by:
+    - "04-knowledge/units/terms/beauty-of-information.md"
+    - "04-knowledge/units/events/icograda-2003.md"
+    - "04-knowledge/units/terms/communication-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-matsuya-touch-medium
+  claim_type: interpretive_claim
+  statement_zh: "松屋银座的二次设计把百货店本身当作「可以通过触摸而了解的媒介」：以「白」承载包容性的联想，以起鼓、布面、拉链等材质把触感变成可读的信息。"
+  statement_en: "The Matsuya Ginza rebranding treats the department store itself as a medium to be understood by touch, using whiteness for inclusive associations and embossing, cloth and zippers to make tactility legible."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p85–p100"
+  supported_by:
+    - "04-knowledge/units/works/matsuya-ginza-rebrand.md"
+    - "04-knowledge/units/terms/information-architecture.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-muji-emptiness-container
+  claim_type: interpretive_claim
+  statement_zh: "无印良品的广告被作者设计为「空容器」：不写广告语、不规定解读，由受众填入意义；地平线影像是这一容器机制的极端化，用一条空无一物的线容纳人与地球的关系。"
+  statement_en: "MUJI advertisements are designed as empty containers: no slogan, no prescribed reading, meaning filled in by the audience; the horizon image pushes this mechanism to its limit with a single empty line holding the relation between people and the earth."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p117–p126"
+  supported_by:
+    - "04-knowledge/units/terms/emptiness.md"
+    - "04-knowledge/units/works/horizon-campaign.md"
+    - "04-knowledge/units/institutions/muji.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-omission-has-a-boundary
+  claim_type: interpretive_claim
+  statement_zh: "无印良品式「省略生产过程」的做法有明确边界：形状不完整但实用性能不变的品类可以省去讲究，而椅子、服装、家具依赖经验与熟练技巧，省略只会留下内在缺憾。"
+  statement_en: "The MUJI-style omission of production processes has a clear boundary: categories where an incomplete shape leaves performance intact can drop refinement, while chairs, clothing and furniture depend on accumulated skill, and omission only leaves an inner deficiency."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p113–p117"
+  supported_by:
+    - "04-knowledge/units/institutions/muji.md"
+    - "04-knowledge/units/terms/world-rational-value.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+  attachment: topic
+  topic_ref: "topics/a4-1-muji-origin-and-goods.md"
+  attachment: topic
+  topic_ref: "topics/a4-1-muji-origin-and-goods.md"
+
+- claim_id: c-negative-guidance-of-housing
+  claim_type: interpretive_claim
+  statement_zh: "「两室一厅」原为西山卯三研究出的合理生活空间标准，被房地产广告固化为单位记号后，压低了大众对住宅空间的欲望水准——本书称之为「负的消费欲望的引导」。"
+  statement_en: "The 'two rooms and a living room' layout began as Umezo Nishiyama's researched standard for rational living space; once real-estate advertising fixed it as a unit label, it lowered public aspiration for housing - what the book calls negative guidance of consumption desire."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p141–p145"
+  supported_by:
+    - "04-knowledge/units/terms/skeleton-infill.md"
+    - "04-knowledge/units/persons/nishiyama-umezo.md"
+    - "04-knowledge/units/terms/guidance-of-consumption-desire.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-expo-forest-not-realized
+  claim_type: factual_claim
+  statement_zh: "2005 年爱知世博会以「自然的睿智」为主题，作者参与的主题构想主张不砍森林、把会场嵌入里山，并以生态共同体给出能源减半、二氧化碳降至四分之一的预估；该构想最终未被完整实施。"
+  statement_en: "Expo 2005 Aichi took 'Nature's Wisdom' as its theme; the concept the author contributed to proposed embedding the venue in satoyama without clearing forest, with an eco-community estimated at half the energy and a quarter of the CO2 - a proposal that was ultimately not realized in full."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p169–p188"
+  supported_by:
+    - "04-knowledge/units/events/expo-2005-aichi.md"
+    - "04-knowledge/units/terms/eco-community.md"
+    - "04-knowledge/units/terms/satoyama.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-design-as-constrained-planning
+  claim_type: interpretive_claim
+  statement_zh: "王受之在《世界现代设计史》中把设计界定为「为制造物件或系统奠定基础的计划」，并以 Dino Dini 2005 年的「对限度的管理」作为 21 世纪的新定义：先界定可协商与不可协商的限度，再满足不可协商者、优化可协商者。"
+  statement_en: "Wang Shouzhi defines design as the planning that lays the basis for making every object or system, and cites Dino Dini's 2005 definition - the management of constraints - as the 21st-century extension: first define negotiable and non-negotiable constraints, then satisfy the former and optimize the latter."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p22–p24"
+  supported_by:
+    - "04-knowledge/units/terms/design-definition.md"
+    - "04-knowledge/units/terms/management-of-constraints.md"
+    - "04-knowledge/units/persons/dino-dini.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-sloan-planned-obsolescence
+  claim_type: factual_claim
+  statement_zh: "通用汽车第二任总裁斯隆于 1927 年提出「有计划废止制」，通过着重改变外形刺激销售，成为美国汽车业形式主义至上的企业设计哲学。"
+  statement_en: "Alfred Sloan, General Motors' second president, introduced planned obsolescence in 1927, stimulating sales mainly through annual styling changes - a corporate design philosophy in which form dominates function."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p25"
+  supported_by:
+    - "04-knowledge/units/terms/planned-obsolescence.md"
+    - "04-knowledge/units/persons/alfred-sloan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-rams-ten-principles
+  claim_type: interpretive_claim
+  statement_zh: "迪特·拉姆斯提出的「好设计十原则」把功能与形式的统一、产品自我解释、低调与耐用列为核心标准，被王受之视为当代设计评价的通用框架。"
+  statement_en: "Dieter Rams' ten principles of good design centre on the unity of function and form, self-explanatory products, restraint and durability, and are treated by Wang Shouzhi as the common framework for evaluating contemporary design."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p26–p27"
+  supported_by:
+    - "04-knowledge/units/terms/good-design-ten-principles.md"
+    - "04-knowledge/units/persons/dieter-rams.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+
+- claim_id: c-royal-patronage-system
+  claim_type: interpretive_claim
+  statement_zh: "工业革命之前，优质手工产品由皇室与贵族定制并在皇室控制的工场生产，设计标准由宫廷品位决定；英国以向私营厂定点采购、授予 Royal 字样的方式变通这一体系。"
+  statement_en: "Before the Industrial Revolution, fine handmade goods were commissioned by royalty and produced in court-controlled workshops, with design standards set by court taste; Britain adapted this system by procuring from private firms and granting the Royal warrant."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p32–p35"
+  supported_by:
+    - "04-knowledge/units/terms/royal-patronage.md"
+    - "04-knowledge/units/persons/josiah-wedgwood.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-classic-revival-political
+  claim_type: interpretive_claim
+  statement_zh: "新古典复兴的主要动机是新生资产阶级以建筑与产品风格承载政治象征；庞贝发掘与比拉涅西的研究把古典之源从罗马前推到希腊与托斯坎尼，使「新希腊主义」成为资产阶级立场的表达。"
+  statement_en: "The main motive of the Classic Revival was the new bourgeoisie's use of architecture and products as political symbolism; Pompeii and Piranesi pushed the source of the classical back from Rome to Greece and Tuscany, making Neo-Grec the language of the bourgeoisie."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p42–p51"
+  supported_by:
+    - "04-knowledge/units/terms/classic-revival.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+  attachment: topic
+  topic_ref: "topics/c1-3-industrial-revolution-before-after.md"
+  attachment: topic
+  topic_ref: "topics/c1-3-industrial-revolution-before-after.md"
+
+- claim_id: c-crystal-palace-1851
+  claim_type: factual_claim
+  statement_zh: "1851 年伦敦万国工业博览会的展场水晶宫由潘克星顿设计，以平板玻璃与钢铁、预制件装配建成，室内约 8 万平方米，可拆卸迁移，被视为现代建筑的里程碑。"
+  statement_en: "The Crystal Palace, venue of the 1851 Great Exhibition, was designed by Joseph Paxton in plate glass and iron with prefabricated assembly, about 80,000 square metres of interior space, demountable and relocatable, and is regarded as a milestone of modern architecture."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p58–p60"
+  supported_by:
+    - "04-knowledge/units/works/crystal-palace.md"
+    - "04-knowledge/units/persons/joseph-paxton.md"
+    - "04-knowledge/units/events/great-exhibition-1851.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-thonet-no14
+  claim_type: factual_claim
+  statement_zh: "桑纳 1859 年设计专供咖啡馆使用的 14 号弯木椅，采用山毛榉、可拆装运输，到 1930 年累计生产 3000 万把，1867 年巴黎世博获金奖。"
+  statement_en: "Thonet's No. 14 bentwood chair, designed in 1859 for cafe use, was made of beech, shipped disassembled, reached 30 million units by 1930, and won gold at the 1867 Paris Exposition."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p65–p66"
+  supported_by:
+    - "04-knowledge/units/works/thonet-chair-no-14.md"
+    - "04-knowledge/units/persons/michael-thonet.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+
+- claim_id: c-ruskin-morris-programme
+  claim_type: interpretive_claim
+  statement_zh: "拉斯金以《建筑七灯》《威尼斯之石》确立「中世纪手工艺优于机器生产、劳动应是快乐的」这一纲领；莫里斯把它变成红屋、莫里斯公司与凯尔姆斯科特出版社的实践，但高价使好设计只服务富裕阶层。"
+  statement_en: "Ruskin's Seven Lamps of Architecture and The Stones of Venice established the programme that medieval craft is superior to machine production and labour should be joyful; Morris turned it into the Red House, Morris & Company and the Kelmscott Press, yet high prices confined good design to the wealthy."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p66–p80"
+  supported_by:
+    - "04-knowledge/units/persons/john-ruskin.md"
+    - "04-knowledge/units/persons/william-morris.md"
+    - "04-knowledge/units/works/red-house.md"
+    - "04-knowledge/units/institutions/morris-and-company.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-art-nouveau-two-wings
+  claim_type: interpretive_claim
+  statement_zh: "新艺术运动在 1895–1910 年间分化为两翼：法国、比利时、西班牙以鞭痕曲线与有机形态为主；苏格兰、奥地利、德国转向直线与几何，后者直接通向现代主义。"
+  statement_en: "Art Nouveau split into two wings between 1895 and 1910: France, Belgium and Spain favoured the whiplash curve and organic form, while Scotland, Austria and Germany turned to straight lines and geometry, leading directly to modernism."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p99–p113"
+  supported_by:
+    - "04-knowledge/units/terms/art-nouveau.md"
+    - "04-knowledge/units/terms/whiplash-curve.md"
+    - "04-knowledge/units/terms/glasgow-four.md"
+    - "04-knowledge/units/terms/vienna-secession.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-glasgow-geometry
+  claim_type: factual_claim
+  statement_zh: "马金托什 1897–1899 年设计的格拉斯哥艺术学院以垂直格栅、高窗与黑白对比取代新艺术的曲线装饰，被视为现代主义几何语言的先声。"
+  statement_en: "Mackintosh's Glasgow School of Art (1897-1899) replaced Art Nouveau curves with vertical screens, tall windows and black-and-white contrast, and is regarded as a precursor of modernist geometry."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p106–p108"
+  supported_by:
+    - "04-knowledge/units/works/glasgow-school-of-art.md"
+    - "04-knowledge/units/persons/charles-rennie-mackintosh.md"
+    - "04-knowledge/units/terms/glasgow-four.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-morris-company
+  claim_type: factual_claim
+  statement_zh: "莫里斯 1861 年创办莫里斯·马歇尔·福克纳公司（1875 年改组为莫里斯公司），以中世纪手工艺方式生产壁纸、织物、家具与彩玻璃，设计师与工匠同店工作。"
+  statement_en: "Morris founded Morris, Marshall, Faulkner & Co. in 1861 (reorganised as Morris & Company in 1875), producing wallpapers, textiles, furniture and stained glass in a medieval craft manner, with designers and craftsmen working under one roof."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p77–p80"
+  supported_by:
+    - "04-knowledge/units/institutions/morris-and-company.md"
+    - "04-knowledge/units/persons/william-morris.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-behrens-aeg
+  claim_type: factual_claim
+  statement_zh: "贝伦斯 1907 年任 AEG 艺术顾问，统一设计其产品、建筑、商标与广告，1909 年建成透平车间，被视为最早的企业识别系统与工业设计实践。"
+  statement_en: "Behrens became AEG's artistic adviser in 1907, unifying its products, buildings, trademark and advertising, and built the Turbine Factory in 1909 - regarded as the earliest corporate identity system and industrial design practice."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p111–p113"
+  supported_by:
+    - "04-knowledge/units/persons/peter-behrens.md"
+    - "04-knowledge/units/institutions/deutscher-werkbund.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+
+- claim_id: c-art-deco-bourgeois
+  claim_type: interpretive_claim
+  statement_zh: "装饰艺术运动承认工业化与新材料，却延续法国为上层阶级服务的传统；它与为大众、带乌托邦色彩的现代主义几乎同时发生，但在意识形态上泾渭分明。"
+  statement_en: "Art Deco accepted industrialisation and new materials while continuing the French tradition of serving the upper class; it arose almost simultaneously with the mass-oriented, utopian Modernist movement but differed sharply in ideology."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p114–p121"
+  supported_by:
+    - "04-knowledge/units/terms/art-deco.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+  attachment: topic
+  topic_ref: "topics/c1-5-art-deco.md"
+  attachment: topic
+  topic_ref: "topics/c1-5-art-deco.md"
+
+- claim_id: c-art-deco-geometry
+  claim_type: interpretive_claim
+  statement_zh: "装饰艺术以长方形块状结构、阶梯式造型与重复连续的几何装饰取代自然纹样，几何化既服务于现代视觉，也便于机械加工与批量生产。"
+  statement_en: "Art Deco replaced natural motifs with rectangular blocks, stepped profiles and repeated geometric ornament; the geometry served both modern visual effect and machine production."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p122–p125"
+  supported_by:
+    - "04-knowledge/units/terms/art-deco.md"
+    - "04-knowledge/units/works/skyscraper-furniture.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-pictorial-modernism
+  claim_type: factual_claim
+  statement_zh: "图画现代主义以海报为中心，起于 1905 年伯恩哈特的普莱斯特火柴广告，综合立体主义语汇，形成简洁、象征、平涂原色的现代平面语言。"
+  statement_en: "Pictorial Modernism centred on the poster, beginning with Bernhard's Priester match advertisement of 1905, synthesising Cubist vocabulary into a concise, symbolic, flat-colour modern graphic language."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p125–p134"
+  supported_by:
+    - "04-knowledge/units/terms/pictorial-modernism.md"
+    - "04-knowledge/units/persons/a-m-cassandre.md"
+    - "04-knowledge/units/persons/william-addison-dwiggins.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-exposition-1925
+  claim_type: factual_claim
+  statement_zh: "1925 年巴黎国际现代装饰和工业艺术展吸引 1600 万观众，法国占据大部分展台，鲁赫曼的「收藏家酒店」展馆成为运动标志；德、美缺席，但美国设计师赴展后推动了本国装饰艺术的兴起。"
+  statement_en: "The 1925 Paris Exposition attracted 16 million visitors, France dominated the pavilions, and Ruhlmann's Hotel du Collectionneur became the movement's emblem; Germany and the United States were absent, yet American designers who visited spurred Art Deco at home."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p118–p121"
+  supported_by:
+    - "04-knowledge/units/events/exposition-1925-paris.md"
+    - "04-knowledge/units/persons/jacques-emile-ruhlmann.md"
+    - "04-knowledge/units/persons/donald-deskey.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+
+- claim_id: c-modernism-ideology
+  claim_type: interpretive_claim
+  statement_zh: "现代主义不是简单的形式风格，而是意识形态定义：它把设计对象从权贵转向大众，兼具民主主义、精英主义与乌托邦理想主义，因此「为大众」的立场同时又是一种新精英主义。"
+  statement_en: "Modernism is not a formal style but an ideological definition: it turns design's client from the elite to the masses, combining democracy, elitism and utopian idealism, so its mass orientation is at once a new elitism."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p144–p146"
+  supported_by:
+    - "04-knowledge/units/terms/modernism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-workbund-debate
+  claim_type: factual_claim
+  statement_zh: "德意志工作同盟 1907 年由穆特修斯、贝伦斯等成立，宣言六条主张艺术与工业结合、功能主义、反装饰、标准化；1914 年前后穆特修斯与威尔德就标准化展开大辩论，穆特修斯获胜，德国设计由此走上理性道路。"
+  statement_en: "The Deutscher Werkbund was founded in 1907 by Muthesius, Behrens and others with a six-point programme of art-industry union, functionalism, anti-ornament and standardisation; around 1914 Muthesius won the standardisation debate against van de Velde, setting German design on a rational course."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p145–p148"
+  supported_by:
+    - "04-knowledge/units/institutions/deutscher-werkbund.md"
+    - "04-knowledge/units/persons/hermann-muthesius.md"
+    - "04-knowledge/units/persons/henry-van-de-velde.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-bauhaus-three-phases
+  claim_type: factual_claim
+  statement_zh: "包豪斯 1919 年 4 月 1 日在魏玛开学，历经魏玛（创立）、德绍（成熟）、柏林（尾声）三期；1932 年德绍政府关闭后迁柏林改为私立，1933 年 4 月被纳粹关闭、8 月宣布永久解散。"
+  statement_en: "The Bauhaus opened in Weimar on 1 April 1919 and passed through Weimar (founding), Dessau (maturity) and Berlin (epilogue); after the Dessau government closed it in 1932 it moved to Berlin as a private institute, was shut by the Nazis in April 1933 and dissolved permanently in August."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p164–p183"
+  supported_by:
+    - "04-knowledge/units/institutions/bauhaus.md"
+    - "04-knowledge/units/events/bauhaus-founded-1919.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-bauhaus-basic-course
+  claim_type: interpretive_claim
+  statement_zh: "包豪斯的基础课把平面与立体结构、材料、色彩三大环节建成科学化的视觉训练，取代艺术家个人不可靠的感觉；这一结构成为现代设计教育基础课的通用范式。"
+  statement_en: "The Bauhaus foundation course built a scientific visual training out of plane and volume structure, material and colour, replacing the artist's unreliable personal sensation; this structure became the common model for modern design foundation courses."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p167–p170"
+  supported_by:
+    - "04-knowledge/units/persons/johannes-itten.md"
+    - "04-knowledge/units/institutions/bauhaus.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-corbusier-six-points
+  claim_type: interpretive_claim
+  statement_zh: "柯布西耶的现代建筑六原则——柱支撑、底部留空成六面、平顶作屋顶平台、室内敞开、立面无装饰、条形长窗——把「房屋是居住的机器」转化为可复制的建造法则，萨沃伊住宅是其完整样本。"
+  statement_en: "Le Corbusier's six points - pilotis, the freed ground plane giving six faces, a roof terrace, an open interior, an undecorated facade and ribbon windows - turn 'a house is a machine for living in' into a reproducible building rule, fully realised in the Villa Savoye."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p158–p159"
+  supported_by:
+    - "04-knowledge/units/persons/le-corbusier.md"
+    - "04-knowledge/units/works/villa-savoye.md"
+    - "04-knowledge/units/terms/machine-aesthetics.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-vkhutemas-parallel
+  claim_type: interpretive_claim
+  statement_zh: "佛库特玛斯与包豪斯在目标、组织与课程上高度并行：同为政府资助、同把手工艺与现代技术结合、同设基础课与工业产品/建筑两个方向；规模更大但出版物少，因此西方影响较小，1930 年同样在政治压力下被解散。"
+  statement_en: "Vkhutemas ran parallel to the Bauhaus in aims, organisation and curriculum: both were state-funded, fused craft with modern technology and paired a foundation course with product and architectural tracks; larger but less published, it had less Western influence and was likewise dissolved under political pressure in 1930."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p186–p188"
+  supported_by:
+    - "04-knowledge/units/institutions/vkhutemas.md"
+    - "04-knowledge/units/institutions/bauhaus.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-de-stijl-geometry
+  claim_type: interpretive_claim
+  statement_zh: "风格派把建筑、家具、产品、绘画、雕塑的特征剥除为基本几何单体，再以非对称的纵横结构组合，单体仍保持独立可视；红蓝椅与施罗德住宅是这套原则的家具与建筑样本。"
+  statement_en: "De Stijl stripped architecture, furniture, products, painting and sculpture down to elementary geometric units, then combined them in asymmetric orthogonal structures while keeping each unit visibly independent; the Red and Blue Chair and the Schroeder House are its furniture and architectural specimens."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p188–p192"
+  supported_by:
+    - "04-knowledge/units/terms/de-stijl.md"
+    - "04-knowledge/units/works/red-blue-chair.md"
+    - "04-knowledge/units/persons/gerrit-rietveld.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+
+- claim_id: c-us-design-market-logic
+  claim_type: interpretive_claim
+  statement_zh: "推动美国现代设计的是商业竞争而非社会理想：沙利文 1907 年提出「形式追随功能」，但在美国市场上设计实际遵循「形式追随市场」，企业关心的不是设计能否推动社会进步，而是能否促进销售。"
+  statement_en: "American modern design was driven by commercial competition rather than social idealism: Sullivan coined 'form follows function' in 1907, but in the American market design in practice followed 'form follows market', with firms caring about sales rather than social progress."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p194–p196"
+  supported_by:
+    - "04-knowledge/units/terms/consumerism.md"
+    - "04-knowledge/units/events/futurama-1939.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-streamline-commercial-diffusion
+  claim_type: interpretive_claim
+  statement_zh: "流线型的科学依据来自欧洲（1914 年里克提、1921 年伦普勒与齐柏林风洞试验），但把空气动力学外形转成有商业价值的装饰语汇、并推向全产品类别的是美国企业家与设计师，于是才有 1930 年代的流线型运动。"
+  statement_en: "The scientific basis of streamlining came from Europe (Richti 1914, Rumpler and the Zeppelin wind-tunnel tests 1921), but it was American entrepreneurs and designers who turned aerodynamic form into a commercially valuable decorative idiom and spread it across product categories, producing the 1930s Streamline Movement."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p198–p199"
+  supported_by:
+    - "04-knowledge/units/terms/streamlined-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-planned-obsolescence-four-forms
+  claim_type: factual_claim
+  statement_zh: "「有计划废止制」含技术性、系统性、消耗性与式样性四种过时，对美国汽车设计影响最大的是式样性过时；概念由伯纳德·伦敦 1932 年提出，斯隆 1923 年后以逐年改型把它企业化，1950 年代成为美国消费品设计的主导原则。"
+  statement_en: "Planned obsolescence has four forms - technical, systemic, consumptive and stylistic - with stylistic obsolescence dominating American car design; the concept was published by Bernard London in 1932 and industrialised by Sloan's annual model changes after 1923, becoming the leading principle of American consumer design in the 1950s."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p212–p217"
+  supported_by:
+    - "04-knowledge/units/terms/planned-obsolescence.md"
+    - "04-knowledge/units/persons/alfred-sloan.md"
+    - "04-knowledge/units/institutions/general-motors.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-styling-vs-design
+  claim_type: definitional_claim
+  statement_zh: "书中明确区分设计与式样化：设计包括问题解决与形式创造，式样化仅仅提供不同形式；1927 年通用设艺术与色彩部后，式样化成为独立部门职能，并以年度改型取代功能改进，最终在能源危机中暴露代价。"
+  statement_en: "The book sharply distinguishes design from styling: design covers problem solving plus form creation, styling merely supplies different forms; after GM set up its Art and Color Section in 1927, styling became a separate departmental function and annual restyling replaced functional improvement, with the cost exposed in the energy crisis."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p213–p217"
+  supported_by:
+    - "04-knowledge/units/terms/styling.md"
+    - "04-knowledge/units/persons/harley-earl.md"
+    - "04-knowledge/units/institutions/general-motors.md"
+    - "04-knowledge/units/works/coldspot-refrigerator.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-ford-model-t-mass-production
+  claim_type: factual_claim
+  statement_zh: "福特 T 型车 1908–1927 年生产，靠流水装配线、零部件标准化、较高薪酬与分期付款把车价从 850 美元压到 300 美元；但造型历久不变使它在 1927 年被通用的年度改型击败，T 型线随之关闭。"
+  statement_en: "The Ford Model T was built from 1908 to 1927 and cut its price from $850 to $300 through the moving assembly line, parts standardisation, higher wages and instalment selling; but its unchanging form lost to GM's annual restyling in 1927, and the Model T line was closed."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p212–p213"
+  supported_by:
+    - "04-knowledge/units/works/ford-model-t.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-us-design-consultancy-model
+  claim_type: interpretive_claim
+  statement_zh: "美国工业设计有两种组织形态：企业内的驻厂设计部门（通用造型部 300 人规模）与独立设计事务所（罗维公司数百人、分工精细，德雷夫斯事务所约 15 人、客户集中）；后者以专业服务、前者以制度权力共同把设计嵌入制造业。"
+  statement_en: "American industrial design took two organisational forms: the in-house department (GM's styling division at 300-plus staff) and the independent consultancy (Loewy's firm with hundreds of staff and fine division of labour, Dreyfuss's with about 15 staff and concentrated clients); the latter embedded design through professional service, the former through institutional power."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p201–p208、p216–p217"
+  supported_by:
+    - "04-knowledge/units/persons/walter-teague.md"
+    - "04-knowledge/units/persons/raymond-loewy.md"
+    - "04-knowledge/units/persons/henry-dreyfuss.md"
+    - "04-knowledge/units/institutions/herman-miller.md"
+    - "04-knowledge/units/institutions/knoll.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+- claim_id: c-us-professionalization-1965
+  claim_type: factual_claim
+  statement_zh: "美国工业设计的职业化沿协会谱系推进：1927 年起有人自称工业设计师，AUDAC（1930）、NFDC（1933）、ADI（1938）、SID（1944）、ASID（1955）、IDEA（1957），1965 年 ASID、IDI 与 IDEA 合并为 IDSA，被书中定为职业正式确立的标志。"
+  statement_en: "American industrial design professionalised along an associational lineage: self-described industrial designers from 1927, AUDAC (1930), NFDC (1933), ADI (1938), SID (1944), ASID (1955), IDEA (1957), and the 1965 merger of ASID, IDI and IDEA into IDSA, which the book treats as the mark of full professional status."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p233–p235"
+  supported_by:
+    - "04-knowledge/units/institutions/idsa.md"
+    - "04-knowledge/units/persons/henry-dreyfuss.md"
+    - "04-knowledge/units/persons/brooks-stevens.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-02
+  updated: 2026-12-02
+
+- claim_id: c-postwar-design-national-policy
+  claim_type: interpretive_claim
+  statement_zh: "战后设计出现两条制度化路径：西欧与日本在 1950–1960 年代通过国会立法把设计确立为国家政策（英国 1944 年成立设计协会最早），美国则几乎从不由政府主导，只靠专利与反垄断维持竞争平台，设计完全是企业行为与市场行为。"
+  statement_en: "Post-war design took two institutional paths: Western Europe and Japan legislated design as national policy in the 1950s-60s (Britain's Council of Design, 1944, came first), while the US government almost never led on design, relying only on patents and antitrust to keep a competitive platform, so design remained a purely corporate and market activity."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p236–p241"
+  supported_by:
+    - "04-knowledge/units/terms/marketing-mix.md"
+    - "04-knowledge/units/institutions/braun.md"
+    - "04-knowledge/units/events/federal-design-improvement-program-1974.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-8-consumption-era-design.md"
+  attachment: topic
+  topic_ref: "topics/c1-8-consumption-era-design.md"
+
+- claim_id: c-design-institutionalization-marketing-mix
+  claim_type: definitional_claim
+  statement_zh: "「设计制度化」指设计的功能、责任与企业位置被写进企业政策：设计成为市场组合（研发—设计—测试—生产—质控—定价—包装—促销—渠道）中的关键环节，并由此衍生出企业形象 CI→BI→MI 的系统。"
+  statement_en: "Institutionalisation means design's function, responsibility and corporate position are written into company policy: design becomes a key link in the marketing mix (R&D, design, testing, production, QC, pricing, packaging, promotion, channels), from which the CI-BI-MI identity system develops."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p242–p245"
+  supported_by:
+    - "04-knowledge/units/terms/marketing-mix.md"
+    - "04-knowledge/units/terms/corporate-identity.md"
+    - "04-knowledge/units/persons/paul-rand.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-ulm-braun-model
+  claim_type: interpretive_claim
+  statement_zh: "德国模式的要点是「先在学院确立学科、再在企业执行」：乌尔姆设计学院 1954 年起与布劳恩合作，8 个月内推出整条新产品线，把系统设计、模数化与人体工程学原则变成可批量生产的产品，形成「乌尔姆—布劳恩模式」。"
+  statement_en: "The German model establishes the discipline in a school first and executes it in a company afterwards: Ulm's HfG began cooperating with Braun in 1954 and launched a whole product line within eight months, turning system design, modularity and ergonomics into mass-producible goods - the 'Ulm-Braun model'."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p246–p253"
+  supported_by:
+    - "04-knowledge/units/institutions/hfg-ulm.md"
+    - "04-knowledge/units/institutions/braun.md"
+    - "04-knowledge/units/persons/hans-gugelot.md"
+    - "04-knowledge/units/works/braun-sk4.md"
+    - "04-knowledge/units/terms/system-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-ulm-rationalist-education
+  claim_type: interpretive_claim
+  statement_zh: "乌尔姆把设计教育完全移到科学技术基础上：马尔多纳多任内抛弃艺术课程，代之以社会学、心理学、机械原理、材料学、人体工程学，并以市场学、研究能力、科学技术、生产知识、美学五方面构成「乌尔姆模式」；其四项贡献成立，但过度理性压抑个性，成为学院 1968 年关闭的背景之一。"
+  statement_en: "Ulm moved design education wholly onto a scientific-technical base: under Maldonado art courses were dropped for sociology, psychology, mechanics, materials and ergonomics, with marketing, research, science, production and aesthetics forming the 'Ulm Model'; its four contributions hold, but excessive rationalism suppressed individuality and contributed to the school's closure in 1968."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p246–p250"
+  supported_by:
+    - "04-knowledge/units/institutions/hfg-ulm.md"
+    - "04-knowledge/units/persons/thomas-maldonado.md"
+    - "04-knowledge/units/persons/max-bill.md"
+    - "04-knowledge/units/terms/system-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-rams-ten-principles-braun
+  claim_type: factual_claim
+  statement_zh: "迪特·拉姆斯在布劳恩与乌尔姆的实践中提出「少，就是好」与好设计十原则（创造性、有用、美观、易懂、不唐突、诚实、耐用、细节精准、环保、尽可能少），并在 1970 年代指「有计划废止制」是「设计的罪恶」、提倡可持续设计。"
+  statement_en: "Dieter Rams derived 'less, but better' and ten principles of good design from Braun and Ulm practice (innovative, useful, aesthetic, understandable, unobtrusive, honest, long-lasting, thorough, environmentally friendly, as little as possible), and in the 1970s called planned obsolescence 'the sin of design', advocating sustainable development."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p253–p254"
+  supported_by:
+    - "04-knowledge/units/persons/dieter-rams.md"
+    - "04-knowledge/units/terms/good-design-ten-principles.md"
+    - "04-knowledge/units/terms/planned-obsolescence.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-midcentury-organic-modernism
+  claim_type: interpretive_claim
+  statement_zh: "美国「世纪中叶」设计浪潮的组织者是企业与事务所而非学院：米勒靠尼尔森选人、诺尔靠弗洛伦斯·诺尔与博物馆收藏建立品牌；沙里宁、伊姆斯夫妇、野口勇把有机形式与现代功能结合，形成与密斯传统对立的有机现代主义。"
+  statement_en: "The US mid-century wave was organised by companies and consultancies rather than schools: Miller relied on Nelson's hiring, Knoll on Florence Knoll and museum collections; Saarinen, the Eameses and Noguchi fused organic form with modern function, producing an organic modernism opposed to the Mies tradition."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p254–p260"
+  supported_by:
+    - "04-knowledge/units/institutions/herman-miller.md"
+    - "04-knowledge/units/institutions/knoll.md"
+    - "04-knowledge/units/persons/george-nelson.md"
+    - "04-knowledge/units/persons/eero-saarinen.md"
+    - "04-knowledge/units/works/eames-lounge-chair.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-papanek-design-ethics
+  claim_type: interpretive_claim
+  statement_zh: "批判设计理论由帕帕纳克《为真实世界的设计》奠基，提出为第三世界、为残疾人、为有限资源三条原则；随后《寂静的春天》《任何速度都不安全》《未来的冲击》《小则美》把环境、安全与资源问题推入公共议程，并直接催生环境立法、汽车安全法规与召回制度。"
+  statement_en: "Critical design theory was founded by Papanek's Design for the Real World with three principles - design for the Third World, for the disabled, and for finite resources; Silent Spring, Unsafe at Any Speed, Future Shock and Small Is Beautiful then pushed environment, safety and resources onto the public agenda and led directly to environmental law, vehicle-safety rules and recall systems."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p261–p263"
+  supported_by:
+    - "04-knowledge/units/terms/critical-design-theory.md"
+    - "04-knowledge/units/persons/victor-papanek.md"
+    - "04-knowledge/units/terms/planned-obsolescence.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-ergonomics-three-stages
+  claim_type: factual_claim
+  statement_zh: "人体工程学分三个阶段：19 世纪末到一战前「让人适应机器」（泰勒、吉尔布雷斯夫妇、霍桑实验）；一战到二战「机械适应人」（航空医学、1943 年查帕尼斯以形状区分控制器、1947 年费兹与琼斯的驾驶舱布局研究）；战后「扩展人的脑力」（自动化、计算机、太空）。1949 年穆里尔命名 ergonomics，1958 年 IEA 在苏黎世成立。"
+  statement_en: "Ergonomics has three stages: late 19th century to WWI making people fit machines (Taylor, the Gilbreths, Hawthorne studies); WWI to WWII making machines fit people (aviation medicine, Chapanis's shape-coded controls in 1943, Fitts and Jones on cockpit layout in 1947); post-war extending mental capacity (automation, computers, space). Murrell coined 'ergonomics' in 1949 and the IEA was founded in Zurich in 1958."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p264–p267"
+  supported_by:
+    - "04-knowledge/units/terms/ergonomics.md"
+    - "04-knowledge/units/persons/henry-dreyfuss.md"
+    - "04-knowledge/units/works/braun-sk4.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-international-style-formalism
+  claim_type: interpretive_claim
+  statement_zh: "国际主义风格与战前现代主义形式同源而目的倒置：形式从「自然结果」变成「设计追求的目的」，社会性、大众性被扬弃，「少即是多」成为权力与实力的象征；1960 年代末世界大都会千城一面，青年一代的不满成为其 1980 年代衰退的主因。"
+  statement_en: "The International Style shares modernism's forms but inverts its purpose: form turns from natural result into the goal, social and democratic aims are abandoned, and 'less is more' becomes a symbol of power; by the late 1960s world metropolises looked identical, and youth dissatisfaction drove its decline in the 1980s."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p268–p269"
+  supported_by:
+    - "04-knowledge/units/terms/international-style.md"
+    - "04-knowledge/units/terms/modernism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-swiss-style-grid
+  claim_type: definitional_claim
+  statement_zh: "瑞士国际主义平面设计风格以方格网为基础、以偏重左边的非对称方式编排、采用无饰线体与简洁纵横结构，1959 年三语季刊《新平面设计》出版后真正形成气候，以穆勒—布鲁克曼、罗斯、维瓦莱利、纽伯格四人为中心，成为战后最流行的平面设计风格。"
+  statement_en: "Swiss International Typographic Style uses a grid, asymmetric left-weighted layout, sans-serif type and simple horizontal-vertical structure; it took hold with the trilingual journal New Graphic Design in 1959, centred on Müller-Brockmann, Lohse, Vivarelli and Neuburg, and became the most widespread post-war graphic style."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p270–p273"
+  supported_by:
+    - "04-knowledge/units/terms/swiss-style.md"
+    - "04-knowledge/units/persons/josef-muller-brockmann.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-us-graphic-design-factors
+  claim_type: interpretive_claim
+  statement_zh: "战后美国平面设计由三股力量推动：企业界（「好的设计就是好的销售」、企业形象系统、CCA 与花旗银行手册）、媒体娱乐出版业（杂志月订阅量从 1940 年 9500 万份增至 1960 年 1.9 亿份、斯坦维斯的唱片封套）、政府部门（1974 年联邦设计改进计划与交通部委托 AIGA 的图形符号系统）。"
+  statement_en: "Post-war US graphic design was driven by three forces: business ('good design is good selling', CI systems, CCA and Citibank manuals), media and entertainment (magazine subscriptions rising from 95 million in 1940 to 190 million in 1960, Steinweiss's record sleeves), and government (the 1974 Federal Design Improvement Program and the DOT-AIGA symbol system)."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p271–p288"
+  supported_by:
+    - "04-knowledge/units/events/federal-design-improvement-program-1974.md"
+    - "04-knowledge/units/events/symbol-signs-1974.md"
+    - "04-knowledge/units/persons/alexander-steinweiss.md"
+    - "04-knowledge/units/terms/corporate-identity.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-new-york-school
+  claim_type: interpretive_claim
+  statement_zh: "纽约平面设计派不是严密组织，而是一批设计师各自探索形成的风格：务实、直观、常带谐谑，与欧洲的严密理论与高度结构互补；兰德把理性结构与插图传统结合并转向企业形象，巴斯把具象图形抽象为电影片头的象征符号，BCG 把它做成事务所形态。"
+  statement_en: "The New York School was not an organisation but a style formed by independent designers - pragmatic, direct, often witty - complementing Europe's rigorous theory and structure; Rand fused rational structure with illustration and moved into corporate identity, Bass abstracted figurative forms into film-title symbols, and BCG gave it a firm form."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p288–p294"
+  supported_by:
+    - "04-knowledge/units/terms/new-york-school.md"
+    - "04-knowledge/units/persons/paul-rand.md"
+    - "04-knowledge/units/persons/saul-bass.md"
+    - "04-knowledge/units/institutions/bcg.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+
+- claim_id: c-postmodern-theory-of-meaning
+  claim_type: interpretive_claim
+  statement_zh: "后现代主义把建筑的意义从「构造与功能自然产生」翻转为「形式必须刻意传达」，因此以类型学（typology）取代功能—构造的中心地位，本质上是新形式主义；它反叛的是国际主义的形式垄断，而不是现代主义的建造方式。"
+  statement_en: "Postmodernism inverts architectural meaning from 'arising naturally from tectonics and function' to 'deliberately conveyed by form', replacing the primacy of function-tectonics with typology; it is essentially a new formalism, rebelling against the International Style's formal monopoly rather than modernism's way of building."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p291–p292"
+  supported_by:
+    - "04-knowledge/units/terms/postmodern-design.md"
+    - "04-knowledge/units/persons/robert-venturi.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-postmodern-vs-international
+  claim_type: interpretive_claim
+  statement_zh: "后现代主义以反国际主义为起点：1974 年 AT&T 大楼照片登上《时代》周刊封面被视为正式登场，1980 年代成为主流；但后现代建筑在很大程度上继承现代主义的构造与功能，只在形式上刻意强调与夸张。"
+  statement_en: "Postmodernism starts from opposing the International Style: the AT&T Building on Time's cover in 1974 marked its debut and by the 1980s it was mainstream; yet it largely inherits modernism's tectonics and functions, exaggerating only the formal layer."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p288–p290"
+  supported_by:
+    - "04-knowledge/units/terms/postmodern-design.md"
+    - "04-knowledge/units/terms/international-style.md"
+    - "04-knowledge/units/works/att-building.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-postmodern-decorated-shed
+  claim_type: definitional_claim
+  statement_zh: "后现代的基本特征是在立面以装饰方式表达意义：斯特恩称之为「立面装饰主义」，波菲罗斯称之为「装饰的皮」（decorated shed）；现代主义用 elevations 指外部可见的内部结构，后现代用源于古典的 façade，二者对历史与装饰的态度截然不同。"
+  statement_en: "Postmodernism expresses meaning decoratively on the facade: Stern calls it facade-decorativism, Porphyrios a 'decorated shed'; modernism's 'elevations' show visible internal structure, while postmodernism's classical 'facade' carries decorative and symbolic meaning."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p292–p293"
+  supported_by:
+    - "04-knowledge/units/terms/postmodern-design.md"
+    - "04-knowledge/units/persons/michael-graves.md"
+    - "04-knowledge/units/works/portland-building.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-9-postmodern-design.md"
+  attachment: topic
+  topic_ref: "topics/c1-9-postmodern-design.md"
+
+- claim_id: c-postmodern-commercial-cycle
+  claim_type: interpretive_claim
+  statement_zh: "后现代的兴衰与商业周期同步：1980 年代富裕客户与「签名建筑」造就顶峰，商业集团把它当盈利噱头全面模仿，1980 年代中期泛滥成灾、1990 年代末全面消退。"
+  statement_en: "Postmodernism rose and fell with the commercial cycle: wealthy clients and 'signature buildings' peaked it in the 1980s, commercial imitation made it ubiquitous by the mid-1980s and it faded by the late 1990s."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p292"
+  supported_by:
+    - "04-knowledge/units/terms/postmodern-design.md"
+    - "04-knowledge/units/works/portland-building.md"
+  divergence_group: "design-as-self-expression"
+  stance_period: "1980s"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-9-postmodern-design.md"
+  attachment: topic
+  topic_ref: "topics/c1-9-postmodern-design.md"
+
+- claim_id: c-pop-as-anti-modernism
+  claim_type: interpretive_claim
+  statement_zh: "英国波普设计本质上是反现代主义运动：它是知识分子借用大众文化形式的文化，不是大众文化本身；以战后婴儿潮青少年为目标市场，思想根源是美国好莱坞、摇滚乐与消费文化，1960 年代末转向维多利亚与工艺美术复古后走到尽头。"
+  statement_en: "British Pop was essentially anti-modernist: an intellectual culture borrowing mass-culture forms rather than mass culture itself, targeting the post-war baby-boom youth, rooted in Hollywood, rock and consumer culture, and exhausted by its late-1960s turn to Victorian and Arts-and-Crafts revival."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p295–p301"
+  supported_by:
+    - "04-knowledge/units/terms/pop-design.md"
+    - "04-knowledge/units/persons/peter-blake.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-pop-fashion-first-wave
+  claim_type: factual_claim
+  statement_zh: "英国波普的第一冲击波是时装：匡特 1955 年在国王路创办 Bazaar，以青少年为目标市场，迷你裙、热裤与「高品位已经死了，粗俗才有生命」的主张使她成为「伦敦面貌」的代表；她是第一位把设计目标锁定青少年的设计师。"
+  statement_en: "Fashion was Pop's first wave: Quant opened Bazaar on King's Road in 1955 for the youth market; the mini skirt, hot pants and the slogan 'good taste is death, vulgarity is life' made her the face of the London Look, and she was the first designer to target teenagers."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p298–p299"
+  supported_by:
+    - "04-knowledge/units/persons/mary-quant.md"
+    - "04-knowledge/units/terms/pop-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-pop-graphic-music
+  claim_type: factual_claim
+  statement_zh: "英国波普平面设计借唱片业扩散：布莱克 1967 年为披头士《佩珀中士》设计的封套把绘画、摄影、拼贴混合，以鲜亮原色烘托 1960 年代氛围；音乐产业为平面设计师提供了面向世界的快速通道。"
+  statement_en: "Pop graphic design spread through the music industry: Blake's 1967 Sgt. Pepper cover mixed painting, photography and collage in bright primaries to capture the 1960s mood, and the music business gave graphic designers a fast global channel."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p299"
+  supported_by:
+    - "04-knowledge/units/persons/peter-blake.md"
+    - "04-knowledge/units/works/sgt-pepper-cover.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-pop-furniture-habitat
+  claim_type: interpretive_claim
+  statement_zh: "波普家具靠零售渠道进入日常：科兰 1964 年创办 Habitat，以青少年为目标市场推销廉价、色彩鲜艳的家具与家庭用品；穆多克的纸板「椅子那些事」、迪隆的「可移动的椅子」把功能主义降为次要考虑——设计应更多考虑市场细分与消费者心理。"
+  statement_en: "Pop furniture entered daily life through retail: Conran's Habitat (1964) sold cheap, brightly coloured furniture to the youth market; Murdoch's cardboard Chair Thing and Dillon's Moveable Chair demoted functionalism, arguing design should address segmentation and consumer psychology."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p299–p300"
+  supported_by:
+    - "04-knowledge/units/institutions/habitat.md"
+    - "04-knowledge/units/persons/terence-conran.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-radical-as-shock-therapy
+  claim_type: interpretive_claim
+  statement_zh: "意大利激进设计更像一次「休克疗法」：以坏品位、不完美、短命产品对抗国际主义与大工业化，用媚俗、讽刺、畸变尺度颠覆使用功能；多数方案停留在草图与拼贴，1972 年 MoMA「意大利：新的国内景观」把它推上国际舞台。"
+  statement_en: "Italian Radical Design worked as shock therapy: bad taste, imperfection and short-lived products against the International Style and mass industrialisation, using kitsch, irony and distorted scale to subvert function; most schemes stayed on paper, and MoMA's 1972 Italy show put it on the world stage."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p302–p306"
+  supported_by:
+    - "04-knowledge/units/terms/radical-design.md"
+    - "04-knowledge/units/events/italy-new-domestic-landscape-1972.md"
+    - "04-knowledge/units/persons/ettore-sottsass.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-anti-design-attitude
+  claim_type: definitional_claim
+  statement_zh: "「反设计」不是有组织的运动名，而是对一类态度的概括：不与功能主义在同一评价体系内竞争，而用调侃、畸变、艳俗把「功能」「好品位」「正确外形」变成可嘲笑的对象；它不拒绝工业材料与工艺，拒绝的是以功能与效率为唯一判据的设计制度。"
+  statement_en: "'Anti-design' names an attitude rather than an organisation: it refuses to compete inside functionalism's evaluative system, using irony, distortion and kitsch to mock 'function', 'good taste' and 'correct form'; it does not reject industrial materials but the regime that judges design solely by function and efficiency."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p304、p308"
+  supported_by:
+    - "04-knowledge/units/terms/anti-design.md"
+    - "04-knowledge/units/persons/ettore-sottsass.md"
+    - "04-knowledge/units/works/carlton-bookcase.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-memphis-as-center
+  claim_type: interpretive_claim
+  statement_zh: "孟菲斯 1981 年在米兰成立，是建筑后现代之外最大规模的后现代设计中心：它本末倒置地把功能置于形式之下，用艳俗色彩、塑料装饰板、非对称造型与古典片段的戏谑拼贴颠覆现代主义；1988 年结束，索扎斯称它「像一剂非常猛的药」。"
+  statement_en: "Founded in Milan in 1981, Memphis was the largest postmodern design centre outside architecture: it subordinated function to form, using kitsch colour, plastic laminates, asymmetry and ironic classical fragments against modernism; it ended in 1988, Sottsass calling it 'a very strong medicine'."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p307–p309"
+  supported_by:
+    - "04-knowledge/units/institutions/memphis-group.md"
+    - "04-knowledge/units/works/carlton-bookcase.md"
+    - "04-knowledge/units/persons/ettore-sottsass.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-alchimia-vs-memphis
+  claim_type: interpretive_claim
+  statement_zh: "阿基米亚 1976 年成立，比孟菲斯更早，骨干成员与理念直接促成孟菲斯崛起；区别在逻辑：孟菲斯更像「零售商」，以限量生产不停推出功能存疑的产品刺激收藏；阿基米亚更偏诗意的绘画、装置、表演与展览，关注创作语汇本身。"
+  statement_en: "Alchimia (1976) predated Memphis and its members and ideas seeded it; the difference is logic: Memphis acted as a 'retailer' issuing limited, function-doubtful products to collectors, while Alchimia worked through poetic painting, installation and performance, attending to its own vocabulary."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p310–p311"
+  supported_by:
+    - "04-knowledge/units/institutions/alchimia-studio.md"
+    - "04-knowledge/units/institutions/memphis-group.md"
+    - "04-knowledge/units/persons/alessandro-mendini.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-high-tech-symbolism
+  claim_type: interpretive_claim
+  statement_zh: "高科技风格的「高」指高品位而非技术含量，它把工业结构、构造与机械部件提炼为美学符号，将工厂的钢工具架搬进高级住宅，从而把设计对象从平民大众抽离——这个非民主化特点说明它不是强调民主化的现代主义的衍生；调侃高科技则拿同一套符号开玩笑。"
+  statement_en: "In High Tech, 'high' means high style rather than high technology: industrial structures and mechanical parts become aesthetic symbols, factory shelving moves into luxury homes, and design is detached from the general public - a non-democratic trait that marks it as no derivative of democratic modernism; Trans High Tech jokes with the same symbols."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p317–p321"
+  supported_by:
+    - "04-knowledge/units/terms/high-tech-style.md"
+    - "04-knowledge/units/terms/trans-high-tech.md"
+    - "04-knowledge/units/persons/ron-arad.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-new-german-design
+  claim_type: interpretive_claim
+  statement_zh: "新德国设计是 1980 年代初联邦德国的反功能主义浪潮：以粗铁、裸钢、未加工木材、瓦楞纸板等原始材料，随机组合、手工单件、接近艺术创作，明确不考虑批量生产；1982 年汉堡「失去家具——生活更加美好」展把矛头指向《美好生活》杂志代表的「好品位」现代设计。"
+  statement_en: "New German Design was a West German anti-functionalist wave of the early 1980s: raw iron, bare steel, unfinished wood and corrugated board randomly combined in hand-made one-offs close to art, deliberately not mass-produced; the 1982 Hamburg show 'Lost Furniture' targeted the 'good taste' modernism embodied by Schönes Wohnen."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p314–p316"
+  supported_by:
+    - "04-knowledge/units/terms/new-german-design.md"
+    - "04-knowledge/units/persons/stefan-wewerka.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-postmodern-organic-modernism
+  claim_type: interpretive_claim
+  statement_zh: "美国后现代产品设计的代表是格雷夫斯：他从现代主义几何转向历史符号与色彩，为阿列西设计的鸟哨水壶 1985 年投产以来售出 130 万把，1990 年代又与大众百货签约把产品从限量奢侈品转为批量日用品——后现代因此在美国获得罕见的规模化市场。"
+  statement_en: "Graves is the representative of US postmodern product design: moving from modernist geometry to historical signs and colour, his Alessi bird-whistle kettle sold 1.3 million units since 1985, and in the 1990s he signed with mass retailers to turn limited luxury goods into mass-produced household products - a rare scale success for postmodernism."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p312、p321–p322"
+  supported_by:
+    - "04-knowledge/units/persons/michael-graves.md"
+    - "04-knowledge/units/works/graves-kettle.md"
+    - "04-knowledge/units/institutions/alessi.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c-place-and-nature
+  claim_type: interpretive_claim
+  statement_zh: "后现代建筑理论把「地点」当作意义来源：诺伯格—舒尔茨以「场所精神」（genius loci）与「地点创造」要求设计强化地点的自然属性；弗兰普顿的批判性地域主义据此反对批量生产建筑，认为民俗建筑对环境条件的回应不能被简单否定。"
+  statement_en: "Postmodern theory treats place as a source of meaning: Norberg-Schulz's genius loci and place-making ask design to intensify a site's natural character, and Frampton's Critical Regionalism uses this to oppose mass-produced buildings, arguing vernacular responses to local conditions cannot simply be dismissed."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p293–p295"
+  supported_by:
+    - "04-knowledge/units/terms/genius-loci.md"
+    - "04-knowledge/units/terms/critical-regionalism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+
+
+- claim_id: c9-styling-scope
+  claim_type: definitional_claim
+  statement_zh: "汽车设计在工业分工中只对车身造型与内饰负责，美国称之为 styling、设计师称为 stylist；造型方案须同时通过工程、空气动力学（风洞）、市场研究与成本控制的筛选，因此它是被四重约束塑形的「可见面设计」，不是整车创造。"
+  statement_en: "Automotive design is a division of labour confined to body styling and interior: Americans call it styling and its practitioners stylists; a proposal must pass engineering, aerodynamics (wind tunnel), market research and cost control, so it is a design of the visible surface shaped by four constraints rather than the creation of a whole vehicle."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p324"
+  supported_by:
+    - "04-knowledge/units/terms/automotive-styling.md"
+    - "04-knowledge/units/persons/j-mays.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-planned-obsolescence-institution
+  claim_type: interpretive_claim
+  statement_zh: "有计划废止制在汽车业被制度化得最彻底：厄尔 1927 年设计 LaSalle 后，斯隆委任其统管通用各品牌并把「每年改型」写入公司制度，通过尾鳍、镀铬、色彩与年度换型让旧车在心理上过时；大众 1959 年「我们不为改变而改变」的广告与帕卡德 1960 年《浪费的制造者》构成当时最直接的反证。"
+  statement_en: "Planned obsolescence was institutionalised most thoroughly in the car industry: after Earl's 1927 LaSalle, Sloan gave him control of GM's brands and wrote annual model change into company policy, making old cars psychologically obsolete through fins, chrome and colour; Volkswagen's 1959 'we don't change for change's sake' advertisement and Packard's 1960 The Waste Makers are the period's clearest rebuttals."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p327–p328"
+  supported_by:
+    - "04-knowledge/units/terms/planned-obsolescence.md"
+    - "04-knowledge/units/persons/harley-earl.md"
+    - "04-knowledge/units/institutions/general-motors.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/a1-2-definition-and-evaluation.md"
+  attachment: topic
+  topic_ref: "topics/a1-2-definition-and-evaluation.md"
+
+- claim_id: c9-two-ethics
+  claim_type: interpretive_claim
+  statement_zh: "战后存在两种相反的造型伦理：美国的「年度改型」以心理过时驱动销量，欧洲的国民车以「一个普通家庭买得起、修得起」为前提让形式服从成本；甲壳虫、2CV 与菲亚特 500 是后者的代表，二者对「设计为何服务」的回答根本不同。"
+  statement_en: "Two opposed styling ethics emerged after the war: American annual model change drove sales through psychological obsolescence, while European people's cars subordinated form to cost on the premise that an ordinary family could buy and repair them; the Beetle, 2CV and Fiat 500 represent the latter, and the two answer 'what design is for' in fundamentally different ways."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p328–p330"
+  supported_by:
+    - "04-knowledge/units/works/volkswagen-beetle.md"
+    - "04-knowledge/units/works/citroen-2cv.md"
+    - "04-knowledge/units/terms/automotive-styling.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-concept-car-role
+  claim_type: interpretive_claim
+  statement_zh: "概念车不进入量产，却是设计史的关键证据：它把尚未被成本与法规压平的造型语汇、技术路线与公众反应一次性做成实物，Y-Job（1938/1939）确立这一工作方式，BAT 5/7/9 用风洞数据直接雕刻形体，Audi TT 与 Volt 则证明概念与量产可以几乎无落差。"
+  statement_en: "Concept cars never reach production yet are key design-history evidence: they turn styling vocabulary, technical routes and public reaction into a physical object before cost and regulation flatten them; the Y-Job (1938/1939) established the practice, BAT 5/7/9 carved form directly from wind-tunnel data, and the Audi TT and Volt showed concept and production can converge."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p331–p332"
+  supported_by:
+    - "04-knowledge/units/terms/concept-car.md"
+    - "04-knowledge/units/works/buick-y-job.md"
+    - "04-knowledge/units/persons/harley-earl.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-oil-crisis-break
+  claim_type: interpretive_claim
+  statement_zh: "1970 年代石油危机被书中当作汽车设计的分界线：此前虚张声势的豪车与肌肉车退场，更实用紧凑的车型占领市场，四驱越野车作为新类型出现，日本车自此时登上国际舞台成为主力车源；节能由此成为造型与技术共同的前提。"
+  statement_en: "The 1970s oil crisis serves as the book's dividing line: ostentatious luxury and muscle cars retreated, compact practical models took the market, four-wheel-drive utilities appeared as a new type, and Japanese makers entered the international stage as a main source; fuel economy became a shared premise of form and engineering."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p336"
+  supported_by:
+    - "04-knowledge/units/events/oil-crisis-1973.md"
+    - "04-knowledge/units/terms/family-sedan.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-mini-packaging
+  claim_type: interpretive_claim
+  statement_zh: "Mini 的设计突破在包装而不在风格：3 米车长内把 80% 底盘面积让给乘员与行李，靠前轮驱动＋横置发动机实现，1959 年上市后成为小型车的默认布局；它的影响力来自「单位尺寸的可用空间」，而不是造型母题。"
+  statement_en: "The Mini's breakthrough lay in packaging rather than style: within a three-metre body it gave 80 per cent of the floor area to passengers and luggage, achieved through front-wheel drive and a transverse engine; after 1959 it became the default small-car layout, its influence coming from usable space per unit length rather than a styling motif."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p335–p336"
+  supported_by:
+    - "04-knowledge/units/works/mini.md"
+    - "04-knowledge/units/persons/alec-issigonis.md"
+    - "04-knowledge/units/institutions/bmc.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-hatchback-category
+  claim_type: factual_claim
+  statement_zh: "掀背车把行李厢并入车厢，打破三段式车身划分，1970 年代形成国际风气；大众 1975 年委托 Italdesign 的乔治亚罗设计 Golf，放弃后置风冷布局，改用水冷四缸、前驱与承载式车身，使其成为第一个广获成功的前驱掀背车，2007 年累计产量超过 2500 万辆。"
+  statement_en: "The hatchback merged the luggage compartment into the cabin, breaking the three-box layout, and became an international vogue in the 1970s; Volkswagen commissioned Giugiaro of Italdesign in 1975 to design the Golf, abandoning the rear air-cooled layout for a water-cooled four, front drive and unitary body, making it the first widely successful front-drive hatchback with over 25 million built by 2007."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p337–p338"
+  supported_by:
+    - "04-knowledge/units/terms/hatchback.md"
+    - "04-knowledge/units/works/volkswagen-golf.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-design-authority-shift
+  claim_type: interpretive_claim
+  statement_zh: "2000 年代以后设计权向两端集中：一端是跨国集团的设计总监（维尔本统管通用 7 国 10 中心与 1800 名设计师、席尔瓦统管大众七大品牌、华格纳主导奔驰语言转型），另一端是独立事务所（平尼法里纳、Italdesign、博通）；后者集体失稳——一家停产造车、一家破产、一家被车厂收购，说明家族型独立经营难以独立存活。"
+  statement_en: "After 2000 design authority concentrated at two poles: group design directors (Welburn over GM's 10 centres in 7 countries and 1,800 designers, de Silva over VW's seven brands, Wagener leading Mercedes' language change) and independent studios (Pininfarina, Italdesign, Bertone); the latter destabilised collectively — one stopped building cars, one went bankrupt, one was acquired — showing family-owned independents could not survive alone."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p346–p357"
+  supported_by:
+    - "04-knowledge/units/persons/edward-welburn.md"
+    - "04-knowledge/units/persons/walter-de-silva.md"
+    - "04-knowledge/units/institutions/pininfarina.md"
+    - "04-knowledge/units/institutions/bertone.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-hev-cost-bottleneck
+  claim_type: interpretive_claim
+  statement_zh: "油电混合与纯电是「绿色汽车」的两条主线，但技术成熟与市场渗透之间存在成本落差：至 2013 年 12 月全球仅售出 750 万辆混动车（丰田 600 万、本田 120 万、福特 29 万），相对于全球年销量仍很小，书中因此判断「有效降低生产成本」才是这类车成为核心产品的关键。"
+  statement_en: "Hybrids and battery electrics are the two green-car routes, yet a cost gap separates technical maturity from market penetration: by December 2013 only 7.5 million hybrids had been sold worldwide (Toyota 6m, Honda 1.2m, Ford 0.29m), small against annual global sales, so the book concludes that lowering production cost is what decides whether they become core products."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p343–p344"
+  supported_by:
+    - "04-knowledge/units/terms/hybrid-electric-vehicle.md"
+    - "04-knowledge/units/terms/electric-vehicle.md"
+    - "04-knowledge/units/works/toyota-prius.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-city-car-efficiency
+  claim_type: interpretive_claim
+  statement_zh: "城市车是与 SUV／跨界车同时出现的相反方向：它以可持续议程、新都市主义与短程通勤为前提，把排量压到 1000cc 以下、座位减到两座、时速控制在 150 公里以下；Smart 由哈耶克以斯沃琪的品牌逻辑推动，Tata Nano 把降本做到 2000 美元，MIT CityCar 则把停车空间也纳入设计对象。"
+  statement_en: "The city car is the opposite vector arising alongside SUVs and crossovers: premised on sustainability, new urbanism and short commutes, it cuts displacement below 1000cc, seats to two and speed below 150 km/h; Hayek drove Smart from Swatch's brand logic, Tata Nano pushed cost down to about $2,000, and MIT's CityCar made parking space itself a design object."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p341–p342"
+  supported_by:
+    - "04-knowledge/units/terms/city-car.md"
+    - "04-knowledge/units/works/smart-fortwo.md"
+    - "04-knowledge/units/persons/nicolas-hayek.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c9-crossover-turn
+  claim_type: interpretive_claim
+  statement_zh: "20 世纪中期以来汽车造型趋于更长更低，但 21 世纪购车者偏好四驱、高车身与安全感，于是出现兼具 SUV 外形与家庭房车功能的跨界车（Crossover）；MPV 也向高端化发展，Porsche、奔驰、奥迪、沃尔沃、雷克萨斯均推出多用途车种——「更大更高」与「更小更省」在同一时期并存。"
+  statement_en: "Mid-twentieth-century styling tended longer and lower, but twenty-first-century buyers preferred four-wheel drive, taller bodies and a sense of safety, producing the crossover — SUV form with family-car function; MPVs also moved upmarket with Porsche, Mercedes, Audi, Volvo and Lexus entries, so 'bigger and taller' coexisted with 'smaller and leaner' in the same period."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p340–p341"
+  supported_by:
+    - "04-knowledge/units/terms/mpv.md"
+    - "04-knowledge/units/terms/family-sedan.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+
+- claim_id: c10-post-2011-world
+  claim_type: interpretive_claim
+  statement_zh: "书把 9·11、伊拉克与阿富汗战争、2008 年金融危机、中国与印度崛起当作 21 世纪设计的外部条件：经济水准整体提高、中产成为消费主流、品牌策略使「形式追随功能」不再是必须遵循的原则，同时能源与城市蔓延问题使可持续设计成为硬约束。"
+  statement_en: "The book treats 9/11, the Iraq and Afghanistan wars, the 2008 financial crisis and the rise of China and India as the external conditions of twenty-first-century design: higher income levels, a consuming middle class and brand strategy loosened the rule of form following function, while energy and urban sprawl made sustainable design a hard constraint."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p364–p366"
+  supported_by:
+    - "04-knowledge/units/terms/sustainable-design.md"
+    - "04-knowledge/units/terms/neomodernism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-american-dual-track
+  claim_type: interpretive_claim
+  statement_zh: "美国设计的基本结构是大众与精英并行：MoMA 1929 年建立设计部收藏工业产品，同时塔帕容器与蒂凡尼首饰并行不悖；由于没有权贵垄断文化与消费的阶段，美国设计一贯是大众消费化、市场化、实用化，而不追求欧洲式精英主义。"
+  statement_en: "American design runs on a dual track of mass and elite: MoMA created a design department in 1929 collecting industrial products while Tupperware and Tiffany coexisted; with no aristocracy monopolising culture and consumption, American design has been mass-market, commercial and practical rather than European-style elitist."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p367"
+  supported_by:
+    - "04-knowledge/units/persons/raymond-loewy.md"
+    - "04-knowledge/units/persons/norman-bel-geddes.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-7-us-industrial-design.md"
+  attachment: topic
+  topic_ref: "topics/c1-7-us-industrial-design.md"
+
+- claim_id: c10-digital-shift
+  claim_type: interpretive_claim
+  statement_zh: "1990 年代以来美国设计重点从家具、工具、汽车转向数码、界面、软件与电子商业产品；制造业外迁带走研发与设计部门，使美国经济服务化、缺少新知识产权，这是美国工业设计逐年衰退的重要原因。"
+  statement_en: "Since the 1990s the focus of American design shifted from furniture, tools and cars to digital devices, interfaces, software and electronic commerce; offshoring took R&D and design departments with it, leaving a service economy short of new intellectual property, which the book gives as a main reason for the decline of American industrial design."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p368–p369"
+  supported_by:
+    - "04-knowledge/units/works/apple-iphone.md"
+    - "04-knowledge/units/works/apple-ipod.md"
+    - "04-knowledge/units/persons/jonathan-ive.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-ideo-experience
+  claim_type: interpretive_claim
+  statement_zh: "IDEO 把设计对象从产品扩展到体验：五步法（共情调研、头脑风暴、快速原型、技术求解、全流程高速完成）的核心是「改善消费者的体验」；凯撒医疗网案例证明不新添建筑、只改候诊与检查流程也能提高效率并节约改建费用。"
+  statement_en: "IDEO extended the object of design from products to experiences: its five steps — empathy, brainstorming, prototyping, technical problem-solving and speed — centre on improving the consumer experience; the Kaiser Permanente case shows that reworking waiting and examination flows, without new buildings, raised efficiency and cut renovation cost."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p369–p371"
+  supported_by:
+    - "04-knowledge/units/institutions/ideo.md"
+    - "04-knowledge/units/terms/experience-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-apple-design-authority
+  claim_type: interpretive_claim
+  statement_zh: "苹果的设计主导权被放在 CEO 与一支小型工业设计团队手里：乔布斯授予该团队高特权使其免受市场、工程与制造部门游说，并保持 12–20 人规模；马诺克、青蛙设计、艾佛三代人依次改写语汇，1998 年 iMac 是分水岭。"
+  statement_en: "Apple located design authority in the CEO and a small industrial design group: Jobs gave the team privileges shielding it from marketing, engineering and manufacturing lobbying and kept it at 12–20 people; Manock, frog design and Ive successively rewrote the vocabulary, with the 1998 iMac as the watershed."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p372–p375"
+  supported_by:
+    - "04-knowledge/units/institutions/apple-inc.md"
+    - "04-knowledge/units/persons/jonathan-ive.md"
+    - "04-knowledge/units/works/apple-imac.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-universal-design-definition
+  claim_type: definitional_claim
+  statement_zh: "全设计（universal design）是从无障碍、易接近设计与协助型技术发展出来的方法：产品与建成环境无须特别调整就能适用于每一个人；哈里森把「设计为所有的人」改为「设计为所有能力水平的人」，七原则与 ISO 20282 把它标准化。"
+  statement_en: "Universal design is a method grown out of barrier-free design, accessibility and assistive technology: products and built environments should suit everyone without special adjustment; Harrison changed 'design for all the people' into 'design for people of all abilities', and seven principles plus ISO 20282 standardised it."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p375–p378"
+  supported_by:
+    - "04-knowledge/units/terms/universal-design.md"
+    - "04-knowledge/units/persons/marc-harrison.md"
+    - "04-knowledge/units/works/cuisinart-food-processor.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-sustainable-definition
+  claim_type: definitional_claim
+  statement_zh: "可持续设计以 1987 年联合国定义为基础：发展满足当前需求又不危害下一代，并具公平性、可持续性与共同性；绿色建筑的标准是「整个建筑使用周期内节能、低碳排放」，另有高效使用资源、保护使用者健康、减少污染三条要求。"
+  statement_en: "Sustainable design rests on the 1987 UN definition: development meeting present needs without harming future generations, with fairness, sustainability and commonality; green building means low energy use and low carbon across the whole life cycle, plus efficient resource use, protection of occupants' health and pollution reduction."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p366"
+  supported_by:
+    - "04-knowledge/units/terms/sustainable-design.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-german-functionalist-dna
+  claim_type: interpretive_claim
+  statement_zh: "德国设计的功能主义是被制度化的：穆特修斯把英国考察转成工作同盟（1907），AEG 聘贝伦斯驻厂，1915 年标准化之争以 DIN 收场；战后乌尔姆—布劳恩—iF—1972 奥运把它变成国家形象工程，理性、人机工学与功能原则成为「无可变更的 DNA」。"
+  statement_en: "German functionalism was institutionalised: Muthesius turned his British research into the Werkbund (1907), AEG hired Behrens in-house, and the standardisation debate ended with DIN in 1915; after the war Ulm, Braun, iF and the 1972 Olympics turned it into a national image project, making rationality, ergonomics and function its 'immutable DNA'."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p380–p386"
+  supported_by:
+    - "04-knowledge/units/persons/hermann-muthesius.md"
+    - "04-knowledge/units/institutions/hfg-ulm.md"
+    - "04-knowledge/units/institutions/braun.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-frog-form-emotion
+  claim_type: interpretive_claim
+  statement_zh: "青蛙设计用「形式追随情感」（form follows emotion）离开德国功能主义传统，并把「白雪公主」语汇卖给苹果；德国理论界因此判它「不是德国的」，德国企业转而「两条腿走路」：本土市场用理性主义，国际市场用前卫商业设计。"
+  statement_en: "Frog Design left German functionalism with 'form follows emotion' and sold the Snow White vocabulary to Apple; German theorists therefore judged it 'not German', and firms turned to a two-track strategy — rationalism for the domestic market, avant-garde commercial design for export markets."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p387–p388"
+  supported_by:
+    - "04-knowledge/units/institutions/frog-design.md"
+    - "04-knowledge/units/persons/hartmut-esslinger.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-uk-dual-track
+  claim_type: interpretive_claim
+  statement_zh: "英国当代设计是双管齐下：主流、现代、功能性、市场性强的设计由企业带动，个性、颠覆、艺术性、展示性突出的设计由独立设计师完成；「适度与折中」的传统使前卫与主流互相转化，戴森、罗宾·戴与韦斯特伍德分别站在三条不同的线上。"
+  statement_en: "British contemporary design runs on two tracks: mainstream, modern, functional and market-driven work is carried by companies, while individual, subversive, artistic and exhibitory work comes from independent designers; the tradition of moderation and compromise lets avant-garde and mainstream convert into each other, with Dyson, Robin Day and Westwood standing on three different lines."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p394–p396"
+  supported_by:
+    - "04-knowledge/units/persons/james-dyson.md"
+    - "04-knowledge/units/persons/robin-day.md"
+    - "04-knowledge/units/persons/ernest-race.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-uk-retail-good-design
+  claim_type: interpretive_claim
+  statement_zh: "科兰把「好品位」做成零售基础设施：1964 年第一家哈比塔特引进年轻化家用产品，1960 年代保守的零售业因此被改造；随后科兰设计公司、希斯与 BHS 收购、V&A 波勒大厅与 1989 年设计博物馆，构成「好设计为每一个人」的商业与文化网络。"
+  statement_en: "Conran turned good taste into retail infrastructure: the first Habitat in 1964 imported youthful household goods and reshaped a conservative retail trade; Conran Associates, the acquisitions of Heal's and BHS, the V&A Boilerhouse and the 1989 Design Museum formed a commercial and cultural network for 'good design for everyone'."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p404–p405"
+  supported_by:
+    - "04-knowledge/units/persons/terence-conran.md"
+    - "04-knowledge/units/institutions/habitat.md"
+    - "04-knowledge/units/terms/high-street.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c10-race-material-constraint
+  claim_type: factual_claim
+  statement_zh: "战后英国的材料管制直接塑造了家具设计：木材被优先用于住房建设，而造飞机的铝材与造枪械的细钢管在战后放松管制，莱斯因此用铸铝压制 BA 椅框架、用细钢管做安特洛普椅；两椅在 1954 年米兰三年展分获金、银奖。"
+  statement_en: "Post-war material controls shaped furniture directly: timber was reserved for housing while aircraft aluminium and gun steel tubing were released, so Race cast the BA chair frame in aluminium and built the Antelope chair from thin steel tube; the two won gold and silver at the 1954 Milan Triennale."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p399–p402"
+  supported_by:
+    - "04-knowledge/units/persons/ernest-race.md"
+    - "04-knowledge/units/works/antelope-chair.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-italian-design-ideology
+  claim_type: factual_claim
+  statement_zh: "意大利设计的起点是「意识形态」而非「理论」：书引翁贝托·埃可的判断——「对于其他国家来说，设计是一种理论，对于意大利来说，设计更加是哲学，或者是一种意识形态」，并据此解释意大利设计师为何天然带政治站位、设计为何承担文化连续性。"
+  statement_en: "Italian design starts from ideology rather than theory: quoting Umberto Eco, the book holds that for other countries design is a theory, while for Italy it is philosophy or even ideology, which explains why Italian designers carry political positions and why design carries cultural continuity."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p408–p409"
+  supported_by:
+    - "04-knowledge/units/publications/domus-magazine.md"
+    - "04-knowledge/units/persons/gio-ponti.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-italian-art-industry
+  claim_type: interpretive_claim
+  statement_zh: "意大利把工业设计界定为「艺术的产品」（the production of art）：1954 年第十届米兰三年展比 1951 年更趋向艺术，家具尤其突出优雅、精巧、艺术感，从而拉开与美国设计的距离；到 1960–1970 年代这一取向被概括为「美丽设计」（Bel Design）旗号。"
+  statement_en: "Italy defined industrial design as 'the production of art': the 1954 Milan Triennale leaned further toward art than 1951, especially in furniture, distancing Italian design from American practice; by the 1960s–70s this orientation was marketed as Bel Design."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p413、p418、p422"
+  supported_by:
+    - "04-knowledge/units/terms/bel-design.md"
+    - "04-knowledge/units/works/superleggera-chair.md"
+    - "04-knowledge/units/events/milan-triennale.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-italian-firm-designer
+  claim_type: factual_claim
+  statement_zh: "意大利设计的基本组织形态是「企业名字与明星设计师姓氏熠熠齐辉」：菲亚特—乔治亚罗、奥利维蒂—尼佐里、卡西那—贝里尼、阿列西—索扎斯等成对出现；设计师多以独立顾问身份合作，可同时服务多家企业、跨领域工作，因此个人风格强而企业统一语言弱。"
+  statement_en: "The basic organizational form of Italian design is the pairing of a firm's name with a star designer's surname (Fiat–Giugiaro, Olivetti–Nizzoli, Cassina–Bellini, Alessi–Sottsass); designers mostly work as independent consultants serving several firms at once, which strengthens personal style and weakens a single corporate product language."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p410–p411"
+  supported_by:
+    - "04-knowledge/units/institutions/cassina.md"
+    - "04-knowledge/units/institutions/olivetti.md"
+    - "04-knowledge/units/persons/marcello-nizzoli.md"
+    - "04-knowledge/units/persons/franco-albini.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-italian-bipolar-politics
+  claim_type: interpretive_claim
+  statement_zh: "战后意大利现代设计遭左右两翼夹击：右翼把「新理性主义」当旗帜推动现代设计，左翼以「理性主义曾受法西斯支持」为由推装饰主义与反理性主义；罗杰斯只能从国家复兴需求谈标准化；这种夹击反而刺激了个人风格与手工艺传统，形成意大利出口产品最大的竞争特色。"
+  statement_en: "Post-war Italian modern design was squeezed from both sides: the right waved the flag of Neo-Rationalism, the left pushed decorative and anti-rationalist positions because Rationalism had fascist backing; Rogers could only argue standardization from national reconstruction needs, and this squeeze strengthened personal style and craft tradition as Italy's export advantage."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p416–p418"
+  supported_by:
+    - "04-knowledge/units/terms/italian-neo-rationalism.md"
+    - "04-knowledge/units/persons/franco-albini.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-linea-italiana
+  claim_type: factual_claim
+  statement_zh: "「意大利路线」（Linea Italiana）是 1950 年代对意大利产品共同面貌的命名，特征为有机形式、强烈色彩、概念与众不同、不附加装饰细节、讲究功能；1990 年代企业大量聘请外国设计师后，书判断已不能用「意大利系」概括，应代之以「国际系」（Linea Internazionale）。"
+  statement_en: "Linea Italiana named the shared look of Italian products in the 1950s—organic form, strong colour, unconventional concept, no applied ornament, functional; by the 1990s, with firms hiring foreign designers, the book judges the label obsolete and replaces it with Linea Internazionale."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p415–p416、p422"
+  supported_by:
+    - "04-knowledge/units/terms/linea-italiana.md"
+    - "04-knowledge/units/works/superleggera-chair.md"
+    - "04-knowledge/units/persons/gio-ponti.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-italian-radical-international
+  claim_type: interpretive_claim
+  statement_zh: "意大利设计从反设计走到国际体系用了二十年：1971 年普拉通椅拒绝「椅子」的定义，1972 年 MoMA「意大利：崭新的国内风光」展把它与皮列提普利亚椅并置，1992 年 ZEUS 集团以黑色椅凳与孟菲斯式后现代划清界限，卡西那、B&B Italia 回头追求经典优雅。"
+  statement_en: "Italian design moved from anti-design into the international system within two decades: Pratone (1971) refused the definition of a chair, the 1972 MoMA show 'Italy: The New Domestic Landscape' set it beside Piretti's Plia, and in 1992 ZEUS drew a line against Memphis while Cassina and B&B Italia returned to classic elegance."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p421–p422"
+  supported_by:
+    - "04-knowledge/units/works/pratone.md"
+    - "04-knowledge/units/terms/bel-design.md"
+    - "04-knowledge/units/events/italy-new-domestic-landscape-1972.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-japan-aesthetic-core
+  claim_type: interpretive_claim
+  statement_zh: "书把日本现代设计的特色归结为「八项特征 + 四段审美 + 两条原则」：八项为便携、多功能、简练、紧凑、微型化、导识图画化、波普、生态敏感；审美按九鬼周造分期为诚（上古）—物哀（平安）—幽玄/侘寂（中世）—粹（江户）；再加手工艺的「芸道」与组织上的「序破急」，共同构成日本现代设计的基本特色。"
+  statement_en: "The book reduces Japanese modern design to eight features plus a four-stage aesthetic history plus two principles: portability, multifunction, concision, compactness, miniaturization, pictographic signage, pop, ecological sensitivity; the aesthetic sequence runs sincerity–mono no aware–yūgen/wabi-sabi–iki; craft's geidō and organizational jo-ha-kyū complete the picture."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p423–p426"
+  supported_by:
+    - "04-knowledge/units/terms/wabi-sabi.md"
+    - "04-knowledge/units/terms/mono-no-aware.md"
+    - "04-knowledge/units/terms/iki.md"
+    - "04-knowledge/units/terms/shibumi.md"
+    - "04-knowledge/units/terms/jo-ha-kyu.md"
+    - "04-knowledge/units/terms/japanese-modernism.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-japan-compact-features
+  claim_type: interpretive_claim
+  statement_zh: "日本的「便携、多功能、微型化」不是风格选择而是地理与社会条件的结果：国土狭小、资源匮乏、人口密集、住宅尺度小，使产品必须省空间、可携带、一物多用；书以折扇到索尼随身听为同一条线索，并以森田法盛 2003 年可折叠儿童头盔（折叠厚度不到 35 毫米）为当代例证。"
+  statement_en: "Japanese portability, multifunction and miniaturization follow from geography and society—small territory, scarce resources, dense population, small dwellings—so products must save space, travel and serve several uses; the book runs this line from the folding fan to the Sony Walkman, citing Morita's 2003 folding child helmet (under 35 mm folded)."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p425–p428"
+  supported_by:
+    - "04-knowledge/units/institutions/sony.md"
+    - "04-knowledge/units/terms/japanese-modernism.md"
+    - "04-knowledge/units/works/kikkoman-soy-sauce-bottle.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+
+- claim_id: c11-japan-corporate-design
+  claim_type: factual_claim
+  statement_zh: "日本有两条并行的设计组织路径：企业内设计部（索尼、本田、丰田、日产，设计师与工程师、市场部门密切合作，保持产品面貌一致，不强调个人）与独立事务所（GK 设计集团，1957 年由荣久庵宪司等创办，主张「回归日本文化」，跨五个行业独立公司并由 GK 设计机构统筹）。"
+  statement_en: "Japan runs two parallel design organizations: in-house departments (Sony, Honda, Toyota, Nissan—designers work closely with engineers and marketing, keeping a consistent product face and de-emphasizing individuals) and independent studios (GK Design Group, founded 1957 by Ekuan and others, professing a return to Japanese culture, with five industry companies coordinated by GK Design)."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p426、p429"
+  supported_by:
+    - "04-knowledge/units/institutions/gk-design.md"
+    - "04-knowledge/units/persons/kenji-ekuan.md"
+    - "04-knowledge/units/persons/sori-yanagi.md"
+    - "04-knowledge/units/institutions/sony.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-japan-graphic-synthesis
+  claim_type: interpretive_claim
+  statement_zh: "日本平面设计在战后形成四条路线并用一次奥运完成国际化：龟仓雄策的国际化构成（1964 东京奥运视觉总负责，红圆与五环并用）、福田繁雄的错视、横尾忠则的民俗拼贴、佐藤晃一的禅意会；书判断 1964 年奥运之后「日本自己的现代平面设计运动蓬勃发展」。"
+  statement_en: "Post-war Japanese graphic design formed four lines and internationalized through one Olympics: Kamekura's international constructivism (design director for Tokyo 1964, pairing the red sun with the five rings), Fukuda's optical illusion, Yokoo's folk collage, Sato's Zen suggestion; after 1964, the book says, Japan's own modern graphic movement flourished."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p433–p436"
+  supported_by:
+    - "04-knowledge/units/events/tokyo-olympics-1964.md"
+    - "04-knowledge/units/persons/shigeo-fukuda.md"
+    - "04-knowledge/units/persons/koichi-sato.md"
+    - "04-knowledge/units/persons/tadanori-yokoo.md"
+    - "04-knowledge/units/terms/anti-fashion.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-nordic-democratic-design
+  claim_type: interpretive_claim
+  statement_zh: "斯堪的纳维亚设计是三项相加：现代主义的纯粹功能主义、有机形态与自然材料的广泛应用、设计上的民主思想方向；它与战后国际主义风格的分界在于「反对冷冰冰的机械风格」，简约优雅而富人情味，其制度背景是瑞典 1930 年代已建成世界最早的社会福利国家。"
+  statement_en: "Scandinavian design is the sum of three things: pure modernist functionalism, organic form with natural materials, and a democratic orientation; its boundary with post-war International Style is the rejection of cold mechanism, remaining simple, elegant and humane—against the background of Sweden's pioneering welfare state of the 1930s."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p439–p441"
+  supported_by:
+    - "04-knowledge/units/terms/scandinavian-design.md"
+    - "04-knowledge/units/events/home-exhibition-1917.md"
+    - "04-knowledge/units/events/stockholm-exhibition-1930.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-nordic-organic-functionalism
+  claim_type: interpretive_claim
+  statement_zh: "北欧以「有机现代主义」对抗包豪斯的冷峻几何：阿尔托综合自然环境、本土材料与曲面形体，海宁森用等角螺线灯罩把直射光转为漫射，潘顿与阿尼奥则把同一传统推到塑料与玻璃纤维；书把这称为「用简约、自然、柔性的流畅曲线代替阳刚、冷峻、棱角分明的几何直线」。"
+  statement_en: "The Nordic reply to Bauhaus geometry was organic modernism: Aalto combined nature, local materials and curved form, Henningsen turned direct light into diffuse with logarithmic-spiral shades, and Panton and Aarnio pushed the same tradition into plastic and fibreglass—'soft flowing curves instead of masculine, cold, angular geometry'."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p441–p443、p445"
+  supported_by:
+    - "04-knowledge/units/terms/scandinavian-design.md"
+    - "04-knowledge/units/persons/poul-henningsen.md"
+    - "04-knowledge/units/works/ph-lamp.md"
+    - "04-knowledge/units/persons/verner-panton.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-denmark-modern
+  claim_type: factual_claim
+  statement_zh: "「丹麦现代」是战争的产物：1940–1945 年德国占领丹麦、挪威，边境关闭、贸易终止、配给制，反而使丹麦设计在没有外来干扰下纯粹发展；芬·祖尔称「因为战争，我们才发展出纯正的丹麦设计来了」；摩根森、雅各布森、华格纳三大家建立国际形象，1950–1960 年代丹麦家具成为国际市场公认经典。"
+  statement_en: "Danish Modern was a product of war: the 1940–45 occupation closed borders, ended trade and imposed rationing, letting Danish design develop 'purely'; Finn Juhl said 'because of the war we developed genuine Danish design'; Mogensen, Jacobsen and Wegner built its international image, and in the 1950s–60s Danish furniture became an international classic."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p444–p449"
+  supported_by:
+    - "04-knowledge/units/terms/danish-modern.md"
+    - "04-knowledge/units/persons/arne-jacobsen.md"
+    - "04-knowledge/units/persons/hans-wegner.md"
+    - "04-knowledge/units/persons/borge-mogensen.md"
+    - "04-knowledge/units/persons/finn-juhl.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-finland-sisu-aalto
+  claim_type: interpretive_claim
+  statement_zh: "芬兰路径是「赔款经济 + 民族意识」：战后对苏赔款使经济发展缓慢、民族意识强化，反而把资源推向应用艺术；阿尔托以有机功能主义奠定基础，1951 年第九届米兰三年展芬兰设计师整体爆发（6 个大奖、4 个荣誉大奖、7 个金奖、8 个银奖），被称为「米兰奇迹」。"
+  statement_en: "Finland's path was reparation economy plus national consciousness: post-war reparations to the USSR slowed growth and sharpened identity, pushing resources into applied art; Aalto laid the organic-functionalist foundation, and at the 1951 Milan Triennale Finnish designers swept awards (6 grand prizes, 4 honourable mentions, 7 golds, 8 silvers), the so-called Milan Miracle."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p452–p455"
+  supported_by:
+    - "04-knowledge/units/institutions/marimekko.md"
+    - "04-knowledge/units/persons/maija-isola.md"
+    - "04-knowledge/units/persons/eero-aarnio.md"
+    - "04-knowledge/units/institutions/nokia.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-sweden-welfare-ikea
+  claim_type: interpretive_claim
+  statement_zh: "瑞典路径是「福利国家 + 零售系统」：1917 年居家展览把「为大众设计」写进展览纲领，1930 年斯德哥尔摩展览使之成为社会民主的政治宣示，宜家再用平板包装、自选仓库与样板间把它变成全球商品——书称宜家是「令瑞典当代设计在国际上声名大振的最有力推手」。"
+  statement_en: "Sweden's path was welfare state plus retail system: the 1917 home exhibition put design-for-all on the agenda, the 1930 Stockholm exhibition turned it into social-democratic statement, and IKEA converted it into global commodity through flat-pack, self-service warehouses and show rooms—'the strongest promoter of Swedish contemporary design abroad'."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p446、p457–p461"
+  supported_by:
+    - "04-knowledge/units/institutions/ikea.md"
+    - "04-knowledge/units/persons/ingvar-kamprad.md"
+    - "04-knowledge/units/events/stockholm-exhibition-1930.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-nordic-ergonomics
+  claim_type: factual_claim
+  statement_zh: "北欧的「为真实需求设计」不是口号而是组织化的：帕帕纳克 1970 年代在瑞典的批评直接促成 A&E 设计（1968）与人体工学设计集团（1979）专为残疾人开发产品；同一套人体工学测量也被 B&O 用于高端音响（詹森 1960 年代主持设计），形成「民主」与「高端」两条共享方法的路线。"
+  statement_en: "Nordic design-for-real-needs was organized, not rhetorical: Papanek's 1970s critique in Sweden led to A&E Design (1968) and Ergonomi Design Gruppen (1979) developing products for disabled users, while the same ergonomic measurement served B&O's high-end audio under Jacob Jensen in the 1960s—two routes sharing one method."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p441、p451、p460"
+  supported_by:
+    - "04-knowledge/units/institutions/ergonomi-design-gruppen.md"
+    - "04-knowledge/units/institutions/bang-olufsen.md"
+    - "04-knowledge/units/persons/victor-papanek.md"
+    - "04-knowledge/units/institutions/nokia.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+- claim_id: c11-bibliography-italy
+  claim_type: factual_claim
+  statement_zh: "书末参考书目意大利部分共 9 条，三条直接关于庞蒂（作品全集 1990、Minimum Design 2012、Rizzoli 2008 文集），另以 Sparke《Italian Design》（1988）提供「设计是意识形态」的框架、以 MoMA《Italian Design》（2008）与《Italy: The New Domestic Landscape》延续 1972 年展览的策展视角——形成一个「框架书＋作品全集＋博物馆藏品」的三层结构。"
+  statement_en: "The Italian bibliography has nine entries: three on Ponti (the 1990 complete work, Minimum Design 2012, the 2008 Rizzoli collection), Sparke's Italian Design (1988) supplying the ideology framing, and two MoMA volumes carrying the 1972 exhibition's curatorial perspective—a three-tier structure of framework book, catalogue raisonné and museum collection."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p462"
+  supported_by:
+    - "04-knowledge/units/publications/sparke-italian-design-1988.md"
+    - "04-knowledge/units/publications/ponti-complete-work-1990.md"
+    - "04-knowledge/units/publications/made-in-italy-2014.md"
+    - "04-knowledge/units/publications/bosoni-antonelli-italian-design-2008.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+
+- claim_id: c11-bibliography-japan
+  claim_type: factual_claim
+  statement_zh: "书末参考书目日本部分共 10 条，配比为：哲学 1 条（Mayeda 2006，对应九鬼周造的「粹」）、企业设计 1 条（Kunkel 1999，索尼设计中心）、图录 2 条（《WA》2014、《Japan Style》2013）、产品与制度 3 条（《Made in Japan》2012、《Origins》2007、JIDPO 2007）、平面 1 条（JAGDA 2006）、时装 1 条（《Future Beauty》2010）——说明日本一节以「制度＋实物」为主、以哲学为根。"
+  statement_en: "The Japanese bibliography has ten entries: one philosophy (Mayeda 2006 on Kuki's iki), one corporate design (Kunkel 1999 on the Sony Design Center), two object catalogues (Wa 2014, Japan Style 2013), three on products and institutions (Made in Japan 2012, Origins 2007, JIDPO 2007), one graphics (JAGDA 2006) and one fashion (Future Beauty 2010)—an institution-plus-object base with a philosophical root."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p462"
+  supported_by:
+    - "04-knowledge/units/publications/mayeda-time-space-2006.md"
+    - "04-knowledge/units/publications/kunkel-digital-dreams-1999.md"
+    - "04-knowledge/units/publications/wa-essence-japanese-design-2014.md"
+    - "04-knowledge/units/publications/jidpo-good-design-japan-2007.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+
+- claim_id: c11-bibliography-nordic
+  claim_type: interpretive_claim
+  statement_zh: "书末参考书目北欧部分只有 2 条（Fiell《Scandinavian Design》2002、Sommar《Scandinavian Style》2003），都是图录／风格读物，没有产业史或专题研究；与意大利 9 条、日本 10 条相比，北欧一节的证据结构明显更薄——这是把该节判断当作「史学观点」而非统计结论的理由之一。"
+  statement_en: "The Nordic bibliography has only two entries (Fiell 2002, Sommar 2003), both pictorial/style books with no industrial or monographic study; against nine Italian and ten Japanese entries this thin base is one reason to treat the Nordic section's judgments as historiography rather than statistical conclusion."
+  source:
+    doc_id: "2026-wang-modern-design-history"
+    source_span: "书内 p462、p439–p461"
+  supported_by:
+    - "04-knowledge/units/publications/fiell-scandinavian-design-2002.md"
+    - "04-knowledge/units/publications/sommar-scandinavian-style-2003.md"
+  confidence: high
+  consensus: tentative
+  created: 2026-12-03
+  updated: 2026-12-03
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+  attachment: topic
+  topic_ref: "topics/c1-12-italy-japan-nordic.md"
+
+- claim_id: "c-d3-three-layers-of-definition"
+  claim_type: interpretive_claim
+  statement_zh: "本书把三个易混概念排成三层：人机工程学研究「人—机—环境」三要素关系、为效率健康安全提供理论与方法；工效学是收集人的能力信息并用于设计工作、产品、场所、设备的多学科活动；工业设计应用人机工程学则是工业设计范畴内以人机工程学为依据、同时考虑成本、形态、制造、文化的设计改善方法。"
+  statement_en: "The book sorts three often-confused terms into layers: human factors engineering studies the relations among human, machine and environment to serve efficiency, health and safety; ergonomics is a multi-disciplinary activity that collects information about human capacities and applies it to designing work, products, workplaces and equipment; ergonomics-in-industrial-design is a design-improvement method that takes ergonomics as its basis while also weighing cost, form, manufacturing and culture."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p002"
+  supported_by:
+    - "04-knowledge/units/terms/human-factors-engineering.md"
+    - "04-knowledge/units/terms/ergonomics.md"
+    - "04-knowledge/units/terms/ergonomics-in-industrial-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-ergonomics-vs-human-factors"
+  claim_type: interpretive_claim
+  statement_zh: "工效学与人机工程学常作同义词，但传统侧重不同：工效学关注工作如何影响人（生理反应、高温噪声照明等环境负荷、心理与运动组合任务、视觉监视），重点是通过设计任务降低疲劳；人机工程学更关心人机界面与人因，重点常放在「机」即工程设计上，以减少人犯错误的潜在危险。"
+  statement_en: "Ergonomics and human factors engineering are often used as synonyms but traditionally differ in emphasis: ergonomics studies how work affects people (physiological response, heat/noise/lighting loads, psychomotor and visual-monitoring tasks) and lowers fatigue through task design, whereas human factors engineering attends to the human-machine interface and puts its emphasis on the machine, i.e. engineering design, to reduce the potential for human error."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p002–p003"
+  supported_by:
+    - "04-knowledge/units/terms/ergonomics.md"
+    - "04-knowledge/units/terms/human-factors-engineering.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-designer-as-applier"
+  claim_type: interpretive_claim
+  statement_zh: "本书主张工业设计师是人机工程学的应用者而非研究者，所用的人机因素不必很「专业」；工业设计应用人机工程学因此被写成一种以人机工程学为研究对象的设计方法，重心在发现、分析、解决人机问题的工作程序，而不是照数据宣科。"
+  statement_en: "The book holds that industrial designers are appliers rather than researchers of ergonomics, and that the human factors they use need not be highly specialised; ergonomics-in-industrial-design is therefore framed as a design method that takes ergonomics as its object, centred on the working procedure of finding, analysing and solving human-machine problems rather than on reciting data."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p003；前言"
+  supported_by:
+    - "04-knowledge/units/terms/designer-as-applier.md"
+    - "04-knowledge/units/terms/ergonomics-in-industrial-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-human-factors-six"
+  claim_type: factual_claim
+  statement_zh: "本书把产品系统中人的因素列为六类：人体形态特征参数（静态与动态尺度）、人体机械力学功能与机制、劳动生理特征、人的可靠性、认知特性、心理特性；六类规律共同为系统设计与标准制定提供科学依据。"
+  statement_en: "The book lists six categories of human factors in product systems: anthropometric parameters (static and dynamic), biomechanical functions and mechanisms, occupational physiology, human reliability, cognitive characteristics, and psychological characteristics; together they provide the scientific basis for system design and standards."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p003"
+  supported_by:
+    - "04-knowledge/units/terms/human-factors.md"
+    - "04-knowledge/units/terms/anthropometry.md"
+    - "04-knowledge/units/terms/human-reliability.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-1-ergonomics-scope.md"
+  attachment: topic
+  topic_ref: "topics/d3-1-ergonomics-scope.md"
+
+- claim_id: "c-d3-system-whole-not-sum"
+  claim_type: interpretive_claim
+  statement_zh: "人—机—环境系统的整体属性不等于各部分内容的简单相加，而取决于系统的组织结构与内部协同作用程度，因此研究内容必须包含人、机、环境各因素尤其是它们之间的相互关系。"
+  statement_en: "The properties of a human-machine-environment system are not the simple sum of its parts but depend on the system's organisation and the degree of internal coordination, so research must cover human, machine and environmental factors and above all their interrelations."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p003"
+  supported_by:
+    - "04-knowledge/units/terms/human-machine-environment-system.md"
+    - "04-knowledge/units/terms/human-machine-interface.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-discipline-three-contributions"
+  claim_type: synthetic_claim
+  statement_zh: "人机工程学对工业设计的作用可概括为三条：为考虑「人的因素」提供人体尺度参数（结构参数、动态参数、感官机能）；为「产品」的功能合理性提供科学依据；为考虑「环境因素」提供设计准则（舒适范围与安全限度）。"
+  statement_en: "Ergonomics contributes to industrial design in three ways: supplying anthropometric parameters for taking human factors into account; providing a scientific basis for product functional rationality; and supplying design criteria (comfort ranges and safety limits) for environmental factors."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p009–p010"
+  supported_by:
+    - "04-knowledge/units/terms/anthropometry.md"
+    - "04-knowledge/units/terms/work-environment.md"
+    - "04-knowledge/units/terms/ergonomics-in-industrial-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-designer-vs-ergonomist"
+  claim_type: interpretive_claim
+  statement_zh: "人机工程学家注重学科本身的理论与方法，工业设计师主要关心如何把这些理论方法应用到具体产品中；两学科互为补充——人机工程学给设计提供人机关系的知识与成果，工业设计把人机工程学的应用范围扩大到前所未有的程度。"
+  statement_en: "Ergonomists attend to the discipline's own theory and methods, whereas industrial designers care about applying them to specific products; the two fields complement each other, with ergonomics supplying knowledge of human-machine relations and industrial design extending its application further than ever before."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p014–p015"
+  supported_by:
+    - "04-knowledge/units/terms/design-ergonomics-principles.md"
+    - "04-knowledge/units/terms/designer-as-applier.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-product-balanced-whole"
+  claim_type: interpretive_claim
+  statement_zh: "一件设计优良的产品是人、环境、经济、技术、文化等因素巧妙平衡的产物，人机因素只是其中一项；产品类型决定人机权重——暖水瓶比香水瓶更需考虑人机，卧具坐具由人机主导，柜架则主要看容量与坚固。"
+  statement_en: "A well-designed product is a balanced product of human, environmental, economic, technical and cultural factors, with human factors only one of them; product type sets the weight—a thermos needs far more ergonomic attention than a perfume bottle, bedding and seating are dominated by human factors, while shelving is judged mainly on capacity and sturdiness."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p015"
+  supported_by:
+    - "04-knowledge/units/terms/design-ergonomics-principles.md"
+    - "04-knowledge/units/terms/human-machine-goal-system.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-dont-copy-data"
+  claim_type: interpretive_claim
+  statement_zh: "国家标准与人机工程学专著中的图表、数据表述的是「一般情况下的特征与适用条件」，而产品实际使用中这种标准状态并不多见，因此设计师不能照搬数据，还要能自己创造获取资料的方法。"
+  statement_en: "Charts and data in national standards and ergonomics monographs describe characteristics under general conditions and their applicable conditions, whereas the standard state rarely occurs in actual use; designers therefore must not copy the data and should be able to devise their own ways of gathering what they need."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p016"
+  supported_by:
+    - "04-knowledge/units/terms/design-ergonomics-principles.md"
+    - "04-knowledge/units/terms/anthropometry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-2-ergonomics-analysis-elements.md"
+  attachment: topic
+  topic_ref: "topics/d3-2-ergonomics-analysis-elements.md"
+
+- claim_id: "c-d3-comfort-not-ultimate"
+  claim_type: interpretive_claim
+  statement_zh: "本书提醒短期舒适可能带来长期代价：空调削弱人体对气温的适应能力，自动化用滥会让人成为「坐着的动物」，汽车普及伴随肥胖与心脑血管疾病增加；因此「一味地求轻松、舒适不一定是人类的根本需要」。"
+  statement_en: "The book warns that short-term comfort can carry long-term costs: air conditioning weakens thermal adaptation, indiscriminate automation turns people into sedentary creatures, and car dependence brings rising obesity and cardiovascular disease; seeking ease and comfort alone is therefore not necessarily a fundamental human need."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p017"
+  supported_by:
+    - "04-knowledge/units/terms/design-ergonomics-principles.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-2-ergonomics-analysis-elements.md"
+  attachment: topic
+  topic_ref: "topics/d3-2-ergonomics-analysis-elements.md"
+
+- claim_id: "c-d3-constraints-five"
+  claim_type: factual_claim
+  statement_zh: "限制条件是由人机系统的工作目标决定、产品设计无法改变的外界因素，可分为五类：对人生理能力的要求、对心理素质的要求、对训练的要求、对适应环境能力的要求、对行为方式的要求。"
+  statement_en: "Constraints are external factors determined by the system's work goal that product design cannot change; they fall into five classes: demands on physiological capacity, on psychological qualities, on training, on adaptability to the environment, and on behaviour patterns."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p018–p019"
+  supported_by:
+    - "04-knowledge/units/terms/constraint-conditions.md"
+    - "04-knowledge/units/terms/human-machine-goal-system.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-batch-90-percent"
+  claim_type: factual_claim
+  statement_zh: "任何批量生产的产品都只针对某个群体设计，由于个体生理差异不可能满足全体；作为一般批量化产品，应至少可以满足群体中 90％ 的人的身体条件。"
+  statement_en: "Any mass-produced product is designed for a particular group and cannot fit everyone because of physiological differences; as a general rule a mass product should accommodate the body conditions of at least 90 percent of that group."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p019"
+  supported_by:
+    - "04-knowledge/units/terms/user-composition-analysis.md"
+    - "04-knowledge/units/terms/anthropometry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-use-process-five-steps"
+  claim_type: synthetic_claim
+  statement_zh: "使用过程分析分五步：动作再现（借功能模型反复试用）、动作记录（仪器或观察询问笔录）、动作分解（编号并标注耗时、范围、体力与肢体）、动作评价（按系统目标分必要／辅助／多余动作）、动作重构（按动作经济原则重排），目的是发现短期使用察觉不到的累积性人机问题。"
+  statement_en: "Use-process analysis has five steps—reproducing motions with functional models and repeated trials, recording them by instruments or observation, decomposing them with time, range, effort and limb noted, evaluating them as necessary, auxiliary or superfluous, and reconstructing them by the principles of motion economy—in order to catch cumulative problems that short-term use does not reveal."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p020–p022"
+  supported_by:
+    - "04-knowledge/units/terms/use-process-analysis.md"
+    - "04-knowledge/units/terms/motion-classification.md"
+    - "04-knowledge/units/terms/motion-economy.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-interface-five-steps"
+  claim_type: interpretive_claim
+  statement_zh: "用户操作产品经历意图、计划、动作实施、感知、认知五个心理过程；界面设计应据此处理造型暗示、按钮位置排布与提示信息显示，使用户能从外观看懂用途、操作方式并及时得到反馈。"
+  statement_en: "Operating a product runs through five psychological steps—intention, planning, execution, perception and cognition—and interface design should accordingly handle form-based affordance, button placement and feedback display so that users can read purpose and operation from appearance and receive timely feedback."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p023–p024"
+  supported_by:
+    - "04-knowledge/units/terms/operation-psychology-five-steps.md"
+    - "04-knowledge/units/terms/human-machine-interface.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-environment-three"
+  claim_type: synthetic_claim
+  statement_zh: "本章把环境分析落到三条线索：温度（由气温、湿度、表面温度、风速决定，人体以传导、对流、蒸发、辐射热交换，温度升高先影响脑力作业）、噪声（凡干扰活动的声音即噪声，损伤累积）、光（亮度＝照度×反射率，照度均匀性决定视觉舒适）。"
+  statement_en: "The chapter reduces environmental analysis to three threads: thermal (set by air temperature, humidity, surface temperature and air movement, with heat exchanged by conduction, convection, evaporation and radiation, affecting mental work first), noise (any sound interfering with activity, with cumulative damage), and light (luminance equals illuminance times reflectance, with uniformity governing visual comfort)."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p024–p025"
+  supported_by:
+    - "04-knowledge/units/terms/thermal-environment.md"
+    - "04-knowledge/units/terms/noise-environment.md"
+    - "04-knowledge/units/terms/lighting-environment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-light-contrast-limits"
+  claim_type: factual_claim
+  statement_zh: "照明设计的视域亮度对比限值为：视野中心区域不大于 3∶1，视觉中心域与邻域不大于 10∶1，光源与背景不大于 20∶1；这是减少不适感与避免目眩的必要条件。"
+  statement_en: "The luminance-contrast limits for lighting design are: no more than 3:1 within the central field of view, no more than 10:1 between the central field and its surround, and no more than 20:1 between light source and background—necessary conditions for reducing discomfort and avoiding glare."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p025"
+  supported_by:
+    - "04-knowledge/units/terms/lighting-environment.md"
+    - "04-knowledge/units/terms/work-environment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-scale-not-lookup"
+  claim_type: synthetic_claim
+  statement_zh: "人机尺度关系不能只靠查阅数据资料获得：人的生理尺度不是一成不变的，产品的使用方式也在变化，许多新的人机关系在已有书籍中找不到，因此设计程序的重心是实验方法与分析手段，而非既有数据。"
+  statement_en: "Human-machine dimensional relations cannot simply be looked up: bodily dimensions change and product use changes, so many new relations are absent from existing books; the procedure must therefore center on experimental methods and analysis aids rather than existing data."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p026"
+  supported_by:
+    - "04-knowledge/units/terms/ergonomic-design-procedure.md"
+    - "04-knowledge/units/terms/anthropometry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-3-design-procedure-and-models.md"
+  attachment: topic
+  topic_ref: "topics/d3-3-design-procedure-and-models.md"
+
+- claim_id: "c-d3-procedure-user-stance"
+  claim_type: procedural_claim
+  statement_zh: "设计程序的真正起点是「确立人机概念」：设计者先站在使用者立场确定最合理的使用方式与操作界面，再据资料与尺寸数据建立基本可用模型，而不是从造型草图开始。"
+  statement_en: "The procedure really begins with establishing the human-machine concept: the designer first takes the user's standpoint to define the most reasonable way of use and operating interface, then builds a basic usable model from data, rather than starting from a styling sketch."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p026"
+  supported_by:
+    - "04-knowledge/units/terms/ergonomic-design-procedure.md"
+    - "04-knowledge/units/terms/use-process-analysis.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-five-survey-items"
+  claim_type: factual_claim
+  statement_zh: "调查分析阶段固定五项：限制条件分析、使用者生理特征调查、动作特征调查、心理特征调查、产品使用环境特征调查；五项与第 2 章的人—机—环境要素一一对应，构成可执行的检查清单。"
+  statement_en: "The survey stage fixes five items—constraints, the user's physiological traits, motion traits, psychological traits, and the product's use environment—each mapping onto the human-machine-environment elements of chapter two and together forming an executable checklist."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p027"
+  supported_by:
+    - "04-knowledge/units/terms/user-analysis-five-surveys.md"
+    - "04-knowledge/units/terms/ergonomic-design-procedure.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-habit-observation-first"
+  claim_type: procedural_claim
+  statement_zh: "对物的设计应先从对人的行为习惯观察开始；其可外推性建立在「人与人的本能基本相同」这一生理假设上，观察所得用于匹配器物、补偿疲劳、诱导使用方式与稳定既有界面习惯四类动作。"
+  statement_en: "Designing objects should begin with observing habitual behavior; its generalizability rests on the physiological premise that basic human instincts are largely shared, and the observations serve four moves—matching objects to habit, compensating fatigue, inducing specific use, and preserving established interface conventions."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p027, p030"
+  supported_by:
+    - "04-knowledge/units/terms/habit-analysis.md"
+    - "04-knowledge/units/terms/behavior-pattern-analysis.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-data-local-check"
+  claim_type: normative_claim
+  statement_zh: "人体数据有明确来源（小原二郎《室内空间设计手册》、蒂利《人体工程学图解》、国家标准），但作者要求设计者在具体细节上仍以自己的方式做产品人机关系调查，资料不能替代本地验证。"
+  statement_en: "Anthropometric data has named sources—Ogawara's handbook, Tilley's human-factors atlas, national standards—yet the author requires designers to survey the specific product relation in their own way; references cannot replace local verification."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p030"
+  supported_by:
+    - "04-knowledge/units/terms/anthropometric-data-sources.md"
+    - "04-knowledge/units/terms/design-ergonomics-principles.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-sketch-communication"
+  claim_type: procedural_claim
+  statement_zh: "设计草图在本程序中的职能是把人机数据转成可视形态并作为沟通与评选的媒介，属于「眼见为实」的讨论工具，而非最终表现；形态处理必须与人机关系同时成立。"
+  statement_en: "In this procedure the sketch converts human-factor data into visible form and serves as the medium for communication and selection—a seeing-is-believing discussion tool rather than a final presentation—and form-making must hold together with the human relation."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p030–p031"
+  supported_by:
+    - "04-knowledge/units/terms/design-sketch.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-virtual-not-substitute"
+  claim_type: evaluative_claim
+  statement_zh: "计算机虚拟人体数模解决的是「二维效果图缺尺寸支持、直接做模型又盲目」的中间状态，在没有原始用户模型时尤其有价值；但它只提供参考，实体草模型仍是取得真实使用反馈与感性评价的必要环节。"
+  statement_en: "A virtual human model addresses the middle ground where 2D renderings lack dimensional support and building a physical model would be blind, and is especially valuable without an existing user model; it remains a reference, while physical mock-ups stay necessary for real feedback and affective evaluation."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p026, p032"
+  supported_by:
+    - "04-knowledge/units/terms/virtual-human-model.md"
+    - "04-knowledge/units/terms/mock-up-model.md"
+    - "04-knowledge/units/terms/eye-tracking-device.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-mockup-precision"
+  claim_type: procedural_claim
+  statement_zh: "1∶1 静态草模型的价值取决于精度：每个倒角与每个功能界面都必须准确清楚，否则无法通过模拟使用感受优劣；材料按体量分级——小型器物用轻质材料，浴缸、座椅、空间器械用密度板与金属支架。"
+  statement_en: "The value of a 1:1 static mock-up depends on precision: every chamfer and functional interface must be made accurately, otherwise simulated use cannot reveal quality; materials scale with size—light materials for hand-held objects, density board and metal frames for baths, seats and spatial equipment."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p032–p033"
+  supported_by:
+    - "04-knowledge/units/terms/mock-up-model.md"
+    - "04-knowledge/units/terms/transformable-model.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-material-response-layer"
+  claim_type: synthetic_claim
+  statement_zh: "尺寸之外还有两层人机关系：材料触感（温度、硬度、肌理作用于皮肤，可用语意差异法量化，并需建立材料样本库）与应答感（施力后的反作用，由摩擦、挤压、振动引起），二者共同决定「好不好用」之外的感受质量。"
+  statement_en: "Beyond dimensions lie two further human-factor layers: material tactility (temperature, hardness and texture acting on skin, quantifiable by semantic differential and requiring a material sample library) and response feel (reaction to applied force through friction, compression and vibration), which together govern quality of feel beyond mere usability."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p033–p035"
+  supported_by:
+    - "04-knowledge/units/terms/material-tactility.md"
+    - "04-knowledge/units/terms/response-feel.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-response-feel-high-level"
+  claim_type: evaluative_claim
+  statement_zh: "应答感研究属于人机实验中较高的层次：它不靠造型也不靠舒适，而靠摩擦、挤压、振动引起的神经兴奋；罗技鼠标以点击手感获得长期市场优势，说明这种看不见的快感具有商业价值。"
+  statement_en: "Research on response feel sits at a higher level of human-factor experimentation: it rests neither on styling nor comfort but on neural excitation from friction, compression and vibration; Logitech's mice, advantaged long-term by click feel, show that this invisible pleasure has commercial value."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p034–p035"
+  supported_by:
+    - "04-knowledge/units/terms/response-feel.md"
+    - "04-knowledge/units/terms/material-tactility.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-dynamic-model-mechanics"
+  claim_type: procedural_claim
+  statement_zh: "动态模型检验的是运动过程中的舒适度：可以没有完美造型，但必须有可活动部件，且大小、比例、转动角度符合正常人使用范围；其门槛在于以人为参照实现三维运动所需的力学知识与结构支撑。"
+  statement_en: "A dynamic model tests comfort in motion: it need not be beautifully styled but must have moving parts whose size, proportion and rotation angles match normal human range; the barrier is the mechanics knowledge and structural support required to realize three-dimensional motion with the human as reference."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p035"
+  supported_by:
+    - "04-knowledge/units/terms/dynamic-model.md"
+    - "04-knowledge/units/terms/mock-up-model.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-inclusive-testing"
+  claim_type: normative_claim
+  statement_zh: "常规人机实验把使用主体默认设定为年轻健全个体，遗漏了肌体功能退化的老人与残障人士；在人机实验中加入障碍，是低成本暴露「表面相差无几的产品」背后差别的方法。"
+  statement_en: "Conventional human-factor experiments default the user to a young, able-bodied individual, omitting older people and people with disabilities whose functions have declined; adding obstacles to experiments is a low-cost way to expose differences behind seemingly identical products."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p035"
+  supported_by:
+    - "04-knowledge/units/terms/inclusive-user-testing.md"
+    - "04-knowledge/units/terms/user-composition-analysis.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-method-diversity"
+  claim_type: synthetic_claim
+  statement_zh: "人机工程学方法的多样性来自其多学科、交叉、边缘的性质；方法有三个来源——母学科沿用、相关学科借鉴，以及从应用目标出发的自我创造，作者把第三类视为主要来源。"
+  statement_en: "The diversity of ergonomics methods follows from its multidisciplinary, cross-disciplinary character; methods come from parent disciplines, from other fields, and—chiefly—from invention driven by applied goals."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p036"
+  supported_by:
+    - "04-knowledge/units/terms/measurement-method.md"
+    - "04-knowledge/units/terms/computer-simulation.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-4-ergonomics-research-methods.md"
+  attachment: topic
+  topic_ref: "topics/d3-4-ergonomics-research-methods.md"
+
+- claim_id: "c-d3-self-measurement-needed"
+  claim_type: normative_claim
+  statement_zh: "实测是人体形体数据的主要来源，但中国的人体测量数据积累薄弱，设计师有时必须自己动手实测；没有马丁测量仪时可用一般直尺、角尺、卡钳替代。"
+  statement_en: "Direct measurement is the main source of bodily data, yet Chinese anthropometric accumulation is thin, so designers must sometimes measure for themselves; without a Martin set, ordinary rulers, squares and calipers can substitute."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p036"
+  supported_by:
+    - "04-knowledge/units/terms/measurement-method.md"
+    - "04-knowledge/units/terms/anthropometric-data-sources.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-observation-limits"
+  claim_type: evaluative_claim
+  statement_zh: "观察法的价值在自然情境（作业时间、流水线节奏、动作分析），局限在资料难数量化与样本小；作业姿势记录把它专门化，用标准化术语或影像把姿态变成可比较的记录，从而发现不合理姿势并倒推设计。"
+  statement_en: "Observation's value lies in natural settings—work time, line pacing, motion analysis—while its limits are poor quantifiability and small samples; posture recording specializes it, turning postures into comparable records via standard terms or video so that unreasonable postures can be traced back to design."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p037"
+  supported_by:
+    - "04-knowledge/units/terms/observation-method.md"
+    - "04-knowledge/units/terms/posture-recording.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-experiment-control"
+  claim_type: procedural_claim
+  statement_zh: "试验法相对观察法的优势是可控制：系统改变自变量（照度、标志大小、仪表刻度、控制器布置、作业负荷），精确引发因变量（反应时间、失误率、反应频率、质量与效率），并用随机化或抵消法排除被试差异与顺序效应。"
+  statement_en: "The experiment's advantage over observation is control: it systematically varies independent variables—illuminance, sign size, dial graduation, control layout, workload—to elicit dependent variables such as reaction time, error rate and efficiency, while randomization or counterbalancing removes subject and order effects."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p038"
+  supported_by:
+    - "04-knowledge/units/terms/experiment-method.md"
+    - "04-knowledge/units/terms/lighting-environment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-model-essential"
+  claim_type: normative_claim
+  statement_zh: "以模型辅助设计是设计师必不可少的工作方法：人的模型（平面人体模板按 1∶1、1∶2、1∶5、1∶10 推敲尺度，三维人体模型用于服装与汽车）与物的模型（1∶1 简单材料做操作检验）分工明确，且因一个课题常做多次，模型应尽可能简单便宜。"
+  statement_en: "Model-aided design is indispensable: human models (flat templates at 1:1, 1:2, 1:5, 1:10 for scale, 3D manikins for apparel and autos) and object models (1:1 in simple materials for handling tests) divide the work, and since one project needs several, models should be as simple and cheap as possible."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p038"
+  supported_by:
+    - "04-knowledge/units/terms/model-testing.md"
+    - "04-knowledge/units/terms/mock-up-model.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-analysis-high-frequency"
+  claim_type: procedural_claim
+  statement_zh: "分析法建立在实测与试验之上：先记录每个连续动作，再分解以排除无效动作、纠正姿势；其杠杆在于高频——一个班次重复成千上万次的动作，改进一个就能显著提高效率。"
+  statement_en: "Analysis builds on measurement and experiment: each continuous motion is recorded, then decomposed to remove ineffective movements and correct posture; its leverage is frequency—where a motion repeats thousands of times per shift, improving one yields significant efficiency gains."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p038–p039"
+  supported_by:
+    - "04-knowledge/units/terms/analysis-method.md"
+    - "04-knowledge/units/terms/motion-classification.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-survey-reliability"
+  claim_type: procedural_claim
+  statement_zh: "调查法用于难以测量、且从设计师工作范围看也无需精确测量的感觉与心理指标，结果难量化却直观；问卷是唯一能大规模开展的方法，其成败取决于信度（准确性、一致性）与效度（有效性）。"
+  statement_en: "Surveys cover sensory and psychological indicators that resist measurement and need not be measured precisely within a designer's scope; results are hard to quantify yet intuitive. Questionnaires alone scale up, and their success rests on reliability (accuracy, consistency) and validity (fitness to purpose)."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p039–p040"
+  supported_by:
+    - "04-knowledge/units/terms/survey-method.md"
+    - "04-knowledge/units/terms/sampling-survey.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-subjective-over-objective"
+  claim_type: synthetic_claim
+  statement_zh: "客观量与主观量之间存在差别，而在实际人机环境中直接决定操作者行为反应的是其对客观刺激形成的主观感觉，因此测量主观感觉与测量物理量同等重要。"
+  statement_en: "Objective and subjective quantities diverge, and in real human-machine environments it is the subjective impression of an objective stimulus that directly governs the operator's response; measuring subjective feel is therefore as important as measuring physical quantities."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p040"
+  supported_by:
+    - "04-knowledge/units/terms/sensory-evaluation.md"
+    - "04-knowledge/units/terms/material-tactility.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-kansei-two-directions"
+  claim_type: procedural_claim
+  statement_zh: "感性工学把感性定量化为「感性量」（含生理的感觉量与心理的感受量），顺向型把感性需求译成设计要素做开发，逆向型把设计提案译成感性评价；先做使用者初评再挑方案做模型，可降低模型成本与人力耗费。"
+  statement_en: "Kansei engineering quantifies feeling as kansei quantities (physiological sensation plus psychological impression): the forward type translates needs into design elements, the reverse type translates proposals into evaluation; pre-evaluating with users before choosing a scheme for modelling cuts model cost and labor."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p041"
+  supported_by:
+    - "04-knowledge/units/terms/kansei-engineering.md"
+    - "04-knowledge/units/terms/virtual-human-model.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-sd-requires-form-mapping"
+  claim_type: normative_claim
+  statement_zh: "语意差异法（Osgood 等，1957）用对立形容词量尺限制联想并把感觉量化，但若只收集形容词而不与造型对应，调查就无法帮助设计；必须把形容词转成造型要素，设计成员之间才能传达结果。"
+  statement_en: "The semantic differential (Osgood et al., 1957) constrains association and quantifies feeling on bipolar adjective scales, but adjectives collected without a mapping to form cannot help design; they must be converted into formal elements before results can travel among the design team."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p041–p042"
+  supported_by:
+    - "04-knowledge/units/terms/semantic-differential.md"
+    - "04-knowledge/units/terms/material-tactility.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-psych-test-norm"
+  claim_type: factual_claim
+  statement_zh: "心理测验以个体差异理论为基础，把成绩与常模比较；必须建立常模并具备信度与效度，且因人的心理素质并非恒常，测验结果不能视为绝对不变。"
+  statement_en: "Psychological testing compares scores against norms on the basis of individual-difference theory; a norm plus reliability and validity are required, and because mental qualities are not constant, results cannot be treated as fixed."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p042"
+  supported_by:
+    - "04-knowledge/units/terms/psychological-test.md"
+    - "04-knowledge/units/terms/human-factors.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-simulation-for-complex"
+  claim_type: evaluative_claim
+  statement_zh: "物理模拟难以完全反映有主观意志的操作者，且复杂系统成本高、周期长、装置难改；计算机仿真可对设计阶段的未来系统分析人、机、环境三要素协调性，缩短周期并降低成本，但不取代实体模型。"
+  statement_en: "Physical simulation cannot fully capture an operator with subjective will, and for complex systems it is costly, slow and hard to modify; computer simulation can analyze human-machine-environment coordination in a system still being designed, shortening cycles and cutting cost without replacing physical models."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p043"
+  supported_by:
+    - "04-knowledge/units/terms/computer-simulation.md"
+    - "04-knowledge/units/terms/model-testing.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-size-safety"
+  claim_type: normative_claim
+  statement_zh: "人体尺寸是确定产品尺寸的重要依据：只有掌握各部分尺寸，才能预先确定使用者在相应位置的能见范围与活动范围，并从极限尺寸与可采取姿势作判断；这一判断同时影响操作效率、产品外形与安全（应急按钮够不着即是安全事故）。"
+  statement_en: "Body dimensions are a primary basis for product dimensions: only by knowing them can a designer predict the user's visual and reach envelope at each location and judge from extreme sizes and postures—a judgment that governs efficiency, form and safety alike."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p044"
+  supported_by:
+    - "04-knowledge/units/terms/static-anthropometry.md"
+    - "04-knowledge/units/terms/functional-dimensions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+
+- claim_id: "c-d3-data-caution"
+  claim_type: evaluative_claim
+  statement_zh: "可参考的人体测量数据多来自军队或大学，相对更适合青年人；文献数据受测量误差、测量技术变化、对象性别、非典型取样与是否穿衣等因素限制，使用时必须十分谨慎。"
+  statement_en: "Most available anthropometric data come from military or university samples and skew young; literature data are limited by measurement error, changing techniques, sex, atypical sampling and clothing, so they must be used with caution."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p045"
+  supported_by:
+    - "04-knowledge/units/terms/static-anthropometry.md"
+    - "04-knowledge/units/terms/anthropometric-data-sources.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+
+- claim_id: "c-d3-static-vs-functional"
+  claim_type: synthetic_claim
+  statement_zh: "静态尺寸取自静态、裸体、规范姿势，容易测量；功能（动态）尺寸是工作姿势或操作活动中测得的三维尺寸，必须同时处理关节类型、衣着约束与躯干协同，因此获得适用的功能尺寸麻烦得多。"
+  statement_en: "Static dimensions come from a static, nude, standardized posture and are easy to take; functional (dynamic) dimensions are measured in working postures or activity, are three-dimensional, and must handle joint type, clothing constraints and trunk coordination—hence far harder to obtain."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p045–p046"
+  supported_by:
+    - "04-knowledge/units/terms/static-anthropometry.md"
+    - "04-knowledge/units/terms/functional-dimensions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-normal-distribution"
+  claim_type: factual_claim
+  statement_zh: "大量人体测量结果呈正态分布：中等身高者数量最大，离平均值越远人数越少，形成中间大两头小的曲线；平均值、中值、众数在标准正态分布中非常接近，常统一用 M 表示。"
+  statement_en: "Large anthropometric samples follow a normal distribution—most people near the middle height, fewer toward either tail; mean, median and mode nearly coincide and are commonly merged as M."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p046"
+  supported_by:
+    - "04-knowledge/units/terms/normal-distribution.md"
+    - "04-knowledge/units/terms/mean-median-mode.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-mean-and-sd"
+  claim_type: procedural_claim
+  statement_zh: "只用平均值不足以描述群体，必须同时给出标准差；设计实践中以平均值决定基本尺寸，以标准差乘以一个系数决定调节量，而系数大小由适应域决定——适应域越宽，产品适应面越大。"
+  statement_en: "A mean alone cannot describe a population; the standard deviation is required. In practice the mean sets the basic dimension and a multiple of the standard deviation sets the adjustment, the multiplier being governed by the accommodation range—wider range, wider fit."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p046"
+  supported_by:
+    - "04-knowledge/units/terms/standard-deviation.md"
+    - "04-knowledge/units/terms/accommodation-range.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-percentile-reading"
+  claim_type: factual_claim
+  statement_zh: "百分位是位置指标与界限值：有 K% 的测量值等于或小于它；人体尺寸表一般给男、女的第 5、50、95 百分位，缺失值可用平均值与标准差计算，或用第 5 与第 95 百分位的算术平均近似。"
+  statement_en: "A percentile is a positional boundary: K% of measurements fall at or below it; tables usually give the 5th, 50th and 95th for men and women, and missing values can be computed from mean and standard deviation or approximated by averaging the 5th and 95th."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p047"
+  supported_by:
+    - "04-knowledge/units/terms/percentile.md"
+    - "04-knowledge/units/terms/standard-deviation.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-five-step-application"
+  claim_type: procedural_claim
+  statement_zh: "把人体测量数据用于产品设计有五个固定步骤：识别所有相关人体尺寸、确定预期用户人群、选择目标用户满足度、获取数据表并找出基本数据、确定影响因素并修正数据。"
+  statement_en: "Applying anthropometric data follows five steps: identify all relevant body dimensions, define the intended user population, choose an accommodation rate, obtain the right data table and extract the basic values, then identify influencing factors and correct the values."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p047"
+  supported_by:
+    - "04-knowledge/units/terms/percentile.md"
+    - "04-knowledge/units/terms/satisfaction-rate.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+
+- claim_id: "c-d3-contact-parts"
+  claim_type: procedural_claim
+  statement_zh: "识别相关尺寸的关键判据是「直接接触」：需要穿戴、抓握、携带与坐的产品，其接触部位的尺寸特别重要；此外还要考虑预留尺寸（手宽、臀宽）与为安全舒适确定显示器、控制面板、工作面的合理尺寸。"
+  statement_en: "The key criterion for relevant dimensions is direct contact: for products worn, gripped, carried or sat on, the contacting body parts matter most; beyond these come clearance dimensions and the sizes that make displays, panels and work surfaces safe and comfortable."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p048"
+  supported_by:
+    - "04-knowledge/units/terms/static-anthropometry.md"
+    - "04-knowledge/units/terms/functional-dimensions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+  attachment: topic
+  topic_ref: "topics/d3-5-anthropometric-data-in-design.md"
+
+- claim_id: "c-d3-satisfaction-level"
+  claim_type: normative_claim
+  statement_zh: "满足度是经济与安全的折中：现实不可能完美适应所有人，出于经济考虑常确保 90%，条件允许应尽量取 95%；但涉及安全时不能只靠排除极端尺寸人员，必须采取如筛选操作人员等必要措施。"
+  statement_en: "Accommodation rate is a trade-off: perfect fit is impossible, so 90% is common and 95% preferable when affordable; but where safety is at stake, excluding extreme users is not enough—measures such as screening operators are required."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p049"
+  supported_by:
+    - "04-knowledge/units/terms/satisfaction-rate.md"
+    - "04-knowledge/units/terms/user-composition-analysis.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-gb-international"
+  claim_type: factual_claim
+  statement_zh: "面向国内市场的产品主要依据 GB 10000—88《中国成年人人体尺寸》，该标准提供 7 类 47 项基本数据；人种差异同时体现在尺寸与比例上（1962 年身高数据：美国白人 1793、英国 1736、科特迪瓦 1665、中国北方 1680、南方 1630、日本 1609，单位 cm），因此国际产品须换用当地数据。"
+  statement_en: "Domestic products rely on GB 10000—88, which supplies 47 items in 7 categories; racial differences appear in both size and proportion (1962 statures in cm: US white 1793, UK 1736, Côte d'Ivoire 1665, north China 1680, south China 1630, Japan 1609), so international products need local data."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p049–p050"
+  supported_by:
+    - "04-knowledge/units/terms/anthropometric-data-sources.md"
+    - "04-knowledge/units/terms/static-anthropometry.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-3-design-procedure-and-models.md"
+  attachment: topic
+  topic_ref: "topics/d3-3-design-procedure-and-models.md"
+
+- claim_id: "c-d3-clothing-correction"
+  claim_type: procedural_claim
+  statement_zh: "基本数据多取自裸体或衣着单薄者，实际设计必须按表 5-5 修正衣着与装备增量（冬装、夏装、劳动服、靴子，按身高、坐眼高、脚长、头宽、肩宽、臀宽等分列）；紧急疏散还要计入防护头盔、特种服装、氧气瓶、太平斧乃至担架。"
+  statement_en: "Basic data come from nude or lightly clothed subjects, so design must apply clothing and equipment increments (winter coat, summer wear, work clothes, boots, across stature, sitting eye height, foot length, head breadth, shoulder breadth, hip breadth); emergency egress must also allow for helmets, protective suits, oxygen cylinders, axes and stretchers."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p050–p051"
+  supported_by:
+    - "04-knowledge/units/terms/clothing-correction.md"
+    - "04-knowledge/units/terms/work-environment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-older-wheelchair"
+  claim_type: factual_claim
+  statement_zh: "老年人与坐轮椅者的伸展范围与常规成年人不同，不能直接套用常规数据表；表 5-6 至表 5-9 分别给出老年男女与轮椅男女的头高、肩高、肘高、眼高及垂直／向前能及的最大距离等专门数据。"
+  statement_en: "Older adults and wheelchair users have reach envelopes different from the standard adult, so ordinary tables cannot be reused; tables 5-6 to 5-9 supply dedicated values for older men and women and for male and female wheelchair users, including head, shoulder, elbow and eye heights and maximum vertical and forward reach."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p051–p053"
+  supported_by:
+    - "04-knowledge/units/terms/older-wheelchair-anthropometry.md"
+    - "04-knowledge/units/terms/inclusive-user-testing.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-adjustable-range"
+  claim_type: procedural_claim
+  statement_zh: "可调产品的调节范围应按相关尺寸的第 5 与第 95 百分位确定，以覆盖约 90% 的用户（汽车座椅、保险带、自行车坐垫）；同时设计应允许变换姿势，因为限制运动通常易引起疲劳。"
+  statement_en: "Adjustable products should span the 5th to 95th percentile of the relevant dimension to cover about 90% of users—car seats, seat belts, bicycle saddles—and design should permit posture change, since restricting movement tends to cause fatigue."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p051"
+  supported_by:
+    - "04-knowledge/units/terms/adjustable-range.md"
+    - "04-knowledge/units/terms/percentile.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-model-limits"
+  claim_type: evaluative_claim
+  statement_zh: "二维关节人体模型可用同比例设计图估算活动范围与净空间，但两关节间连接长度即使正确也不等于关节运动的真正极限；最有效的方法仍是让用户直接在与实际产品完全相同的模型上模拟操作。"
+  statement_en: "A two-dimensional articulated template on a same-scale drawing can estimate reach and clearance, yet correct link lengths do not equal true joint limits; the most effective method remains having users simulate operation on a model identical to the product."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p051"
+  supported_by:
+    - "04-knowledge/units/terms/human-model-verification.md"
+    - "04-knowledge/units/terms/mock-up-model.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-photo-method"
+  claim_type: procedural_claim
+  statement_zh: "摄影法是设计师较易上手的人体尺寸实测路径：背板画 1cm×1cm 坐标格、分组多机位正视拍摄、拍摄前做动作预想、记录主观不舒适陈述、配透明直尺与量角器，最后在电脑上以一致的坐标单位整理出分布、均值与适应域。"
+  statement_en: "Photogrammetry is a designer-friendly way to measure: a 1cm×1cm grid on the backdrop, multi-camera frontal shooting in teams, planned actions before shooting, records of subjective discomfort, transparent rulers and protractors, then computer reduction with a consistent grid unit to derive distribution, mean and accommodation range."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p054"
+  supported_by:
+    - "04-knowledge/units/terms/photogrammetry-survey.md"
+    - "04-knowledge/units/terms/measurement-method.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-hand-three-parameters"
+  claim_type: synthetic_claim
+  statement_zh: "手的特征动作可用三个参数描述——准确性、力量、动作幅度；五种典型作业方式都落在这三个维度上，而「小距离、大目标」（仅前臂运动）最易实现又快又准的动作。"
+  statement_en: "Hand actions can be described by three parameters—accuracy, force and range of motion; five typical tasks map onto these dimensions, and short distance with large targets (forearm-only movement) best supports fast, accurate action."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p055–p056"
+  supported_by:
+    - "04-knowledge/units/terms/hand-design-parameters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-grip-pinch-force"
+  claim_type: factual_claim
+  statement_zh: "捏握力随指距变化：指距小于 2.5cm 或大于 7.5cm 时明显下降；最大捏握力约等于本人最大握力的 25%，因此精细捏持任务不能按握力水平来估算。"
+  statement_en: "Pinch strength falls when the grip span is below 2.5cm or above 7.5cm, and maximum pinch is only about 25% of maximum grip, so fine pinch tasks cannot be dimensioned from grip capacity."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p056"
+  supported_by:
+    - "04-knowledge/units/terms/grip-and-pinch-force.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-grip-force-range"
+  claim_type: factual_claim
+  statement_zh: "健康成年人力量握持力在女性第 5 百分位 192N 与男性第 95 百分位 729N 之间；为降低损伤风险，应避免在任一方向上同时出现较大的手腕转动力与最大把握力量。"
+  statement_en: "Grip strength in healthy adults ranges from 192N at the female 5th percentile to 729N at the male 95th; to cut injury risk, strong wrist rotation and maximum grip should not coincide in the same direction."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p056"
+  supported_by:
+    - "04-knowledge/units/terms/grip-and-pinch-force.md"
+    - "04-knowledge/units/terms/hand-injury-avoidance.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-force-safe-areas"
+  claim_type: normative_claim
+  statement_zh: "力应施加在手的不易受伤部位——指节、拇指下、第 5 指以下厚实肌肉的柔软区域；施加在手掌心会压迫控制手指运动的韧带与腱，手腕则应尽量保持伸直以不产生绕腕力矩。"
+  statement_en: "Force should be applied to the hand's protected zones—knuckles, the base of the thumb, the fleshy area below the little finger; loading the palm compresses ligaments and tendons, and the wrist should stay straight so no torque is generated around it."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p057"
+  supported_by:
+    - "04-knowledge/units/terms/hand-injury-avoidance.md"
+    - "04-knowledge/units/terms/handle-design-parameters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-handedness"
+  claim_type: factual_claim
+  statement_zh: "不论男女，90% 以上的人惯用右手握持工具，故大部分工具只适合右手；约 10% 惯用左手且左手有较好技术与较大力，因此必要时工具应明确为左手设计或做成左右手通用。"
+  statement_en: "Over 90% of people, men and women alike, grip tools right-handed, so most tools fit only the right hand; about 10% are left-handed with better skill and force in that hand, so tools should be explicitly left-handed or ambidextrous where needed."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p057"
+  supported_by:
+    - "04-knowledge/units/terms/hand-injury-avoidance.md"
+    - "04-knowledge/units/terms/handle-design-parameters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+  attachment: topic
+  topic_ref: "topics/d3-6-hand-display-control-guidelines.md"
+  attachment: topic
+  topic_ref: "topics/d3-6-hand-display-control-guidelines.md"
+
+- claim_id: "c-d3-symbol-nine-principles"
+  claim_type: procedural_claim
+  statement_zh: "图形符号须满足九条原则：图形与背景清晰稳定、边界用对比色且区分单元、几何形状表意（三角形椭圆表区域最大等）、轮廓闭合、图形连续、简明、对称、同义同形、主轮廓沿水平或竖直；动态符号用实心、移动部分用空心轮廓可避免叠盖。"
+  statement_en: "Graphical symbols must satisfy nine principles—stable figure-ground, contrasting and differentiated boundaries, meaningful geometry, closed outlines, continuity, simplicity, symmetry, consistency, and horizontal/vertical dominant contours; solid dynamic symbols with outlined moving parts avoid overlap."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p058–p059"
+  supported_by:
+    - "04-knowledge/units/terms/graphical-symbol-principles.md"
+    - "04-knowledge/units/terms/human-machine-interface.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-display-contrast"
+  claim_type: factual_claim
+  statement_zh: "显示可读性的两道数值门槛：办公室环境显示屏发光度至少 3cd/m²；明暗对比度最小可接受值为 3:1，电子视觉显示常见要求 6:1 与 15:1，而 30:1 以上因不利眼睛聚焦并不提倡。"
+  statement_en: "Two numeric thresholds govern display legibility: office displays need at least 3cd/m², and the minimum acceptable luminance contrast is 3:1, with 6:1 and 15:1 common for electronic displays, while 30:1 and above is discouraged because it impedes focusing."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p059–p060"
+  supported_by:
+    - "04-knowledge/units/terms/display-luminance-contrast.md"
+    - "04-knowledge/units/terms/lighting-environment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-color-contrast-liebmann"
+  claim_type: factual_claim
+  statement_zh: "彩色信息不能替代明暗对比：明暗对比度通常维持在 3:1，一是色弱者在大于 3:1 时可依明度区分色块，二是去除彩色图像的明暗对比会产生色块边界混淆，即利布蒙作用。"
+  statement_en: "Color cannot replace luminance contrast: it is usually held at 3:1 both because color-weak viewers can still separate patches by lightness above that ratio and because stripping luminance contrast from color images produces boundary confusion—the Liebmann effect."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p061"
+  supported_by:
+    - "04-knowledge/units/terms/color-coding-display.md"
+    - "04-knowledge/units/terms/display-luminance-contrast.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-color-view-angle"
+  claim_type: factual_claim
+  statement_zh: "视角影响色彩分辨：CRT 研究显示视角大于 45° 时观察者可分辨 6 种色彩，小于 45° 时只能准确分辨 4 种，所有色彩都位于垂直角度附近来表示其显示区域。"
+  statement_en: "Viewing angle limits color discrimination: CRT studies show six colors can be distinguished beyond 45° and only four below it, with colors represented near the vertical angle."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p061"
+  supported_by:
+    - "04-knowledge/units/terms/color-coding-display.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-controller-selection"
+  claim_type: procedural_claim
+  statement_zh: "控制器选型是两段式：先按独立／连续调整要求与位置数目或范围定位数，再用表6-1 缩小类型；随后按激活力限制（S 小力／L 大力）或用户对线性／旋转动作的偏好进一步缩小。"
+  statement_en: "Control selection is two-stage: first fix the number of positions and whether adjustment is discrete or continuous, narrowing types with the classification table; then narrow further by actuation force (S low / L high) or by preference for linear versus rotary motion."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p061–p062"
+  supported_by:
+    - "04-knowledge/units/terms/controller-selection.md"
+    - "04-knowledge/units/terms/pushbutton-dimensions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-button-size-spacing"
+  claim_type: factual_claim
+  statement_zh: "手指按钮的可用尺寸与间距有明确下限：直径（或长度）约 6.4mm，空间允许取 13mm；小按钮间距不低于 13mm，13mm 以上按钮可减至 6.5mm，戴手套时应更大。"
+  statement_en: "Finger buttons have definite minima: about 6.4mm diameter or length, 13mm where space allows; spacing no less than 13mm for small buttons, reducible to 6.5mm for buttons of 13mm or more, and larger for gloved users."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p062–p063"
+  supported_by:
+    - "04-knowledge/units/terms/pushbutton-dimensions.md"
+    - "04-knowledge/units/terms/controller-selection.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-accidental-activation"
+  claim_type: procedural_claim
+  statement_zh: "防意外激活有四种手段：把控制器凹入、提供足够的操作力、要求复杂的移动过程、用隔离或屏障限制接触；四者本质都是提高误触的操作成本。"
+  statement_en: "Four means prevent accidental activation: recessing the control, requiring sufficient actuation force, demanding a complex movement sequence, and isolating it behind a barrier—each raising the cost of an unintended touch."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p065"
+  supported_by:
+    - "04-knowledge/units/terms/accidental-activation-prevention.md"
+    - "04-knowledge/units/terms/pushbutton-dimensions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-handheld-weight"
+  claim_type: factual_claim
+  statement_zh: "手持式产品的重量分两条线：由手臂提起并从身边不好使的位置转到合适位置，适宜重量不超过 2.3kg；要求作用点位置精确的手持工具不超过 0.4kg，超重则前臂与肩易疲劳损伤。"
+  statement_en: "Handheld products have two weight limits: no more than 2.3kg when lifted from an awkward position to a usable one, and no more than 0.4kg for tools requiring precise application points, since excess weight fatigues forearm and shoulder."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p065"
+  supported_by:
+    - "04-knowledge/units/terms/handheld-weight-limits.md"
+    - "04-knowledge/units/terms/handle-design-parameters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-handle-dimensions"
+  claim_type: factual_claim
+  statement_zh: "手柄参数有明确取值：最小长度 100mm；握紧用直径 50mm；精确位置用 8–16mm；不戴手套时间隙 30–50mm；直径 30–40mm 产生最大紧握力，60mm 适合大手掌，椭圆断面更适应大直线力与扭矩。"
+  statement_en: "Handles have definite values: 100mm minimum length, 50mm diameter for power grips, 8–16mm for precision, 30–50mm clearance without gloves; 30–40mm yields maximum grip, 60mm suits large hands, and oval sections better take large linear forces and torque."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p066–p067"
+  supported_by:
+    - "04-knowledge/units/terms/handle-design-parameters.md"
+    - "04-knowledge/units/terms/grip-and-pinch-force.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-carrying-limits"
+  claim_type: factual_claim
+  statement_zh: "携带重量按 90% 覆盖设定：便携式低于 4.4kg；可携带式双手提 9.4kg、单手提 8.1kg；便携式男女可接受重量无明显区别，全力时男性增 30%、女性增 40%，故女性更能容忍不舒适。"
+  statement_en: "Carrying limits target 90% coverage: under 4.4kg portable, 9.4kg two-handed and 8.1kg one-handed for carryables; men and women accept similar portable weights, and at full effort men gain 30% and women 40%, so women tolerate discomfort better."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p067–p069"
+  supported_by:
+    - "04-knowledge/units/terms/portable-load-limits.md"
+    - "04-knowledge/units/terms/user-composition-analysis.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-cog-handle-position"
+  claim_type: procedural_claim
+  statement_zh: "携带几何的核心是扭矩：侧面单手提时手柄中心应位于重心正上方以避免腕部反向力矩；无法做到时物体扭矩不应超过手腕最大同轴转动力矩的 25%；提手柄最小长 115mm、空挡 30–50mm（戴手套 55–85mm）、直径 20–40mm。"
+  statement_en: "Carrying geometry is about torque: for one-handed side carry the handle center should sit above the center of gravity to avoid wrist counter-torque; otherwise torque must stay under 25% of maximum wrist axial torque; carry handles need 115mm length, 30–50mm clearance (55–85mm gloved) and 20–40mm diameter."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p070–p071"
+  supported_by:
+    - "04-knowledge/units/terms/carrying-dimensions.md"
+    - "04-knowledge/units/terms/handle-design-parameters.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-universal-design-seven"
+  claim_type: synthetic_claim
+  statement_zh: "共用性设计由七条原则（公平使用、使用方式多样、简单易懂、多感官传达、容错可回复、减轻身体负担、尺寸空间适宜）加三条附则构成 37 项评价指针（PP 法）；其中「平等使用」最根本，应凌驾其余原则之上。"
+  statement_en: "Universal design consists of seven principles—equitable use, flexibility, simplicity, perceptible information, tolerance for error, low physical effort, and size/space for use—plus three supplements, totaling 37 evaluation pointers; equitable use is the most fundamental and overrides the rest."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p072–p074"
+  supported_by:
+    - "04-knowledge/units/terms/universal-design-seven.md"
+    - "04-knowledge/units/terms/inclusive-user-testing.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-universal-design-priority"
+  claim_type: normative_claim
+  statement_zh: "共用性不能平均用力：特征越多并不等于整体越好，受技术与经济限制也不可能样样做好；应先确保基本特征（功能）的共用性，再按重要程度逐步提高，否则会出现「走廊加宽却没设无障碍入口」式的次序颠倒。"
+  statement_en: "Universal design cannot be spread evenly: more accessible features do not make a better whole, and technology and cost forbid doing everything; basic functions must be made accessible first, then others by importance—otherwise priorities invert, as with a widened corridor lacking an accessible entrance."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p074"
+  supported_by:
+    - "04-knowledge/units/terms/universal-design-priority.md"
+    - "04-knowledge/units/terms/universal-design-seven.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-05
+  updated: 2026-12-05
+- claim_id: "c-d3-course-deliverables"
+  claim_type: procedural_claim
+  statement_zh: "课程作业是硬结构的双段交付：调查 50 分（任务计划＋生理／动作／心理／问卷／环境五项调查＋A3 报告约 10 页）、方案 50 分（三张分析图 3 页＋方案 2 页），最后必须做出草模型并做人机试验。"
+  statement_en: "The assignment is a fixed two-part deliverable: 50 points for investigation (plan, five surveys, ~10 A3 pages) and 50 for the proposal (three analysis drawings on three pages plus two proposal pages), ending with a physical mock-up and a human-factors test."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p077"
+  supported_by:
+    - "04-knowledge/units/procedures/ergonomics-course-assignment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: "c-d3-course-three-abilities"
+  claim_type: normative_claim
+  statement_zh: "作业考的是三项能力而非知识点：设计调研—设计分析能力（以人机问题的发现为切入点）、设计表现—物化表达能力（把分析结果组织成图面并精细塑造模型）、设计管理—流程控制能力（管理流程并做设计研究）。"
+  statement_en: "The assignment tests three abilities rather than recall: investigation and analysis starting from discovering human-factors problems, representation that turns analysis into drawings and refined models, and process control including design research."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p076–p077"
+  supported_by:
+    - "04-knowledge/units/procedures/ergonomics-course-assignment.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+  attachment: topic
+  topic_ref: "topics/d3-7-five-training-projects.md"
+
+- claim_id: "c-d3-case-pregnant-audio"
+  claim_type: synthetic_claim
+  statement_zh: "孕妇音响的取舍被明确写出来：旋钮（动作式）省力但需要更多手指配合、体积较大；平面式适合单一功能、体积较小。针对孕妇行动不便，方案主张简化按键、多用旋转动作、缩小手部活动范围。"
+  statement_en: "The pregnant-user audio project states its trade-off: a rotary knob is less effortful but needs more finger coordination and takes more volume, while a flat control suits single functions in less space; for limited mobility the proposal simplifies buttons, favours rotation and shrinks hand travel."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p080"
+  supported_by:
+    - "04-knowledge/units/works/case-pregnant-audio.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: "c-d3-case-trash-bin"
+  claim_type: synthetic_claim
+  statement_zh: "公共垃圾桶的核心人机问题被定义在「安放间距」而非造型：间距过长导致使用者长时间持垃圾行走、露天桶滋生蚊蝇；方案因此选择改变形态、隐蔽基本架构、减小体积以缩短间距。"
+  statement_en: "The public trash bin project locates the human-factors problem in placement spacing rather than styling: long gaps force people to carry waste for long distances and open bins breed insects; the proposal therefore reshapes and conceals the structure and shrinks volume to shorten spacing."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p086、p089"
+  supported_by:
+    - "04-knowledge/units/works/case-public-trash-bin.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: "c-d3-case-scanner"
+  claim_type: synthetic_claim
+  statement_zh: "超市扫码枪按人群切口重做：使用者绝大多数为女性收银员且需长期手持，因此以女性手部尺寸与持握方式为依据，要求夹持区与手指张开角度最舒适状态吻合、既不挤压也不脱落。"
+  statement_en: "The supermarket scanner is redesigned around its population: users are mostly female cashiers who hold the device for long shifts, so female hand dimensions and grip style drive a clamping zone matched to the most comfortable finger-splay angle without pinching or slipping."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p100、p111"
+  supported_by:
+    - "04-knowledge/units/works/case-supermarket-scanner.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: "c-d3-case-nail-clipper"
+  claim_type: synthetic_claim
+  statement_zh: "指甲刀的改造点是施力形式与受力几何：以拇指下压距离、指肚弧度与受力长度、指甲与刀刃角度、受力面积为分析量，主张把传统「向下压」改为「握力」抓握，使操作更易抓握、便于使用。"
+  statement_en: "The nail clipper project targets force form and contact geometry: thumb travel, thumb-pad curvature and loaded length, blade-to-nail angle and contact area become the analysis variables, and the classic downward press is replaced by a power grip for easier, more usable operation."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p113–p118"
+  supported_by:
+    - "04-knowledge/units/works/case-nail-clipper.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: "c-d3-appendix-glossary"
+  claim_type: factual_claim
+  statement_zh: "附录 A 是人机工程学与工效学常用术语的英中对照汇编，双栏排列，覆盖人体测量、生物力学、劳动生理、工时、显示与控制、照明噪声热环境、人机系统与可靠性，用于补教材理论之不足。"
+  statement_en: "Appendix A is a bilingual English-Chinese glossary of ergonomics terms in two columns, covering anthropometry, biomechanics, work physiology, working time, displays and controls, lighting, noise and heat, and human-machine systems and reliability, meant to supplement the textbook's theory."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p124–p131"
+  supported_by:
+    - "04-knowledge/units/publications/ergonomics-glossary-appendix.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: "c-d3-appendix-gb-standards"
+  claim_type: factual_claim
+  statement_zh: "附录 B 把设计相关国家标准按九类归集：人的因素、色彩显示、听觉显示、操纵控制、计算机交互界面、座椅、作业空间、作业环境、人机系统；它只作索引，不含条款。"
+  statement_en: "Appendix B groups design-related Chinese national standards into nine categories—human factors, colour displays, auditory displays, controls, computer interfaces, seating, workspaces, work environments and human-machine systems—serving only as an index, without clause content."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "p132–p133"
+  supported_by:
+    - "04-knowledge/units/publications/ergonomics-gb-standards.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+
+- claim_id: "c-d3-case-bus-seat"
+  claim_type: synthetic_claim
+  statement_zh: "公交座椅课题把使用者拆成站立与就座两类同时处理：分析站立姿态与扶手、座椅的位置关系，再按坐深与支撑做方案；作业按 partA 生理特征、partB 使用动作、partC 问卷、partD 分析归纳、partE 方案、partF 模型、partG 展板七段推进。"
+  statement_en: "The bus-seat project handles standing and seated users at once: it analyses standing posture and the relation between handrails and seats, then proposes seating from seat depth and support, structured in seven parts—physiology, use motion, questionnaire, synthesis, proposal, model and display board."
+  source:
+    doc_id: "2026-hu-ergonomics-industry-design"
+    source_span: "书内 p092–p099"
+  supported_by:
+    - "04-knowledge/units/works/case-bus-seat.md"
+    - "04-knowledge/units/terms/functional-dimensions.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+
+- claim_id: "c-honzo-authored"
+  claim_type: factual_claim
+  statement_zh: "《本草图说》由高木春山绘撰，以手绘图说记录草木，被原研哉用作「把生命当作神明」的自然观原型。"
+  statement_en: "Honzō Zusetsu was drawn and compiled by Takagi Shunzan; its hand-drawn plates record plants and were used by Kenya Hara as the prototype of a nature view that treats life as sacred."
+  source:
+    doc_id: "2026-kanazawa-design-of-design"
+    source_span: "p182–p186"
+  supported_by:
+    - "04-knowledge/units/publications/honzo-zusetsu.md"
+    - "04-knowledge/units/persons/takagi-shunzan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+

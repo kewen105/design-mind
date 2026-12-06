@@ -1,0 +1,54 @@
+{
+  "doc_id": "2026-wang-modern-design-history",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-wang-modern-design-history/reading-notes.md",
+      "sha256": "sha256:6c4ee6573c76203353a1fd89e0328c421b35a5aaf00d2d5224ee894a7762cc39"
+    },
+    {
+      "path": "02-sources/2026-wang-modern-design-history/world-modern-design-history-2e-zh.pdf",
+      "sha256": "sha256:3a4de54f1cf6683eb8ccad8bc6eed15b68a44ca91fa1717192ba720d15b237ea"
+    }
+  ],
+  "input_fingerprint": "sha256:f8dc635036d18ba7926538e5e38b862d4733e1e2e72a417fd70cf31a221d9be7",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-wang-modern-design-history/reading-notes.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 166,
+    "source_blocks_reviewed": 166,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 2452,
+    "scope_lines_reviewed": 2452
+  },
+  "counts": {
+    "semantic_units": 153,
+    "candidates": 348
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "MainAgent",
+    "reviewed_at": "2026-12-02",
+    "source_version": "sha256:f8dc635036d18ba7926538e5e38b862d4733e1e2e72a417fd70cf31a221d9be7",
+    "omission_count": 4,
+    "acceptance_boundary": "覆盖前言、第一至第十一章正文（书内 p22–p461）、书末参考书目（p462）与全书结构盘点；人名索引（p463–p489）作校验层，未建元。OCR 有误识，专名与年份以图像复核与上下文还原为准。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:170e125b8774f480d1fad019cbf25b2643a44898e9f822b3a1b206b413192f41",
+    "semantic-units.jsonl": "sha256:38020d150f04d10000f4eb9f5035785f63e386a94d4b170d9abd4250cde6f271",
+    "candidate-ledger.jsonl": "sha256:04e06c338e22fcf95ded10da3132a36f6c12d28b38361a293ced6f9fedbd81eb",
+    "summary.md": "sha256:638bcaa16b41210dd33670476efe3b7ac3e0046f68131ba2e338bf870f4d445b"
+  },
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-03"
+}
