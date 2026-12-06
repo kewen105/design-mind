@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T17:18:30",
+  "timestamp": "2026-12-06T17:25:56",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 537,
+    "total_units": 547,
     "type_coverage": "7/8",
     "base_type_coverage": "7/8",
     "structure_node_coverage": "4/4",
@@ -23,19 +23,19 @@
     "domains": 1,
     "dimensions": 5,
     "themes": 12,
-    "topics": 41
+    "topics": 42
   },
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 537,
-    "complete_assignments": 537,
+    "total_units": 547,
+    "complete_assignments": 547,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "537/537",
-      "primary_dimension": "537/537",
-      "primary_theme": "537/537",
-      "topic_memberships": "537/537"
+      "primary_domain": "547/547",
+      "primary_dimension": "547/547",
+      "primary_theme": "547/547",
+      "topic_memberships": "547/547"
     }
   },
   "counts_by_type": {
@@ -44,7 +44,7 @@
     "places": 0,
     "works": 75,
     "publications": 16,
-    "terms": 215,
+    "terms": 225,
     "procedures": 2,
     "events": 24
   },
@@ -151,24 +151,24 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 537,
+    "sources_with_evidence_ref": 547,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 537,
+    "evidence_ref_resolvable": 547,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 248,
-    "claims_with_source": 248,
-    "claims_with_source_span": 248,
+    "total_claims": 258,
+    "claims_with_source": 258,
+    "claims_with_source_span": 258,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 248,
-    "claims_with_statement_en": 248
+    "claims_with_supported_by": 258,
+    "claims_with_statement_en": 258
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1885,
-    "explicit_relations_with_evidence": 1885
+    "explicit_relations": 1914,
+    "explicit_relations_with_evidence": 1914
   },
   "source_hash": {
     "total_sources": 0,
@@ -246,15 +246,34 @@
         "package": "03-processing/2026-world-design-history",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
-        "source_version": "sha256:983e5ff7012e50ec5dc1cc7cffa80f7e31016fbff0b4d94a9083da8ea60ff7d9",
+        "source_version": "sha256:6df8fd094a78ab2308a74336a43df1f187b0f26e737f36898a65dab9cdf284fc",
         "omission_count": 2,
-        "acceptance_boundary": "主编序、作者序、总论、第 1–4 章（书内 p010–p092）逐页读过；40 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10、第4章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸未逐条入笔记。"
+        "acceptance_boundary": "主编序、作者序、总论、第 1–4 章（书内 p010–p092）逐页读过；40 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10、第4章 10/10、第5章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量未逐条入笔记。"
       }
     ]
   },
   "rule_drift": {
-    "findings": 0,
-    "details": []
+    "findings": 1,
+    "details": [
+      {
+        "issue": "output_navigation_snapshot_stale",
+        "file": "05-outputs/index/index.md",
+        "declared": {
+          "知识元总数": 537,
+          "claim 数": 248,
+          "relation 数": 2967,
+          "structural_health": 130,
+          "traceability": 15
+        },
+        "expected": {
+          "知识元总数": 547,
+          "claim 数": 258,
+          "relation 数": 3006,
+          "structural_health": 130,
+          "traceability": 15
+        }
+      }
+    ]
   },
   "architecture_drift": {
     "deprecated_type_drift": 0,
@@ -299,17 +318,17 @@
       }
     },
     "terms": {
-      "total": 215,
+      "total": 225,
       "coverage": {
-        "term_original": "215/215",
-        "term_zh": "215/215",
-        "academic_translation_status": "215/215"
+        "term_original": "225/225",
+        "term_zh": "225/225",
+        "academic_translation_status": "225/225"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 511,
+    "expected": 521,
     "indexed": 0,
     "declared_total": 0,
     "missing": [
@@ -557,6 +576,7 @@
       "terms/behavior-pattern-analysis",
       "terms/bel-design",
       "terms/book-of-kells",
+      "terms/brahmi-script",
       "terms/carolingian-minuscule",
       "terms/carrying-dimensions",
       "terms/cathedral-building-team",
@@ -635,6 +655,7 @@
       "terms/human-reliability",
       "terms/hybrid-electric-vehicle",
       "terms/ibn-muqlah-proportioned-script",
+      "terms/igbo-ukwu-bronze",
       "terms/iki",
       "terms/inclusive-user-testing",
       "terms/industrial-design",
@@ -647,6 +668,7 @@
       "terms/jo-ha-kyu",
       "terms/jomon-pottery",
       "terms/jugendstil",
+      "terms/kana-syllabaries",
       "terms/kansei-engineering",
       "terms/kaogongji",
       "terms/kismos-chair",
@@ -667,6 +689,7 @@
       "terms/mono-no-aware",
       "terms/motion-classification",
       "terms/motion-economy",
+      "terms/movable-type-bisheng",
       "terms/mpv",
       "terms/mukayu-no-sato",
       "terms/muscle-car",
@@ -716,6 +739,7 @@
       "terms/sensory-evaluation",
       "terms/shibumi",
       "terms/skeleton-infill",
+      "terms/song-paper-money",
       "terms/standard-deviation",
       "terms/static-anthropometry",
       "terms/stone-tool-five-modes",
@@ -725,8 +749,11 @@
       "terms/sustainable-design",
       "terms/swiss-style",
       "terms/system-design",
+      "terms/teotihuacan-molds",
+      "terms/terracotta-army-modules",
       "terms/thermal-environment",
       "terms/three-age-system",
+      "terms/thule-igloo",
       "terms/trans-high-tech",
       "terms/transformable-model",
       "terms/ubaid-culture",
@@ -742,7 +769,9 @@
       "terms/virtual-human-model",
       "terms/visual-communication",
       "terms/visualogue",
+      "terms/viswakarma-crafts",
       "terms/wabi-sabi",
+      "terms/wang-zhen-rotary-typeset",
       "terms/whiplash-curve",
       "terms/work-environment",
       "terms/work-study",
@@ -831,9 +860,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 2967,
-    "explicit_relation_count": 1885,
-    "inferred_relation_count": 1082,
+    "relation_index_total": 3006,
+    "explicit_relation_count": 1914,
+    "inferred_relation_count": 1092,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 504,
@@ -892,20 +921,20 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 537,
+    "total_units": 547,
     "source_count_distribution": {
       "multi_source": 32,
-      "single_source": 505
+      "single_source": 515
     },
     "confidence_distribution": {
       "high": 31,
-      "medium": 506
+      "medium": 516
     },
     "consensus_distribution": {
-      "tentative": 537
+      "tentative": 547
     },
     "evidence_status_distribution": {
-      "source_backed": 537
+      "source_backed": 547
     },
     "isolated_units": {
       "count": 0,
@@ -943,8 +972,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 505,
-      "tentative_units": 537,
+      "single_source_units": 515,
+      "tentative_units": 547,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -957,7 +986,7 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 9,
     "text_corruption": 0,
-    "title_format_issues": 494,
+    "title_format_issues": 504,
     "duplicate_titles": 0,
     "cross_type_same_name": 1,
     "body_verify_vs_fm": 0,
@@ -967,7 +996,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 537,
-    "total_findings": 504
+    "total_files": 547,
+    "total_findings": 514
   }
 }

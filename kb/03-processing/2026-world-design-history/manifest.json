@@ -6,10 +6,10 @@
   "source_assets": [
     {
       "path": "02-sources/2026-world-design-history/reading-notes.md",
-      "sha256": "sha256:226b467bdc429f1adc5bc8bc6f1787b98280756fba45577799576ec2d857dd0d"
+      "sha256": "sha256:4b4b995f0a0abdfce61a1dc064c439bc1d6fc6eb1cbab06819420dca008a06f9"
     }
   ],
-  "input_fingerprint": "sha256:983e5ff7012e50ec5dc1cc7cffa80f7e31016fbff0b4d94a9083da8ea60ff7d9",
+  "input_fingerprint": "sha256:6df8fd094a78ab2308a74336a43df1f187b0f26e737f36898a65dab9cdf284fc",
   "processing_scope": {
     "mode": "full_asset",
     "assets": [
@@ -17,33 +17,33 @@
     ]
   },
   "coverage": {
-    "source_blocks_total": 29,
-    "source_blocks_reviewed": 29,
+    "source_blocks_total": 36,
+    "source_blocks_reviewed": 36,
     "unread_blocks": 0,
     "blocks_without_candidate_review": 0,
     "scope_assets_total": 1,
     "scope_assets_reviewed": 1,
-    "scope_lines_total": 94,
-    "scope_lines_reviewed": 94
+    "scope_lines_total": 109,
+    "scope_lines_reviewed": 109
   },
   "counts": {
-    "semantic_units": 24,
-    "candidates": 40
+    "semantic_units": 30,
+    "candidates": 50
   },
   "semantic_acceptance": {
     "reread_status": "accepted_with_findings",
     "reviewer_kind": "agent",
     "reviewer_id": "MainAgent",
     "reviewed_at": "2026-12-06",
-    "source_version": "sha256:983e5ff7012e50ec5dc1cc7cffa80f7e31016fbff0b4d94a9083da8ea60ff7d9",
+    "source_version": "sha256:6df8fd094a78ab2308a74336a43df1f187b0f26e737f36898a65dab9cdf284fc",
     "omission_count": 2,
-    "acceptance_boundary": "主编序、作者序、总论、第 1–4 章（书内 p010–p092）逐页读过；40 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10、第4章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸未逐条入笔记。"
+    "acceptance_boundary": "主编序、作者序、总论、第 1–4 章（书内 p010–p092）逐页读过；40 个单元逐条回原文比对引文与印刷页码，各轮自审均全数命中（第1章 10/10、第2章 10/10、第3章 10/10、第4章 10/10、第5章 10/10）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量未逐条入笔记。"
   },
   "output_hashes": {
-    "source-map.jsonl": "sha256:5c23bb8b91da71552b452c097ef4f48769aee4ef2e1c16d1cbcc459a54b70659",
-    "semantic-units.jsonl": "sha256:0bc89e527ff19f59ea96dfa5af161142b3f244226db19d055c358ded03cc3f08",
-    "candidate-ledger.jsonl": "sha256:a034fa9ad3c8204e79f7c15dbf9f2566150a6571593dcbb096664f280a063c69",
-    "summary.md": "sha256:d5e9d8194783372e31eb16cdf2835d79a6089f5c7ffc73e26af8df467b30c0c5"
+    "source-map.jsonl": "sha256:f35bd82741d4ecbf687a32110c9b33164edd2f76de486361707a053c71b88d82",
+    "semantic-units.jsonl": "sha256:4cb7b83eec40c9ef669496b2787fcbb35077c4dd4fae96118f87428c3558f893",
+    "candidate-ledger.jsonl": "sha256:d9ec9bbc06483773026a0db09dcc74338b945e1765c2630aad1eb106b9ccd827",
+    "summary.md": "sha256:747584d1f8c4be9a155b9523413c7720d18cd57b9101479b327a575e0613bf33"
   },
   "created_at": "2026-12-06",
   "updated_at": "2026-12-06"

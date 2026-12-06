@@ -86,3 +86,37 @@
 | al-jazari-water-clock | p092 | 92 | 18 | PASS |
 
 一致 10/10。
+
+## 第5章 亚洲、非洲和美洲 自审（书内 = PDF + 94）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| terracotta-army-modules | p096 | 96 | 2 | PASS |
+| song-paper-money | p099 | 99 | 5 | PASS |
+| movable-type-bisheng | p101 | 101 | 7 | PASS |
+| wang-zhen-rotary-typeset | p101 | 101 | 7 | PASS |
+| kana-syllabaries | p104 | 104 | 10 | PASS |
+| viswakarma-crafts | p105 | 105 | 11 | PASS |
+| brahmi-script | p106 | 106 | 12 | PASS |
+| igbo-ukwu-bronze | p107 | 107 | 13 | PASS |
+| teotihuacan-molds | p109 | 109 | 15 | PASS |
+| thule-igloo | p111 | None | — | CHECK |
+
+一致 9/10。
+
+## 第5章 亚洲、非洲和美洲 自审（书内 = PDF + 94）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| terracotta-army-modules | p096 | 96 | 2 | PASS |
+| song-paper-money | p099 | 99 | 5 | PASS |
+| movable-type-bisheng | p101 | 101 | 7 | PASS |
+| wang-zhen-rotary-typeset | p101 | 101 | 7 | PASS |
+| kana-syllabaries | p104 | 104 | 10 | PASS |
+| viswakarma-crafts | p105 | 105 | 11 | PASS |
+| brahmi-script | p106 | 106 | 12 | PASS |
+| igbo-ukwu-bronze | p107 | 107 | 13 | PASS |
+| teotihuacan-molds | p109 | 109 | 15 | PASS |
+| thule-igloo | p111 | 111 | 17 | PASS |
+
+一致 10/10。

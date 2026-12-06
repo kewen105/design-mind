@@ -9196,6 +9196,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:brahmi-script",
+      "title": "婆罗米文",
+      "name_en": "Brahmi script",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "婆罗米文",
+        "印度",
+        "文字传播"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "印度第一个文字系统婆罗米文源自阿拉姆语，可追至公元前 7–8 世纪，由闪米特商人传给印度商人；阿育王（前 269–前 232）用它刻法令于石柱，4 世纪笈多文由它衍生并影响梵文字母。",
+      "path": "terms/brahmi-script.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:carolingian-minuscule",
       "title": "卡洛林小草书体",
       "name_en": "Carolingian minuscule",
@@ -11821,6 +11854,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:igbo-ukwu-bronze",
+      "title": "伊博乌科渥青铜铸造",
+      "name_en": "Igbo-Ukwu bronze casting",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "伊博乌科渥",
+        "青铜",
+        "西非"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "尼日利亚东南部伊博乌科渥遗址显示 9 世纪青铜铸造兴盛，出土黄铜、青铜与铁器；当地铁匠率先在西非使用铜及其合金，产品有盆、碗、刀、剑与统治者墓葬随葬品。",
+      "path": "terms/igbo-ukwu-bronze.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:iki",
       "title": "粹",
       "name_en": "Iki",
@@ -12224,6 +12290,39 @@
         }
       ],
       "hierarchy_scope_note": "只按书中德国部分的叙述界定，不并入奥地利分离派。"
+    },
+    {
+      "id": "terms:kana-syllabaries",
+      "title": "假名（平假名与片假名）",
+      "name_en": "kana syllabaries",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "假名",
+        "日本",
+        "文字设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "9 世纪日本在简化汉字的基础上造出平假名与片假名两套音节表；平假名源自草书、初为女性书写（onnade），片假名取自汉字部件，与汉字混用后成为书面日语标准。",
+      "path": "terms/kana-syllabaries.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:kansei-engineering",
@@ -12905,6 +13004,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:movable-type-bisheng",
+      "title": "毕昇活字印刷",
+      "name_en": "Bi Sheng's movable type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "活字印刷",
+        "毕昇",
+        "复制技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "毕昇在 1045 年左右以胶泥刻字、烧成陶质单字，按需编排、字模可重复使用；沈括 1088 年《梦溪笔谈》记下此法，早于古腾堡。动因是雕版费时费力且一版只能用一次。",
+      "path": "terms/movable-type-bisheng.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:mpv",
@@ -14569,6 +14701,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:song-paper-money",
+      "title": "宋代纸币（交子）",
+      "name_en": "Song paper money",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "纸币",
+        "宋代",
+        "货币设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "宋代商业扩张造成铸币铜料短缺，朝廷发行世界上最早的纸币，最初限于特定区域，后在金银储备支撑下全国通行；发行纸币同时服务于国内贸易与货币供给两个目的。",
+      "path": "terms/song-paper-money.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:standard-deviation",
       "title": "标准差",
       "name_en": "Standard Deviation",
@@ -14880,6 +15045,72 @@
       "hierarchy_scope_note": "不等同于系统工程；书中强调的是「全局系统化、细节精确化」的设计方法。"
     },
     {
+      "id": "terms:teotihuacan-molds",
+      "title": "特奥蒂瓦坎的模具陶器",
+      "name_en": "Teotihuacan mould-made pottery",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "特奥蒂瓦坎",
+        "模具",
+        "批量生产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "公元 600 年前后达顶峰的特奥蒂瓦坎有约 20 万人口、150 多个陶器作坊；一个作坊出土 15,000 多个制碗基本形状的陶土模具，容器带盖带腿并饰鸟兽纹，作坊还按品类分工。",
+      "path": "terms/teotihuacan-molds.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:terracotta-army-modules",
+      "title": "兵马俑的模块化生产",
+      "name_en": "modular production of the Terracotta Army",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "兵马俑",
+        "模块化",
+        "批量生产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "秦始皇陵兵马俑由七个基本模块分别塑造再以湿黏土粘接，陶工手工添加眉毛等细节；组织方式是「小队工人＋监工＋有限几种基本部件」，不是装配线，而是模块与组合的批量生产。",
+      "path": "terms/terracotta-army-modules.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:thermal-environment",
       "title": "温度环境",
       "name_en": "Thermal Environment",
@@ -14938,6 +15169,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:thule-igloo",
+      "title": "图勒人的冰屋",
+      "name_en": "Thule igloo",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "冰屋",
+        "北极",
+        "环境适配"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "图勒人（原始因纽特人）约公元 1000 年在阿拉斯加沿海发展、13 世纪到达格陵兰，用雪块砌圆形冰屋；此外以骨、鹿角、象牙、木头雕刻，用大小鱼叉分捕海兽与陆鸟，并有皂石海豹油灯与犬拉雪橇。",
+      "path": "terms/thule-igloo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
           "role": "term_anchor"
         }
       ],
@@ -15447,6 +15711,39 @@
       "hierarchy_scope_note": "术语在本书中的定义与用法。"
     },
     {
+      "id": "terms:viswakarma-crafts",
+      "title": "维什瓦卡玛工匠群体",
+      "name_en": "Vishwakarma craft communities",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "印度",
+        "工匠组织",
+        "寺庙经济"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "南印度工匠自称维什瓦卡玛（Vishwakarma），受印度教神统摄，形成金匠、铜匠、铁匠、木匠、石匠五个工艺群体；该词 12 世纪起见于铭文，源于建寺过程中的协作。",
+      "path": "terms/viswakarma-crafts.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:wabi-sabi",
       "title": "侘寂",
       "name_en": "Wabi-sabi",
@@ -15479,6 +15776,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:wang-zhen-rotary-typeset",
+      "title": "王祯的转轮排字盘",
+      "name_en": "Wang Zhen's rotary typecase",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "王祯",
+        "排字",
+        "信息组织"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "元代王祯 1298 年前后改胶泥为木活字，并设计固定排列文字的框架与旋转字盘；按官方韵书的音调把汉字编成两张表（押韵类型表与常用字表），每字配数字，点到数字即取字。",
+      "path": "terms/wang-zhen-rotary-typeset.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:whiplash-curve",
@@ -22542,6 +22872,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:brahmi-script",
+      "target": "terms:phoenician-alphabet",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:carolingian-minuscule",
       "target": "terms:ordinator",
       "relation_type": "related_to",
@@ -23559,6 +23898,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:igbo-ukwu-bronze",
+      "target": "terms:roman-glass-blowing",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:iki",
       "target": "terms:wabi-sabi",
       "relation_type": "related_to",
@@ -23700,6 +24048,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:kana-syllabaries",
+      "target": "terms:carolingian-minuscule",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -23966,6 +24323,15 @@
     {
       "source": "terms:motion-economy",
       "target": "terms:work-study",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:movable-type-bisheng",
+      "target": "terms:book-of-kells",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -24720,6 +25086,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:song-paper-money",
+      "target": "terms:lydian-coin",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:standard-deviation",
       "target": "terms:accommodation-range",
       "relation_type": "related_to",
@@ -24876,6 +25251,24 @@
       "source": "terms:system-design",
       "target": "works:braun-sk4",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:teotihuacan-molds",
+      "target": "terms:potters-wheel",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:terracotta-army-modules",
+      "target": "terms:kaogongji",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -25107,6 +25500,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:viswakarma-crafts",
+      "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:wabi-sabi",
       "target": "terms:shibumi",
       "relation_type": "related_to",
@@ -25118,6 +25520,15 @@
     {
       "source": "terms:wabi-sabi",
       "target": "terms:emptiness",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wang-zhen-rotary-typeset",
+      "target": "terms:movable-type-bisheng",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27238,6 +27649,19 @@
         "path": "topics/c3-5-medieval-and-islamic-world.md"
       },
       {
+        "id": "c3-6-asia-africa-americas",
+        "code": "c3-6-asia-africa-americas",
+        "title": "亚洲、非洲与美洲：模块化生产、文字与批量化",
+        "name_en": "Asia, Africa and the Americas: Modular Production, Scripts and Batch Making",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-6-asia-africa-americas.md"
+      },
+      {
         "id": "d1-1-market-research-and-desire",
         "code": "d1-1-market-research-and-desire",
         "title": "精准调研如何变成「消费欲望的再现」？",
@@ -27398,31 +27822,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 537,
-    "total_links": 926,
-    "relation_index_total": 2967,
-    "skipped_non_unit_relations": 2041,
+    "total_nodes": 547,
+    "total_links": 935,
+    "relation_index_total": 3006,
+    "skipped_non_unit_relations": 2071,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 215,
+      "term": 225,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 537,
-      "dimension_assigned": 537,
-      "theme_assigned": 537,
-      "topic_assigned": 537
+      "domain_assigned": 547,
+      "dimension_assigned": 547,
+      "theme_assigned": 547,
+      "topic_assigned": 547
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 41
+      "topics": 42
     }
   }
 }

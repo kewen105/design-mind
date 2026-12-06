@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 2967
-# sources: {'inferred_by_rule': 1082, 'explicit': 1885}
+# total: 3006
+# sources: {'inferred_by_rule': 1092, 'explicit': 1914}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13463,6 +13463,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/brahmi-script.md
+  source_type: term
+  target: terms/phoenician-alphabet.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 字母表东传的两条支线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brahmi-script
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brahmi-script.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/carolingian-minuscule.md
   source_type: term
   target: terms/ordinator.md
@@ -16376,6 +16401,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/igbo-ukwu-bronze.md
+  source_type: term
+  target: terms/roman-glass-blowing.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 热加工成形：玻璃吹制与青铜脱蜡互为对照
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-igbo-ukwu-bronze
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/igbo-ukwu-bronze.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/iki.md
   source_type: term
   target: terms/wabi-sabi.md
@@ -16871,6 +16921,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kana-syllabaries.md
+  source_type: term
+  target: terms/carolingian-minuscule.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 文字简化的两种路径：音节化 vs 字形规范化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-kana-syllabaries
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kana-syllabaries.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -17643,6 +17718,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/movable-type-bisheng.md
+  source_type: term
+  target: terms/book-of-kells.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 书籍复制：手抄 → 活字
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-movable-type-bisheng
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/movable-type-bisheng.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19623,6 +19723,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/song-paper-money.md
+  source_type: term
+  target: terms/lydian-coin.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 货币形式：金属称量 → 纸质信用
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-song-paper-money
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/song-paper-money.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/standard-deviation.md
   source_type: term
   target: terms/accommodation-range.md
@@ -20007,6 +20132,56 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/teotihuacan-molds.md
+  source_type: term
+  target: terms/potters-wheel.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 批量制陶的两条技术路线：轮制 vs 模制
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-teotihuacan-molds
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/teotihuacan-molds.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/terracotta-army-modules.md
+  source_type: term
+  target: terms/kaogongji.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 中国批量生产的文本规范与实物证据
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-terracotta-army-modules
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/terracotta-army-modules.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/thermal-environment.md
   source_type: term
   target: terms/work-environment.md
@@ -20075,6 +20250,17 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/thule-igloo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -20676,6 +20862,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/viswakarma-crafts.md
+  source_type: term
+  target: terms/guild-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 跨大陆的工匠组织形态
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-viswakarma-crafts
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/viswakarma-crafts.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/wabi-sabi.md
   source_type: term
   target: terms/shibumi.md
@@ -20722,6 +20933,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wang-zhen-rotary-typeset.md
+  source_type: term
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同一技术的材料与检索改进
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wang-zhen-rotary-typeset
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wang-zhen-rotary-typeset.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -35426,6 +35662,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-al-jazari-water-clock -> terms/al-jazari-water-clock.md'
   evidence_ref: *id248
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/terracotta-army-modules.md
+  source_type: term
+  target: claim/c-terracotta-army-modules
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-terracotta-army-modules -> terms/terracotta-army-modules.md'
+  evidence_ref: &id249
+    doc_id: 2026-world-design-history
+    source_span: 书内 p096
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-terracotta-army-modules
+  source_type: claim
+  target: terms/terracotta-army-modules.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-terracotta-army-modules -> terms/terracotta-army-modules.md'
+  evidence_ref: *id249
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/song-paper-money.md
+  source_type: term
+  target: claim/c-song-paper-money
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-song-paper-money -> terms/song-paper-money.md'
+  evidence_ref: &id250
+    doc_id: 2026-world-design-history
+    source_span: 书内 p099
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-song-paper-money
+  source_type: claim
+  target: terms/song-paper-money.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-song-paper-money -> terms/song-paper-money.md'
+  evidence_ref: *id250
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/movable-type-bisheng.md
+  source_type: term
+  target: claim/c-movable-type-bisheng
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-movable-type-bisheng -> terms/movable-type-bisheng.md'
+  evidence_ref: &id251
+    doc_id: 2026-world-design-history
+    source_span: 书内 p101
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-movable-type-bisheng
+  source_type: claim
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-movable-type-bisheng -> terms/movable-type-bisheng.md'
+  evidence_ref: *id251
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wang-zhen-rotary-typeset.md
+  source_type: term
+  target: claim/c-wang-zhen-rotary-typeset
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-wang-zhen-rotary-typeset -> terms/wang-zhen-rotary-typeset.md'
+  evidence_ref: &id252
+    doc_id: 2026-world-design-history
+    source_span: 书内 p101
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-wang-zhen-rotary-typeset
+  source_type: claim
+  target: terms/wang-zhen-rotary-typeset.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-wang-zhen-rotary-typeset -> terms/wang-zhen-rotary-typeset.md'
+  evidence_ref: *id252
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/kana-syllabaries.md
+  source_type: term
+  target: claim/c-kana-syllabaries
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-kana-syllabaries -> terms/kana-syllabaries.md'
+  evidence_ref: &id253
+    doc_id: 2026-world-design-history
+    source_span: 书内 p104
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-kana-syllabaries
+  source_type: claim
+  target: terms/kana-syllabaries.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-kana-syllabaries -> terms/kana-syllabaries.md'
+  evidence_ref: *id253
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/viswakarma-crafts.md
+  source_type: term
+  target: claim/c-viswakarma-crafts
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-viswakarma-crafts -> terms/viswakarma-crafts.md'
+  evidence_ref: &id254
+    doc_id: 2026-world-design-history
+    source_span: 书内 p105
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-viswakarma-crafts
+  source_type: claim
+  target: terms/viswakarma-crafts.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-viswakarma-crafts -> terms/viswakarma-crafts.md'
+  evidence_ref: *id254
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brahmi-script.md
+  source_type: term
+  target: claim/c-brahmi-script
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brahmi-script -> terms/brahmi-script.md'
+  evidence_ref: &id255
+    doc_id: 2026-world-design-history
+    source_span: 书内 p106
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brahmi-script
+  source_type: claim
+  target: terms/brahmi-script.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brahmi-script -> terms/brahmi-script.md'
+  evidence_ref: *id255
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/igbo-ukwu-bronze.md
+  source_type: term
+  target: claim/c-igbo-ukwu-bronze
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-igbo-ukwu-bronze -> terms/igbo-ukwu-bronze.md'
+  evidence_ref: &id256
+    doc_id: 2026-world-design-history
+    source_span: 书内 p107
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-igbo-ukwu-bronze
+  source_type: claim
+  target: terms/igbo-ukwu-bronze.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-igbo-ukwu-bronze -> terms/igbo-ukwu-bronze.md'
+  evidence_ref: *id256
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/teotihuacan-molds.md
+  source_type: term
+  target: claim/c-teotihuacan-molds
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-teotihuacan-molds -> terms/teotihuacan-molds.md'
+  evidence_ref: &id257
+    doc_id: 2026-world-design-history
+    source_span: 书内 p109
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-teotihuacan-molds
+  source_type: claim
+  target: terms/teotihuacan-molds.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-teotihuacan-molds -> terms/teotihuacan-molds.md'
+  evidence_ref: *id257
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/thule-igloo.md
+  source_type: term
+  target: claim/c-thule-igloo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-thule-igloo -> terms/thule-igloo.md'
+  evidence_ref: &id258
+    doc_id: 2026-world-design-history
+    source_span: 书内 p111
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-thule-igloo
+  source_type: claim
+  target: terms/thule-igloo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-thule-igloo -> terms/thule-igloo.md'
+  evidence_ref: *id258
   confidence: high
   relation_source: explicit
   bidirectional_required: false

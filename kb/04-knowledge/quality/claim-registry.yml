@@ -1,4 +1,4 @@
-# total: 248
+# total: 258
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3729,6 +3729,156 @@
     - "04-knowledge/units/terms/al-jazari-water-clock.md"
   attachment: topic
   topic_ref: "c3-5-medieval-and-islamic-world.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-terracotta-army-modules
+  claim_type: interpretive_claim
+  statement_zh: "兵马俑以七个模块分别成型再粘接，小队工人在监工下用有限几种基本部件组合出姿态差异；作者据此把秦代官窑看作早于欧洲的工厂式批量生产。"
+  statement_en: "The Terracotta Army was assembled from seven modules by supervised teams, read by Margolin as factory-like batch production before Europe."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p096"
+  supported_by:
+    - "04-knowledge/units/terms/terracotta-army-modules.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-song-paper-money
+  claim_type: factual_claim
+  statement_zh: "宋代因商业扩张与铸币铜料短缺发行世界上最早的纸币，先限区域使用、后以金银储备背书全国通行。"
+  statement_en: "Song China issued the world's earliest paper money, first regional then nationally backed by silver reserves."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p099"
+  supported_by:
+    - "04-knowledge/units/terms/song-paper-money.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-movable-type-bisheng
+  claim_type: factual_claim
+  statement_zh: "毕昇约 1045 年以胶泥刻字烧成陶质单字，可重复编排，早于古腾堡；动因是雕版一版只能用一次，由沈括《梦溪笔谈》记录。"
+  statement_en: "Bi Sheng's clay movable type (c.1045) allowed reusable characters, recorded in Shen Kuo's Dream Pool Essays."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p101"
+  supported_by:
+    - "04-knowledge/units/terms/movable-type-bisheng.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wang-zhen-rotary-typeset
+  claim_type: interpretive_claim
+  statement_zh: "王祯 1298 年前后用木活字并设计旋转字盘，按韵书编表、每字配号取字，实质是一套人工检索系统。"
+  statement_en: "Wang Zhen's rotary typecase indexed characters by rhyme tables and numbers, an early retrieval system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p101"
+  supported_by:
+    - "04-knowledge/units/terms/wang-zhen-rotary-typeset.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kana-syllabaries
+  claim_type: factual_claim
+  statement_zh: "9 世纪日本在简化汉字基础上造出平假名与片假名，平假名源自草书、初为女性书写；混合书写成为书面日语标准。"
+  statement_en: "Japan derived hiragana and katakana in the 9th century; the mixed script became standard written Japanese."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p104"
+  supported_by:
+    - "04-knowledge/units/terms/kana-syllabaries.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-viswakarma-crafts
+  claim_type: interpretive_claim
+  statement_zh: "南印度工匠以维什瓦卡玛为共同身份，形成五个工艺群体，订单主要来自寺庙与地方政府，属神职支撑的集权经济。"
+  statement_en: "Vishwakarma artisans formed five craft groups serving temples within a temple-centred economy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p105"
+  supported_by:
+    - "04-knowledge/units/terms/viswakarma-crafts.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brahmi-script
+  claim_type: factual_claim
+  statement_zh: "婆罗米文是印度第一个文字系统，源自阿拉姆语、经闪米特商人传入，笈多文由其衍生并影响梵文天城体。"
+  statement_en: "Brahmi derived from Aramaic via Semitic traders and gave rise to Gupta script and Devanagari."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p106"
+  supported_by:
+    - "04-knowledge/units/terms/brahmi-script.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-igbo-ukwu-bronze
+  claim_type: factual_claim
+  statement_zh: "伊博乌科渥遗址表明 9 世纪西非青铜铸造已兴盛，采用脱蜡法，产出日用器与随葬品。"
+  statement_en: "Igbo-Ukwu shows 9th-century West African lost-wax bronze casting of vessels and burial goods."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p107"
+  supported_by:
+    - "04-knowledge/units/terms/igbo-ukwu-bronze.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-teotihuacan-molds
+  claim_type: factual_claim
+  statement_zh: "特奥蒂瓦坎有 150 多个陶器作坊，一处出土 15,000 多个制碗模具，作坊按品类分工，陶器在中美洲交易。"
+  statement_en: "Teotihuacan's workshops mass-produced mould-made vessels, one yielding over 15,000 bowl moulds."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p109"
+  supported_by:
+    - "04-knowledge/units/terms/teotihuacan-molds.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-thule-igloo
+  claim_type: factual_claim
+  statement_zh: "图勒人约 1000 年在阿拉斯加兴起、13 世纪抵格陵兰，用雪块砌冰屋，并以大小鱼叉分捕海兽与陆鸟。"
+  statement_en: "Thule Inuit built snow-block igloos and a tool kit graded by prey."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p111"
+  supported_by:
+    - "04-knowledge/units/terms/thule-igloo.md"
+  attachment: topic
+  topic_ref: "c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
