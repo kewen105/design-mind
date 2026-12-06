@@ -5,10 +5,10 @@
   "source_commit": "0b372e43bdb5c241a15dee8da7c71370d569c048",
   "source_git_status_before_export": "",
   "scope": "complete current workflow contracts, skills, executors, tests, adapters and UI code; no research corpus",
-  "source_file_count": 189,
+  "source_file_count": 237,
   "generated_file_count": 47,
   "skill_count": 18,
-  "script_python_count": 43,
+  "script_python_count": 44,
   "test_python_count": 39,
   "excluded": [
     ".git/ and remote credentials",
@@ -1158,6 +1158,13 @@
       "source_path": "scripts/audit_unverified_queue.py",
       "sha256": "3d260fb75e042ae2272e0189a0c1ea83cbc4398a7f516c744580c0d899149222",
       "bytes": 13598
+    },
+    {
+      "path": "scripts/build_books_section.py",
+      "kind": "exact_source_copy",
+      "source_path": "scripts/build_books_section.py",
+      "sha256": "2f60894a164612c26c82cbb6b0ceadf2de30c8b9250ea9657d4ca5cad8464b9f",
+      "bytes": 5162
     },
     {
       "path": "scripts/build_discovery_index.py",

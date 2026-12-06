@@ -120,7 +120,7 @@
           "05-outputs/**/*"
         ],
         "files": 33,
-        "digest": "sha256:635b94f4eab938f1634840e201e19e7a7e567fdb1f9fdb4b678aadb7a59d3e47"
+        "digest": "sha256:f776f5edfd51c1651021e0a6c405c63a7a92ea856e92fad233d8156facf6a992"
       },
       "outputs": {
         "05-outputs/index/output-gallery.md": "sha256:36f45e1698263b060db1a3fc7ef6a3d412a5c146f48de7da4b259f4827c97f8a"

@@ -10,6 +10,7 @@
       "Bash(python scripts/audit_system_upgrade_chain.py *)",
       "Bash(python scripts/audit_content_quality.py *)",
       "Bash(python scripts/audit_claim_attachment.py *)",
+      "Bash(python scripts/build_books_section.py *)",
       "Bash(python scripts/audit_divergence.py *)",
       "Bash(python scripts/audit_unverified_queue.py *)",
       "Bash(python scripts/plan_verification_batch.py *)",
