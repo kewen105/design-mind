@@ -290,3 +290,20 @@
 | ottoman-carpet | p492 | 492 | 22 | PASS |
 
 一致 10/10。
+
+## 第16章 亚非地区及前工业化国家（1750—1900） 自审（书内 = PDF + 500）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| imperial-railways-india | p504 | 504 | 4 | PASS |
+| indian-double-deck-carriage | p504 | 504 | 4 | PASS |
+| colonial-art-schools-india | p506 | 506 | 6 | PASS |
+| birdwood-industrial-arts | p507 | 507 | 7 | PASS |
+| swadeshi | p510 | 510 | 10 | PASS |
+| ravi-varma | p513 | 513 | 13 | PASS |
+| pear-soap-colonial-ad | p516 | 516 | 16 | PASS |
+| hanoi-exposition | p517 | 517 | 17 | PASS |
+| cultivation-system | p518 | 518 | 18 | PASS |
+| bangkok-recorder | p520 | 520 | 20 | PASS |
+
+一致 10/10。

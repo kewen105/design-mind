@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-06
-# total: 3400
-# sources: {'inferred_by_rule': 1190, 'explicit': 2210}
+# total: 3440
+# sources: {'inferred_by_rule': 1200, 'explicit': 2240}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13466,6 +13466,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/bangkok-recorder.md
+  source_type: term
+  target: terms/movable-type-bisheng.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 印刷技术作为非工业社会的现代性入口
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bangkok-recorder
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bangkok-recorder.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/beardsley-salome.md
   source_type: term
   target: terms/art-director.md
@@ -13703,6 +13728,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/birchbark-canoe.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/birdwood-industrial-arts.md
+  source_type: term
+  target: terms/ruskin-gothic-labour.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 手工匠人浪漫化的英国源头
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-birdwood-industrial-arts
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/birdwood-industrial-arts.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -14181,6 +14231,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/colbert-manufacture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/colonial-art-schools-india.md
+  source_type: term
+  target: terms/central-school-lethaby.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 南肯辛顿制图大纲的殖民地移植
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-colonial-art-schools-india
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/colonial-art-schools-india.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -14720,6 +14795,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/crystal-palace.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cultivation-system.md
+  source_type: term
+  target: terms/ottoman-carpet.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 原料出口型经济下的去设计化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cultivation-system
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cultivation-system.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -16673,6 +16773,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/hanoi-exposition.md
+  source_type: term
+  target: terms/crystal-palace.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 博览会的殖民展示逻辑
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-hanoi-exposition
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hanoi-exposition.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/hatchback.md
   source_type: term
   target: works/volkswagen-golf.md
@@ -17504,6 +17629,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/imperial-railways-india.md
+  source_type: term
+  target: terms/arts-and-crafts-movement.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 去工业化与工艺复兴的因果两端
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-imperial-railways-india
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/imperial-railways-india.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/inclusive-user-testing.md
   source_type: term
   target: terms/user-composition-analysis.md
@@ -17550,6 +17700,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/indian-double-deck-carriage.md
+  source_type: term
+  target: terms/color-coding-display.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 以色彩替代文字的信息分层
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-indian-double-deck-carriage
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/indian-double-deck-carriage.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -19928,6 +20103,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/pear-soap-colonial-ad.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告图像与帝国叙事的合流
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-pear-soap-colonial-ad
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/pear-soap-colonial-ad.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/percentile.md
   source_type: term
   target: terms/accommodation-range.md
@@ -20772,6 +20972,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ravi-varma.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 石版复制绘画转为商业图像
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ravi-varma
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ravi-varma.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -22142,6 +22367,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/swadeshi.md
+  source_type: term
+  target: terms/viswakarma-crafts.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 本土工艺与民族主义的合流
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-swadeshi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/swadeshi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -40948,6 +41198,266 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-ottoman-carpet -> terms/ottoman-carpet.md'
   evidence_ref: *id356
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/imperial-railways-india.md
+  source_type: term
+  target: claim/c-imperial-railways-india
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-imperial-railways-india -> terms/imperial-railways-india.md'
+  evidence_ref: &id357
+    doc_id: 2026-world-design-history
+    source_span: 书内 p504
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-imperial-railways-india
+  source_type: claim
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-imperial-railways-india -> terms/imperial-railways-india.md'
+  evidence_ref: *id357
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/indian-double-deck-carriage.md
+  source_type: term
+  target: claim/c-indian-double-deck-carriage
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-indian-double-deck-carriage -> terms/indian-double-deck-carriage.md'
+  evidence_ref: &id358
+    doc_id: 2026-world-design-history
+    source_span: 书内 p504
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-indian-double-deck-carriage
+  source_type: claim
+  target: terms/indian-double-deck-carriage.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-indian-double-deck-carriage -> terms/indian-double-deck-carriage.md'
+  evidence_ref: *id358
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/colonial-art-schools-india.md
+  source_type: term
+  target: claim/c-colonial-art-schools-india
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-colonial-art-schools-india -> terms/colonial-art-schools-india.md'
+  evidence_ref: &id359
+    doc_id: 2026-world-design-history
+    source_span: 书内 p506
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-colonial-art-schools-india
+  source_type: claim
+  target: terms/colonial-art-schools-india.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-colonial-art-schools-india -> terms/colonial-art-schools-india.md'
+  evidence_ref: *id359
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/birdwood-industrial-arts.md
+  source_type: term
+  target: claim/c-birdwood-industrial-arts
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-birdwood-industrial-arts -> terms/birdwood-industrial-arts.md'
+  evidence_ref: &id360
+    doc_id: 2026-world-design-history
+    source_span: 书内 p507
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-birdwood-industrial-arts
+  source_type: claim
+  target: terms/birdwood-industrial-arts.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-birdwood-industrial-arts -> terms/birdwood-industrial-arts.md'
+  evidence_ref: *id360
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/swadeshi.md
+  source_type: term
+  target: claim/c-swadeshi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-swadeshi -> terms/swadeshi.md'
+  evidence_ref: &id361
+    doc_id: 2026-world-design-history
+    source_span: 书内 p510
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-swadeshi
+  source_type: claim
+  target: terms/swadeshi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-swadeshi -> terms/swadeshi.md'
+  evidence_ref: *id361
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ravi-varma.md
+  source_type: term
+  target: claim/c-ravi-varma
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ravi-varma -> terms/ravi-varma.md'
+  evidence_ref: &id362
+    doc_id: 2026-world-design-history
+    source_span: 书内 p513
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ravi-varma
+  source_type: claim
+  target: terms/ravi-varma.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ravi-varma -> terms/ravi-varma.md'
+  evidence_ref: *id362
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/pear-soap-colonial-ad.md
+  source_type: term
+  target: claim/c-pear-soap-colonial-ad
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-pear-soap-colonial-ad -> terms/pear-soap-colonial-ad.md'
+  evidence_ref: &id363
+    doc_id: 2026-world-design-history
+    source_span: 书内 p516
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-pear-soap-colonial-ad
+  source_type: claim
+  target: terms/pear-soap-colonial-ad.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-pear-soap-colonial-ad -> terms/pear-soap-colonial-ad.md'
+  evidence_ref: *id363
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hanoi-exposition.md
+  source_type: term
+  target: claim/c-hanoi-exposition
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-hanoi-exposition -> terms/hanoi-exposition.md'
+  evidence_ref: &id364
+    doc_id: 2026-world-design-history
+    source_span: 书内 p517
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-hanoi-exposition
+  source_type: claim
+  target: terms/hanoi-exposition.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-hanoi-exposition -> terms/hanoi-exposition.md'
+  evidence_ref: *id364
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cultivation-system.md
+  source_type: term
+  target: claim/c-cultivation-system
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cultivation-system -> terms/cultivation-system.md'
+  evidence_ref: &id365
+    doc_id: 2026-world-design-history
+    source_span: 书内 p518
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cultivation-system
+  source_type: claim
+  target: terms/cultivation-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cultivation-system -> terms/cultivation-system.md'
+  evidence_ref: *id365
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bangkok-recorder.md
+  source_type: term
+  target: claim/c-bangkok-recorder
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bangkok-recorder -> terms/bangkok-recorder.md'
+  evidence_ref: &id366
+    doc_id: 2026-world-design-history
+    source_span: 书内 p520
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bangkok-recorder
+  source_type: claim
+  target: terms/bangkok-recorder.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bangkok-recorder -> terms/bangkok-recorder.md'
+  evidence_ref: *id366
   confidence: high
   relation_source: explicit
   bidirectional_required: false

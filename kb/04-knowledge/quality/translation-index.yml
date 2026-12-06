@@ -1,5 +1,5 @@
 generated: '2026-12-06'
-total: 620
+total: 630
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1051,6 +1051,12 @@ index:
   title: banausoi（希腊手工匠人阶层）
   name_original: ''
   language_original: ''
+- slug: terms/bangkok-recorder
+  type: terms
+  name_en: '"the Bangkok printing press"'
+  title: 曼谷的印刷所：无工业的现代性
+  name_original: ''
+  language_original: ''
 - slug: terms/beardsley-salome
   type: terms
   name_en: '"Beardsley''s Salome illustrations"'
@@ -1097,6 +1103,12 @@ index:
   type: terms
   name_en: '"birchbark canoe"'
   title: 桦树皮独木舟
+  name_original: ''
+  language_original: ''
+- slug: terms/birdwood-industrial-arts
+  type: terms
+  name_en: '"Birdwood''s industrial arts"'
+  title: 伯德伍德的「工业艺术」：把手工匠人浪漫化
   name_original: ''
   language_original: ''
 - slug: terms/bon-marche
@@ -1207,6 +1219,12 @@ index:
   title: 柯尔贝尔的国家制造体系
   name_original: ''
   language_original: ''
+- slug: terms/colonial-art-schools-india
+  type: terms
+  name_en: '"art schools in colonial India"'
+  title: 殖民地美术学校：制图大纲的移植
+  name_original: ''
+  language_original: ''
 - slug: terms/color-coding-display
   type: terms
   name_en: '"Color Coding on Displays"'
@@ -1301,6 +1319,12 @@ index:
   type: terms
   name_en: '"the Crystal Palace"'
   title: 水晶宫
+  name_original: ''
+  language_original: ''
+- slug: terms/cultivation-system
+  type: terms
+  name_en: '"the Cultivation System"'
+  title: 耕作制度：不引入技术的殖民经济
   name_original: ''
   language_original: ''
 - slug: terms/cuneiform-script
@@ -1651,6 +1675,12 @@ index:
   title: 谚文（Hangul）
   name_original: ''
   language_original: ''
+- slug: terms/hanoi-exposition
+  type: terms
+  name_en: '"the Hanoi Exposition of 1902"'
+  title: 1902 河内博览会：在殖民地办世博
+  name_original: ''
+  language_original: ''
 - slug: terms/hatchback
   type: terms
   name_en: '"Hatchback"'
@@ -1771,10 +1801,22 @@ index:
   title: 《伦敦新闻画报》
   name_original: ''
   language_original: ''
+- slug: terms/imperial-railways-india
+  type: terms
+  name_en: '"Railways and the de-industrialization of India"'
+  title: 印度铁路：原料出口的轨道
+  name_original: ''
+  language_original: ''
 - slug: terms/inclusive-user-testing
   type: terms
   name_en: '"Inclusive User Testing"'
   title: 弱势使用者测试
+  name_original: ''
+  language_original: ''
+- slug: terms/indian-double-deck-carriage
+  type: terms
+  name_en: '"the double-deck third-class carriage"'
+  title: 双层三等车厢：用颜色替代识字
   name_original: ''
   language_original: ''
 - slug: terms/indo-european-furniture
@@ -2197,6 +2239,12 @@ index:
   title: 参数化设计
   name_original: ''
   language_original: ''
+- slug: terms/pear-soap-colonial-ad
+  type: terms
+  name_en: '"Pears'' Soap and colonial advertising"'
+  title: 皮尔斯肥皂：把商品写成文明
+  name_original: ''
+  language_original: ''
 - slug: terms/percentile
   type: terms
   name_en: '"Percentile"'
@@ -2321,6 +2369,12 @@ index:
   type: terms
   name_en: '"Radical Design"'
   title: 激进设计
+  name_original: ''
+  language_original: ''
+- slug: terms/ravi-varma
+  type: terms
+  name_en: '"Raja Ravi Varma"'
+  title: 瓦尔玛：把神像做成可复制商品
   name_original: ''
   language_original: ''
 - slug: terms/re-design
@@ -2573,6 +2627,12 @@ index:
   type: terms
   name_en: '"Sustainable Design"'
   title: 可持续设计
+  name_original: ''
+  language_original: ''
+- slug: terms/swadeshi
+  type: terms
+  name_en: '"swadeshi"'
+  title: 斯瓦黛西：买本土货作为工业政策
   name_original: ''
   language_original: ''
 - slug: terms/swiss-style

@@ -1,4 +1,4 @@
-# total: 356
+# total: 366
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -5349,6 +5349,156 @@
     - "04-knowledge/units/terms/ottoman-carpet.md"
   attachment: topic
   topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-imperial-railways-india
+  claim_type: interpretive_claim
+  statement_zh: "印度铁路以宗主国标准铺设，加速原料输出并压垮本土手工业。"
+  statement_en: "Indian railways served imperial extraction and ruined handicrafts."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p504"
+  supported_by:
+    - "04-knowledge/units/terms/imperial-railways-india.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-indian-double-deck-carriage
+  claim_type: interpretive_claim
+  statement_zh: "双层三等车厢以三色涂装替代识字分级。"
+  statement_en: "The double-deck carriage replaced literacy with color coding."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p504"
+  supported_by:
+    - "04-knowledge/units/terms/indian-double-deck-carriage.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-colonial-art-schools-india
+  claim_type: interpretive_claim
+  statement_zh: "殖民地美术学校移植制图大纲却切断与批量生产的联系。"
+  statement_en: "Colonial art schools were cut off from mass production."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p506"
+  supported_by:
+    - "04-knowledge/units/terms/colonial-art-schools-india.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-birdwood-industrial-arts
+  claim_type: interpretive_claim
+  statement_zh: "伯德伍德的反器械立场客观上服务了去工业化政策。"
+  statement_en: "Birdwood's anti-machinery stance served de-industrialization."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p507"
+  supported_by:
+    - "04-knowledge/units/terms/birdwood-industrial-arts.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-swadeshi
+  claim_type: interpretive_claim
+  statement_zh: "斯瓦黛西把买本土货变成工业化纲领，先有市场民族主义。"
+  statement_en: "Swadeshi made buying local an industrialization program."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p510"
+  supported_by:
+    - "04-knowledge/units/terms/swadeshi.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ravi-varma
+  claim_type: interpretive_claim
+  statement_zh: "瓦尔玛把神像转为可复制商品并生成广告版式。"
+  statement_en: "Ravi Varma turned devotional images into commodities."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p513"
+  supported_by:
+    - "04-knowledge/units/terms/ravi-varma.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-pear-soap-colonial-ad
+  claim_type: interpretive_claim
+  statement_zh: "殖民广告把商品摆成文明赠礼，自然化帝国等级。"
+  statement_en: "Colonial ads staged commodities as gifts of civilization."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p516"
+  supported_by:
+    - "04-knowledge/units/terms/pear-soap-colonial-ad.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hanoi-exposition
+  claim_type: interpretive_claim
+  statement_zh: "河内博览会以新艺术海报审美化殖民地并排序其工业地位。"
+  statement_en: "The Hanoi Exposition aestheticized and ranked the colony."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p517"
+  supported_by:
+    - "04-knowledge/units/terms/hanoi-exposition.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cultivation-system
+  claim_type: interpretive_claim
+  statement_zh: "耕作制度只输出原料不输入技术，工艺与设计制度脱节。"
+  statement_en: "The Cultivation System exported crops without technology."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p518"
+  supported_by:
+    - "04-knowledge/units/terms/cultivation-system.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bangkok-recorder
+  claim_type: interpretive_claim
+  statement_zh: "暹罗先有印刷与公报后有工业，公共视觉可脱离工厂。"
+  statement_en: "Siam acquired print and public imagery before industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p520"
+  supported_by:
+    - "04-knowledge/units/terms/bangkok-recorder.md"
+  attachment: topic
+  topic_ref: "c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

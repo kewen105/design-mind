@@ -9259,6 +9259,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:bangkok-recorder",
+      "title": "曼谷的印刷所：无工业的现代性",
+      "name_en": "the Bangkok printing press",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "暹罗",
+        "印刷",
+        "平版"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "暹罗是东南亚唯一没有被欧洲人殖民统治的国家（至 1939 年才成为泰国），尽管接受西方列强的贸易关系与外交协定确实会让它丧失部分主权。如同许多非工业化国家一样，宗教传教士建立了它的第一个出版社：第一本以暹罗字母表出版的书《泰式语法》1828 年由英国人娄发行，实际在加尔各答的浸会出版社印成。",
+      "path": "terms/bangkok-recorder.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:beardsley-salome",
       "title": "比亚兹莱与《莎乐美》插图",
       "name_en": "Beardsley's Salome illustrations",
@@ -9518,6 +9551,39 @@
       "topic_memberships": [
         {
           "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:birdwood-industrial-arts",
+      "title": "伯德伍德的「工业艺术」：把手工匠人浪漫化",
+      "name_en": "Birdwood's industrial arts",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "手工艺",
+        "殖民政策",
+        "浪漫主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伯德伍德（1832—1917）是亨利·科尔交际圈的一员，曾协助南肯辛顿博物馆设计印度展区，也是 1857 年建于孟买的印度工业制造博物馆馆长。他在自己称为「工业艺术」的领域成为权威，而这一领域在他看来不过是印度的手工艺品。在《印度的工业艺术》（1880）中，他称赞印度手工艺，并将它们同欧洲工业产品作了非常明确的划分。",
+      "path": "terms/birdwood-industrial-arts.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
           "role": "term_anchor"
         }
       ],
@@ -10122,6 +10188,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:colonial-art-schools-india",
+      "title": "殖民地美术学校：制图大纲的移植",
+      "name_en": "art schools in colonial India",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计教育",
+        "殖民地",
+        "制图"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "东印度公司 1858 年解散之前，英国人已承诺把西方实践性知识带给印度，途径之一是建立美术学校以引进西方培训方法——他们曾目睹本国开设的力学研究所在印度繁荣，便试图在整个次大陆建立类似机构。1839 年柯本成立加尔各答力学研究所和艺术学校，目的在培养学生对辛勤工作的感觉并授以逻辑推理的习惯。",
+      "path": "terms/colonial-art-schools-india.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:color-coding-display",
       "title": "显示色彩编码",
       "name_en": "Color Coding on Displays",
@@ -10657,6 +10756,39 @@
       "topic_memberships": [
         {
           "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cultivation-system",
+      "title": "耕作制度：不引入技术的殖民经济",
+      "name_en": "the Cultivation System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "爪哇",
+        "种植园",
+        "手工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作「耕作制度」的机制：它要求村庄专门划分出一部分土地来种植出口作物，交付荷兰当局以抵税。这种制度基于农业生产，并没有为群岛引入技术，也没有刺激当地的经济发展。",
+      "path": "terms/cultivation-system.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
           "role": "term_anchor"
         }
       ],
@@ -12602,6 +12734,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:hanoi-exposition",
+      "title": "1902 河内博览会：在殖民地办世博",
+      "name_en": "the Hanoi Exposition of 1902",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "博览会",
+        "印度支那",
+        "新艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1902 年 11 月，法国人举办了一场世界博览会，这可能是首次在非工业化国家举办的博览会。消息由即将返法的总督杜梅获悉，河内博览会在各种意义上都是一个殖民计划：它延续法国自 1855 年起办世博的传统，把法国的工业化与文化成就与他处比较。",
+      "path": "terms/hanoi-exposition.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:hatchback",
       "title": "掀背车",
       "name_en": "Hatchback",
@@ -13271,6 +13436,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:imperial-railways-india",
+      "title": "印度铁路：原料出口的轨道",
+      "name_en": "Railways and the de-industrialization of India",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "铁路",
+        "印度",
+        "去工业化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国为把原料运出、把制成品送入内陆而修印度铁路。1859 年左右地区内铁轨不足 200 英里，1869 年增至 5,000 英里，到 19 世纪末已超过 25,000 英里。机车由英国厂商垄断，1865—1941 年间印度本土工厂独立生产约 700 台，同期英国公司向印度出口约 12,000 台。",
+      "path": "terms/imperial-railways-india.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:inclusive-user-testing",
       "title": "弱势使用者测试",
       "name_en": "Inclusive User Testing",
@@ -13303,6 +13501,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:indian-double-deck-carriage",
+      "title": "双层三等车厢：用颜色替代识字",
+      "name_en": "the double-deck third-class carriage",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "铁路车辆",
+        "分级",
+        "色彩编码"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "铁路投入运营后，乘火车旅行广受欢迎，但铁路打破了因种姓、等级与收入不同产生的差异，激化社会矛盾。这一问题促成了印度本土双层火车的设计研发，最终由孟买、巴罗达、印度中央铁路公司在 1863 年生产建成。",
+      "path": "terms/indian-double-deck-carriage.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:indo-european-furniture",
@@ -15647,6 +15878,39 @@
       "hierarchy_scope_note": "与 3D 打印、脚本建模相连，是「数码转向」的技术底座。"
     },
     {
+      "id": "terms:pear-soap-colonial-ad",
+      "title": "皮尔斯肥皂：把商品写成文明",
+      "name_en": "Pears' Soap and colonial advertising",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "广告",
+        "帝国",
+        "商品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "对欧洲制造商而言，非洲被当作给消费品增添异域风格的背景。广告商有一个共同观念：非洲及当地居民缺乏文明素质，于是把产品植入帝国扩张的描述，以加强帝国统治正当性的辩护——在非洲背景下的英国产品，被当作这块陌生遥远土地上英国化文明与美德的彰显。",
+      "path": "terms/pear-soap-colonial-ad.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:percentile",
       "title": "百分位",
       "name_en": "Percentile",
@@ -16365,6 +16629,39 @@
         }
       ],
       "hierarchy_scope_note": "与主流 Bel Design 并行；同一设计师可同时做两种风格。"
+    },
+    {
+      "id": "terms:ravi-varma",
+      "title": "瓦尔玛：把神像做成可复制商品",
+      "name_en": "Raja Ravi Varma",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "石版",
+        "宗教图像",
+        "广告"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "神话绘画最著名的艺术家是瓦尔玛（1848—1906）。作为一位训练有素的画家，他赢得许多国内外大奖，作品采用欧洲历史绘画的惯例描绘印度教神殿中的神和女神。1894 年他在孟买成立打印工作室即 Ravi Varma 出版社，并将他的画作为大众消费品予以销售。",
+      "path": "terms/ravi-varma.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:re-design",
@@ -17773,6 +18070,39 @@
         }
       ],
       "hierarchy_scope_note": "与「绿色建筑」「生态设计」构成同一族概念，但书强调它不只是物理目标。"
+    },
+    {
+      "id": "terms:swadeshi",
+      "title": "斯瓦黛西：买本土货作为工业政策",
+      "name_en": "swadeshi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "民族主义",
+        "工业化",
+        "消费"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "印度中产阶级在 1850 年后出现，许多人从事股票经纪或担任英国企业中层管理者，其中有人兼具资本精神与企业精神，于是开始思考印度如何发展自己的工业力量。1872 年，后来印度国会的创立者拉内德在浦那做了一系列经济演说，提出「斯瓦黛西」的观念——要坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差。",
+      "path": "terms/swadeshi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:swiss-style",
@@ -26141,6 +26471,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bangkok-recorder",
+      "target": "terms:movable-type-bisheng",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:beardsley-salome",
       "target": "terms:art-director",
       "relation_type": "related_to",
@@ -26215,6 +26554,15 @@
     {
       "source": "terms:birchbark-canoe",
       "target": "terms:thule-igloo",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:birdwood-industrial-arts",
+      "target": "terms:ruskin-gothic-labour",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -26395,6 +26743,15 @@
     {
       "source": "terms:colbert-manufacture",
       "target": "terms:guild-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:colonial-art-schools-india",
+      "target": "terms:central-school-lethaby",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -26593,6 +26950,15 @@
     {
       "source": "terms:crystal-palace",
       "target": "terms:venetian-arsenal",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cultivation-system",
+      "target": "terms:ottoman-carpet",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -27248,6 +27614,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:hanoi-exposition",
+      "target": "terms:crystal-palace",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:hatchback",
       "target": "works:volkswagen-golf",
       "relation_type": "exemplified_by",
@@ -27563,6 +27938,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:imperial-railways-india",
+      "target": "terms:arts-and-crafts-movement",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:inclusive-user-testing",
       "target": "terms:user-composition-analysis",
       "relation_type": "related_to",
@@ -27574,6 +27958,15 @@
     {
       "source": "terms:inclusive-user-testing",
       "target": "terms:human-reliability",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:indian-double-deck-carriage",
+      "target": "terms:color-coding-display",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28400,6 +28793,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:pear-soap-colonial-ad",
+      "target": "terms:cheret-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:percentile",
       "target": "terms:accommodation-range",
       "relation_type": "related_to",
@@ -28726,6 +29128,15 @@
     {
       "source": "terms:radical-design",
       "target": "events:italy-new-domestic-landscape-1972",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ravi-varma",
+      "target": "terms:mucha-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29240,6 +29651,15 @@
       "source": "terms:sustainable-design",
       "target": "persons:victor-papanek",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:swadeshi",
+      "target": "terms:viswakarma-crafts",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -31839,6 +32259,19 @@
         "path": "topics/c3-16-early-industrialization-elsewhere.md"
       },
       {
+        "id": "c3-17-asia-africa-preindustrial",
+        "code": "c3-17-asia-africa-preindustrial",
+        "title": "被殖民的亚洲与非洲：原料、图像与缺席的设计",
+        "name_en": "Colonized Asia and Africa: Raw Materials, Images, and the Absent Designer",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-17-asia-africa-preindustrial.md"
+      },
+      {
         "id": "c3-2-writing-world-design-history",
         "code": "c3-2-writing-world-design-history",
         "title": "如何写一部世界设计史？",
@@ -32103,31 +32536,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 646,
-    "total_links": 1034,
-    "relation_index_total": 3400,
-    "skipped_non_unit_relations": 2366,
+    "total_nodes": 656,
+    "total_links": 1044,
+    "relation_index_total": 3440,
+    "skipped_non_unit_relations": 2396,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 324,
+      "term": 334,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 646,
-      "dimension_assigned": 646,
-      "theme_assigned": 646,
-      "topic_assigned": 646
+      "domain_assigned": 656,
+      "dimension_assigned": 656,
+      "theme_assigned": 656,
+      "topic_assigned": 656
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 52
+      "topics": 53
     }
   }
 }

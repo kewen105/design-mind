@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "manifest_kind": "generated_projection_provenance",
   "ku_state": {
-    "units": 646,
-    "digest": "sha256:69b75e9089f2ed6c93a71472757061fbd530a02a9f07c4978928a73a178e10e3"
+    "units": 656,
+    "digest": "sha256:28f3dba9aafc4aff788d7dc6409ab6aebb8fb500e80ef58404f86f8acafe7b05"
   },
   "projections": [
     {
@@ -19,11 +19,11 @@
           "04-knowledge/quality/claim-registry.yml",
           ".agents/skills/01-intake/ingest/references/relation-types.yml"
         ],
-        "files": 726,
-        "digest": "sha256:552402616806db1bac65c8f4323b2b6450e0b8fec025e6de9e12db76d5f10231"
+        "files": 737,
+        "digest": "sha256:414387524cca278f2fbd21a7abedcc26636a84e8bb271d0b809cfcca7f96d665"
       },
       "outputs": {
-        "04-knowledge/quality/relation-index.yml": "sha256:bc7596d984e051ba9f84347baf2b0f8e23d0246e1ca1a109d66c89cd15393935"
+        "04-knowledge/quality/relation-index.yml": "sha256:68a41783048460174b93bbb48670e6ca4b463a877b55773cc8f06a7d07268a9f"
       },
       "missing_outputs": []
     },
@@ -40,8 +40,8 @@
           "04-knowledge/quality/claim-registry.yml",
           "04-knowledge/quality/relation-index.yml"
         ],
-        "files": 726,
-        "digest": "sha256:44d9ca95e5d2e2077295b8ef15b2117f9939725edea3f3ca43c825cef8b730fc"
+        "files": 737,
+        "digest": "sha256:b5e253f80916b65328f0d637a36477772211aa286f2a282d8935d5a51f7a52f8"
       },
       "outputs": {
         "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
@@ -59,11 +59,11 @@
           "04-knowledge/units/**/*.md",
           "01-domain/naming-conventions.md"
         ],
-        "files": 647,
-        "digest": "sha256:ec05590a12dda3127982702f5cded800a3a7d3d5e5391f73b35dd8ee5ba79d41"
+        "files": 657,
+        "digest": "sha256:90c0046fd2d061cbb58c5772d0d737d121f09f0700a7f679f91645c137a67c4f"
       },
       "outputs": {
-        "04-knowledge/quality/translation-index.yml": "sha256:71b7f73d382bae812f9443e1143a760ea480bb3018afb3700a2b26490b0f62cb"
+        "04-knowledge/quality/translation-index.yml": "sha256:f68b25cddbe69556f98545a0347650cfcc499279e261e00eb01aa48fb8fbdb18"
       },
       "missing_outputs": []
     },
@@ -79,12 +79,12 @@
           "04-knowledge/structure/**/*.md",
           "04-knowledge/quality/relation-index.yml"
         ],
-        "files": 725,
-        "digest": "sha256:19759dc9ab31a735e8f22c3c496e9c25758bc1bd3e62d1b6e37d7babcf08eeb3"
+        "files": 736,
+        "digest": "sha256:4ee760c317d7148345811d7d22b7f17787cd2503efdaee26e6f95ef14dd02ece"
       },
       "outputs": {
-        "05-outputs/knowledge-graph-data.json": "sha256:9b8f9514457d8912aee19062601dd1cba4dc45040657394a4ff692addb86357a",
-        "05-outputs/knowledge-graph-data.js": "sha256:489fcc983e73cdc8ca8c19fd018e8ce41dc7935bf9af7661c0989e4ef11ec7ab"
+        "05-outputs/knowledge-graph-data.json": "sha256:277df0cdf7e953d9099e73935b5d924958134507a69adfe803b081acc8d0f76c",
+        "05-outputs/knowledge-graph-data.js": "sha256:8ba11be25c82b73ca2edcf09403ab1988177ca88f0e82408876196427957aa76"
       },
       "missing_outputs": []
     },
@@ -101,7 +101,7 @@
           "06-runtime/automation/**/candidate-ledger.jsonl"
         ],
         "files": 5,
-        "digest": "sha256:374d4a39676a777a237009bd2c7418878472a549ad8544adca87a0c6fe0f9efe"
+        "digest": "sha256:96a6147297f031705667d57e8d156ae7d5a1f23ea18447be159470b8305d7aaf"
       },
       "outputs": {
         "06-runtime/state/candidate-index.jsonl": "sha256:e2e63821a04eb0e433f60885ab48dfc52f789d2e376366e9c2c4f1b1e9a592e8",
@@ -120,7 +120,7 @@
           "05-outputs/**/*"
         ],
         "files": 33,
-        "digest": "sha256:ad24365158a955258166ee7c1102d8f22db7f525c08d47eaecc16da23ccbee27"
+        "digest": "sha256:e9c5a67d42e840aacb4606b1e8665a24176043d5d59c257eafe33f4e646b9100"
       },
       "outputs": {
         "05-outputs/index/output-gallery.md": "sha256:36f45e1698263b060db1a3fc7ef6a3d412a5c146f48de7da4b259f4827c97f8a"
@@ -138,10 +138,10 @@
           "06-runtime/state/current-health.json"
         ],
         "files": 1,
-        "digest": "sha256:9763aa8c81657d1021cfd8243e84d5f19ded14937032f80e7d24c557f0f971e8"
+        "digest": "sha256:ab540d6ace233a44915165fef70213f9805ad32d0304ec07a659f758d01283f6"
       },
       "outputs": {
-        "05-outputs/index/index.md": "sha256:e686af3300c95a4ab125a4ac616f6ab510b4ca65a9027f37eb058458b2ea7497"
+        "05-outputs/index/index.md": "sha256:70014a3c8c83b3d615cf0ba66ae9fef5240149a68b4fe319244e3af8d7900270"
       },
       "missing_outputs": []
     },
@@ -194,12 +194,12 @@
           "03-processing/**/*",
           "04-knowledge/quality/**/*"
         ],
-        "files": 674,
-        "digest": "sha256:d817cc2d37295401d8d665c25d6aedb8bb263b3a576fad05d6d61dcf0c4dacb4"
+        "files": 684,
+        "digest": "sha256:416f68e3925823f561ad3a62b886c6c7057d68a1f37b7f84816c48894321db84"
       },
       "outputs": {
-        "06-runtime/state/current-health.json": "sha256:2e26e06d44692672666280acff28d8c749b523bef1fbb700565e16d92f99eb9b",
-        "06-runtime/governance/governance-backlog.md": "sha256:b904ed953a34e0ad992f52a03168d0213416b9efc70c21338b624f47589aa572"
+        "06-runtime/state/current-health.json": "sha256:659f92c40e55b63ded3e8d4c530cc76ddf18ae6ecd93ca2cb95d2256fc045f22",
+        "06-runtime/governance/governance-backlog.md": "sha256:f56aeac3ee23b7d8258ae35340df9a014f8b6b4c5309e8f5126fc9d92ff3effc"
       },
       "missing_outputs": []
     }
