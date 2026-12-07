@@ -8422,6 +8422,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:aalto-paimio-bentwood",
+      "title": "帕伊米奥疗养院与弯曲桦木",
+      "name_en": "Paimio Sanatorium and bent birch",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "芬兰",
+        "家具",
+        "弯曲木"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥托·布鲁默在《殿堂或者狗窝》一文中批评阿尔瓦·阿尔托的家具不能满足普通民众需要、称其为「贵族创造」，认为其形式语言太独创而难以进入民族主义修辞。功能主义在 20、30 年代的芬兰确实没有肥沃土壤，但阿尔托的建筑到 30 年代晚期已达到能表现健全北欧风格的程度。",
+      "path": "terms/aalto-paimio-bentwood.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:accidental-activation-prevention",
       "title": "防意外激活",
       "name_en": "Preventing Accidental Activation",
@@ -8686,6 +8719,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:aino-alvar-aalto-glass",
+      "title": "阿尔托夫妇的玻璃：波纹、萨沃伊与阿拉伯餐具",
+      "name_en": "Aino and Alvar Aalto glass and Arabia tableware",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "芬兰",
+        "玻璃",
+        "陶瓷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芬兰三大玻璃厂是 1881 年的伊塔拉、1889 年的卡尔胡拉与 1910 年的德利玛基；卡尔胡拉 1917 年收购伊塔拉后以卡尔胡拉-伊塔拉名义销售到 1959 年。与雇佣设计师相反，三家企业在 20 年代晚期同时开始组织设计竞赛发掘新产品，功能主义由此进入芬兰玻璃业。",
+      "path": "terms/aino-alvar-aalto-glass.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:al-jazari-water-clock",
       "title": "艾尔·加扎利的水钟",
       "name_en": "al-Jazari's water clock",
@@ -8713,6 +8779,39 @@
       "topic_memberships": [
         {
           "topic": "c3-5-medieval-and-islamic-world.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:american-designers-gallery-audac",
+      "title": "美国设计师画廊与 AUDAC",
+      "name_en": "the American Designers' Gallery and AUDAC",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "组织",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928 年「美国设计师画廊」举办第一次展览，与梅西「工业中的艺术展」同年，采用同样策略：为每位设计师设独立空间——这一手法至少可追溯到 1900 年巴黎世博会。",
+      "path": "terms/american-designers-gallery-audac.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -9222,6 +9321,39 @@
       "hierarchy_scope_note": "本书只在两句中出现，术语边界依其行文，未展开国别差异。"
     },
     {
+      "id": "terms:artek-finnish-pavilion-1939",
+      "title": "Artek 与 1939 纽约芬兰馆：把森林做成国家形象",
+      "name_en": "Artek and the Finnish pavilion, 1939",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "芬兰",
+        "Artek",
+        "国家形象"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1933 年英国评论家莫顿·尚德在访问 1930 年斯德哥尔摩展后提出「瑞典恩典」，并在伦敦 Fortnum & Mason 办阿尔托家具展，随后与合伙人创办 Finmar 公司进口销售；吉迪翁则邀阿尔托在瑞士 wohnbedarf 分销。为推进出口，阿尔托夫妇与古利齐森、卡尔胡拉-伊塔拉及艺术史家哈赫勒成立 Artek，销售家具、玻璃与纺织品。",
+      "path": "terms/artek-finnish-pavilion-1939.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:arts-and-crafts-movement",
       "title": "工艺美术运动（Arts and Crafts Movement）",
       "name_en": "Arts and Crafts Movement",
@@ -9317,6 +9449,72 @@
       "topic_memberships": [
         {
           "topic": "c3-8-cross-cultural-encounters.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:asplund-stockholm-1930",
+      "title": "1930 年斯德哥尔摩展与「接受」宣言",
+      "name_en": "the 1930 Stockholm Exhibition and the acceptera manifesto",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞典",
+        "功能主义",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代后期，协会内部围绕功能性家居用品与建筑美学的争论加剧，形成功能主义（funkis）与传统主义（tradis）的对立；传统主义者在玛姆斯登领导下捍卫个体工匠地位，功能主义者最终占上风。1930 年波尔森组织斯德哥尔摩展览，广泛展示具备功能主义精华的家居用品与建筑。",
+      "path": "terms/asplund-stockholm-1930.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:autobahn-volkswagen-kdf",
+      "title": "高速公路、国民车与兴登堡飞艇",
+      "name_en": "Autobahn, the people's car and the Hindenburg",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "交通",
+        "汽车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "希特勒执政后宣布国家最高工业优先权在重整军备；克虏伯绕过凡尔赛限制，先以机械工具为名造大炮，再开发坦克原型，古斯塔夫·克虏伯是纳粹早期资助者与主要武器制造商。",
+      "path": "terms/autobahn-volkswagen-kdf.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
           "role": "term_anchor"
         }
       ],
@@ -9555,6 +9753,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:bayer-dorland-exhibitions",
+      "title": "拜耶与多兰德：现代技术讲民族主义内容",
+      "name_en": "Bayer at Dorland: modern technique, nationalist content",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "展览",
+        "照片蒙太奇"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "国际广告代理多兰德工作室（Studio Dorland）柏林首席设计师是赫伯特·拜耶——1928 年离开包豪斯后短暂任《时尚》德国版艺术总监，后加入该公司，直到 1938 年离德赴美；在此期间他脱离「新版式」的严格表现，把照片蒙太奇与超现实主义图像用于广告与封面。",
+      "path": "terms/bayer-dorland-exhibitions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:bayer-universal-alphabet",
       "title": "通用字母表：效率作为字体原则",
       "name_en": "Bayer's Universal alphabet",
@@ -9787,6 +10018,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:bel-geddes-stove-streamlining",
+      "title": "贝尔·盖迪斯：电炉、调查与流线型",
+      "name_en": "Bel Geddes: the stove, the survey and streamlining",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "家电",
+        "流线型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "贝尔·盖迪斯原为舞台设计师，曾与马克斯·莱因哈特合作，习惯柏林式的宏大场景；他研究过 100 多个戏剧、电影与表演，这既是他的财富，也让他得到「不实际」的名声。",
+      "path": "terms/bel-geddes-stove-streamlining.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:benin-guilds",
       "title": "贝宁王国的工匠行会",
       "name_en": "guilds of Benin",
@@ -9946,6 +10210,39 @@
       "topic_memberships": [
         {
           "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bo-den-permanente-retail",
+      "title": "BO 与登·普尔莫特：把设计送进零售",
+      "name_en": "BO and Den Permanente: retail as distribution",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "丹麦",
+        "零售",
+        "分销"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "除设计餐具，卡耶·博乔森还建立合作协会登·普尔莫特（Den Permanente），在哥本哈根设大规模展厅，设计师可展示并售卖作品。它作为分销工具让设计师直接进入市场，绕开丹麦制造商的喜好与品位；具有进步精神的商家发挥类似作用——德绍在哥本哈根创建 BO（生活），贩卖室内家具与家居用品，对丹麦接受现代设计影响强烈。",
+      "path": "terms/bo-den-permanente-retail.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
           "role": "term_anchor"
         }
       ],
@@ -10216,6 +10513,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:buckminster-fuller-dymaxion",
+      "title": "富勒：节能住宅、节能汽车与部署单元",
+      "name_en": "Fuller: Dymaxion house, car and deployment unit",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "住宅",
+        "资源"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "富勒既是发明家又是设计师，这一点超越其他顾问设计师；他反对有计划废止，支持经济地利用世界资源的设计理念——在二三十年代，很少有设计师意识到要对环境管理负责。",
+      "path": "terms/buckminster-fuller-dymaxion.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:bulletin",
       "title": "《公报》与「白人的澳大利亚」",
       "name_en": "The Bulletin and the white Australia",
@@ -10243,6 +10573,39 @@
       "topic_memberships": [
         {
           "topic": "c3-15-settler-colonies.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:calkins-industrial-design-origins",
+      "title": "卡尔金斯：从广告到工业造型部",
+      "name_en": "Calkins: from advertising to industrial styling",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "广告",
+        "工业设计起源"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战后的美国经历严重衰退：10 万家公司破产、45 万农民失地、500 万人失业；复苏后财富增长但分配不均，广告策略因此转向说服大众——国家的问题被定义为消费低迷而非过度生产。",
+      "path": "terms/calkins-industrial-design-origins.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -10448,6 +10811,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:century-of-progress-1933",
+      "title": "1933 年世纪进程展：科学的动态展示",
+      "name_en": "the 1933 Century of Progress",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "世博会",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1933—1934 年芝加哥「世纪进程展」与 1939—1940 年纽约「明日的世界」共享一个主题：科学与工业如何帮人创造更好的生活；芝加哥表达得更明确——组织者要让产品展示从属于「一种实际过程中的动态展示」。",
+      "path": "terms/century-of-progress-1933.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:cheret-poster",
       "title": "谢雷特与现代海报",
       "name_en": "Cheret and the modern poster",
@@ -10475,6 +10871,39 @@
       "topic_memberships": [
         {
           "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:chrysler-airflow-independent-makers",
+      "title": "克莱斯勒气流与独立厂商",
+      "name_en": "the Chrysler Airflow and the independents",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "汽车",
+        "空气动力学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克莱斯勒 1925 年由沃尔特·克莱斯勒创办（他原为铁路机械工程师，在别克把日产量从 40 辆提到 500 辆）；他买下 ZSB 工程公司与马克斯韦尔，1924 年推出「克莱斯勒 6」——高压缩比发动机与四轮液压刹车。",
+      "path": "terms/chrysler-airflow-independent-makers.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -10947,6 +11376,39 @@
         }
       ],
       "hierarchy_scope_note": "只作运动总条目，机构与人物另立条目。"
+    },
+    {
+      "id": "terms:consumer-engineering-debate",
+      "title": "「消费者工程」对「垃圾的悲剧」",
+      "name_en": "consumer engineering versus the tragedy of waste",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "广告",
+        "消费"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战末美国广告理论发展得比任何地方都快：业界想把广告变成一门销售的科学，请来行为主义创始人华生这样的心理学家，用实验方法激发购买。",
+      "path": "terms/consumer-engineering-debate.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:consumerism",
@@ -11580,6 +12042,39 @@
       "topic_memberships": [
         {
           "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:danish-klint-furniture-school",
+      "title": "克林特与丹麦家具学派：先量人体，再做椅子",
+      "name_en": "Kaare Klint and the Danish furniture school",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "丹麦",
+        "家具",
+        "人体数据"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦工艺品与设计协会 1907 年成立，却没有像瑞典那样推动新方向；装饰艺术博物馆、皇家美术学院的家具与室内艺术部门、哥本哈根橱柜制造商协会各自沿常规生产线工作。为对抗皇家美术学院，装饰艺术博物馆建立自己的工艺品学校，首任校长是艺术家、邮票与钞票设计者泰格纳（1853—1952），他同时任 Bing & Grondahl 陶瓷公司设计总监。",
+      "path": "terms/danish-klint-furniture-school.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
           "role": "term_anchor"
         }
       ],
@@ -12237,6 +12732,39 @@
       "topic_memberships": [
         {
           "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:dreyfuss-cleanlining-telephone",
+      "title": "德雷夫斯：「清爽风」与贝尔 302",
+      "name_en": "Dreyfuss: cleanlining and the Bell 302",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "家电",
+        "电信"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德雷夫斯 1904 年生，曾在贝尔·盖迪斯手下做舞台设计，但更愿意考虑制造商客户的需求，拒绝简单的风格方案、重视功能；1928 年他创办自己的事务所。",
+      "path": "terms/dreyfuss-cleanlining-telephone.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -12979,6 +13507,204 @@
       "hierarchy_scope_note": "其下再分出 MPV、SUV、轿跑车与紧凑型车，构成战后车型谱系的主干。"
     },
     {
+      "id": "terms:fap-posters-government-design",
+      "title": "联邦艺术项目：政府的 35000 张海报",
+      "name_en": "the Federal Art Project's 35,000 posters",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "政府",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "「联邦艺术项目」（FAP）除资助设计实验室与社区艺术中心，还通过海报部支持艺术家：1935—1943 年间制作了 35000 张海报，主工作室在纽约，1938 年已有 18 个州设工作室；在魏玛包豪斯学习过的弗洛斯领导纽约工作室，产量最高。",
+      "path": "terms/fap-posters-government-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:fascist-design-modernism-archaism",
+      "title": "四国框架：现代主义与「旧时代」的摇摆",
+      "name_en": "the four regimes: modernism and archaism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "独裁政权",
+        "两次大战间期",
+        "设计政策"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1922 年墨索里尼任意大利总理，1926 年萨拉查任葡萄牙总理，20 世纪 20 年代末斯大林成为苏联无可争议的领导者，1933 年希特勒成为德国元首。四个独裁政权的设计特征很难用单一模式描述，但它们共享一种「为政策服务」的摇摆结构。",
+      "path": "terms/fascist-design-modernism-archaism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:fascist-exhibition-machine-calzavara",
+      "title": "卡泽瓦若与 1932 年法西斯革命展",
+      "name_en": "Calzavara and the 1932 Exhibition of the Fascist Revolution",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "展览",
+        "版式"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 30 年代公共工程部支持大量出版物与展览，其中许多由卡泽瓦若（1901—1952）设计制作；他从 1932 年起与该部合作，在十余年内把先锋派元素与强制性的法西斯语言结合。",
+      "path": "terms/fascist-exhibition-machine-calzavara.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:fascist-propaganda-fascio",
+      "title": "法西斯宣传机器与束棒符号",
+      "name_en": "the fascist propaganda machine and the fasces",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "宣传",
+        "符号"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "墨索里尼是前记者，深知光环与仪式对权威的作用。1914 年他创办《意大利人民》（Il Popolo d'Italia），掌权后成为政权宣传的主要喉舌；报社另出法西斯年鉴与《意大利人民画报》，封面由沙文斯基、德佩罗、普兰波利尼、西罗尼、莫那等设计。",
+      "path": "terms/fascist-propaganda-fascio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:fiat-streamlining-italy",
+      "title": "菲亚特：灵格托、巴利拉与「米老鼠」",
+      "name_en": "Fiat: Lingotto, Balilla and Topolino",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "汽车",
+        "流线型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代初菲亚特开办灵格托汽车厂——巨大钢筋混凝土建筑、屋顶有测试轨道，由建筑师与造船工程师迈特-图科（1869—1934）设计，展现菲亚特像福特那样大批量生产汽车的意愿；早在 1912 年它就学习 T 型车，开发「菲亚特零号」。",
+      "path": "terms/fiat-streamlining-italy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:finnish-craft-ornamo-brummer",
+      "title": "芬兰工艺路线：阿多诺与布鲁默",
+      "name_en": "Finnish craft ideology: Ornamo and Brummer",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "芬兰",
+        "工艺",
+        "民族浪漫"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芬兰是北欧最后一个独立的国家，1917 年脱离俄国，1919 年颁布第一部宪法。20 世纪初民族浪漫时期的设计辩论被强烈视为工艺活动，这一倾向在独立后仍存在；当时芬兰以农业为主，这种状况支撑其向重工艺方向发展。",
+      "path": "terms/finnish-craft-ornamo-brummer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:five-designer-types",
       "title": "工业化早期的五类设计者",
       "name_en": "five types of early industrial designers",
@@ -13145,6 +13871,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:futurist-graphic-munari-ricas",
+      "title": "莫那与瑞卡斯：未来主义平面转向新版式",
+      "name_en": "Munari and Ricas: from Futurist graphics to the New Typography",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "平面设计",
+        "新版式"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两次大战之间未来主义对意大利广告与平面设计影响深远；德佩罗是第一位专门担任广告艺术家的未来主义者，丢勒格若夫、帕拉蒂尼与帕纳吉的书籍封面影响了俄罗斯构成主义、达达主义与包豪斯。",
+      "path": "terms/futurist-graphic-munari-ricas.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:gatcpac-midva-barcelona",
       "title": "GATCPAC 与 MIDVA：西班牙的现代主义管道",
       "name_en": "GATCPAC, MIDVA and Spanish modernism",
@@ -13305,6 +14064,39 @@
       "topic_memberships": [
         {
           "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:gm-earl-art-and-colour",
+      "title": "通用与厄尔：「艺术与色彩部」",
+      "name_en": "GM and Earl: the Art and Colour Section",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "汽车",
+        "造型部"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "杜兰特 1908 年起收购别克、奥兹莫比尔、凯迪拉克、奥克兰（后为庞蒂克）与雪佛兰，1920 年因债务失去控制权；1923 年斯隆任总裁，把通用做成跨国公司（汽车、公交、火车头、冰箱），制定年度换型与按价格分层的产品结构。",
+      "path": "terms/gm-earl-art-and-colour.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -14114,6 +14906,39 @@
       "topic_memberships": [
         {
           "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:henningsen-ph-lamp",
+      "title": "亨明森与 PH 灯：反眩光的层叠罩片",
+      "name_en": "Poul Henningsen and the PH lamp",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "丹麦",
+        "照明",
+        "工业美学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1926 年波尔·亨明森（1894—1967）与一群同行建筑师发起激进呼吁，要求一种新的社会设计方法，创办杂志《批评评论》宣传到 1928 年。这群人对美学缺乏兴趣、把重点放在社会需求上；亨明森认为设计师应关注单一有用对象并发展其各种可能性，他自己则专注照明。",
+      "path": "terms/henningsen-ph-lamp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
           "role": "term_anchor"
         }
       ],
@@ -15091,6 +15916,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:italian-industry-autarky-consumer",
+      "title": "IRI、自给自足与意大利消费产品",
+      "name_en": "IRI, autarky and Italian consumer goods",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "工业",
+        "家电"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法西斯执政后首要举措是减少对工业的控制，通过削减工人阶级力量支持大公司；20 年代后期与 30 年代前期「意大利工业总联合会」代表私人企业，政府试图在共产主义与资本主义之间建立「社团主义」第三种经济方式，到 30 年代初已明显失败。",
+      "path": "terms/italian-industry-autarky-consumer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:italian-neo-rationalism",
       "title": "意大利新理性主义",
       "name_en": "Italian Neo-Rationalism",
@@ -16051,6 +16909,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:lissitzky-soviet-exhibitions",
+      "title": "李茨斯基与国家展览：从先锋到「国家设计师」",
+      "name_en": "Lissitzky and the Soviet exhibition pavilions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "苏联",
+        "展览",
+        "李茨斯基"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "第一个五年计划促使苏联向国外展示新形象——一个开始在思想、社会与经济成就上与西方竞争的国家；主要媒介是 1928—1930 年在国外参加的大型展览，李茨斯基成为这些展览设计的领导人物。",
+      "path": "terms/lissitzky-soviet-exhibitions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:lissitzky-veesch-objet",
       "title": "《物象》：把封面当结构来设计",
       "name_en": "Lissitzky's Veshch/Gegenstand/Objet",
@@ -16111,6 +17002,39 @@
       "topic_memberships": [
         {
           "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:loewy-shell-planned-obsolescence",
+      "title": "罗维：外壳、冷点冰箱与年度换型",
+      "name_en": "Loewy: the shell, Coldspot and annual restyling",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "家电",
+        "有计划废止"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把机械部件封进精心雕琢的外壳，成为美国工业设计师的标准技能，罗维 1929 年重新设计的盖斯特纳复印机是最佳诠释：他在伦敦晚宴上被委托，五天之内分析暴露部件、将其封入整体外壳，1933 年投产时用胶木外壳。",
+      "path": "terms/loewy-shell-planned-obsolescence.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -16546,6 +17470,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:mathsson-eva-chair",
+      "title": "马森与 Eva 椅：弯曲木＋网状织物的弹性",
+      "name_en": "Bruno Mathsson and the Eva chair",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞典",
+        "家具",
+        "弯曲木"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "斯德哥尔摩展之后，功能主义风格商品的代表是科格的布拉格提卡陶器与木匠布鲁诺·马森（1907—1988）的 Eva 椅，后者由弯曲的压层木与网状织物制作。与派生于瑞典民间风格的蓝色百花不同，布拉格提卡每件只有一道简绿圆环，并设计成可彼此嵌套以便经济存储。",
+      "path": "terms/mathsson-eva-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:mean-median-mode",
       "title": "平均值·中值·众数",
       "name_en": "Mean, Median and Mode",
@@ -16856,6 +17813,39 @@
         }
       ],
       "hierarchy_scope_note": "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
+    },
+    {
+      "id": "terms:moma-modernistic-critique",
+      "title": "MoMA 的「现代主义」与「机器艺术」",
+      "name_en": "MoMA's modernism and Machine Art",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "博物馆",
+        "机器美学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "对 MoMA 策展人而言，无线城那样丰富的室内只能叫「现代主义」（modernistic）——他们用这个词轻蔑地描述任何没有体现「国际主义风格」纯粹性的物品；而「国际主义风格」指上一个十年在欧洲出现的建筑与设计新运动。",
+      "path": "terms/moma-modernistic-critique.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:mono-no-aware",
@@ -17258,6 +18248,72 @@
       "hierarchy_scope_note": "它是「款式设计＋大功率」组合的极端形态，石油危机后随大车退潮。"
     },
     {
+      "id": "terms:nazi-press-gothic-type",
+      "title": "纳粹报刊、宣传画与「德国字」",
+      "name_en": "Nazi press, posters and German type",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "平面设计",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "纳粹党模仿资产阶级出版物，20 世纪 20 年代发行一系列党报与画报；第一家是希特勒 1925 年起出版的《人民观察报》，不登长篇学术讨论，而用短小恶毒的宣传文章配「令人震惊」的照片。",
+      "path": "terms/nazi-press-gothic-type.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:nazi-propaganda-apparatus",
+      "title": "纳粹宣传机器：《我的奋斗》与戈培尔",
+      "name_en": "the Nazi propaganda apparatus",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "宣传",
+        "符号"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1919 年希特勒加入德国工人党（DAP），1920 年改名「德国国家社会主义工人党」（NSDAP）；1923 年慕尼黑政变失败入狱，在狱中写《我的奋斗》，书中宣传章节承认一战盟军宣传的优势并提出未来策略。",
+      "path": "terms/nazi-propaganda-apparatus.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:neomodernism",
       "title": "新现代",
       "name_en": "Neomodern",
@@ -17359,6 +18415,39 @@
       "hierarchy_scope_note": "不是严密组织，而是一批设计师各自探索形成的风格倾向。"
     },
     {
+      "id": "terms:new-york-worlds-fair-1939",
+      "title": "1939 纽约世博会：「建设明日世界」",
+      "name_en": "the 1939 New York World's Fair",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "世博会",
+        "未来"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "组织者原想致敬华盛顿就任 150 周年，但设计委员会把重点移向未来，定主题「建设明日世界」；核心人物是提革，他强烈影响场地布局，事务所还设计了许多公司展厅。",
+      "path": "terms/new-york-worlds-fair-1939.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:noise-environment",
       "title": "噪声环境",
       "name_en": "Noise Environment",
@@ -17452,6 +18541,39 @@
       "topic_memberships": [
         {
           "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:novecento-ponti-domus-nova",
+      "title": "「20 世纪艺术运动」与庞蒂的陶瓷、多姆斯·诺娃",
+      "name_en": "Novecento, Ponti's ceramics and Domus Nova",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "陶瓷",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "墨索里尼执政时意大利是许多小工艺品公司与少数大工厂的国家；一战结束时「自由风格」与「鲜花样式」影响力下降、历史风格回潮，1919 年米兰「伦巴第地区装饰艺术博览会」显示这个国家在应用艺术方面发展落后。",
+      "path": "terms/novecento-ponti-domus-nova.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
           "role": "term_anchor"
         }
       ],
@@ -17584,6 +18706,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-1-prehistoric-tools-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:olivetti-design-project",
+      "title": "奥利维蒂的设计项目：外壳、艺术家与广告",
+      "name_en": "the Olivetti design project",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "奥利维蒂",
+        "企业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥利维蒂 1908 年成立，是两次大战之间最积极把建筑、产品设计与广告整合为统一设计项目的意大利公司之一；先例是 1908—1914 年贝伦斯任设计总监的德国 AEG，但贝伦斯的项目并未对其他大公司产生很深影响。",
+      "path": "terms/olivetti-design-project.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
           "role": "term_anchor"
         }
       ],
@@ -17824,6 +18979,39 @@
       "hierarchy_scope_note": "与 3D 打印、脚本建模相连，是「数码转向」的技术底座。"
     },
     {
+      "id": "terms:paulsson-better-everyday-goods",
+      "title": "波尔森与《更多美好的日用物品》",
+      "name_en": "Paulsson and Better Everyday Goods",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞典",
+        "设计改革",
+        "协会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德意志制造联盟对瑞典手工艺与设计协会的重新定位产生显著影响。协会秘书是批评家艾瑞克·韦特格伦（1883—1961），他与在国家博物馆工作的艺术史家格雷格尔·波尔森（1889—1977）一起，促进瑞典工业与试图创造适应规模化生产的现代审美的年轻设计师合作。",
+      "path": "terms/paulsson-better-everyday-goods.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:pear-soap-colonial-ad",
       "title": "皮尔斯肥皂：把商品写成文明",
       "name_en": "Pears' Soap and colonial advertising",
@@ -17922,6 +19110,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:persico-nizzoli-albini",
+      "title": "佩西科、尼佐里与阿比尼：网格作为抵抗",
+      "name_en": "Persico, Nizzoli and Albini: the grid as resistance",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "展示设计",
+        "理性主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与罗马展览的夸张形成对比的是 1934 年「意大利航空展」的「金质奖章大厅」，由批评家佩西科（1900—1936）与画家、海报艺术家、后担任奥利维蒂公司首席设计师的尼佐里（1887—1969）共同设计。",
+      "path": "terms/persico-nizzoli-albini.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:peugeot-401-eclipse",
@@ -18502,6 +19723,72 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:portugal-advertising-etp",
+      "title": "葡萄牙第一共和国：ETP 与波尔图红酒广告",
+      "name_en": "Portugal's First Republic: ETP and port advertising",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "葡萄牙",
+        "广告",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1926 年 5 月军事政变结束葡萄牙第一共和国（1910 年帝制崩溃后仅持续 14 年）；经济主要依靠农业与殖民地原材料交易，两者都阻碍了工业文明的发展，但已存在足以支持广告业的消费阶层。",
+      "path": "terms/portugal-advertising-etp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:portugal-world-expo-1940",
+      "title": "1940 年葡萄牙世界博览会：把历史做成连续性",
+      "name_en": "the 1940 Portuguese World Exhibition",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "葡萄牙",
+        "展览",
+        "国家叙事"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "费罗对萨拉查政权宣传最重要的贡献是推动频繁的大型展会：1934 年波尔图「葡萄牙殖民展」、1936 年「庆祝国家革命展」、1937 年「葡萄牙世界扩张大会」展，最高潮是 1940 年的「葡萄牙世界博览会」。",
+      "path": "terms/portugal-world-expo-1940.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:posada-calavera",
       "title": "波萨达与骷髅版画",
       "name_en": "Posada and the calavera",
@@ -18938,6 +20225,39 @@
         }
       ],
       "hierarchy_scope_note": "与主流 Bel Design 并行；同一设计师可同时做两种风格。"
+    },
+    {
+      "id": "terms:rationalist-electric-house",
+      "title": "七人组与「电屋」：理性主义进入三年展",
+      "name_en": "Gruppo 7 and the Electric House",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "理性主义",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1927 年第三届蒙扎双年展是「20 世纪艺术运动」设计师的胜利，也因展出「七人组」（Gruppo 7）的现代主义建筑草图而意义深远；这群米兰理工毕业生自称「理性主义者」，推崇勒·柯布西耶、风格派与俄国先锋派。",
+      "path": "terms/rationalist-electric-house.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:ravi-varma",
@@ -19669,6 +20989,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:salazar-estado-novo-kradolfer",
+      "title": "萨拉查的「新国家」与克罗多尔夫",
+      "name_en": "Salazar's Estado Novo and Kradolfer",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "葡萄牙",
+        "宣传",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1932 年萨拉查任首相，铁腕统治至 1968 年；他是经济学家，1928 年被军政府指定为财政部长后给混乱的经济带来秩序，1930 年把殖民地纳入经济系统，1933 年新宪法批准后建立「新国家体制」（Estado Novo）。",
+      "path": "terms/salazar-estado-novo-kradolfer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:salon-des-arts-menagers",
       "title": "家居艺术沙龙：家务的理性化",
       "name_en": "the Salon des Arts Ménagers",
@@ -19870,6 +21223,72 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:scandinavian-graphic-design",
+      "title": "北欧平面设计：科穆丽亚字体与贝克尔曼海报",
+      "name_en": "Nordic graphic design: Kumlien's type and Beckman's posters",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斯堪的纳维亚",
+        "平面设计",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "北欧国家有强大工艺传统、在二战期间形成大规模生产的设计方法，但印刷与平面艺术不太成熟：民众识字率高，却依靠进口印刷设备与方法生产书籍、报纸与杂志；带强说明性内容的海报兴起于 19 世纪后期，风格主要借鉴法国与德国，伯恩哈德等实情海报艺术家通过德国杂志《海报》影响了北欧商业艺术。",
+      "path": "terms/scandinavian-graphic-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:scandinavian-welfare-design-frame",
+      "title": "北欧框架：中立、人民之家与协会路线",
+      "name_en": "the Nordic frame: neutrality, folkhem and association",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斯堪的纳维亚",
+        "福利国家",
+        "两次大战间期"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战爆发时瑞典、丹麦与挪威宣布中立，曾属俄罗斯的芬兰在 1917 年革命中独立。战争破坏贸易关系使各国一度陷入困境：20 世纪 20 年代瑞典随贸易条件改善而繁荣，挪威工业产值上升但丹麦与挪威仍有失业，芬兰因依附俄国时期少有工业基础而仍以农业为主；30 年代初大萧条波及所有北欧国家，瑞典到 30 年代末近乎完全复苏。",
+      "path": "terms/scandinavian-welfare-design-frame.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:scientific-management",
       "title": "科学管理：把劳动拆成动作",
       "name_en": "scientific management",
@@ -19935,6 +21354,39 @@
         }
       ],
       "hierarchy_scope_note": "只按书中 1855–1880 的流行区间界定。"
+    },
+    {
+      "id": "terms:second-futurism-depero",
+      "title": "第二未来主义：飞行绘画、德佩罗与字体建筑",
+      "name_en": "Second Futurism: aeropittura, Depero and type-architecture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "意大利",
+        "未来主义",
+        "广告"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战前墨索里尼与未来主义奠基者马里内蒂来往甚密；战后马里内蒂成为法西斯运动中央委员会成员、1919 年竞选国会，墨索里尼资助 1919 年第一届战后未来主义展，但让未来主义者远离政治与文化权力位置。",
+      "path": "terms/second-futurism-depero.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:self-service-store",
@@ -20468,6 +21920,72 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:soviet-metro-zis-aircraft",
+      "title": "地铁、ZIS 汽车与「巨无霸」飞机",
+      "name_en": "the metro, ZIS cars and giant aircraft",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "苏联",
+        "交通",
+        "工业化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "第一个五年计划重点在集体农业与重工业，消费品生产关注较少；1930 年 Vkhutemas 关闭后苏联已没有类似培养工业设计师的学院，工厂依赖过去的设计师、把手工艺用于工业生产或抄袭西方样式。",
+      "path": "terms/soviet-metro-zis-aircraft.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:soviet-posters-ussr-in-construction",
+      "title": "五年计划海报与《建设中的苏联》",
+      "name_en": "Five-Year-Plan posters and USSR in Construction",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "苏联",
+        "海报",
+        "摄影蒙太奇"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "新经济政策期间描绘工人、农民、白军士兵与大腹便便资本家的海报减少；五年计划开始后宣传海报重新活跃，主角变成男女工人，他们的劳动被歌颂为计划的脊梁。",
+      "path": "terms/soviet-posters-ussr-in-construction.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:spanish-civil-war-posters",
       "title": "内战海报：把商业技术转成政治宣传",
       "name_en": "Spanish Civil War posters",
@@ -20495,6 +22013,39 @@
       "topic_memberships": [
         {
           "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:stalin-five-year-plan",
+      "title": "五年计划、社会主义现实主义与大清洗",
+      "name_en": "the Five-Year Plans and Socialist Realism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "苏联",
+        "计划经济",
+        "社会主义现实主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1924 年列宁去世后领导权交给包括斯大林在内的「三驾马车」，到 1928 年斯大林成为党内最有权势者，一年后领袖地位确定；与托洛茨基「扩展边界」的主张不同，他拥护「单一国家的社会主义」，呼吁人民做出巨大牺牲。",
+      "path": "terms/stalin-five-year-plan.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
           "role": "term_anchor"
         }
       ],
@@ -20975,6 +22526,72 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:swedish-glass-gustavsberg",
+      "title": "瑞典玻璃与陶瓷：蓝色百合、Graal 与驻厂艺术家",
+      "name_en": "Swedish glass and ceramics: Blue Lily and Graal",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞典",
+        "玻璃",
+        "陶瓷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两年前协会建立了一个机构，为艺术家在瑞典工业界找工作，特别是玻璃制造商奥列佛（Orrefors）与古斯塔夫斯贝里（Gustavsberg）陶瓷厂，雇艺术家做驻厂设计师。一些玻璃艺术家设计的平素器皿打破了早期带复杂小面的作品，卡斯塔（Kosta）玻璃厂则带来工厂廉价玻璃器皿与陶瓷成套餐具的首个案例。",
+      "path": "terms/swedish-glass-gustavsberg.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:swedish-industry-volvo-ericsson",
+      "title": "瑞典工业设计：沃尔沃、爱立信、AGA 与伊莱克斯",
+      "name_en": "Swedish industrial products: Volvo, Ericsson, AGA, Electrolux",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞典",
+        "工业设计",
+        "家电"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "协会不仅促使企业雇佣艺术家提高日用品质量，也与 AB 瑞典家具厂等制造商合作，大规模生产大众的高品质家具。但大部分设计工业产品的工程师强调：应把设计家具、陶瓷、纺织品的艺术家与工匠，和负责工业产品的工程师分开——两条职业路径在北欧始终并行。",
+      "path": "terms/swedish-industry-volvo-ericsson.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-27-scandinavia-welfare-design.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:swiss-constructivist-graphic",
       "title": "瑞士构成主义平面：从达兰到比尔",
       "name_en": "Swiss constructivist graphics",
@@ -21169,6 +22786,39 @@
       "topic_memberships": [
         {
           "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:teague-kodak-exhibitions",
+      "title": "提革：柯达、展示与「视觉戏剧」",
+      "name_en": "Teague: Kodak, exhibitions and visual drama",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "企业设计",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "切尼夫妇 1936 年《艺术与机器》把提革定义为「典型的现代商人」，将他基于事实的设计方法与盖迪斯「涵盖大量复杂因素」的宏大计划对比；他的商业模式重在改进外观与服务性，同时提高制造商效益。",
+      "path": "terms/teague-kodak-exhibitions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
           "role": "term_anchor"
         }
       ],
@@ -21703,6 +23353,567 @@
         }
       ],
       "hierarchy_scope_note": "与「可持续设计」并列，是 21 世纪设计伦理的两条主线。"
+    },
+    {
+      "id": "terms:us-advertising-art-directors",
+      "title": "广告：美术总监、卡桑德拉与 CCA",
+      "name_en": "advertising: art directors, Cassandre and CCA",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "广告",
+        "平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "卡尔金斯&霍尔登聘莱恩德克等名家，「箭牌衣领男士」以整体着装而非单品展示衣领；公司自设美术部，成为其他公司的榜样，提革在成为工业设计师前也在此工作数年，以装饰性「提革花边」闻名。",
+      "path": "terms/us-advertising-art-directors.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-aviation-dc3-pan-am",
+      "title": "航空：泛美、中国快艇与 DC-3",
+      "name_en": "aviation: Pan Am, the China Clipper and the DC-3",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "航空",
+        "内饰"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战后飞机设计由欧洲公司主导（容克斯、福克）；1923 年福克在美设分公司，斯托特以硬铝造第一架全金属载人机「空中普尔曼」，1924 年把公司卖给福特，三年后福特推出三引擎「锡鹅」，可载 12 人。",
+      "path": "terms/us-aviation-dc3-pan-am.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-beyond-new-york-retail-design",
+      "title": "纽约之外：百货公司驻厂设计部",
+      "name_en": "design departments beyond New York",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "零售",
+        "驻厂设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工业设计实践随公众对诱人外观的认知扩散，尤其在中西部：芝加哥两家邮购巨头西尔斯·罗巴克与蒙哥马利·沃德在 30 年代初都意识到设计的意义。",
+      "path": "terms/us-beyond-new-york-retail-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-book-design-typography",
+      "title": "书籍与字体：德威金斯、本顿与「地铁」",
+      "name_en": "books and type: Dwiggins, Benton and Metro",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "书籍",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 年代新出版社林立（利夫莱特、科维奇-弗雷德、维金、西蒙&舒斯特、兰登书屋、亚飞诺普），为刘易斯、图默、菲茨杰拉德、海明威、休斯等新作家出书；商业出版社争大众市场，限量版俱乐部与小出版社则守凸版印刷质量。",
+      "path": "terms/us-book-design-typography.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-design-education-cranbrook-bauhaus",
+      "title": "设计教育：卡耐基、克兰布鲁克、新包豪斯",
+      "name_en": "design education: Carnegie, Cranbrook, the New Bauhaus",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "教育",
+        "包豪斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国第一个培养工业设计师的项目 1934 年开办于匹兹堡卡耐基理工学院，主要教师是曾在西屋做设计师的多纳，后来油画教授考斯特罗加入教先导课程，学生学材料、模型制作与工业流程，并参观工厂。",
+      "path": "terms/us-design-education-cranbrook-bauhaus.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-design-promotion-institutions",
+      "title": "设计推广：商务部、博物馆与百货商场",
+      "name_en": "promoting design: government, museums, department stores",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "制度",
+        "博物馆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1921 年胡佛任商务部长，从效率角度理解工业、专注减少制造系统的废物；1925 年巴黎「国际装饰艺术博览会」邀请美国建馆，他征询制造商意见后认为「美国没有什么有价值的东西可以展出」，只派了代表团。",
+      "path": "terms/us-design-promotion-institutions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-dinnerware-wright-fiesta",
+      "title": "餐具：赖特的「美国现代风格」与菲斯塔",
+      "name_en": "dinnerware: Wright's American Modern and Fiesta",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "陶瓷",
+        "日用品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "海伍德-韦克菲尔德家具系列之后，赖特夫妇把「美国现代风格」主题延伸到晚宴餐具，成为第一套以设计师名字命名的美国产品。",
+      "path": "terms/us-dinnerware-wright-fiesta.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-gas-stations-trailers-streamliners",
+      "title": "加油站、拖车与流线型火车",
+      "name_en": "filling stations, trailers and streamliners",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "基础设施",
+        "铁路"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "早期加油站从预制金属棚到殖民地风格建筑各不相同；到 30 年代，石油公司意识到加油站除汽油外还应提供整套服务（石油、轮胎、电池），于是找工业设计师做既有识别性又现代的品牌形象。",
+      "path": "terms/us-gas-stations-trailers-streamliners.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-glass-textiles-modern",
+      "title": "玻璃与纺织品：从史都本到斯坦奇的丝绸",
+      "name_en": "glass and textiles from Steuben to Steichen's silk",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "玻璃",
+        "纺织品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "玻璃器皿没有出现菲斯塔那样的大成功；史都本玻璃厂（1903 年霍克斯与卡德创办）试图做现代风格，卡德在工艺与色彩上造诣深厚，得以与蒂芙尼竞争，1918 年被康宁收购。",
+      "path": "terms/us-glass-textiles-modern.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-graphic-design-profession",
+      "title": "平面设计职业：STA、AIGA、比尔与兰德",
+      "name_en": "the graphic design profession: STA, AIGA, Beall and Rand",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "平面设计",
+        "职业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德威金斯 1922 年在短文《新印刷呼唤新设计》中最先使用「平面设计」一词，并提出传统方法不足以确保铜版雕刻、机器排版与凹版印刷的视觉品质；他把设计分为三类：大批量普通印刷（不需设计师）、艺术品印刷（印刷艺术家）、广告印刷（最需要好设计）。",
+      "path": "terms/us-graphic-design-profession.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-immigrant-modernists-first-wave",
+      "title": "第一波：维也纳、布达佩斯与慕尼黑的移民",
+      "name_en": "the first wave of immigrant modernists",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "移民",
+        "装饰艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与后来被认为创造了「美国工业设计实践」的顾问设计师不同，一批欧洲移民把工坊传统带进家具与家居用品，并赋予其现代形式；多数为私人客户或小批量制造，却成为大制造商的先例。",
+      "path": "terms/us-immigrant-modernists-first-wave.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-industrial-research-materials",
+      "title": "研发实验室、合成材料与量产供给",
+      "name_en": "industrial laboratories, synthetics and supply",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "材料",
+        "研发"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战中美国参战最晚、损失最小，战后凭技术、管理创新与市场扩张成为工业强国；20 世纪 20 年代的繁荣建立在研发制度化与新材料之上。",
+      "path": "terms/us-industrial-research-materials.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-magazines-luce-nast",
+      "title": "杂志：卢斯的照片与纳仕的版面",
+      "name_en": "magazines: Luce's photographs and Nast's layouts",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "杂志",
+        "摄影"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两次大战之间，除时尚类杂志外，没有几家大发行量杂志把设计当作增长手段；《星期六晚邮报》1937 年发行 300 万份，保持保守编辑政策，莱恩德克 1906 年起长期画封面，洛克威尔 1916 年起 50 年画了 300 多张。",
+      "path": "terms/us-magazines-luce-nast.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-mass-market-furniture-systems",
+      "title": "量产家具：钢管、模块与「软边」",
+      "name_en": "mass-market furniture: steel, modules and soft edges",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "家具",
+        "量产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战后美国人偏爱的仍是「殖民地复兴风格」——威尔逊指出这是面对大萧条现实、歌颂美国历史神话的方式；但博物馆、画廊与商场的现代设计展览最终让制造商逐步接受现代风格。",
+      "path": "terms/us-mass-market-furniture-systems.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-other-transport-modes",
+      "title": "公交、自行车、卡车与邮轮",
+      "name_en": "buses, bicycles, trucks and liners",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "交通",
+        "流线型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "汽车、火车与飞机之外，其他交通方式同样被流线型改写：1933 年前后新成立的灰狗公司请罗维设计现代公交车外观，1936 年从「和风」火车取灵感推出「超级长途客车」。",
+      "path": "terms/us-other-transport-modes.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-profession-ford-river-rouge",
+      "title": "职业化与福特：红河工厂、A 型车",
+      "name_en": "professionalisation and Ford's River Rouge",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "汽车",
+        "职业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "尽管对「谁可以成为设计师」有限制，工业设计职业在 20 年代到二战间成长迅猛：不断有案例证明它不仅能改外观、常也能改功能，还能更低成本制造，并显著提升销售。",
+      "path": "terms/us-profession-ford-river-rouge.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:us-women-designers-of-color",
+      "title": "女性设计师与有色人种的缺席",
+      "name_en": "women designers and the absent designers of colour",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "美国",
+        "性别",
+        "种族"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "史蒂文斯等男性设计师强化女性消费者的性别角色，而对想进入工业设计职业的女性则完全不同——这是典型的男性沙文主义；某些制造商相信女性设计师更能感觉客户需求，这反而造就了斯文森、曼德菲尔德、帕森斯基等成功者。",
+      "path": "terms/us-women-designers-of-color.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:use-process-analysis",
@@ -22297,6 +24508,39 @@
       "topic_memberships": [
         {
           "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:volksempfaenger-nazi-furniture",
+      "title": "国民收音机与纳粹家具路线",
+      "name_en": "the people's receiver and Nazi furniture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "德国",
+        "家电",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在造国民车之前，德意志联盟活跃分子科斯汀（1889—1970）1928 年就开始设计便宜的大众收音机原型；1933 年希特勒成为元首后不久，纳粹把这款 VE301 收音机定为「国民收音机」。",
+      "path": "terms/volksempfaenger-nazi-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-28-italy-germany-ussr-portugal.md",
           "role": "term_anchor"
         }
       ],
@@ -29428,6 +31672,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:aalto-paimio-bentwood",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:accidental-activation-prevention",
       "target": "terms:hand-injury-avoidance",
       "relation_type": "related_to",
@@ -29527,8 +31780,26 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:aino-alvar-aalto-glass",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:al-jazari-water-clock",
       "target": "terms:philon-automaton",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:american-designers-gallery-audac",
+      "target": "terms:deutscher-werkbund",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29761,6 +32032,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:artek-finnish-pavilion-1939",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:ashbee-guild",
       "target": "terms:guild-system",
       "relation_type": "related_to",
@@ -29772,6 +32052,24 @@
     {
       "source": "terms:asipim-chair",
       "target": "terms:tallboy-chest",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:asplund-stockholm-1930",
+      "target": "terms:bauhaus-manifesto-feininger",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:autobahn-volkswagen-kdf",
+      "target": "terms:model-t-assembly-line",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29851,6 +32149,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bayer-dorland-exhibitions",
+      "target": "terms:bauhaus-manifesto-feininger",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:bayer-universal-alphabet",
       "target": "terms:london-underground-identity",
       "relation_type": "related_to",
@@ -29923,6 +32230,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bel-geddes-stove-streamlining",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:benin-guilds",
       "target": "terms:guild-system",
       "relation_type": "related_to",
@@ -29961,6 +32277,15 @@
     {
       "source": "terms:birdwood-industrial-arts",
       "target": "terms:ruskin-gothic-labour",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bo-den-permanente-retail",
+      "target": "terms:self-service-store",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30040,8 +32365,26 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:buckminster-fuller-dymaxion",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:bulletin",
       "target": "terms:illustrated-london-news",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:calkins-industrial-design-origins",
+      "target": "terms:corporate-identity",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30103,8 +32446,26 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:century-of-progress-1933",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:cheret-poster",
       "target": "terms:illustrated-london-news",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:chrysler-airflow-independent-makers",
+      "target": "terms:streamlined-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30267,6 +32628,15 @@
     {
       "source": "terms:constructivism",
       "target": "institutions:vkhutemas",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:consumer-engineering-debate",
+      "target": "terms:streamlined-design",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30472,6 +32842,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:danish-klint-furniture-school",
+      "target": "terms:danish-modern",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:danish-modern",
       "target": "persons:borge-mogensen",
       "relation_type": "associated_person",
@@ -30654,6 +33033,15 @@
     {
       "source": "terms:dresser-art-botanist",
       "target": "terms:guanmaoyi-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:dreyfuss-cleanlining-telephone",
+      "target": "terms:aeg-behrens",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30931,6 +33319,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:fap-posters-government-design",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:fascist-design-modernism-archaism",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:fascist-exhibition-machine-calzavara",
+      "target": "terms:futurist-graphic-munari-ricas",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:fascist-propaganda-fascio",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:fiat-streamlining-italy",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:finnish-craft-ornamo-brummer",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:five-designer-types",
       "target": "terms:disegno",
       "relation_type": "related_to",
@@ -30976,6 +33418,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:futurist-graphic-munari-ricas",
+      "target": "terms:tschichold-new-typography",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:gatcpac-midva-barcelona",
       "target": "terms:breuer-wassily-chair",
       "relation_type": "related_to",
@@ -31014,6 +33465,15 @@
     {
       "source": "terms:glasgow-four",
       "target": "terms:kelmscott-golden",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:gm-earl-art-and-colour",
+      "target": "works:fiat-500",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31284,6 +33744,15 @@
     {
       "source": "terms:heartfield-adolf-superman",
       "target": "terms:kitchener-recruitment-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:henningsen-ph-lamp",
+      "target": "terms:frankfurt-kitchen",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31678,6 +34147,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:italian-industry-autarky-consumer",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:italian-neo-rationalism",
       "target": "persons:franco-albini",
       "relation_type": "associated_person",
@@ -32002,6 +34480,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:lissitzky-soviet-exhibitions",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lissitzky-veesch-objet",
       "target": "terms:machine-aesthetics",
       "relation_type": "related_to",
@@ -32013,6 +34500,15 @@
     {
       "source": "terms:lobmeyr-glass",
       "target": "terms:biedermeier",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:loewy-shell-planned-obsolescence",
+      "target": "terms:model-t-assembly-line",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32137,6 +34633,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:mathsson-eva-chair",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:mean-median-mode",
       "target": "terms:normal-distribution",
       "relation_type": "related_to",
@@ -32242,6 +34747,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:moma-modernistic-critique",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -32389,6 +34903,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:nazi-press-gothic-type",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:nazi-propaganda-apparatus",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:neomodernism",
       "target": "persons:jonathan-ive",
       "relation_type": "associated_person",
@@ -32452,6 +34984,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:new-york-worlds-fair-1939",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:noise-environment",
       "target": "terms:work-environment",
       "relation_type": "related_to",
@@ -32481,6 +35022,15 @@
     {
       "source": "terms:notomi-kaijiro",
       "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:novecento-ponti-domus-nova",
+      "target": "terms:wiener-werkstatte",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32536,6 +35086,15 @@
       "source": "terms:oldowan-industry",
       "target": "terms:stone-tool-five-modes",
       "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:olivetti-design-project",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -32623,6 +35182,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:paulsson-better-everyday-goods",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:pear-soap-colonial-ad",
       "target": "terms:cheret-poster",
       "relation_type": "related_to",
@@ -32652,6 +35220,15 @@
     {
       "source": "terms:percentile",
       "target": "terms:standard-deviation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:persico-nizzoli-albini",
+      "target": "terms:olivetti-mi",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32866,6 +35443,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:portugal-advertising-etp",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:portugal-world-expo-1940",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:posada-calavera",
       "target": "terms:cheret-poster",
       "relation_type": "related_to",
@@ -33057,6 +35652,15 @@
     {
       "source": "terms:radical-design",
       "target": "events:italy-new-domestic-landscape-1972",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:rationalist-electric-house",
+      "target": "terms:frankfurt-kitchen",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -33316,6 +35920,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:salazar-estado-novo-kradolfer",
+      "target": "terms:cassandre-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:salon-des-arts-menagers",
       "target": "terms:frankfurt-kitchen",
       "relation_type": "related_to",
@@ -33388,8 +36001,35 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:scandinavian-graphic-design",
+      "target": "terms:tschichold-new-typography",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:scandinavian-welfare-design-frame",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:scientific-management",
       "target": "terms:craft-specialization",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:second-futurism-depero",
+      "target": "terms:futurist-graphic-munari-ricas",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -33559,8 +36199,35 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:soviet-metro-zis-aircraft",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:soviet-posters-ussr-in-construction",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:spanish-civil-war-posters",
       "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:stalin-five-year-plan",
+      "target": "terms:constructivism",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -33748,6 +36415,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:swedish-glass-gustavsberg",
+      "target": "terms:wiener-werkstatte",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:swedish-industry-volvo-ericsson",
+      "target": "terms:ericsson-telephone",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:swiss-constructivist-graphic",
       "target": "terms:bayer-universal-alphabet",
       "relation_type": "related_to",
@@ -33822,6 +36507,15 @@
     {
       "source": "terms:tatlin-monument",
       "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:teague-kodak-exhibitions",
+      "target": "terms:corporate-identity",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -34027,6 +36721,159 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:us-advertising-art-directors",
+      "target": "terms:cassandre-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-aviation-dc3-pan-am",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-beyond-new-york-retail-design",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-book-design-typography",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-design-education-cranbrook-bauhaus",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-design-promotion-institutions",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-dinnerware-wright-fiesta",
+      "target": "terms:scandinavian-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-gas-stations-trailers-streamliners",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-glass-textiles-modern",
+      "target": "terms:lobmeyr-glass",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-graphic-design-profession",
+      "target": "terms:tschichold-new-typography",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-immigrant-modernists-first-wave",
+      "target": "terms:wiener-werkstatte",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-industrial-research-materials",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-magazines-luce-nast",
+      "target": "terms:tschichold-new-typography",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-mass-market-furniture-systems",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-other-transport-modes",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-profession-ford-river-rouge",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:us-women-designers-of-color",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:use-process-analysis",
       "target": "terms:human-machine-goal-system",
       "relation_type": "related_to",
@@ -34191,6 +37038,15 @@
     {
       "source": "terms:vkhutemas",
       "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:volksempfaenger-nazi-furniture",
+      "target": "terms:aeg-behrens",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -36601,6 +39457,45 @@
         "path": "topics/c3-26-central-eastern-europe.md"
       },
       {
+        "id": "c3-27-scandinavia-welfare-design",
+        "code": "c3-27-scandinavia-welfare-design",
+        "title": "斯堪的纳维亚：福利国家的设计路线（1917—1945）",
+        "name_en": "Scandinavia: Design for the Welfare State, 1917-1945",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-27-scandinavia-welfare-design.md"
+      },
+      {
+        "id": "c3-28-italy-germany-ussr-portugal",
+        "code": "c3-28-italy-germany-ussr-portugal",
+        "title": "意大利、德国、苏联和葡萄牙：独裁政权下的设计（1922—1940）",
+        "name_en": "Italy, Germany, the USSR and Portugal: Design under Dictatorship, 1922-1940",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-28-italy-germany-ussr-portugal.md"
+      },
+      {
+        "id": "c3-29-usa-1917-1941",
+        "code": "c3-29-usa-1917-1941",
+        "title": "美国：商业化设计、流线型与「明日世界」（1917—1941）",
+        "name_en": "The United States: Commercial Design, Streamlining and the World of Tomorrow, 1917-1941",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-29-usa-1917-1941.md"
+      },
+      {
         "id": "c3-3-early-civilizations-craft-and-institutions",
         "code": "c3-3-early-civilizations-craft-and-institutions",
         "title": "早期文明：制度化的造物",
@@ -36852,31 +39747,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 756,
-    "total_links": 1144,
-    "relation_index_total": 3839,
-    "skipped_non_unit_relations": 2695,
+    "total_nodes": 824,
+    "total_links": 1212,
+    "relation_index_total": 4111,
+    "skipped_non_unit_relations": 2899,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 434,
+      "term": 502,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 756,
-      "dimension_assigned": 756,
-      "theme_assigned": 756,
-      "topic_assigned": 756
+      "domain_assigned": 824,
+      "dimension_assigned": 824,
+      "theme_assigned": 824,
+      "topic_assigned": 824
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 62
+      "topics": 65
     }
   }
 }

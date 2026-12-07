@@ -452,3 +452,92 @@
 | romania-baltic-avant-garde-craft | p302 | 302 | 60 | PASS |
 
 一致 18/18。
+
+## 第26章 斯堪的纳维亚（1917—1945） 自审（书内 = PDF + 312）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| scandinavian-welfare-design-frame | p314 | 314 | 2 | PASS |
+| paulsson-better-everyday-goods | p314 | 314 | 2 | PASS |
+| swedish-glass-gustavsberg | p315 | 315 | 3 | PASS |
+| asplund-stockholm-1930 | p319 | 319 | 7 | PASS |
+| swedish-industry-volvo-ericsson | p318 | 318 | 6 | PASS |
+| mathsson-eva-chair | p320 | 320 | 8 | PASS |
+| danish-klint-furniture-school | p321 | 321 | 9 | PASS |
+| henningsen-ph-lamp | p322 | 322 | 10 | PASS |
+| bo-den-permanente-retail | p324 | 324 | 12 | PASS |
+| finnish-craft-ornamo-brummer | p327 | 327 | 15 | PASS |
+| aino-alvar-aalto-glass | p328 | 328 | 16 | PASS |
+| aalto-paimio-bentwood | p333 | 333 | 21 | PASS |
+| artek-finnish-pavilion-1939 | p335 | 335 | 23 | PASS |
+| scandinavian-graphic-design | p337 | 337 | 25 | PASS |
+
+一致 14/14。
+
+## 第27章 意大利、德国、苏联和葡萄牙（1922—1940） 自审（书内 = PDF + 344）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| fascist-design-modernism-archaism | p346 | 346 | 2 | PASS |
+| fascist-propaganda-fascio | p347 | 347 | 3 | PASS |
+| fascist-exhibition-machine-calzavara | p349 | 349 | 5 | PASS |
+| second-futurism-depero | p350 | 350 | 6 | PASS |
+| futurist-graphic-munari-ricas | p354 | 354 | 10 | PASS |
+| novecento-ponti-domus-nova | p356 | 356 | 12 | PASS |
+| rationalist-electric-house | p359 | 359 | 15 | PASS |
+| persico-nizzoli-albini | p361 | 361 | 17 | PASS |
+| italian-industry-autarky-consumer | p366 | 366 | 22 | PASS |
+| olivetti-design-project | p368 | 368 | 24 | PASS |
+| fiat-streamlining-italy | p370 | 370 | 26 | PASS |
+| nazi-propaganda-apparatus | p383 | 383 | 39 | PASS |
+| nazi-press-gothic-type | p385 | 385 | 41 | PASS |
+| bayer-dorland-exhibitions | p386 | 386 | 42 | PASS |
+| autobahn-volkswagen-kdf | p388 | 388 | 44 | PASS |
+| volksempfaenger-nazi-furniture | p390 | 390 | 46 | PASS |
+| stalin-five-year-plan | p391 | 391 | 47 | PASS |
+| lissitzky-soviet-exhibitions | p392 | 392 | 48 | PASS |
+| soviet-posters-ussr-in-construction | p394 | 394 | 50 | PASS |
+| soviet-metro-zis-aircraft | p396 | 396 | 52 | PASS |
+| portugal-advertising-etp | p400 | 400 | 56 | PASS |
+| salazar-estado-novo-kradolfer | p402 | 402 | 58 | PASS |
+| portugal-world-expo-1940 | p404 | 404 | 60 | PASS |
+
+一致 23/23。
+
+## 第28章 美国（1917—1941） 自审（书内 = PDF + 414）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| us-industrial-research-materials | p416 | 416 | 2 | PASS |
+| consumer-engineering-debate | p418 | 418 | 4 | PASS |
+| us-design-promotion-institutions | p420 | 420 | 6 | PASS |
+| us-immigrant-modernists-first-wave | p422 | 422 | 8 | PASS |
+| american-designers-gallery-audac | p425 | 425 | 11 | PASS |
+| moma-modernistic-critique | p427 | 427 | 13 | PASS |
+| us-mass-market-furniture-systems | p432 | 432 | 18 | PASS |
+| us-dinnerware-wright-fiesta | p433 | 433 | 19 | PASS |
+| us-glass-textiles-modern | p434 | 434 | 20 | PASS |
+| calkins-industrial-design-origins | p437 | 437 | 23 | PASS |
+| bel-geddes-stove-streamlining | p438 | 438 | 24 | PASS |
+| dreyfuss-cleanlining-telephone | p441 | 441 | 27 | PASS |
+| loewy-shell-planned-obsolescence | p442 | 442 | 28 | PASS |
+| teague-kodak-exhibitions | p443 | 443 | 29 | PASS |
+| us-beyond-new-york-retail-design | p445 | 445 | 31 | PASS |
+| buckminster-fuller-dymaxion | p447 | 447 | 33 | PASS |
+| us-women-designers-of-color | p448 | 448 | 34 | PASS |
+| us-profession-ford-river-rouge | p451 | 451 | 37 | PASS |
+| gm-earl-art-and-colour | p453 | 453 | 39 | PASS |
+| chrysler-airflow-independent-makers | p457 | 457 | 43 | PASS |
+| us-gas-stations-trailers-streamliners | p459 | 459 | 45 | PASS |
+| us-aviation-dc3-pan-am | p466 | 466 | 52 | PASS |
+| us-other-transport-modes | p467 | 467 | 53 | PASS |
+| us-design-education-cranbrook-bauhaus | p468 | 468 | 54 | PASS |
+| century-of-progress-1933 | p473 | 473 | 59 | PASS |
+| new-york-worlds-fair-1939 | p475 | 475 | 61 | PASS |
+| us-advertising-art-directors | p480 | 480 | 66 | PASS |
+| us-magazines-luce-nast | p485 | 485 | 71 | PASS |
+| us-book-design-typography | p490 | 490 | 76 | PASS |
+| us-graphic-design-profession | p497 | 497 | 83 | PASS |
+| fap-posters-government-design | p500 | 500 | 86 | PASS |
+
+一致 31/31。

@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 730
+total: 798
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -901,6 +901,12 @@ index:
   title: 山本耀司
   name_original: '"Yohji Yamamoto"'
   language_original: '"英语"'
+- slug: terms/aalto-paimio-bentwood
+  type: terms
+  name_en: '"Paimio Sanatorium and bent birch"'
+  title: 帕伊米奥疗养院与弯曲桦木
+  name_original: ''
+  language_original: ''
 - slug: terms/accidental-activation-prevention
   type: terms
   name_en: '"Preventing Accidental Activation"'
@@ -949,10 +955,22 @@ index:
   title: 宣传列车：把媒介装上车
   name_original: ''
   language_original: ''
+- slug: terms/aino-alvar-aalto-glass
+  type: terms
+  name_en: '"Aino and Alvar Aalto glass and Arabia tableware"'
+  title: 阿尔托夫妇的玻璃：波纹、萨沃伊与阿拉伯餐具
+  name_original: ''
+  language_original: ''
 - slug: terms/al-jazari-water-clock
   type: terms
   name_en: '"al-Jazari''s water clock"'
   title: 艾尔·加扎利的水钟
+  name_original: ''
+  language_original: ''
+- slug: terms/american-designers-gallery-audac
+  type: terms
+  name_en: '"the American Designers'' Gallery and AUDAC"'
+  title: 美国设计师画廊与 AUDAC
   name_original: ''
   language_original: ''
 - slug: terms/american-system
@@ -1045,6 +1063,12 @@ index:
   title: 新艺术运动（Art Nouveau）
   name_original: ''
   language_original: ''
+- slug: terms/artek-finnish-pavilion-1939
+  type: terms
+  name_en: '"Artek and the Finnish pavilion, 1939"'
+  title: Artek 与 1939 纽约芬兰馆：把森林做成国家形象
+  name_original: ''
+  language_original: ''
 - slug: terms/arts-and-crafts-movement
   type: terms
   name_en: Arts and Crafts Movement
@@ -1061,6 +1085,18 @@ index:
   type: terms
   name_en: '"asipim stool"'
   title: 阿桑特的埃斯皮孟座椅
+  name_original: ''
+  language_original: ''
+- slug: terms/asplund-stockholm-1930
+  type: terms
+  name_en: '"the 1930 Stockholm Exhibition and the acceptera manifesto"'
+  title: 1930 年斯德哥尔摩展与「接受」宣言
+  name_original: ''
+  language_original: ''
+- slug: terms/autobahn-volkswagen-kdf
+  type: terms
+  name_en: '"Autobahn, the people''s car and the Hindenburg"'
+  title: 高速公路、国民车与兴登堡飞艇
   name_original: ''
   language_original: ''
 - slug: terms/automotive-styling
@@ -1105,6 +1141,12 @@ index:
   title: 包豪斯台灯：几何语汇的第一件工业品
   name_original: ''
   language_original: ''
+- slug: terms/bayer-dorland-exhibitions
+  type: terms
+  name_en: '"Bayer at Dorland: modern technique, nationalist content"'
+  title: 拜耶与多兰德：现代技术讲民族主义内容
+  name_original: ''
+  language_original: ''
 - slug: terms/bayer-universal-alphabet
   type: terms
   name_en: '"Bayer''s Universal alphabet"'
@@ -1147,6 +1189,12 @@ index:
   title: 美丽设计
   name_original: ''
   language_original: ''
+- slug: terms/bel-geddes-stove-streamlining
+  type: terms
+  name_en: '"Bel Geddes: the stove, the survey and streamlining"'
+  title: 贝尔·盖迪斯：电炉、调查与流线型
+  name_original: ''
+  language_original: ''
 - slug: terms/benin-guilds
   type: terms
   name_en: '"guilds of Benin"'
@@ -1175,6 +1223,12 @@ index:
   type: terms
   name_en: '"Birdwood''s industrial arts"'
   title: 伯德伍德的「工业艺术」：把手工匠人浪漫化
+  name_original: ''
+  language_original: ''
+- slug: terms/bo-den-permanente-retail
+  type: terms
+  name_en: '"BO and Den Permanente: retail as distribution"'
+  title: BO 与登·普尔莫特：把设计送进零售
   name_original: ''
   language_original: ''
 - slug: terms/bolshevik-satirical-journals
@@ -1225,10 +1279,22 @@ index:
   title: 瓦西里椅：钢管进入室内
   name_original: ''
   language_original: ''
+- slug: terms/buckminster-fuller-dymaxion
+  type: terms
+  name_en: '"Fuller: Dymaxion house, car and deployment unit"'
+  title: 富勒：节能住宅、节能汽车与部署单元
+  name_original: ''
+  language_original: ''
 - slug: terms/bulletin
   type: terms
   name_en: '"The Bulletin and the white Australia"'
   title: 《公报》与「白人的澳大利亚」
+  name_original: ''
+  language_original: ''
+- slug: terms/calkins-industrial-design-origins
+  type: terms
+  name_en: '"Calkins: from advertising to industrial styling"'
+  title: 卡尔金斯：从广告到工业造型部
   name_original: ''
   language_original: ''
 - slug: terms/carolingian-minuscule
@@ -1267,10 +1333,22 @@ index:
   title: 中央工艺美术学校与莱斯比
   name_original: ''
   language_original: ''
+- slug: terms/century-of-progress-1933
+  type: terms
+  name_en: '"the 1933 Century of Progress"'
+  title: 1933 年世纪进程展：科学的动态展示
+  name_original: ''
+  language_original: ''
 - slug: terms/cheret-poster
   type: terms
   name_en: '"Cheret and the modern poster"'
   title: 谢雷特与现代海报
+  name_original: ''
+  language_original: ''
+- slug: terms/chrysler-airflow-independent-makers
+  type: terms
+  name_en: '"the Chrysler Airflow and the independents"'
+  title: 克莱斯勒气流与独立厂商
   name_original: ''
   language_original: ''
 - slug: terms/cigar-label
@@ -1355,6 +1433,12 @@ index:
   type: terms
   name_en: '"Constructivism"'
   title: 构成主义
+  name_original: ''
+  language_original: ''
+- slug: terms/consumer-engineering-debate
+  type: terms
+  name_en: '"consumer engineering versus the tragedy of waste"'
+  title: 「消费者工程」对「垃圾的悲剧」
   name_original: ''
   language_original: ''
 - slug: terms/consumerism
@@ -1469,6 +1553,12 @@ index:
   type: terms
   name_en: '"Czech functionalist furniture and Vanek''s UP"'
   title: 捷克功能主义家具：瓦涅克的标准化单元
+  name_original: ''
+  language_original: ''
+- slug: terms/danish-klint-furniture-school
+  type: terms
+  name_en: '"Kaare Klint and the Danish furniture school"'
+  title: 克林特与丹麦家具学派：先量人体，再做椅子
   name_original: ''
   language_original: ''
 - slug: terms/danish-modern
@@ -1589,6 +1679,12 @@ index:
   type: terms
   name_en: '"Christopher Dresser, the art-botanist"'
   title: 德雷瑟：艺术界的植物学家
+  name_original: ''
+  language_original: ''
+- slug: terms/dreyfuss-cleanlining-telephone
+  type: terms
+  name_en: '"Dreyfuss: cleanlining and the Bell 302"'
+  title: 德雷夫斯：「清爽风」与贝尔 302
   name_original: ''
   language_original: ''
 - slug: terms/duchamp-readymade
@@ -1723,6 +1819,42 @@ index:
   title: 家庭轿车
   name_original: ''
   language_original: ''
+- slug: terms/fap-posters-government-design
+  type: terms
+  name_en: '"the Federal Art Project''s 35,000 posters"'
+  title: 联邦艺术项目：政府的 35000 张海报
+  name_original: ''
+  language_original: ''
+- slug: terms/fascist-design-modernism-archaism
+  type: terms
+  name_en: '"the four regimes: modernism and archaism"'
+  title: 四国框架：现代主义与「旧时代」的摇摆
+  name_original: ''
+  language_original: ''
+- slug: terms/fascist-exhibition-machine-calzavara
+  type: terms
+  name_en: '"Calzavara and the 1932 Exhibition of the Fascist Revolution"'
+  title: 卡泽瓦若与 1932 年法西斯革命展
+  name_original: ''
+  language_original: ''
+- slug: terms/fascist-propaganda-fascio
+  type: terms
+  name_en: '"the fascist propaganda machine and the fasces"'
+  title: 法西斯宣传机器与束棒符号
+  name_original: ''
+  language_original: ''
+- slug: terms/fiat-streamlining-italy
+  type: terms
+  name_en: '"Fiat: Lingotto, Balilla and Topolino"'
+  title: 菲亚特：灵格托、巴利拉与「米老鼠」
+  name_original: ''
+  language_original: ''
+- slug: terms/finnish-craft-ornamo-brummer
+  type: terms
+  name_en: '"Finnish craft ideology: Ornamo and Brummer"'
+  title: 芬兰工艺路线：阿多诺与布鲁默
+  name_original: ''
+  language_original: ''
 - slug: terms/five-designer-types
   type: terms
   name_en: '"five types of early industrial designers"'
@@ -1753,6 +1885,12 @@ index:
   title: 功能尺寸
   name_original: ''
   language_original: ''
+- slug: terms/futurist-graphic-munari-ricas
+  type: terms
+  name_en: '"Munari and Ricas: from Futurist graphics to the New Typography"'
+  title: 莫那与瑞卡斯：未来主义平面转向新版式
+  name_original: ''
+  language_original: ''
 - slug: terms/gatcpac-midva-barcelona
   type: terms
   name_en: '"GATCPAC, MIDVA and Spanish modernism"'
@@ -1781,6 +1919,12 @@ index:
   type: terms
   name_en: '"the Glasgow Four and the Glasgow Style"'
   title: 格拉斯哥四人：麦金托什与「格拉斯哥风格」
+  name_original: ''
+  language_original: ''
+- slug: terms/gm-earl-art-and-colour
+  type: terms
+  name_en: '"GM and Earl: the Art and Colour Section"'
+  title: 通用与厄尔：「艺术与色彩部」
   name_original: ''
   language_original: ''
 - slug: terms/good-design-ten-principles
@@ -1925,6 +2069,12 @@ index:
   type: terms
   name_en: '"Heartfield''s Adolf the Superman"'
   title: 《超人阿道夫》：蒙太奇作为政治武器
+  name_original: ''
+  language_original: ''
+- slug: terms/henningsen-ph-lamp
+  type: terms
+  name_en: '"Poul Henningsen and the PH lamp"'
+  title: 亨明森与 PH 灯：反眩光的层叠罩片
   name_original: ''
   language_original: ''
 - slug: terms/henry-beck-tube-map
@@ -2101,6 +2251,12 @@ index:
   title: Isokon 与朗街公寓：标准化房间的原型
   name_original: ''
   language_original: ''
+- slug: terms/italian-industry-autarky-consumer
+  type: terms
+  name_en: '"IRI, autarky and Italian consumer goods"'
+  title: IRI、自给自足与意大利消费产品
+  name_original: ''
+  language_original: ''
 - slug: terms/italian-neo-rationalism
   type: terms
   name_en: '"Italian Neo-Rationalism"'
@@ -2275,6 +2431,12 @@ index:
   title: 《两个正方形的故事》：排版即叙事
   name_original: ''
   language_original: ''
+- slug: terms/lissitzky-soviet-exhibitions
+  type: terms
+  name_en: '"Lissitzky and the Soviet exhibition pavilions"'
+  title: 李茨斯基与国家展览：从先锋到「国家设计师」
+  name_original: ''
+  language_original: ''
 - slug: terms/lissitzky-veesch-objet
   type: terms
   name_en: '"Lissitzky''s Veshch/Gegenstand/Objet"'
@@ -2285,6 +2447,12 @@ index:
   type: terms
   name_en: '"J. & L. Lobmeyr"'
   title: 罗伯麦的维也纳玻璃
+  name_original: ''
+  language_original: ''
+- slug: terms/loewy-shell-planned-obsolescence
+  type: terms
+  name_en: '"Loewy: the shell, Coldspot and annual restyling"'
+  title: 罗维：外壳、冷点冰箱与年度换型
   name_original: ''
   language_original: ''
 - slug: terms/london-passenger-transport-board
@@ -2365,6 +2533,12 @@ index:
   title: 材料触感
   name_original: ''
   language_original: ''
+- slug: terms/mathsson-eva-chair
+  type: terms
+  name_en: '"Bruno Mathsson and the Eva chair"'
+  title: 马森与 Eva 椅：弯曲木＋网状织物的弹性
+  name_original: ''
+  language_original: ''
 - slug: terms/mean-median-mode
   type: terms
   name_en: '"Mean, Median and Mode"'
@@ -2417,6 +2591,12 @@ index:
   type: terms
   name_en: Modernism
   title: 现代主义（Modernism）
+  name_original: ''
+  language_original: ''
+- slug: terms/moma-modernistic-critique
+  type: terms
+  name_en: '"MoMA''s modernism and Machine Art"'
+  title: MoMA 的「现代主义」与「机器艺术」
   name_original: ''
   language_original: ''
 - slug: terms/mono-no-aware
@@ -2491,6 +2671,18 @@ index:
   title: 肌肉车与马驹车
   name_original: ''
   language_original: ''
+- slug: terms/nazi-press-gothic-type
+  type: terms
+  name_en: '"Nazi press, posters and German type"'
+  title: 纳粹报刊、宣传画与「德国字」
+  name_original: ''
+  language_original: ''
+- slug: terms/nazi-propaganda-apparatus
+  type: terms
+  name_en: '"the Nazi propaganda apparatus"'
+  title: 纳粹宣传机器：《我的奋斗》与戈培尔
+  name_original: ''
+  language_original: ''
 - slug: terms/neomodernism
   type: terms
   name_en: '"Neomodern"'
@@ -2509,6 +2701,12 @@ index:
   title: 纽约平面设计派
   name_original: ''
   language_original: ''
+- slug: terms/new-york-worlds-fair-1939
+  type: terms
+  name_en: '"the 1939 New York World''s Fair"'
+  title: 1939 纽约世博会：「建设明日世界」
+  name_original: ''
+  language_original: ''
 - slug: terms/noise-environment
   type: terms
   name_en: '"Noise Environment"'
@@ -2525,6 +2723,12 @@ index:
   type: terms
   name_en: '"Notomi Kaijiro and the Kanazawa industrial school"'
   title: 纳富介次郎与金沢工业学校
+  name_original: ''
+  language_original: ''
+- slug: terms/novecento-ponti-domus-nova
+  type: terms
+  name_en: '"Novecento, Ponti''s ceramics and Domus Nova"'
+  title: 「20 世纪艺术运动」与庞蒂的陶瓷、多姆斯·诺娃
   name_original: ''
   language_original: ''
 - slug: terms/nz-design-schools
@@ -2549,6 +2753,12 @@ index:
   type: terms
   name_en: '"Oldowan industry"'
   title: 奥杜韦文化（Mode 1）
+  name_original: ''
+  language_original: ''
+- slug: terms/olivetti-design-project
+  type: terms
+  name_en: '"the Olivetti design project"'
+  title: 奥利维蒂的设计项目：外壳、艺术家与广告
   name_original: ''
   language_original: ''
 - slug: terms/olivetti-mi
@@ -2593,6 +2803,12 @@ index:
   title: 参数化设计
   name_original: ''
   language_original: ''
+- slug: terms/paulsson-better-everyday-goods
+  type: terms
+  name_en: '"Paulsson and Better Everyday Goods"'
+  title: 波尔森与《更多美好的日用物品》
+  name_original: ''
+  language_original: ''
 - slug: terms/pear-soap-colonial-ad
   type: terms
   name_en: '"Pears'' Soap and colonial advertising"'
@@ -2609,6 +2825,12 @@ index:
   type: terms
   name_en: '"Percentile"'
   title: 百分位
+  name_original: ''
+  language_original: ''
+- slug: terms/persico-nizzoli-albini
+  type: terms
+  name_en: '"Persico, Nizzoli and Albini: the grid as resistance"'
+  title: 佩西科、尼佐里与阿比尼：网格作为抵抗
   name_original: ''
   language_original: ''
 - slug: terms/peugeot-401-eclipse
@@ -2713,6 +2935,18 @@ index:
   title: 便携与可携带重量限值
   name_original: ''
   language_original: ''
+- slug: terms/portugal-advertising-etp
+  type: terms
+  name_en: '"Portugal''s First Republic: ETP and port advertising"'
+  title: 葡萄牙第一共和国：ETP 与波尔图红酒广告
+  name_original: ''
+  language_original: ''
+- slug: terms/portugal-world-expo-1940
+  type: terms
+  name_en: '"the 1940 Portuguese World Exhibition"'
+  title: 1940 年葡萄牙世界博览会：把历史做成连续性
+  name_original: ''
+  language_original: ''
 - slug: terms/posada-calavera
   type: terms
   name_en: '"Posada and the calavera"'
@@ -2789,6 +3023,12 @@ index:
   type: terms
   name_en: '"Radical Design"'
   title: 激进设计
+  name_original: ''
+  language_original: ''
+- slug: terms/rationalist-electric-house
+  type: terms
+  name_en: '"Gruppo 7 and the Electric House"'
+  title: 七人组与「电屋」：理性主义进入三年展
   name_original: ''
   language_original: ''
 - slug: terms/ravi-varma
@@ -2923,6 +3163,12 @@ index:
   title: SAD 与 1925 年装饰艺术博览会
   name_original: ''
   language_original: ''
+- slug: terms/salazar-estado-novo-kradolfer
+  type: terms
+  name_en: '"Salazar''s Estado Novo and Kradolfer"'
+  title: 萨拉查的「新国家」与克罗多尔夫
+  name_original: ''
+  language_original: ''
 - slug: terms/salon-des-arts-menagers
   type: terms
   name_en: '"the Salon des Arts Ménagers"'
@@ -2959,6 +3205,18 @@ index:
   title: 斯堪的纳维亚设计
   name_original: ''
   language_original: ''
+- slug: terms/scandinavian-graphic-design
+  type: terms
+  name_en: '"Nordic graphic design: Kumlien''s type and Beckman''s posters"'
+  title: 北欧平面设计：科穆丽亚字体与贝克尔曼海报
+  name_original: ''
+  language_original: ''
+- slug: terms/scandinavian-welfare-design-frame
+  type: terms
+  name_en: '"the Nordic frame: neutrality, folkhem and association"'
+  title: 北欧框架：中立、人民之家与协会路线
+  name_original: ''
+  language_original: ''
 - slug: terms/scientific-management
   type: terms
   name_en: '"scientific management"'
@@ -2969,6 +3227,12 @@ index:
   type: terms
   name_en: '"Second Empire Style"'
   title: 第二帝国风格
+  name_original: ''
+  language_original: ''
+- slug: terms/second-futurism-depero
+  type: terms
+  name_en: '"Second Futurism: aeropittura, Depero and type-architecture"'
+  title: 第二未来主义：飞行绘画、德佩罗与字体建筑
   name_original: ''
   language_original: ''
 - slug: terms/self-service-store
@@ -3067,10 +3331,28 @@ index:
   title: 《跨西伯利亚散文》：色彩与文本同步
   name_original: ''
   language_original: ''
+- slug: terms/soviet-metro-zis-aircraft
+  type: terms
+  name_en: '"the metro, ZIS cars and giant aircraft"'
+  title: 地铁、ZIS 汽车与「巨无霸」飞机
+  name_original: ''
+  language_original: ''
+- slug: terms/soviet-posters-ussr-in-construction
+  type: terms
+  name_en: '"Five-Year-Plan posters and USSR in Construction"'
+  title: 五年计划海报与《建设中的苏联》
+  name_original: ''
+  language_original: ''
 - slug: terms/spanish-civil-war-posters
   type: terms
   name_en: '"Spanish Civil War posters"'
   title: 内战海报：把商业技术转成政治宣传
+  name_original: ''
+  language_original: ''
+- slug: terms/stalin-five-year-plan
+  type: terms
+  name_en: '"the Five-Year Plans and Socialist Realism"'
+  title: 五年计划、社会主义现实主义与大清洗
   name_original: ''
   language_original: ''
 - slug: terms/standard-deviation
@@ -3157,6 +3439,18 @@ index:
   title: 斯瓦黛西：买本土货作为工业政策
   name_original: ''
   language_original: ''
+- slug: terms/swedish-glass-gustavsberg
+  type: terms
+  name_en: '"Swedish glass and ceramics: Blue Lily and Graal"'
+  title: 瑞典玻璃与陶瓷：蓝色百合、Graal 与驻厂艺术家
+  name_original: ''
+  language_original: ''
+- slug: terms/swedish-industry-volvo-ericsson
+  type: terms
+  name_en: '"Swedish industrial products: Volvo, Ericsson, AGA, Electrolux"'
+  title: 瑞典工业设计：沃尔沃、爱立信、AGA 与伊莱克斯
+  name_original: ''
+  language_original: ''
 - slug: terms/swiss-constructivist-graphic
   type: terms
   name_en: '"Swiss constructivist graphics"'
@@ -3191,6 +3485,12 @@ index:
   type: terms
   name_en: '"the Monument to the Third International"'
   title: 《第三国际纪念塔》：造不出来的纪念碑
+  name_original: ''
+  language_original: ''
+- slug: terms/teague-kodak-exhibitions
+  type: terms
+  name_en: '"Teague: Kodak, exhibitions and visual drama"'
+  title: 提革：柯达、展示与「视觉戏剧」
   name_original: ''
   language_original: ''
 - slug: terms/teige-devetsil-poetism-typofoto
@@ -3287,6 +3587,108 @@ index:
   type: terms
   name_en: '"Universal Design"'
   title: 全设计
+  name_original: ''
+  language_original: ''
+- slug: terms/us-advertising-art-directors
+  type: terms
+  name_en: '"advertising: art directors, Cassandre and CCA"'
+  title: 广告：美术总监、卡桑德拉与 CCA
+  name_original: ''
+  language_original: ''
+- slug: terms/us-aviation-dc3-pan-am
+  type: terms
+  name_en: '"aviation: Pan Am, the China Clipper and the DC-3"'
+  title: 航空：泛美、中国快艇与 DC-3
+  name_original: ''
+  language_original: ''
+- slug: terms/us-beyond-new-york-retail-design
+  type: terms
+  name_en: '"design departments beyond New York"'
+  title: 纽约之外：百货公司驻厂设计部
+  name_original: ''
+  language_original: ''
+- slug: terms/us-book-design-typography
+  type: terms
+  name_en: '"books and type: Dwiggins, Benton and Metro"'
+  title: 书籍与字体：德威金斯、本顿与「地铁」
+  name_original: ''
+  language_original: ''
+- slug: terms/us-design-education-cranbrook-bauhaus
+  type: terms
+  name_en: '"design education: Carnegie, Cranbrook, the New Bauhaus"'
+  title: 设计教育：卡耐基、克兰布鲁克、新包豪斯
+  name_original: ''
+  language_original: ''
+- slug: terms/us-design-promotion-institutions
+  type: terms
+  name_en: '"promoting design: government, museums, department stores"'
+  title: 设计推广：商务部、博物馆与百货商场
+  name_original: ''
+  language_original: ''
+- slug: terms/us-dinnerware-wright-fiesta
+  type: terms
+  name_en: '"dinnerware: Wright''s American Modern and Fiesta"'
+  title: 餐具：赖特的「美国现代风格」与菲斯塔
+  name_original: ''
+  language_original: ''
+- slug: terms/us-gas-stations-trailers-streamliners
+  type: terms
+  name_en: '"filling stations, trailers and streamliners"'
+  title: 加油站、拖车与流线型火车
+  name_original: ''
+  language_original: ''
+- slug: terms/us-glass-textiles-modern
+  type: terms
+  name_en: '"glass and textiles from Steuben to Steichen''s silk"'
+  title: 玻璃与纺织品：从史都本到斯坦奇的丝绸
+  name_original: ''
+  language_original: ''
+- slug: terms/us-graphic-design-profession
+  type: terms
+  name_en: '"the graphic design profession: STA, AIGA, Beall and Rand"'
+  title: 平面设计职业：STA、AIGA、比尔与兰德
+  name_original: ''
+  language_original: ''
+- slug: terms/us-immigrant-modernists-first-wave
+  type: terms
+  name_en: '"the first wave of immigrant modernists"'
+  title: 第一波：维也纳、布达佩斯与慕尼黑的移民
+  name_original: ''
+  language_original: ''
+- slug: terms/us-industrial-research-materials
+  type: terms
+  name_en: '"industrial laboratories, synthetics and supply"'
+  title: 研发实验室、合成材料与量产供给
+  name_original: ''
+  language_original: ''
+- slug: terms/us-magazines-luce-nast
+  type: terms
+  name_en: '"magazines: Luce''s photographs and Nast''s layouts"'
+  title: 杂志：卢斯的照片与纳仕的版面
+  name_original: ''
+  language_original: ''
+- slug: terms/us-mass-market-furniture-systems
+  type: terms
+  name_en: '"mass-market furniture: steel, modules and soft edges"'
+  title: 量产家具：钢管、模块与「软边」
+  name_original: ''
+  language_original: ''
+- slug: terms/us-other-transport-modes
+  type: terms
+  name_en: '"buses, bicycles, trucks and liners"'
+  title: 公交、自行车、卡车与邮轮
+  name_original: ''
+  language_original: ''
+- slug: terms/us-profession-ford-river-rouge
+  type: terms
+  name_en: '"professionalisation and Ford''s River Rouge"'
+  title: 职业化与福特：红河工厂、A 型车
+  name_original: ''
+  language_original: ''
+- slug: terms/us-women-designers-of-color
+  type: terms
+  name_en: '"women designers and the absent designers of colour"'
+  title: 女性设计师与有色人种的缺席
   name_original: ''
   language_original: ''
 - slug: terms/use-process-analysis
@@ -3395,6 +3797,12 @@ index:
   type: terms
   name_en: '"Vkhutemas"'
   title: 莫斯科高等艺术暨技术学院：把画家送进车间
+  name_original: ''
+  language_original: ''
+- slug: terms/volksempfaenger-nazi-furniture
+  type: terms
+  name_en: '"the people''s receiver and Nazi furniture"'
+  title: 国民收音机与纳粹家具路线
   name_original: ''
   language_original: ''
 - slug: terms/wabi-sabi

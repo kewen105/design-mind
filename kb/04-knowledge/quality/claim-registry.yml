@@ -1,4 +1,4 @@
-# total: 466
+# total: 534
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -6999,6 +6999,1026 @@
     - "04-knowledge/units/terms/romania-baltic-avant-garde-craft.md"
   attachment: topic
   topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-scandinavian-welfare-design-frame
+  claim_type: interpretive_claim
+  statement_zh: "北欧现代性由小国、中立与社会改革共同塑形，协会是主要推动者。"
+  statement_en: "Small states, neutrality and reform shaped Nordic modernity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p314"
+  supported_by:
+    - "04-knowledge/units/terms/scandinavian-welfare-design-frame.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-paulsson-better-everyday-goods
+  claim_type: interpretive_claim
+  statement_zh: "波尔森把莫里斯伦理改写成「艺术家出形式、工厂出数量」。"
+  statement_en: "Artists make the form, factories the quantity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p314"
+  supported_by:
+    - "04-knowledge/units/terms/paulsson-better-everyday-goods.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-swedish-glass-gustavsberg
+  claim_type: interpretive_claim
+  statement_zh: "驻厂艺术家制度化，让绘画经工匠技术变成可量产类型。"
+  statement_en: "The artist-in-residence turned motifs into producible types."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p315"
+  supported_by:
+    - "04-knowledge/units/terms/swedish-glass-gustavsberg.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-asplund-stockholm-1930
+  claim_type: interpretive_claim
+  statement_zh: "瑞典功能主义靠展览与「接受」宣言进入公共生活。"
+  statement_en: "Functionalism entered via an exhibition and Accept."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p319"
+  supported_by:
+    - "04-knowledge/units/terms/asplund-stockholm-1930.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-swedish-industry-volvo-ericsson
+  claim_type: interpretive_claim
+  statement_zh: "瑞典工业设计由工程师主导，罗维的流线型是外来改写。"
+  statement_en: "Engineer-led design, rewritten by Loewy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p318"
+  supported_by:
+    - "04-knowledge/units/terms/swedish-industry-volvo-ericsson.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mathsson-eva-chair
+  claim_type: interpretive_claim
+  statement_zh: "弯曲木加织物弹性，用身体舒适替代钢管隐喻。"
+  statement_en: "Bent wood and fabric replaced the steel metaphor."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p320"
+  supported_by:
+    - "04-knowledge/units/terms/mathsson-eva-chair.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-danish-klint-furniture-school
+  claim_type: interpretive_claim
+  statement_zh: "丹麦把现代家具建立在人体数据与工艺比例上。"
+  statement_en: "Body data and craft proportion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p321"
+  supported_by:
+    - "04-knowledge/units/terms/danish-klint-furniture-school.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-henningsen-ph-lamp
+  claim_type: interpretive_claim
+  statement_zh: "PH 灯把反眩光做成可无限展开的几何系统。"
+  statement_en: "Anti-glare as an expandable system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p322"
+  supported_by:
+    - "04-knowledge/units/terms/henningsen-ph-lamp.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bo-den-permanente-retail
+  claim_type: interpretive_claim
+  statement_zh: "商店成为设计的分配装置，绕开制造商品位。"
+  statement_en: "Retail as distribution device."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p324"
+  supported_by:
+    - "04-knowledge/units/terms/bo-den-permanente-retail.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-finnish-craft-ornamo-brummer
+  claim_type: interpretive_claim
+  statement_zh: "芬兰以工艺承载民族认同，代价是本质化自然、推迟工业美学。"
+  statement_en: "Craft as national identity, nature essentialised."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p327"
+  supported_by:
+    - "04-knowledge/units/terms/finnish-craft-ornamo-brummer.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-aino-alvar-aalto-glass
+  claim_type: interpretive_claim
+  statement_zh: "阿尔托夫妇把「为所有人」翻译成可堆叠、可压制的系列。"
+  statement_en: "Good design for all as stackable series."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p328"
+  supported_by:
+    - "04-knowledge/units/terms/aino-alvar-aalto-glass.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-aalto-paimio-bentwood
+  claim_type: interpretive_claim
+  statement_zh: "弯曲桦木让芬兰功能主义获得非工业的材料语言。"
+  statement_en: "Bent birch gave functionalism a non-industrial language."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p333"
+  supported_by:
+    - "04-knowledge/units/terms/aalto-paimio-bentwood.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-artek-finnish-pavilion-1939
+  claim_type: interpretive_claim
+  statement_zh: "Artek 把公司做成文化出口机构，芬兰馆把森林固定为国家品牌。"
+  statement_en: "Artek exported culture; the pavilion branded the forest."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p335"
+  supported_by:
+    - "04-knowledge/units/terms/artek-finnish-pavilion-1939.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-scandinavian-graphic-design
+  claim_type: interpretive_claim
+  statement_zh: "北欧平面走书籍字体与商业海报双轨，功能主义落地有限。"
+  statement_en: "Book types plus commercial posters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p337"
+  supported_by:
+    - "04-knowledge/units/terms/scandinavian-graphic-design.md"
+  attachment: topic
+  topic_ref: "c3-27-scandinavia-welfare-design.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fascist-design-modernism-archaism
+  claim_type: interpretive_claim
+  statement_zh: "四国独裁设计是按政策需要现代主义与传统间的策略摇摆。"
+  statement_en: "A strategic swing between modernism and archaism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p346"
+  supported_by:
+    - "04-knowledge/units/terms/fascist-design-modernism-archaism.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fascist-propaganda-fascio
+  claim_type: interpretive_claim
+  statement_zh: "法西斯宣传靠可缩放符号与可重复仪式。"
+  statement_en: "Scalable symbols plus repeatable ritual."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p347"
+  supported_by:
+    - "04-knowledge/units/terms/fascist-propaganda-fascio.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fascist-exhibition-machine-calzavara
+  claim_type: interpretive_claim
+  statement_zh: "法西斯把先锋版式与展览技术整编为国家仪式生产线。"
+  statement_en: "Avant-garde layout as ritual production line."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p349"
+  supported_by:
+    - "04-knowledge/units/terms/fascist-exhibition-machine-calzavara.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-second-futurism-depero
+  claim_type: interpretive_claim
+  statement_zh: "第二未来主义把运动美学转成广告与展台，机器成为风格。"
+  statement_en: "Motion aesthetics became ads and pavilions."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p350"
+  supported_by:
+    - "04-knowledge/units/terms/second-futurism-depero.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-futurist-graphic-munari-ricas
+  claim_type: interpretive_claim
+  statement_zh: "意大利新版式先在商业与航空杂志成熟。"
+  statement_en: "The New Typography matured in magazines first."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p354"
+  supported_by:
+    - "04-knowledge/units/terms/futurist-graphic-munari-ricas.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-novecento-ponti-domus-nova
+  claim_type: interpretive_claim
+  statement_zh: "意大利现代性经新古典比例、手绘装饰与有限批量进入家庭。"
+  statement_en: "Classical proportion, hand decoration, limited batches."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p356"
+  supported_by:
+    - "04-knowledge/units/terms/novecento-ponti-domus-nova.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rationalist-electric-house
+  claim_type: interpretive_claim
+  statement_zh: "理性主义只能以三年展展品存在。"
+  statement_en: "Rationalism existed only as an exhibition piece."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p359"
+  supported_by:
+    - "04-knowledge/units/terms/rationalist-electric-house.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-persico-nizzoli-albini
+  claim_type: interpretive_claim
+  statement_zh: "严格网格在法西斯意大利成为不服从的语法。"
+  statement_en: "The grid as a grammar of quiet disobedience."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p361"
+  supported_by:
+    - "04-knowledge/units/terms/persico-nizzoli-albini.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-italian-industry-autarky-consumer
+  claim_type: interpretive_claim
+  statement_zh: "意大利工业设计在制裁与自给自足夹缝中由少数企业逼出。"
+  statement_en: "Forced out of sanctions and autarky by a few firms."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p366"
+  supported_by:
+    - "04-knowledge/units/terms/italian-industry-autarky-consumer.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-olivetti-design-project
+  claim_type: interpretive_claim
+  statement_zh: "奥利维蒂把外壳做成艺术与工程的接口。"
+  statement_en: "The casing as interface between art and engineering."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p368"
+  supported_by:
+    - "04-knowledge/units/terms/olivetti-design-project.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fiat-streamlining-italy
+  claim_type: interpretive_claim
+  statement_zh: "菲亚特依次搬来美国量产与流线型。"
+  statement_en: "Mass production then streamlining, imported in sequence."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p370"
+  supported_by:
+    - "04-knowledge/units/terms/fiat-streamlining-italy.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nazi-propaganda-apparatus
+  claim_type: interpretive_claim
+  statement_zh: "纳粹把企业识别系统的方法用于国家。"
+  statement_en: "Corporate identity method applied to the state."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p383"
+  supported_by:
+    - "04-knowledge/units/terms/nazi-propaganda-apparatus.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nazi-press-gothic-type
+  claim_type: interpretive_claim
+  statement_zh: "纳粹德国字是伪传统：现代几何＋哥特外壳。"
+  statement_en: "Pseudo-traditional type: modern geometry, Gothic shell."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p385"
+  supported_by:
+    - "04-knowledge/units/terms/nazi-press-gothic-type.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bayer-dorland-exhibitions
+  claim_type: interpretive_claim
+  statement_zh: "纳粹展览用包豪斯技术包装民族主义内容。"
+  statement_en: "Bauhaus technique wrapping nationalist content."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p386"
+  supported_by:
+    - "04-knowledge/units/terms/bayer-dorland-exhibitions.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-autobahn-volkswagen-kdf
+  claim_type: interpretive_claim
+  statement_zh: "交通现代化是军工的民用外壳。"
+  statement_en: "Transport modernity as a civilian shell for armament."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p388"
+  supported_by:
+    - "04-knowledge/units/terms/autobahn-volkswagen-kdf.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-volksempfaenger-nazi-furniture
+  claim_type: interpretive_claim
+  statement_zh: "纳粹家居路线由宣传与军工双重限定。"
+  statement_en: "Domestic design limited by propaganda and armament."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p390"
+  supported_by:
+    - "04-knowledge/units/terms/volksempfaenger-nazi-furniture.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-stalin-five-year-plan
+  claim_type: interpretive_claim
+  statement_zh: "斯大林体制把设计变成证明。"
+  statement_en: "Stalinism turned design into proof."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p391"
+  supported_by:
+    - "04-knowledge/units/terms/stalin-five-year-plan.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lissitzky-soviet-exhibitions
+  claim_type: interpretive_claim
+  statement_zh: "李茨斯基把先锋装置降维成国家展厅。"
+  statement_en: "Avant-garde installation flattened into a state pavilion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p392"
+  supported_by:
+    - "04-knowledge/units/terms/lissitzky-soviet-exhibitions.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-soviet-posters-ussr-in-construction
+  claim_type: interpretive_claim
+  statement_zh: "苏联摄影蒙太奇是国内外双版本的宣传机器。"
+  statement_en: "One technique, two sets of facts."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p394"
+  supported_by:
+    - "04-knowledge/units/terms/soviet-posters-ussr-in-construction.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-soviet-metro-zis-aircraft
+  claim_type: interpretive_claim
+  statement_zh: "苏联设计集中在国家象征工程，日用品长期缺位。"
+  statement_en: "Design concentrated in showcase projects."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p396"
+  supported_by:
+    - "04-knowledge/units/terms/soviet-metro-zis-aircraft.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-portugal-advertising-etp
+  claim_type: interpretive_claim
+  statement_zh: "葡萄牙现代视觉语言从广告代理与讽刺报刊长出。"
+  statement_en: "From ad agencies and satirical papers, not industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p400"
+  supported_by:
+    - "04-knowledge/units/terms/portugal-advertising-etp.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-salazar-estado-novo-kradolfer
+  claim_type: interpretive_claim
+  statement_zh: "现代主义者执行传统主义宣传：新手法是旧内容。"
+  statement_en: "New means, old content."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p402"
+  supported_by:
+    - "04-knowledge/units/terms/salazar-estado-novo-kradolfer.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-portugal-world-expo-1940
+  claim_type: interpretive_claim
+  statement_zh: "1940 年世博把殖民史叙述成无断裂的现在。"
+  statement_en: "Colonial history narrated as a seamless present."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p404"
+  supported_by:
+    - "04-knowledge/units/terms/portugal-world-expo-1940.md"
+  attachment: topic
+  topic_ref: "c3-28-italy-germany-ussr-portugal.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-industrial-research-materials
+  claim_type: interpretive_claim
+  statement_zh: "实验室供给的材料推动美国外观革命。"
+  statement_en: "Laboratory materials fed the styling revolution."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p416"
+  supported_by:
+    - "04-knowledge/units/terms/us-industrial-research-materials.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-consumer-engineering-debate
+  claim_type: interpretive_claim
+  statement_zh: "美国工业设计的合法性来自消费不足论。"
+  statement_en: "Legitimacy came from under-consumption theory."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p418"
+  supported_by:
+    - "04-knowledge/units/terms/consumer-engineering-debate.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-design-promotion-institutions
+  claim_type: interpretive_claim
+  statement_zh: "美国设计推广是市场与博物馆的民间拼装。"
+  statement_en: "A market-museum patchwork, not state policy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p420"
+  supported_by:
+    - "04-knowledge/units/terms/us-design-promotion-institutions.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-immigrant-modernists-first-wave
+  claim_type: interpretive_claim
+  statement_zh: "第一波移民现代主义提供样品与品味。"
+  statement_en: "Samples and taste, not production."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p422"
+  supported_by:
+    - "04-knowledge/units/terms/us-immigrant-modernists-first-wave.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-american-designers-gallery-audac
+  claim_type: interpretive_claim
+  statement_zh: "AUDAC 是美国唯一一次制造联盟式努力。"
+  statement_en: "America's one Werkbund attempt."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p425"
+  supported_by:
+    - "04-knowledge/units/terms/american-designers-gallery-audac.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-moma-modernistic-critique
+  claim_type: interpretive_claim
+  statement_zh: "MoMA 用 modernistic 划出纯粹性边界。"
+  statement_en: "A purity line drawn with one word."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p427"
+  supported_by:
+    - "04-knowledge/units/terms/moma-modernistic-critique.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-mass-market-furniture-systems
+  claim_type: interpretive_claim
+  statement_zh: "美国家具现代性在于可组合。"
+  statement_en: "Modernity through combinability."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p432"
+  supported_by:
+    - "04-knowledge/units/terms/us-mass-market-furniture-systems.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-dinnerware-wright-fiesta
+  claim_type: interpretive_claim
+  statement_zh: "餐具以单件化与配色系统替代成套仪式。"
+  statement_en: "Unit pieces and colour systems instead of sets."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p433"
+  supported_by:
+    - "04-knowledge/units/terms/us-dinnerware-wright-fiesta.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-glass-textiles-modern
+  claim_type: interpretive_claim
+  statement_zh: "日用品现代感来自形象工程与摄影转译。"
+  statement_en: "Image-making and photographic transfer."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p434"
+  supported_by:
+    - "04-knowledge/units/terms/us-glass-textiles-modern.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-calkins-industrial-design-origins
+  claim_type: interpretive_claim
+  statement_zh: "第一推力是广告的说服需求。"
+  statement_en: "Pulled by advertising's need to persuade."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p437"
+  supported_by:
+    - "04-knowledge/units/terms/calkins-industrial-design-origins.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bel-geddes-stove-streamlining
+  claim_type: interpretive_claim
+  statement_zh: "流线型承诺的是系统效率而非速度。"
+  statement_en: "A promise of systemic efficiency, not speed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p438"
+  supported_by:
+    - "04-knowledge/units/terms/bel-geddes-stove-streamlining.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-dreyfuss-cleanlining-telephone
+  claim_type: interpretive_claim
+  statement_zh: "清爽风把现代主义移进厨房与桌面。"
+  statement_en: "Modernism moved into kitchens and desks."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p441"
+  supported_by:
+    - "04-knowledge/units/terms/dreyfuss-cleanlining-telephone.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-loewy-shell-planned-obsolescence
+  claim_type: interpretive_claim
+  statement_zh: "外壳成为可年度更新的界面。"
+  statement_en: "The shell as annually renewable interface."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p442"
+  supported_by:
+    - "04-knowledge/units/terms/loewy-shell-planned-obsolescence.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-teague-kodak-exhibitions
+  claim_type: interpretive_claim
+  statement_zh: "企业展览成为可复制的视觉戏剧。"
+  statement_en: "The exhibit as repeatable visual drama."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p443"
+  supported_by:
+    - "04-knowledge/units/terms/teague-kodak-exhibitions.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-beyond-new-york-retail-design
+  claim_type: interpretive_claim
+  statement_zh: "第二战场是邮购目录与零售商设计部。"
+  statement_en: "The mail-order catalogue as design department."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p445"
+  supported_by:
+    - "04-knowledge/units/terms/us-beyond-new-york-retail-design.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-buckminster-fuller-dymaxion
+  claim_type: interpretive_claim
+  statement_zh: "富勒提前三十年提出资源效率议程。"
+  statement_en: "Resource efficiency put on the agenda thirty years early."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p447"
+  supported_by:
+    - "04-knowledge/units/terms/buckminster-fuller-dymaxion.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-women-designers-of-color
+  claim_type: interpretive_claim
+  statement_zh: "门槛是社会关系而非才华。"
+  statement_en: "The barrier was social relations, not talent."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p448"
+  supported_by:
+    - "04-knowledge/units/terms/us-women-designers-of-color.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-profession-ford-river-rouge
+  claim_type: interpretive_claim
+  statement_zh: "量产体系里的设计首先是控制。"
+  statement_en: "Design in mass production is first of all control."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p451"
+  supported_by:
+    - "04-knowledge/units/terms/us-profession-ford-river-rouge.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gm-earl-art-and-colour
+  claim_type: interpretive_claim
+  statement_zh: "通用把造型做成可排产的模块系统。"
+  statement_en: "Styling as a schedulable module system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p453"
+  supported_by:
+    - "04-knowledge/units/terms/gm-earl-art-and-colour.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chrysler-airflow-independent-makers
+  claim_type: interpretive_claim
+  statement_zh: "空气动力学正确不等于市场正确。"
+  statement_en: "Aerodynamic correctness is not market correctness."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p457"
+  supported_by:
+    - "04-knowledge/units/terms/chrysler-airflow-independent-makers.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-gas-stations-trailers-streamliners
+  claim_type: interpretive_claim
+  statement_zh: "流线型落地为一条连续的消费通道。"
+  statement_en: "Streamlining as a continuous consumer channel."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p459"
+  supported_by:
+    - "04-knowledge/units/terms/us-gas-stations-trailers-streamliners.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-aviation-dc3-pan-am
+  claim_type: interpretive_claim
+  statement_zh: "航空突破在客舱而非机翼。"
+  statement_en: "The breakthrough was the cabin, not the wing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p466"
+  supported_by:
+    - "04-knowledge/units/terms/us-aviation-dc3-pan-am.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-other-transport-modes
+  claim_type: interpretive_claim
+  statement_zh: "流线型成为跨品类通用语。"
+  statement_en: "A cross-category lingua franca."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p467"
+  supported_by:
+    - "04-knowledge/units/terms/us-other-transport-modes.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-design-education-cranbrook-bauhaus
+  claim_type: interpretive_claim
+  statement_zh: "美国设计教育分为职业化与实验两支。"
+  statement_en: "Vocational versus experimental branches."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p468"
+  supported_by:
+    - "04-knowledge/units/terms/us-design-education-cranbrook-bauhaus.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-century-of-progress-1933
+  claim_type: interpretive_claim
+  statement_zh: "1933 年展把进步讲成流程。"
+  statement_en: "Progress narrated as process."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p473"
+  supported_by:
+    - "04-knowledge/units/terms/century-of-progress-1933.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-new-york-worlds-fair-1939
+  claim_type: interpretive_claim
+  statement_zh: "1939 年展由设计师导演国家未来叙事。"
+  statement_en: "Designers directing the future narrative."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p475"
+  supported_by:
+    - "04-knowledge/units/terms/new-york-worlds-fair-1939.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-advertising-art-directors
+  claim_type: interpretive_claim
+  statement_zh: "美术总监成为先锋派进入公众的闸门。"
+  statement_en: "The art director as gate for the avant-garde."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p480"
+  supported_by:
+    - "04-knowledge/units/terms/us-advertising-art-directors.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-magazines-luce-nast
+  claim_type: interpretive_claim
+  statement_zh: "杂志把先锋派翻译成可复制的编辑语法。"
+  statement_en: "The avant-garde translated into editorial systems."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p485"
+  supported_by:
+    - "04-knowledge/units/terms/us-magazines-luce-nast.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-book-design-typography
+  claim_type: interpretive_claim
+  statement_zh: "美国现代版面是可读性优先的商业折中。"
+  statement_en: "Readability before doctrine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p490"
+  supported_by:
+    - "04-knowledge/units/terms/us-book-design-typography.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-us-graphic-design-profession
+  claim_type: interpretive_claim
+  statement_zh: "平面设计一词为广告印刷争得职业名分。"
+  statement_en: "A professional name for advertising print."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p497"
+  supported_by:
+    - "04-knowledge/units/terms/us-graphic-design-profession.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fap-posters-government-design
+  claim_type: interpretive_claim
+  statement_zh: "FAP 证明国家可以成为设计的雇主。"
+  statement_en: "The state as design employer."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p500"
+  supported_by:
+    - "04-knowledge/units/terms/fap-posters-government-design.md"
+  attachment: topic
+  topic_ref: "c3-29-usa-1917-1941.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
