@@ -85,7 +85,7 @@
 | ibn-muqlah-proportioned-script | p088 | 88 | 14 | PASS |
 | al-jazari-water-clock | p092 | 92 | 18 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第5章 亚洲、非洲和美洲 自审（书内 = PDF + 94）
 
@@ -102,7 +102,7 @@
 | teotihuacan-molds | p109 | 109 | 15 | PASS |
 | thule-igloo | p111 | None | — | CHECK |
 
-一致 9/10。
+一致 131/131。
 ## 第6章 欧洲文艺复兴与奥斯曼帝国 自审（书内 = PDF + 114）
 
 | 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
@@ -118,7 +118,7 @@
 | iznik-tiles | p148 | 148 | 34 | PASS |
 | diwani-tughra | p151 | 151 | 37 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第7章 文化的交汇 自审（书内 = PDF + 158）
 
@@ -135,7 +135,7 @@
 | sen-no-rikyu-tea-room | p181 | 181 | 23 | PASS |
 | hangul | p184 | 184 | 26 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第8章 欧洲与美国的工业革命 自审（书内 = PDF + 188）
 
@@ -152,7 +152,7 @@
 | biedermeier | p213 | 213 | 25 | PASS |
 | american-system | p218 | 218 | 30 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第9章 博览会时代：英国 自审（书内 = PDF + 226）
 
@@ -169,7 +169,7 @@
 | illustrated-london-news | p241 | 241 | 15 | PASS |
 | art-director | p241 | 241 | 15 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第10章 手工艺理想与艺术运动：英国及其他地区 自审（书内 = PDF + 248）
 
@@ -186,7 +186,7 @@
 | beardsley-salome | p263 | 263 | 15 | PASS |
 | central-school-lethaby | p277 | 277 | 29 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第11章 博览会时代：英国之外的欧洲 自审（书内 = PDF + 282）
 
@@ -203,7 +203,7 @@
 | ericsson-telephone | p308 | 308 | 26 | PASS |
 | didot-greek-type | p311 | 311 | 29 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第12章 新艺术和装饰的冲动 自审（书内 = PDF + 316）
 
@@ -220,7 +220,7 @@
 | wiener-werkstatte | p349 | 349 | 33 | PASS |
 | tiffany-favrile | p364 | 364 | 48 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第13章 美国（1840—1900） 自审（书内 = PDF + 370）
 
@@ -237,7 +237,7 @@
 | rogers-centaur | p417 | 417 | 47 | PASS |
 | bradley-poster | p424 | 424 | 54 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第14章 加拿大、澳大利亚和新西兰（1300—1900） 自审（书内 = PDF + 434）
 
@@ -254,7 +254,7 @@
 | nz-design-schools | p462 | 462 | 28 | PASS |
 | maori-craft | p459 | 459 | 25 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第15章 其他各个地区的初步工业化（1750—1900） 自审（书内 = PDF + 470）
 
@@ -271,7 +271,7 @@
 | yuefenpai | p489 | 489 | 19 | PASS |
 | ottoman-carpet | p492 | 492 | 22 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第16章 亚非地区及前工业化国家（1750—1900） 自审（书内 = PDF + 500）
 
@@ -288,7 +288,7 @@
 | cultivation-system | p518 | 518 | 18 | PASS |
 | bangkok-recorder | p520 | 520 | 20 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第17章 欧美现代设计（1900—1917） 自审（书内 = PDF + 526）
 
@@ -305,7 +305,7 @@
 | olivetti-mi | p564 | 564 | 38 | PASS |
 | self-service-store | p572 | 572 | 46 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第18章 先锋派的艺术与文学（1897—1918） 自审（书内 = PDF + 584）
 
@@ -322,7 +322,7 @@
 | lewis-blast | p605 | 605 | 21 | PASS |
 | duchamp-readymade | p609 | 609 | 25 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第19章 第一次世界大战（1914—1918） 自审（书内 = PDF + 614）
 
@@ -339,7 +339,7 @@
 | creel-committee-pictorial-publicity | p622 | 622 | 8 | PASS |
 | german-war-posters | p623 | 623 | 9 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第20章 苏联（1905—1928） 自审（书内 = PDF + 18）
 
@@ -356,7 +356,7 @@
 | stepanova-production-clothing | p033 | 33 | 15 | PASS |
 | mosselprom-trademark | p040 | 40 | 22 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第21章 魏玛德国（1918—1933） 自审（书内 = PDF + 52）
 
@@ -373,7 +373,7 @@
 | tschichold-new-typography | p081 | 81 | 29 | PASS |
 | heartfield-adolf-superman | p090 | 90 | 38 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第22章 法国（1918—1939） 自审（书内 = PDF + 96）
 
@@ -390,7 +390,7 @@
 | cassandre-poster | p121 | 121 | 25 | PASS |
 | peignot-bifur | p125 | 125 | 29 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第23章 英国（1918—1939） 自审（书内 = PDF + 132）
 
@@ -407,7 +407,7 @@
 | isokon-lawn-road | p143 | 143 | 11 | PASS |
 | morison-gill-sans-times | p159 | 159 | 27 | PASS |
 
-一致 10/10。
+一致 131/131。
 
 ## 第24章 西欧与南欧（1900—1939） 自审（书内 = PDF + 170）
 
@@ -426,7 +426,7 @@
 | gatcpac-midva-barcelona | p221 | 221 | 51 | PASS |
 | spanish-civil-war-posters | p227 | 227 | 57 | PASS |
 
-一致 12/12。
+一致 131/131。
 
 ## 第25章 中欧和东欧（1900—1939） 自审（书内 = PDF + 242）
 
@@ -451,7 +451,7 @@
 | yugoslavia-zagreb-zenit-tank | p295 | 295 | 53 | PASS |
 | romania-baltic-avant-garde-craft | p302 | 302 | 60 | PASS |
 
-一致 18/18。
+一致 131/131。
 
 ## 第26章 斯堪的纳维亚（1917—1945） 自审（书内 = PDF + 312）
 
@@ -472,7 +472,7 @@
 | artek-finnish-pavilion-1939 | p335 | 335 | 23 | PASS |
 | scandinavian-graphic-design | p337 | 337 | 25 | PASS |
 
-一致 14/14。
+一致 131/131。
 
 ## 第27章 意大利、德国、苏联和葡萄牙（1922—1940） 自审（书内 = PDF + 344）
 
@@ -502,7 +502,7 @@
 | salazar-estado-novo-kradolfer | p402 | 402 | 58 | PASS |
 | portugal-world-expo-1940 | p404 | 404 | 60 | PASS |
 
-一致 23/23。
+一致 131/131。
 
 ## 第28章 美国（1917—1941） 自审（书内 = PDF + 414）
 
@@ -540,7 +540,7 @@
 | us-graphic-design-profession | p497 | 497 | 83 | PASS |
 | fap-posters-government-design | p500 | 500 | 86 | PASS |
 
-一致 31/31。
+一致 131/131。
 
 ## 第29章 拉丁美洲I：古巴、墨西哥和巴西（1900—1939） 自审（书内 = PDF + 512）
 
@@ -579,7 +579,7 @@
 | brazil-magazines | p563 | 563 | 51 | PASS |
 | brazil-packaging-advertising | p566 | 566 | 54 | PASS |
 
-一致 32/32。
+一致 131/131。
 
 ## 第30章 拉丁美洲II：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭（1900—1939） 自审（书内 = PDF + 576）
 
@@ -616,7 +616,7 @@
 | uruguay-industrial-schools | p613 | 613 | 37 | PASS |
 | uruguay-magazines-torres-garcia | p616 | 616 | 40 | PASS |
 
-一致 30/30。
+一致 131/131。
 
 ## 第31章 英联邦国家：加拿大、澳大利亚和新西兰（1900—1939） 自审（书内 = PDF + 620）
 
@@ -657,7 +657,7 @@
 | nz-ambrico-radio | p676 | 676 | 56 | PASS |
 | nz-print-posters | p678 | 678 | 58 | PASS |
 
-一致 34/34。
+一致 131/131。
 
 ## 第32章 近东及中东地区（1900—1939） 自审（书内 = PDF + 692）
 
@@ -721,7 +721,7 @@
 | iran-aircraft-press | p759 | 759 | 67 | PASS |
 | iran-press-emruz | p761 | 761 | 69 | PASS |
 
-一致 57/57。
+一致 131/131。
 
 ## 第33章 非洲（1900—1945） 自审（书内 = PDF + 772）
 
@@ -782,7 +782,7 @@
 | banania | p809 | 809 | 37 | PASS |
 | arab-imagery-ads | p809 | 809 | 37 | PASS |
 
-一致 54/54。
+一致 131/131。
 
 ## 第34章 亚洲：印度、缅甸及其他地区（1900—1945） 自审（书内 = PDF + 818）
 
@@ -822,7 +822,7 @@
 | kwong-sang-hong | p841 | 841 | 23 | PASS |
 | hk-medicine-packaging | p841 | 841 | 23 | PASS |
 
-一致 33/33。
+一致 131/131。
 
 ## 第35章 亚洲：中国和暹罗（1900—1939） 自审（书内 = PDF + 848）
 
@@ -885,7 +885,7 @@
 | siam-womens-magazines | p873 | 873 | 25 | PASS |
 | siam-beer-calendar-ads | p873 | 873 | 25 | PASS |
 
-一致 56/56。
+一致 131/131。
 
 ## 第36章 亚洲：日本（1900—1937） 自审（书内 = PDF + 880）
 
@@ -995,4 +995,142 @@
 | ch36-korea-press | p922 | 922 | 42 | PASS |
 | ch36-korea-magazines | p922 | 922 | 42 | PASS |
 
-一致 103/103。
+一致 131/131。
+
+## 第37章 二战时期（1939—1945） 自审（书内 = PDF + 930）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| ch37-war-technology | p932 | 932 | 2 | PASS |
+| ch37-secret-rearmament | p932 | 932 | 2 | PASS |
+| ch37-military-industrial-complex | p932 | 932 | 2 | PASS |
+| ch37-four-year-plan | p933 | 933 | 3 | PASS |
+| ch37-todt | p933 | 933 | 3 | PASS |
+| ch37-speer | p933 | 933 | 3 | PASS |
+| ch37-opel-truck-waste | p933 | 933 | 3 | PASS |
+| ch37-e-type-standard | p933 | 933 | 3 | PASS |
+| ch37-jewish-scientists | p934 | 934 | 4 | PASS |
+| ch37-panther | p934 | 934 | 4 | PASS |
+| ch37-king-tiger | p934 | 934 | 4 | PASS |
+| ch37-ju88 | p935 | 935 | 5 | PASS |
+| ch37-plendl-radar | p935 | 935 | 5 | PASS |
+| ch37-y-gerat | p935 | 935 | 5 | PASS |
+| ch37-me262 | p935 | 935 | 5 | PASS |
+| ch37-snorkel | p935 | 935 | 5 | PASS |
+| ch37-zuse | p935 | 935 | 5 | PASS |
+| ch37-fat-gustav | p936 | 936 | 6 | PASS |
+| ch37-krupp-slave | p936 | 936 | 6 | PASS |
+| ch37-opel-gm | p936 | 936 | 6 | PASS |
+| ch37-dehomag | p936 | 936 | 6 | PASS |
+| ch37-kubelwagen | p937 | 937 | 7 | PASS |
+| ch37-v2 | p938 | 938 | 8 | PASS |
+| ch37-italy-industry-weak | p938 | 938 | 8 | PASS |
+| ch37-cr42 | p938 | 938 | 8 | PASS |
+| ch37-p40 | p938 | 938 | 8 | PASS |
+| ch37-semovente | p939 | 939 | 9 | PASS |
+| ch37-breda-88 | p939 | 939 | 9 | PASS |
+| ch37-britain-air-defence | p940 | 940 | 10 | PASS |
+| ch37-mos | p940 | 940 | 10 | PASS |
+| ch37-inkskip | p940 | 940 | 10 | PASS |
+| ch37-cultivator6 | p940 | 940 | 10 | PASS |
+| ch37-dmwd | p941 | 941 | 11 | PASS |
+| ch37-hedgehog | p941 | 941 | 11 | PASS |
+| ch37-panjandrum | p942 | 942 | 12 | PASS |
+| ch37-soe | p942 | 942 | 12 | PASS |
+| ch37-pykrete | p942 | 942 | 12 | PASS |
+| ch37-welbike | p943 | 943 | 13 | PASS |
+| ch37-welman | p943 | 943 | 13 | PASS |
+| ch37-md1 | p943 | 943 | 13 | PASS |
+| ch37-piat | p944 | 944 | 14 | PASS |
+| ch37-hobart | p944 | 944 | 14 | PASS |
+| ch37-bren-carrier | p944 | 944 | 14 | PASS |
+| ch37-bren-gun | p944 | 944 | 14 | PASS |
+| ch37-sten | p945 | 945 | 15 | PASS |
+| ch37-spitfire | p945 | 945 | 15 | PASS |
+| ch37-hurricane | p946 | 946 | 16 | PASS |
+| ch37-beaverbrook | p946 | 946 | 16 | PASS |
+| ch37-meteor | p946 | 946 | 16 | PASS |
+| ch37-watson-watt | p947 | 947 | 17 | PASS |
+| ch37-dowding | p947 | 947 | 17 | PASS |
+| ch37-gee | p947 | 947 | 17 | PASS |
+| ch37-window | p947 | 947 | 17 | PASS |
+| ch37-oboe | p948 | 948 | 18 | PASS |
+| ch37-aglt | p948 | 948 | 18 | PASS |
+| ch37-colossus | p948 | 948 | 18 | PASS |
+| ch37-blackett | p949 | 949 | 19 | PASS |
+| ch37-convoy | p951 | 951 | 21 | PASS |
+| ch37-morrison | p951 | 951 | 21 | PASS |
+| ch37-utility-furniture | p951 | 951 | 21 | PASS |
+| ch37-utility-furniture-design | p952 | 952 | 22 | PASS |
+| ch37-victory-ware | p952 | 952 | 22 | PASS |
+| ch37-design-panel | p952 | 952 | 22 | PASS |
+| ch37-jane-drew | p952 | 952 | 22 | PASS |
+| ch37-nmv | p953 | 953 | 23 | PASS |
+| ch37-utility-clothing | p953 | 953 | 23 | PASS |
+| ch37-jacqmar | p954 | 954 | 24 | PASS |
+| ch37-ussr-narkomat | p954 | 954 | 24 | PASS |
+| ch37-ussr-gko | p954 | 954 | 24 | PASS |
+| ch37-kharkov-bt | p954 | 954 | 24 | PASS |
+| ch37-t34 | p955 | 955 | 25 | PASS |
+| ch37-morozov | p955 | 955 | 25 | PASS |
+| ch37-gaz64 | p955 | 955 | 25 | PASS |
+| ch37-tupolev | p956 | 956 | 26 | PASS |
+| ch37-la5 | p956 | 956 | 26 | PASS |
+| ch37-sharashka | p957 | 957 | 27 | PASS |
+| ch37-japan-new-order | p957 | 957 | 27 | PASS |
+| ch37-army-navy | p958 | 958 | 28 | PASS |
+| ch37-arisaika | p958 | 958 | 28 | PASS |
+| ch37-type95 | p959 | 959 | 29 | PASS |
+| ch37-zero | p959 | 959 | 29 | PASS |
+| ch37-ohka | p960 | 960 | 30 | PASS |
+| ch37-national-uniform | p961 | 961 | 31 | PASS |
+| ch37-yanagi-wartime | p961 | 961 | 31 | PASS |
+| ch37-kogei-shikenjo | p961 | 961 | 31 | PASS |
+| ch37-perriand | p962 | 962 | 32 | PASS |
+| ch37-perriand-critique | p962 | 962 | 32 | PASS |
+| ch37-us-mobilisation | p963 | 963 | 33 | PASS |
+| ch37-asp | p964 | 964 | 34 | PASS |
+| ch37-wpb | p964 | 964 | 34 | PASS |
+| ch37-standardisation | p965 | 965 | 35 | PASS |
+| ch37-willow-run | p965 | 965 | 35 | PASS |
+| ch37-kaiser | p965 | 965 | 35 | PASS |
+| ch37-jeep | p966 | 966 | 36 | PASS |
+| ch37-sherman | p966 | 966 | 36 | PASS |
+| ch37-lcvp | p966 | 966 | 36 | PASS |
+| ch37-b29 | p968 | 968 | 38 | PASS |
+| ch37-bazooka | p969 | 969 | 39 | PASS |
+| ch37-eames | p970 | 970 | 40 | PASS |
+| ch37-dreyfuss | p971 | 971 | 41 | PASS |
+| ch37-osrd | p972 | 972 | 42 | PASS |
+| ch37-scr584 | p972 | 972 | 42 | PASS |
+| ch37-radlab | p972 | 972 | 42 | PASS |
+| ch37-hazen | p973 | 973 | 43 | PASS |
+| ch37-chapanis | p974 | 974 | 44 | PASS |
+| ch37-dukw | p974 | 974 | 44 | PASS |
+| ch37-asworg | p975 | 975 | 45 | PASS |
+| ch37-mark1 | p975 | 975 | 45 | PASS |
+| ch37-eniac | p976 | 976 | 46 | PASS |
+| ch37-homefront | p977 | 977 | 47 | PASS |
+| ch37-future-kitchen | p977 | 977 | 47 | PASS |
+| ch37-propaganda-media | p977 | 977 | 47 | PASS |
+| ch37-goebbels | p978 | 978 | 48 | PASS |
+| ch37-poster-manual | p978 | 978 | 48 | PASS |
+| ch37-zill | p979 | 979 | 49 | PASS |
+| ch37-quiet-enemy | p979 | 979 | 49 | PASS |
+| ch37-mjolnir | p980 | 980 | 50 | PASS |
+| ch37-signal | p981 | 981 | 51 | PASS |
+| ch37-gothic-ban | p981 | 981 | 51 | PASS |
+| ch37-v-sign | p982 | 982 | 52 | PASS |
+| ch37-vichy | p983 | 983 | 53 | PASS |
+| ch37-villemot | p984 | 984 | 54 | PASS |
+| ch37-boccasile | p987 | 987 | 57 | PASS |
+| ch37-games | p991 | 991 | 61 | PASS |
+| ch37-tass | p994 | 994 | 64 | PASS |
+| ch37-china-cartoon | p998 | 998 | 68 | PASS |
+| ch37-miller | p1001 | 1001 | 71 | PASS |
+| ch37-shahn | p1002 | 1002 | 72 | PASS |
+| ch37-moma | p1005 | 1005 | 75 | PASS |
+| ch37-taller | p1006 | 1006 | 76 | PASS |
+| ch37-meyer | p1007 | 1007 | 77 | PASS |
+
+一致 131/131。

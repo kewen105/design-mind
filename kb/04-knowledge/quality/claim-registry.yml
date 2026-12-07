@@ -1,4 +1,4 @@
-# total: 932
+# total: 1063
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -13989,6 +13989,1971 @@
     - "04-knowledge/units/terms/ch36-korea-magazines.md"
   attachment: topic
   topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-war-technology
+  claim_type: interpretive_claim
+  statement_zh: "二战把设计从产品问题变成国家系统问题。"
+  statement_en: "War turned design into a national system problem."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p932"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-war-technology.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-secret-rearmament
+  claim_type: factual_claim
+  statement_zh: "德国的装备优势来自二十年秘密研制，而不是开战后的临时动员。"
+  statement_en: "Two decades of covert rearmament."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p932"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-secret-rearmament.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-military-industrial-complex
+  claim_type: interpretive_claim
+  statement_zh: "现代设计的大型项目管理能力，是军工综合体练出来的。"
+  statement_en: "Large-project design management came from the arsenal of democracy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p932"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-military-industrial-complex.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-four-year-plan
+  claim_type: factual_claim
+  statement_zh: "纳粹的「经济计划」从 1936 年起就是把民用工业改造成军备工业。"
+  statement_en: "A economic plan that was really an armament plan."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p933"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-four-year-plan.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-todt
+  claim_type: factual_claim
+  statement_zh: "纳粹军备的核心创新是组织接口，而不是产品创新。"
+  statement_en: "Organisational interface, not product innovation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p933"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-todt.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-speer
+  claim_type: interpretive_claim
+  statement_zh: "斯佩尔的委员会能调度产能，却无法统一型号——德国输在标准化。"
+  statement_en: "Capacity could be scheduled, variety could not be cut."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p933"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-speer.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-opel-truck-waste
+  claim_type: factual_claim
+  statement_zh: "德国的型号膨胀不是技术问题，是产业政治的失败。"
+  statement_en: "Model proliferation was industrial politics, not engineering."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p933"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-opel-truck-waste.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-e-type-standard
+  claim_type: factual_claim
+  statement_zh: "1500 种非装甲车辆，是德国后勤被型号拖垮的量化证据。"
+  statement_en: "1,500 vehicle types on the Eastern Front."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p933"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-e-type-standard.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-jewish-scientists
+  claim_type: interpretive_claim
+  statement_zh: "人才外流是纳粹设计能力崩溃的直接原因之一。"
+  statement_en: "Exile of scientists as design capability loss."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p934"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-jewish-scientists.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-panther
+  claim_type: interpretive_claim
+  statement_zh: "德国把设计当成了性能竞赛，把生产当成了次要问题。"
+  statement_en: "Performance competition over producibility."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p934"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-panther.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-king-tiger
+  claim_type: interpretive_claim
+  statement_zh: "把装甲推到极限而不管动力，是「武器学」压倒「设计学」的典型。"
+  statement_en: "Armour pushed past the powertrain."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p934"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-king-tiger.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-ju88
+  claim_type: factual_claim
+  statement_zh: "多用途不是设计美德，而是产能不足下的被迫折中。"
+  statement_en: "Multi-role as a compromise forced by capacity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p935"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-ju88.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-plendl-radar
+  claim_type: factual_claim
+  statement_zh: "德国空军的夜战能力是电子设备撑起来的。"
+  statement_en: "Night bombing rested on electronics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p935"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-plendl-radar.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-y-gerat
+  claim_type: factual_claim
+  statement_zh: "今天的民航导航，直接继承自 1940 年代的轰炸波束。"
+  statement_en: "Civil navigation descends from bombing beams."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p935"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-y-gerat.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-me262
+  claim_type: interpretive_claim
+  statement_zh: "Me-262 不是技术失败，是采购与决策流程的失败。"
+  statement_en: "A procurement failure, not an engineering one."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p935"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-me262.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-snorkel
+  claim_type: factual_claim
+  statement_zh: "德国反复错失已到手的技术，问题在采纳机制。"
+  statement_en: "Known technology, absent adoption mechanism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p935"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-snorkel.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-zuse
+  claim_type: interpretive_claim
+  statement_zh: "德国发明了第一台可编程计算机，却没有把它变成国家能力。"
+  statement_en: "Invention without institutional uptake."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p935"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-zuse.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-fat-gustav
+  claim_type: interpretive_claim
+  statement_zh: "把工程推到物理极限，却输在部署与后勤——这是「奇观武器」的通病。"
+  statement_en: "Engineering spectacle defeated by logistics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p936"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-fat-gustav.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-krupp-slave
+  claim_type: factual_claim
+  statement_zh: "德国军工的产能建立在 7 万奴工之上。"
+  statement_en: "70,000 forced labourers at Krupp."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p936"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-krupp-slave.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-opel-gm
+  claim_type: factual_claim
+  statement_zh: "美国跨国公司的子公司在战争机器里是实际参与者。"
+  statement_en: "A US subsidiary inside the German war machine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p936"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-opel-gm.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-dehomag
+  claim_type: interpretive_claim
+  statement_zh: "信息系统的「效率」在极权手里就是筛选与运输的效率。"
+  statement_en: "Data processing as an instrument of genocide."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p936"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-dehomag.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-kubelwagen
+  claim_type: factual_claim
+  statement_zh: "国民车的底盘，最后成了军车的平台。"
+  statement_en: "The people's car chassis became a military platform."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p937"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-kubelwagen.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-v2
+  claim_type: interpretive_claim
+  statement_zh: "V2 的真正遗产不是轰炸效果，而是它的人和机构被整体接收。"
+  statement_en: "The rocket's legacy was its personnel."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p938"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-v2.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-italy-industry-weak
+  claim_type: interpretive_claim
+  statement_zh: "意大利的失败先是工业失败，然后才是军事失败。"
+  statement_en: "An industrial failure before a military one."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p938"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-italy-industry-weak.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-cr42
+  claim_type: factual_claim
+  statement_zh: "「曾经先进」是战时工业最危险的状态。"
+  statement_en: "Once-modern equipment is a trap."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p938"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-cr42.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-p40
+  claim_type: interpretive_claim
+  statement_zh: "没有发动机工业，就没有坦克设计的主权。"
+  statement_en: "No engine industry, no tank sovereignty."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p938"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-p40.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-semovente
+  claim_type: factual_claim
+  statement_zh: "意大利最好的设计，往往停在样机阶段。"
+  statement_en: "The best Italian designs stopped at prototypes."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p939"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-semovente.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-breda-88
+  claim_type: interpretive_claim
+  statement_zh: "原型机纪录与作战性能之间，差的是「装备重量」这一设计约束。"
+  statement_en: "Record prototypes collapsed under military load."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p939"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-breda-88.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-britain-air-defence
+  claim_type: interpretive_claim
+  statement_zh: "英国的设计资源被地理条件强制分配到「防空＋密码」两条线。"
+  statement_en: "Geography dictated air defence and codebreaking."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p940"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-britain-air-defence.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-mos
+  claim_type: factual_claim
+  statement_zh: "英国的战时设计管理，起点是一个统购机构。"
+  statement_en: "Central procurement as the first design institution."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p940"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-mos.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-inkskip
+  claim_type: interpretive_claim
+  statement_zh: "协调机构的效力取决于它是否有权，而不是是否有名。"
+  statement_en: "Coordination without authority fails."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p940"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-inkskip.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-cultivator6
+  claim_type: interpretive_claim
+  statement_zh: "「为上一场战争设计」是战时设计最常见的浪费。"
+  statement_en: "Designing for the previous war."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p940"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-cultivator6.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-dmwd
+  claim_type: factual_claim
+  statement_zh: "英国的战时创新大量来自编制外的「杂项」单位。"
+  statement_en: "Innovation from miscellaneous units."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p941"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-dmwd.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-hedgehog
+  claim_type: factual_claim
+  statement_zh: "反潜战的进步，是把「爆炸」改成「命中才爆炸」。"
+  statement_en: "From depth charges to contact fuses."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p941"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-hedgehog.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-panjandrum
+  claim_type: interpretive_claim
+  statement_zh: "没有样机测试的激进概念，在战场上等于零。"
+  statement_en: "Untested radical concepts fail in the field."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p942"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-panjandrum.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-soe
+  claim_type: interpretive_claim
+  statement_zh: "同一个人先管破坏器材，再管国民家具——战时的设计能力是通用的。"
+  statement_en: "The same designer-administrator for sabotage and furniture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p942"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-soe.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-pykrete
+  claim_type: factual_claim
+  statement_zh: "材料创新常常从疯狂的平台需求里长出来。"
+  statement_en: "Materials innovation from an absurd platform."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p942"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-pykrete.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-welbike
+  claim_type: factual_claim
+  statement_zh: "空投体积这一约束，直接决定了整车的尺寸与功率。"
+  statement_en: "Airdrop volume determined the whole vehicle."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p943"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-welbike.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-welman
+  claim_type: interpretive_claim
+  statement_zh: "一次失败的首战，足以改写整个技术路线。"
+  statement_en: "One failed raid redirected the programme."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p943"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-welman.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-md1
+  claim_type: factual_claim
+  statement_zh: "26 种设备构成了英国敌后作战的整套工具箱。"
+  statement_en: "26 devices as a sabotage toolkit."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p943"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-md1.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-piat
+  claim_type: interpretive_claim
+  statement_zh: "PIAT 是「约束条件反过来定义原理」的教科书案例。"
+  statement_en: "Constraints redefined the operating principle."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p944"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-piat.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-hobart
+  claim_type: interpretive_claim
+  statement_zh: "诺曼底登陆是一场由改装件打赢的工程战。"
+  statement_en: "D-Day was won by conversion kits."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p944"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-hobart.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-bren-carrier
+  claim_type: factual_claim
+  statement_zh: "20 万辆同一底盘，说明通用化比先进性更能决定战争。"
+  statement_en: "200,000 units of one chassis."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p944"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-bren-carrier.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-bren-gun
+  claim_type: factual_claim
+  statement_zh: "布伦机枪是跨国设计迁移的产物，不是纯英国发明。"
+  statement_en: "A Czech design naturalised in Britain."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p944"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-bren-gun.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-sten
+  claim_type: interpretive_claim
+  statement_zh: "斯登证明了：在总体战里，可制造性就是美学。"
+  statement_en: "Manufacturability as the aesthetic of total war."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p945"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-sten.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-spitfire
+  claim_type: interpretive_claim
+  statement_zh: "喷火不是一个人的天才，是「系统集成者」的作品。"
+  statement_en: "The Spitfire as integration, not single genius."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p945"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-spitfire.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-hurricane
+  claim_type: interpretive_claim
+  statement_zh: "木质结构不是落后，是「可修可造」的战时最优解。"
+  statement_en: "Wood as a wartime optimum."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p946"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-hurricane.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-beaverbrook
+  claim_type: interpretive_claim
+  statement_zh: "把国民的锅变成飞机，是宣传与物料调度的一次合体。"
+  statement_en: "Saucepans into Spitfires."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p946"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-beaverbrook.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-meteor
+  claim_type: factual_claim
+  statement_zh: "喷气时代的第一批飞机，靠的是跨国技术流动。"
+  statement_en: "The jet age began as a transnational transfer."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p946"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-meteor.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-watson-watt
+  claim_type: factual_claim
+  statement_zh: "雷达不是一台机器，是一圈海岸信号塔组成的网。"
+  statement_en: "Radar was a chain of coastal towers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p947"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-watson-watt.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-dowding
+  claim_type: interpretive_claim
+  statement_zh: "控制室就是现代「系统设计」的原型：人、信息、显示与决策被一起设计。"
+  statement_en: "The control room as the prototype of systems design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p947"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-dowding.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-gee
+  claim_type: factual_claim
+  statement_zh: "GEE 让导航从「看地面」变成「读时间差」。"
+  statement_en: "Navigation became a time-difference reading."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p947"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-gee.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-window
+  claim_type: interpretive_claim
+  statement_zh: "电子战的第一种弹药，是箔条。"
+  statement_en: "Chaff as the first electronic-warfare munition."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p947"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-window.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-oboe
+  claim_type: factual_claim
+  statement_zh: "「双簧管」把轰炸从面积覆盖变成点状精确。"
+  statement_en: "From area bombing to a precise point."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p948"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-oboe.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-aglt
+  claim_type: interpretive_claim
+  statement_zh: "把人该做的决策减到「保持光点在中心」，是最早的自动化人机分配。"
+  statement_en: "Automation by removing decisions from the operator."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p948"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-aglt.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-colossus
+  claim_type: interpretive_claim
+  statement_zh: "第一台可编程电子计算机是为了读密文，而不是为了算弹道。"
+  statement_en: "The first programmable computer read ciphers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p948"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-colossus.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-blackett
+  claim_type: interpretive_claim
+  statement_zh: "运筹学的本质是「先分析系统，再改设备」。"
+  statement_en: "Analyse the system before changing the equipment."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p949"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-blackett.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-convoy
+  claim_type: factual_claim
+  statement_zh: "改变编队规模，比造更多护航舰更快降低损失。"
+  statement_en: "Organisation beat tonnage."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p951"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-convoy.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-morrison
+  claim_type: interpretive_claim
+  statement_zh: "民防设计的核心指标不是舒适，而是「被埋住还能活」。"
+  statement_en: "Civil defence designed for being buried alive."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p951"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-morrison.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-utility-furniture
+  claim_type: interpretive_claim
+  statement_zh: "配给制反而成了英国现代主义家具的推手。"
+  statement_en: "Rationing as a modernist design policy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p951"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-utility-furniture.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-utility-furniture-design
+  claim_type: factual_claim
+  statement_zh: "「最少材料＋最简工艺」是配给时代的工业设计公式。"
+  statement_en: "Minimum material, simplest process."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p952"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-utility-furniture-design.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-victory-ware
+  claim_type: interpretive_claim
+  statement_zh: "堆叠与清洗，是战时陶器真正的设计指标。"
+  statement_en: "Stacking and washing as the design brief."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p952"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-victory-ware.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-design-panel
+  claim_type: interpretive_claim
+  statement_zh: "英国的战后设计制度，是从一张家具清单里长出来的。"
+  statement_en: "Post-war design institutions grew out of a furniture list."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p952"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-design-panel.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-jane-drew
+  claim_type: interpretive_claim
+  statement_zh: "厨房是被燃气公司、女性效率专家与建筑师共同设计的。"
+  statement_en: "The kitchen as a coalition design object."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p952"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-jane-drew.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-nmv
+  claim_type: interpretive_claim
+  statement_zh: "英国的「国民车」方案输给了政策，而不是输给了设计。"
+  statement_en: "Britain's people's car lost to policy, not design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p953"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-nmv.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-utility-clothing
+  claim_type: interpretive_claim
+  statement_zh: "战时服装把「时尚体系」临时改成了「规格体系」。"
+  statement_en: "Fashion temporarily replaced by specification."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p953"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-utility-clothing.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-jacqmar
+  claim_type: interpretive_claim
+  statement_zh: "边角料＋口号，是战时纺织品最有效的产品定义。"
+  statement_en: "Offcuts plus slogans."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p954"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-jacqmar.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-ussr-narkomat
+  claim_type: factual_claim
+  statement_zh: "苏联的战时设计能力，是五年计划的重工业遗产。"
+  statement_en: "Wartime design capacity as a Five-Year-Plan legacy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p954"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-ussr-narkomat.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-ussr-gko
+  claim_type: interpretive_claim
+  statement_zh: "苏联的设计评审是政治评审，选型即生死。"
+  statement_en: "Selection was political, and lethal."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p954"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-ussr-gko.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-kharkov-bt
+  claim_type: interpretive_claim
+  statement_zh: "苏联坦克的起点，是一套买来（并走私来）的美国悬挂。"
+  statement_en: "Soviet tanks began with an imported suspension."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p954"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-kharkov-bt.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-t34
+  claim_type: interpretive_claim
+  statement_zh: "T-34 的胜利是「设计—工厂迁移—量产」三件事一起完成的。"
+  statement_en: "Design plus relocation plus mass production."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p955"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-t34.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-morozov
+  claim_type: interpretive_claim
+  statement_zh: "苏联最重要的设计动作之一，是「搬家时顺手重新设计零件」。"
+  statement_en: "Evacuation as a redesign opportunity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p955"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-morozov.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-gaz64
+  claim_type: factual_claim
+  statement_zh: "两个月出样车，说明「逆向＋现成件」是战时车辆设计的常态。"
+  statement_en: "A prototype in two months from reverse engineering."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p955"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-gaz64.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-tupolev
+  claim_type: factual_claim
+  statement_zh: "苏联航空是一所学校，不是一个个孤立的天才。"
+  statement_en: "A design school, not isolated geniuses."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p956"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-tupolev.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-la5
+  claim_type: interpretive_claim
+  statement_zh: "材料短缺被转化成了结构路线，而不是性能妥协。"
+  statement_en: "Material shortage became a structural route."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p956"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-la5.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-sharashka
+  claim_type: factual_claim
+  statement_zh: "封闭设计局与劳改营实验室，是苏联军工并行的两种组织。"
+  statement_en: "Closed bureaux and prison laboratories."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p957"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-sharashka.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-japan-new-order
+  claim_type: interpretive_claim
+  statement_zh: "日本的「生活设计」从一开始就是动员设计。"
+  statement_en: "Lifestyle design as mobilisation design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p957"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-japan-new-order.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-army-navy
+  claim_type: interpretive_claim
+  statement_zh: "日本输在「两个客户、两套标准」。"
+  statement_en: "Two services, two standards."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p958"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-army-navy.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-arisaika
+  claim_type: factual_claim
+  statement_zh: "日本轻武器的稳定性，来自四十年不改型。"
+  statement_en: "Forty years without a model change."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p958"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-arisaika.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-type95
+  claim_type: interpretive_claim
+  statement_zh: "没有骑兵传统的国家，用「轻」定义了坦克。"
+  statement_en: "No cavalry tradition, so lightness defined the tank."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p959"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-type95.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-zero
+  claim_type: interpretive_claim
+  statement_zh: "零式的机动性，是用「不加装甲」换来的。"
+  statement_en: "Manoeuvrability bought with no armour."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p959"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-zero.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-ohka
+  claim_type: interpretive_claim
+  statement_zh: "当制空权丧失，连「人的制导」也被做成了弹药。"
+  statement_en: "Human guidance turned into a munition."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p960"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-ohka.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-national-uniform
+  claim_type: interpretive_claim
+  statement_zh: "服装标准化是配给制的视觉形式。"
+  statement_en: "Standardised dress as the visual form of rationing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p961"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-national-uniform.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-yanagi-wartime
+  claim_type: interpretive_claim
+  statement_zh: "民艺在 1937 年后从美学运动变成了农村经济与国策工具。"
+  statement_en: "Mingei became rural policy after 1937."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p961"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-yanagi-wartime.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-kogei-shikenjo
+  claim_type: interpretive_claim
+  statement_zh: "材料替代不是降级，它反而生产出一套「简素」的审美标准。"
+  statement_en: "Substitution produced an aesthetic of plainness."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p961"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-kogei-shikenjo.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-perriand
+  claim_type: interpretive_claim
+  statement_zh: "一次「出口产品指导」，变成了一场关于传统与现代的争论。"
+  statement_en: "An export consultancy became a debate on tradition."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p962"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-perriand.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-perriand-critique
+  claim_type: interpretive_claim
+  statement_zh: "「东方主义」的指责，是设计史里最早的一次身份政治争论。"
+  statement_en: "An early dispute over Orientalism in design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p962"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-perriand-critique.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-us-mobilisation
+  claim_type: interpretive_claim
+  statement_zh: "美国真正的优势不是发明，是把发明推过量产的那套协调机制。"
+  statement_en: "Coordination, not invention, was the American advantage."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p963"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-us-mobilisation.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-asp
+  claim_type: interpretive_claim
+  statement_zh: "「长表单」就是后来的项目管理系统与设计思维的原型。"
+  statement_en: "The long form as the ancestor of project management."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p964"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-asp.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-wpb
+  claim_type: factual_claim
+  statement_zh: "400 种民用产品停产的清单，就是美国战时的「设计禁令」。"
+  statement_en: "A stop-list of 400 consumer products."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p964"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-wpb.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-standardisation
+  claim_type: interpretive_claim
+  statement_zh: "美国把「型号多样性」当成成本问题来处理，德国把它当成荣誉问题。"
+  statement_en: "Variety treated as cost, not prestige."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p965"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-standardisation.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-willow-run
+  claim_type: interpretive_claim
+  statement_zh: "把汽车流水线搬进飞机厂，是二战美国最激进的一次「生产设计」。"
+  statement_en: "Car assembly logic transplanted into aircraft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p965"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-willow-run.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-kaiser
+  claim_type: interpretive_claim
+  statement_zh: "焊接替代铆接，是用「工序重排」换来的五倍产能。"
+  statement_en: "Welding replaced riveting, and the schedule collapsed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p965"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-kaiser.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-jeep
+  claim_type: interpretive_claim
+  statement_zh: "吉普是「约束驱动的设计」：时间、零件、重量三重限制造出了它。"
+  statement_en: "Time, parts and weight produced the Jeep."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p966"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-jeep.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-sherman
+  claim_type: interpretive_claim
+  statement_zh: "「七次改进、一个新平台」是美国对德国「不断换型」的回答。"
+  statement_en: "Seven improvements instead of a new platform."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p966"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-sherman.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-lcvp
+  claim_type: interpretive_claim
+  statement_zh: "诺曼底的第一辆车不是坦克，是一条改自沼泽工作船的平底艇。"
+  statement_en: "The first vehicle ashore was a swamp boat."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p966"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-lcvp.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-b29
+  claim_type: interpretive_claim
+  statement_zh: "B-29 是「系统集成」而不是「一架飞机」：真正的产品是协调网络。"
+  statement_en: "The product was the coordination network."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p968"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-b29.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-bazooka
+  claim_type: interpretive_claim
+  statement_zh: "火箭筒的关键不是火箭，是「肩扛」这个人机决定。"
+  statement_en: "Shoulder-firing was the real design decision."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p969"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-bazooka.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-eames
+  claim_type: interpretive_claim
+  statement_zh: "伊姆斯的方法（模压胶合板＋人体贴合）是在战地医疗里成型的。"
+  statement_en: "The Eames method matured in battlefield medicine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p970"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-eames.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-dreyfuss
+  claim_type: interpretive_claim
+  statement_zh: "工业设计师在战争里的价值，是把「操作时间」当成设计对象。"
+  statement_en: "Designing operating time, not shapes."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p971"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-dreyfuss.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-osrd
+  claim_type: interpretive_claim
+  statement_zh: "OSRD 是现代「国家科研计划」的原型：经费、大学、军队三者连成一条线。"
+  statement_en: "The prototype of state-funded research."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p972"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-osrd.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-scr584
+  claim_type: factual_claim
+  statement_zh: "85% 的 V1 不是被飞机打下来的，是被雷达指挥的高炮打下来的。"
+  statement_en: "85% of the V1s fell to radar-directed guns."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p972"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-scr584.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-radlab
+  claim_type: interpretive_claim
+  statement_zh: "「系统集成商」这个角色，是二战美国设计史最重要的制度发明。"
+  statement_en: "The systems integrator as an institutional invention."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p972"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-radlab.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-hazen
+  claim_type: interpretive_claim
+  statement_zh: "人机工程学的第一句话是：不要改造人，改造设备。"
+  statement_en: "Do not adapt the man; adapt the machine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p973"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-hazen.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-chapanis
+  claim_type: interpretive_claim
+  statement_zh: "形状编码是「可用性设计」最早的标准案例。"
+  statement_en: "The first canonical case of usability design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p974"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-chapanis.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-dukw
+  claim_type: interpretive_claim
+  statement_zh: "DUKW 的创新点是「轮胎压力可调」，不是「能下水」。"
+  statement_en: "Adjustable tyre pressure was the real innovation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p974"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-dukw.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-asworg
+  claim_type: factual_claim
+  statement_zh: "运筹学进入美国的第一站是反潜，不是轰炸。"
+  statement_en: "Operations research entered the US through antisubmarine war."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p975"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-asworg.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-mark1
+  claim_type: interpretive_claim
+  statement_zh: "计算机的「工业设计」从第一台公开机器就开始了：沃森定了外壳。"
+  statement_en: "The first public computer already had an industrial designer."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p975"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-mark1.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-eniac
+  claim_type: interpretive_claim
+  statement_zh: "第一代计算机的「软件」是由女性承担的一项隐形劳动。"
+  statement_en: "Programming as invisible women's labour."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p976"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-eniac.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-homefront
+  claim_type: interpretive_claim
+  statement_zh: "战争给美国消费品设计留下的是「塑料」和「包装」。"
+  statement_en: "Plastics and packaging were the home-front legacy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p977"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-homefront.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-future-kitchen
+  claim_type: interpretive_claim
+  statement_zh: "「未来厨房」是广告许诺，不是市场调研的结果。"
+  statement_en: "The future kitchen was an advertisement, not research."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p977"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-future-kitchen.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-propaganda-media
+  claim_type: interpretive_claim
+  statement_zh: "二战是第一次「声音＋影像＋印刷」三媒介同时作战的宣传战。"
+  statement_en: "The first tri-media propaganda war."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p977"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-propaganda-media.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-goebbels
+  claim_type: interpretive_claim
+  statement_zh: "纳粹宣传的每一步扩张，都先造一个「需要」的词。"
+  statement_en: "Every expansion came with a word of need."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p978"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-goebbels.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-poster-manual
+  claim_type: interpretive_claim
+  statement_zh: "纳粹把海报变成了有教科书的工种。"
+  statement_en: "Poster-making was codified into a trade."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p978"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-poster-manual.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-zill
+  claim_type: interpretive_claim
+  statement_zh: "领袖肖像的消失时间，正好等于军事失败的公开时间。"
+  statement_en: "The leader's portrait disappeared with Stalingrad."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p979"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-zill.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-quiet-enemy
+  claim_type: interpretive_claim
+  statement_zh: "同一句口号被压缩到只剩一个音节，是宣传的效率极限。"
+  statement_en: "A slogan compressed to a single sound."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p979"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-quiet-enemy.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-mjolnir
+  claim_type: interpretive_claim
+  statement_zh: "纳粹最有影响力的平面设计师，用的是神话笔名与粗犷木刻式语言。"
+  statement_en: "Mythic pen name, woodcut-like language."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p980"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-mjolnir.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-signal
+  claim_type: interpretive_claim
+  statement_zh: "纳粹最有效的对外宣传，学的是苏联画报的版式。"
+  statement_en: "Nazi propaganda copied a Soviet picture magazine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p981"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-signal.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-gothic-ban
+  claim_type: interpretive_claim
+  statement_zh: "字体选择在极权下是政治判断，不是阅读判断。"
+  statement_en: "Typeface as political judgement."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p981"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-gothic-ban.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-v-sign
+  claim_type: interpretive_claim
+  statement_zh: "一个字母被双方争夺，说明符号的意义只在传播中成立。"
+  statement_en: "A letter contested by both sides."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p982"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-v-sign.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-vichy
+  claim_type: interpretive_claim
+  statement_zh: "维希的设计史证明：换三个词，就能换一套国家叙事。"
+  statement_en: "Three words swapped, a nation reframed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p983"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-vichy.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-villemot
+  claim_type: interpretive_claim
+  statement_zh: "同一批海报作者，战后立刻转向商业广告——风格是可迁移的，立场不是。"
+  statement_en: "The same hands moved to advertising after the war."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p984"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-villemot.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-boccasile
+  claim_type: interpretive_claim
+  statement_zh: "广告技法越熟练，仇恨宣传的传播效率越高。"
+  statement_en: "Advertising craft multiplied hate propaganda."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p987"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-boccasile.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-games
+  claim_type: interpretive_claim
+  statement_zh: "盖姆斯把超现实主义语法变成了国家说服工具。"
+  statement_en: "Surrealist syntax turned into state persuasion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p991"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-games.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-tass
+  claim_type: interpretive_claim
+  statement_zh: "塔斯海报是「图文同步创作」，不是插图配诗。"
+  statement_en: "Image and poem composed together."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p994"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-tass.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-china-cartoon
+  claim_type: interpretive_claim
+  statement_zh: "中国把漫画当作可移动、可复制的抗战基础设施。"
+  statement_en: "Cartoons as mobile infrastructure of resistance."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p998"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-china-cartoon.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-miller
+  claim_type: interpretive_claim
+  statement_zh: "一张内部海报，后来被追认为整个时代的图像。"
+  statement_en: "An internal poster became the era's image."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p1001"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-miller.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-shahn
+  claim_type: interpretive_claim
+  statement_zh: "把新闻电报排进海报，是「纪实性图形」的早期范例。"
+  statement_en: "A telegram as poster copy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p1002"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-shahn.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-moma
+  claim_type: interpretive_claim
+  statement_zh: "MoMA 把「展览设计」变成了战争宣传的一种武器。"
+  statement_en: "Exhibition design as a weapon."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p1005"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-moma.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-taller
+  claim_type: interpretive_claim
+  statement_zh: "反法西斯宣传并不等于亲美宣传，这是泛美政策的盲点。"
+  statement_en: "Anti-fascism was not pro-Americanism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p1006"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-taller.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch37-meyer
+  claim_type: interpretive_claim
+  statement_zh: "包豪斯前主任的最后一件设计，是一本没人翻译的黑皮书。"
+  statement_en: "A Bauhaus director's last design was an untranslated book."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p1007"
+  supported_by:
+    - "04-knowledge/units/terms/ch37-meyer.md"
+  attachment: topic
+  topic_ref: "c3-38-wartime.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

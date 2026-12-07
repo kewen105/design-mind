@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T18:12:38",
+  "timestamp": "2026-12-07T18:30:20",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 1222,
+    "total_units": 1353,
     "type_coverage": "7/8",
     "base_type_coverage": "7/8",
     "structure_node_coverage": "4/4",
@@ -23,19 +23,19 @@
     "domains": 1,
     "dimensions": 5,
     "themes": 12,
-    "topics": 73
+    "topics": 74
   },
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 1222,
-    "complete_assignments": 1222,
+    "total_units": 1353,
+    "complete_assignments": 1353,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "1222/1222",
-      "primary_dimension": "1222/1222",
-      "primary_theme": "1222/1222",
-      "topic_memberships": "1222/1222"
+      "primary_domain": "1353/1353",
+      "primary_dimension": "1353/1353",
+      "primary_theme": "1353/1353",
+      "topic_memberships": "1353/1353"
     }
   },
   "counts_by_type": {
@@ -44,7 +44,7 @@
     "places": 0,
     "works": 75,
     "publications": 16,
-    "terms": 900,
+    "terms": 1031,
     "procedures": 2,
     "events": 24
   },
@@ -162,7 +162,11 @@
     "type_candidate_rows": 0,
     "dimension_candidate_rows": 0
   },
-  "dataflow_issues": [],
+  "dataflow_issues": [
+    "2026-world-design-history: compact-v4 missing source asset hash drift: 02-sources/2026-world-design-history/reading-notes.md",
+    "2026-world-design-history: compact-v4 missing manifest input_fingerprint does not match current source assets",
+    "2026-world-design-history: compact-v4 missing effective_status=reopened_source_drift"
+  ],
   "snapshot_disclaimer_missing": [],
   "current_health_exists": true,
   "governance_backlog_exists": true,
@@ -171,24 +175,24 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 1222,
+    "sources_with_evidence_ref": 1353,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 1222,
+    "evidence_ref_resolvable": 1353,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 932,
-    "claims_with_source": 932,
-    "claims_with_source_span": 932,
+    "total_claims": 1063,
+    "claims_with_source": 1063,
+    "claims_with_source_span": 1063,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 932,
-    "claims_with_statement_en": 932
+    "claims_with_supported_by": 1063,
+    "claims_with_statement_en": 1063
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 3936,
-    "explicit_relations_with_evidence": 3936
+    "explicit_relations": 4329,
+    "explicit_relations_with_evidence": 4329
   },
   "source_hash": {
     "total_sources": 0,
@@ -196,7 +200,9 @@
     "source_hash_drift": 0,
     "declared_source_assets": 0,
     "metadata_files": 0,
-    "reopened_packages": [],
+    "reopened_packages": [
+      "03-processing/2026-world-design-history"
+    ],
     "missing_sample": [],
     "drift_sample": []
   },
@@ -234,9 +240,9 @@
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 4,
+    "accepted_with_findings": 3,
     "pending_or_invalid": 0,
-    "reopened_source_drift": 0,
+    "reopened_source_drift": 1,
     "packages": [
       {
         "package": "03-processing/2026-hu-ergonomics-industry-design",
@@ -265,8 +271,8 @@
       {
         "package": "03-processing/2026-world-design-history",
         "reread_status": "accepted_with_findings",
-        "effective_status": "accepted_with_findings",
-        "source_version": "sha256:59bfe8964ac9f1f2570e13b7bdcdca99ef86b77a2eaeaf6147ec771c972e342f",
+        "effective_status": "stale_source_drift",
+        "source_version": "sha256:8b56dbe06aae6db086431309b73cc7d70768b09d48410831a94a403c96364e7f",
         "omission_count": 3,
         "acceptance_boundary": "主编序、作者序、总论、第 1–19 章（书内 p010–p626）、第 2 卷导论与第 20–28 章（书内 p015–p512）逐页读过；328 个单元逐条回原文比对引文与印刷页码，各轮自审全数命中（第1–23章各 10/10，第24章 12/12，第25章 18/18，第26章 14/14，第27章 23/23，第28章 31/31）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节、第 8 章各国产量与专利诉讼细节、第 9 章各校课程与报刊发行量、第 10–11 章各厂产量与售价、第 12 章各展获奖名单、第 13 章各公司产量与专利号、第 14 章土著族群清单与各厂产量、第 15 章各国口岸贸易额与报刊发行量、第 16 章各殖民地贸易额与展会观众数、第 17 章各国汽车产量与广告投放额、第 18 章各先锋刊物印数、第 19 章各国武器产量与海报印数；第 22–25 章各展成交额与观众数、车型与厂商产量、报刊印数未入笔记，第 24 章希腊一节、第 25 章罗马尼亚与波罗的海合并为一元。"
       }
@@ -319,19 +325,19 @@
       }
     },
     "terms": {
-      "total": 900,
+      "total": 1031,
       "coverage": {
-        "term_original": "900/900",
-        "term_zh": "900/900",
-        "academic_translation_status": "900/900"
+        "term_original": "1031/1031",
+        "term_zh": "1031/1031",
+        "academic_translation_status": "1031/1031"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 1196,
-    "indexed": 1196,
-    "declared_total": 1196,
+    "expected": 1327,
+    "indexed": 1327,
+    "declared_total": 1327,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -339,9 +345,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 5702,
-    "explicit_relation_count": 3936,
-    "inferred_relation_count": 1766,
+    "relation_index_total": 6226,
+    "explicit_relation_count": 4329,
+    "inferred_relation_count": 1897,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 504,
@@ -367,12 +373,12 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 130,
+    "total": 124,
     "rule_authority": 20,
     "frontmatter": 20,
     "verification_semantics": 20,
     "traceability": 15,
-    "dataflow": 10,
+    "dataflow": 4,
     "report_freshness": 10,
     "engineering_safety": 5,
     "recall_quality": 15,
@@ -400,20 +406,20 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 1222,
+    "total_units": 1353,
     "source_count_distribution": {
       "multi_source": 32,
-      "single_source": 1190
+      "single_source": 1321
     },
     "confidence_distribution": {
       "high": 31,
-      "medium": 1191
+      "medium": 1322
     },
     "consensus_distribution": {
-      "tentative": 1222
+      "tentative": 1353
     },
     "evidence_status_distribution": {
-      "source_backed": 1222
+      "source_backed": 1353
     },
     "isolated_units": {
       "count": 0,
@@ -451,8 +457,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 1190,
-      "tentative_units": 1222,
+      "single_source_units": 1321,
+      "tentative_units": 1353,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -465,7 +471,7 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 9,
     "text_corruption": 0,
-    "title_format_issues": 1174,
+    "title_format_issues": 1300,
     "duplicate_titles": 2,
     "cross_type_same_name": 3,
     "body_verify_vs_fm": 0,
@@ -475,7 +481,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 1222,
-    "total_findings": 1188
+    "total_files": 1353,
+    "total_findings": 1314
   }
 }

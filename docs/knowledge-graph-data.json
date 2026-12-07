@@ -16844,6 +16844,4325 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:ch37-aglt",
+      "title": "自动炮火瞄准器与飞行模拟器",
+      "name_en": "AGLT and the flight simulator",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "人机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "电信研究所设计的装备包括自动炮火瞄准器（AGLT）与电子飞行仿真器；通过 AGLT，飞机炮手能在完全黑暗环境中追逐目标。",
+      "path": "terms/ch37-aglt.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-arisaika",
+      "title": "三八式步枪：一个设计用四十年",
+      "name_en": "the Arisaka Type 38 rifle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "轻武器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "陆军新武器开发的主要中心是陆军技术局，1903 年任命顶级步枪设计师阿里萨卡·纳利亚吉拉（1852—1915）为局长，开发重点为步枪改进与小型武器设计；居于首位的项目是主要由他设计的手动栓式三八式步枪。",
+      "path": "terms/ch37-arisaika.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-army-navy",
+      "title": "陆海军分立采购的代价",
+      "name_en": "army-navy procurement rivalry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "军工体制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本天皇是陆军与海军名义上的最高统帅，两支部队只对天皇负责而不对民选政府负责，拥有指挥战争、制造军备与动员民众的专有权力；陆军与海军在一定程度上是竞争对手，武器装备独立研发。",
+      "path": "terms/ch37-army-navy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-asp",
+      "title": "军队供应计划处（ASP）",
+      "name_en": "the Army Supply Program",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "采购管理"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "领导陆军服务队的布里恩·萨默维尔将军试图把陆军与海军分散的采购活动统一起来，建立意在整合的军队供应计划处，管控从签署合同、生产方案到交付与分配的全过程。",
+      "path": "terms/ch37-asp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-asworg",
+      "title": "ASWORG：美国运筹学的入口",
+      "name_en": "the Antisubmarine Warfare Operations Research Group",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "运筹学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1940 年 9 月一支英国代表团带着分享军事技术的使命把运筹学引入美国；海军军械局是第一个应用运筹分析的部门，专注反潜战，成立反潜艇作战行动研究小组（ASWORG），提高对北大西洋敌方潜艇的攻击效果。",
+      "path": "terms/ch37-asworg.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-b29",
+      "title": "B-29：系统集成的轰炸机",
+      "name_en": "the B-29 Superfortress",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国最大的重型轰炸机 B-29 就是向日本投下原子弹的飞机，在陆军航空队「超级轰炸机」需求下设计，专为太平洋战场使用，可运载比 B-17 与 B-24 更重的炸弹、飞更远。",
+      "path": "terms/ch37-b29.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-bazooka",
+      "title": "火箭筒：把火箭放到肩上",
+      "name_en": "the bazooka",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "武器设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "火箭筒是便携式反坦克火箭发射器，源自先锋火箭科学家罗伯特·戈达德（1882—1945）的设计；二战期间陆军军械官爱德华·乌尔（1918—2010）把火箭装在一个带木质手柄、可放在士兵肩上的金属管中，扣动扳机时由管中电池点燃火箭手榴弹。",
+      "path": "terms/ch37-bazooka.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-beaverbrook",
+      "title": "飞机生产部与「喷火大锅」",
+      "name_en": "the Ministry of Aircraft Production",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "生产动员"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1940 年丘吉尔成为首相后成立飞机生产部，在加拿大裔报业大亨比弗布鲁克勋爵支持下，寻求优先于所有类型武器的生产政策，把固定数量的原材料定额分配给多个部门。",
+      "path": "terms/ch37-beaverbrook.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-blackett",
+      "title": "布莱克特组与运筹学",
+      "name_en": "Blackett's circus and operations research",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "运筹学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "不列颠之战最紧张时，陆军防空司令部招揽物理学家 P. M. S. 布莱克特（1897—1974）做运筹分析；他招募多学科科学家团队（后称「布莱克特组」），把防空当作一个系统来分析：雷达与音响设备提供数据，算出敌机高度、距离与航向，再传给高射炮与探照灯操作员。",
+      "path": "terms/ch37-blackett.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-boccasile",
+      "title": "博卡希尔：意大利的仇恨海报",
+      "name_en": "Gino Boccasile",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "意大利",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利最突出的战时海报艺术家基诺·博卡希尔是法西斯分子的海报设计师，地位如同德国的迈克尔尼尔或马泰科；他在战前已是著名广告设计师，特长是描绘曲线优美的女人，作品有时打色情擦边球。",
+      "path": "terms/ch37-boccasile.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-breda-88",
+      "title": "布雷达 Ba.88：纪录与坠毁",
+      "name_en": "the Breda Ba.88",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "意大利",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年安东尼奥·帕拉诺与朱塞佩·潘泽里联合设计布雷达 Ba.88，被誉为最有前途的飞机，拥有钢管框架与时尚前卫的金属翼；它针对重型战斗轰炸机要求，在速度与距离上打破当时世界纪录。",
+      "path": "terms/ch37-breda-88.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-bren-carrier",
+      "title": "维克斯通用运输车",
+      "name_en": "the Universal Carrier",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "车辆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1934 年设计的维克斯通用运输装甲车是最广泛使用的陆地车辆；不同使用目的决定不同设计，不同机型上分别装有机枪、火焰喷射器、载人平台与枪支拖拉机。",
+      "path": "terms/ch37-bren-carrier.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-bren-gun",
+      "title": "布伦轻机枪",
+      "name_en": "the Bren gun",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "轻武器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "布伦轻机枪原是 30 年代捷克布朗式轻机枪的改良版，名字来自最初设计者 Brno；它拥有弧形弹匣、可快速更换的枪管与两脚架支撑，成为通用运输车的标准配置。",
+      "path": "terms/ch37-bren-gun.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-britain-air-defence",
+      "title": "英国：岛国的防空优先",
+      "name_en": "Britain's air-defence priority",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "防空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国在德国拒绝从波兰撤军前就开始了全方位战前准备，1939 年 9 月正式对德宣战；作为岛国不担心陆上入侵，而把战略防备重点放在空袭与海战，建立先进防空系统配合皇家空军打击德国空袭。",
+      "path": "terms/ch37-britain-air-defence.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-chapanis",
+      "title": "查帕尼斯与形状编码",
+      "name_en": "Chapanis and shape coding",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "人机工程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "俄亥俄州代顿的空军航空医学实验室重新设计 B-17 控制面板：起落装置开关形状相似，飞行员经常混淆，导致跑道事故；心理学家阿尔方斯·查帕尼斯（1917—1902）是人机工程学与人类行为工程的先锋，他设计了一套形状编码来解决这一问题。",
+      "path": "terms/ch37-chapanis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-china-cartoon",
+      "title": "中国「漫画战」",
+      "name_en": "China's cartoon war",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "中国",
+        "漫画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "漫画在中国被作为对抗日本的武器；1937 年 7 月一批漫画家成立「救亡漫画协会」，并建立宣传团队「漫画宣传队」，由《王先生》作者叶浅予（1907—1995）领导。",
+      "path": "terms/ch37-china-cartoon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-colossus",
+      "title": "巨人：世界首台可编程电子计算机",
+      "name_en": "Colossus",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "计算机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "密码破解工作由英国首台电子计算机「巨人」配合完成，它由工程师汤米·弗劳斯（1905—1998）设计；他响应图灵的破解请求制作解码器，项目被舍弃后继续推进，获得伦敦邮局研究站支持，1943 年与同事生产出世界上首个可编程电子计算机。",
+      "path": "terms/ch37-colossus.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-convoy",
+      "title": "护航队规模：运筹学的一次胜利",
+      "name_en": "convoy size",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "运筹学"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "布莱克特团队在海军作战研究中最有价值的战略提议之一，针对 1941—1942 年横渡大西洋护航船遭受的损失：部署更大的护航队来减少船舶被摧毁的数量。",
+      "path": "terms/ch37-convoy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-cr42",
+      "title": "CR.42：一战式的双翼主力",
+      "name_en": "the CR.42 biplane",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "意大利",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利皇家陆军开战时已显能量枯竭：坦克质量很差，火炮多是一战遗留；皇家空军主力 CR.42 是一战常见的开放式座舱复翼飞机，曾优于它的时代，但与其他国家的单翼战斗机相比明显过时。",
+      "path": "terms/ch37-cr42.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-cultivator6",
+      "title": "耕种者 6 号：丘吉尔的挖沟装甲车",
+      "name_en": "Cultivator No. 6",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "装甲车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战时初任海军大臣的丘吉尔建立皇家海军陆地委员会，生产了世界上第一门坦克；他还对一种能在作战时挖出自己战壕的装甲车感兴趣，该设计一战未实现，丘吉尔决定在二战实现它。",
+      "path": "terms/ch37-cultivator6.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-dehomag",
+      "title": "德霍玛：打孔卡与种族登记",
+      "name_en": "Dehomag and punch cards",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "信息技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "IBM 通过子公司德霍玛直接参与纳粹军需：德霍玛 1910 年建立，出售霍勒瑞斯制表机，1924 年 IBM 获得多数股权；1933 年年初纳粹利用其设备与 IBM 打孔卡收集犹太人血统数据，1935 年出台严厉的种族主义政策。",
+      "path": "terms/ch37-dehomag.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-design-panel",
+      "title": "设计小组与工业设计理事会",
+      "name_en": "the Design Panel and the CoID",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "设计制度"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "戈登·拉塞尔在写给道尔顿的信中提议成立「设计小组」，为新的家具设计提出进一步建议；道尔顿同意并请他领导，这个主要由建筑师与设计师组成的小组 1944 年 6 月首次会面。",
+      "path": "terms/ch37-design-panel.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-dmwd",
+      "title": "DMWD：海军部的杂项武器局",
+      "name_en": "the Directorate of Miscellaneous Weapons Development",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "研发组织"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "海军部杂项武器发展董事局成立于 1940 年，俗称「惠泽与道奇」，任务是开发非常规武器；负责人是加拿大化学家查尔斯·F. 古德韦（1904—1980），他最初兴趣是拆除地雷，通过减弱周边磁场减少地雷触发。",
+      "path": "terms/ch37-dmwd.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-dowding",
+      "title": "道丁系统：第一个集成防空系统",
+      "name_en": "the Dowding System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "系统设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国皇家空军战斗机司令休·道丁（1882—1970）在不列颠之战期间构想并提出世界上首个集成防空系统，能对纳粹德国空军的袭击提前预警，为英国获胜发挥重要作用。",
+      "path": "terms/ch37-dowding.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-dreyfuss",
+      "title": "德雷夫斯：把装拆时间砍掉四分之三",
+      "name_en": "Dreyfuss and the gun mount",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "工业设计师"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "很多设计师曾在军中服役或承接军事合同：沃尔特·多温·蒂格的工作室为军火局设计海军火炮控制器；维克多·斯里肯成为海军研究中心主任，解决截肢与假肢安装问题；亨利·德雷夫斯主要为贝尔实验室执行军事合同。",
+      "path": "terms/ch37-dreyfuss.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-dukw",
+      "title": "DUKW：会游泳的卡车",
+      "name_en": "the DUKW",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "两栖车辆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "OSRD 还负责主要战斗车辆两栖装甲车 DUKW 的生产，俗称「鸭子」，由游艇设计师小史蒂芬斯（1909—1995）、英国水手丹尼斯·普利斯顿（1905—2001）与弗兰克·W. 斯皮尔构想。",
+      "path": "terms/ch37-dukw.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-e-type-standard",
+      "title": "E 型运载车：没有统一标准的代价",
+      "name_en": "the unstandardised E-type carrier",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "车辆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国人没有对通用的 E 型运载车采用统一生产标准，造成这类车型出现好几个型号，各厂家按各自规范生产；这一车型大多存在机械问题，无法按需求批量投产，最终只好用民用车型代替。",
+      "path": "terms/ch37-e-type-standard.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-eames",
+      "title": "伊姆斯夫妇的胶合板夹板",
+      "name_en": "the Eames plywood splint",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "家具与医疗"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战时大部分设计由工程师与科学家完成，但设计师也起必要作用；标志性设计物之一是查尔斯与雷·伊姆斯为海军设计的胶合板夹板。1942 年他们从克兰布鲁克搬到加州，创建车间专为海军生产轻质模压胶合板夹板。",
+      "path": "terms/ch37-eames.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-eniac",
+      "title": "ENIAC：为射表而生",
+      "name_en": "ENIAC",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "计算机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由于制备炮兵射表需要更有效的方法，电子数字积分计算机（ENIAC）被设计出来，迎来高速电子计算时代；它比前辈快许多倍，并能重新编程解决更广泛的问题；海军资助马克一号，陆军军械部则投资 ENIAC。",
+      "path": "terms/ch37-eniac.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-fat-gustav",
+      "title": "「胖子古斯塔夫」：史上最大火炮",
+      "name_en": "the Fat Gustav gun",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "火炮"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克虏伯工厂生产的「胖子古斯塔夫」是有史以来最大的枪支，可从 25 英里外击穿 5 英尺厚装甲钢板与 11 英尺厚混凝土；工作始于 1935 年，由首席枪支设计师埃里希·缪勒博士主持。",
+      "path": "terms/ch37-fat-gustav.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-four-year-plan",
+      "title": "1936 年四年计划：名为经济，实为军备",
+      "name_en": "the 1936 Four Year Plan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "计划经济"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年德国抛出四年计划，表面上以加强经济建设为目标，实际上是为进一步的武器生产做准备；同年希特勒建立豪普塔特·费尔技术中心办公室，由工程师弗里兹·托德负责。",
+      "path": "terms/ch37-four-year-plan.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-future-kitchen",
+      "title": "「未来厨房」：战后的承诺",
+      "name_en": "the kitchen of tomorrow",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "未来想象"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "关于「明日之屋」的讨论引起相当大反响，电子产品制造商预想这是一个装满各种器具、可大大减轻家务劳动的容器；其中包含利比-欧文斯-福特玻璃公司设计部主任 H. 科雷斯顿·多纳（1903—1991）设计的「未来厨房」模型。",
+      "path": "terms/ch37-future-kitchen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-games",
+      "title": "阿布拉姆·盖姆斯：概念性海报",
+      "name_en": "Abram Games",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在所有参战国中，阿布拉姆·盖姆斯创造了最具视觉效果的宣传海报；他 1941—1946 年为战争办公室工作，1942 年被提拔为「官方战争海报设计师」，弗兰克·纽博尔德任其助手。",
+      "path": "terms/ch37-games.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-gaz64",
+      "title": "GAZ-64：两个月造出的吉普",
+      "name_en": "the GAZ-64",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "车辆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1941 年 3 月，生产 GAZ 汽车与卡车的高尔基汽车厂为红军设计多用途运载车，初名 GAZ R-1，后升级为 GAZ-64；它的设计基于美国吉普早期版本班塔姆 BRC。",
+      "path": "terms/ch37-gaz64.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-gee",
+      "title": "GEE：让轰炸机找到回家的路",
+      "name_en": "GEE radio navigation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "导航"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "电信研究所（TRE，1940 年由鲍德西迁至沃斯麦特勒佛，负责人 A. P. 罗威）的 R. J. 迪皮开发了无线电导航系统 GEE，用于英国轰炸机提高轰炸精确度并把飞机安全带回基地。",
+      "path": "terms/ch37-gee.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-goebbels",
+      "title": "戈培尔与「生存空间」",
+      "name_en": "Goebbels and Lebensraum",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "宣传"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1933 年希特勒上台后，戈培尔即开始抱怨一战胜利者在《凡尔赛条约》中给了德国不公正的惩罚，这无疑是在动员德国人民面对战争；随后他宣传德国人民对「生存空间」的需要，为吞并东欧与西欧的计划开脱。",
+      "path": "terms/ch37-goebbels.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-gothic-ban",
+      "title": "1941 年黑体禁令",
+      "name_en": "the 1941 ban on Fraktur",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "希特勒 1933 年上台后下令所有字体使用哥特式风格（黑体）；到 1935 年他开始认为这些字体不好认，直到 1941 年 1 月马丁·鲍曼代表元首发出指示：禁止继续使用哥特式字体。",
+      "path": "terms/ch37-gothic-ban.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-hazen",
+      "title": "哈森：先设计给人，再设计机器",
+      "name_en": "Hazen's human-centred memo",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "人机工程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "麻省理工学院工程师哈罗德·哈森（1901—1980）的研究重点是人机交互系统，而非仅技术性系统；他认为设计适合人类能力的设备很关键，而不是试图让人适应现有设备。",
+      "path": "terms/ch37-hazen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-hedgehog",
+      "title": "「刺猬」反潜迫击炮",
+      "name_en": "the Hedgehog",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "反潜"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "DMWD 的「刺猬」项目比较成功：它由一组发射后接触即爆炸的小型迫击炮弹组成，安装于军舰执行护航任务，在与敌方潜艇作战时实现了比深水炸弹更快的下沉速度。",
+      "path": "terms/ch37-hedgehog.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-hobart",
+      "title": "霍巴特滑稽坦克",
+      "name_en": "Hobart's Funnies",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以装甲战专家帕西·霍巴特命名的「霍巴特滑稽坦克」，是一批安装了额外设备用于特殊用途的入侵坦克：鳄鱼用火焰喷射器代替机枪，AVRE 用迫击炮摧毁障碍与掩体，方舟带伸缩坡道帮其他车辆越障。",
+      "path": "terms/ch37-hobart.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-homefront",
+      "title": "美国国内阵线：停产与替代材料",
+      "name_en": "the American home front",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "消费"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942 年战时生产委员会发布命令大幅减少美国公司生产的消费品数量，让所有美国人感受到政府提倡的奉献精神；直到战争结束汽车才恢复生产，洗衣机、烘干机、洗碗机等家电从 30 年代起就停止生产。",
+      "path": "terms/ch37-homefront.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-hurricane",
+      "title": "飓风：好修、好造、好用",
+      "name_en": "the Hurricane",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "单翼战斗机「飓风」由西德尼·卡姆（1893—1966）设计，他 1923 年加入霍克公司并在两年内升为首席设计师；不同于喷火的全金属结构，飓风采用木质结构。",
+      "path": "terms/ch37-hurricane.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-inkskip",
+      "title": "英斯基普与协调失败",
+      "name_en": "Inskip and the coordination failure",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "行政"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年英国政府任命托马斯·英斯基普爵士出任国防部长，职能是监督和推行军备振兴计划；但无论他还是继任者都没能顺利推进工作，直到 1940 年 5 月丘吉尔出任首相才改善。",
+      "path": "terms/ch37-inkskip.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-italy-industry-weak",
+      "title": "意大利：机会有过，工业没跟上",
+      "name_en": "Italy's weak industrial base",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "意大利",
+        "工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1939 年 5 月意大利与德国签署钢铁条约；1943 年以前一直宣称两国共同进退，但军备生产副部长卡洛·法瓦格罗萨早在 1942 年 10 月就宣布意大利无法支撑战争需求。",
+      "path": "terms/ch37-italy-industry-weak.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-jacqmar",
+      "title": "雅克玛：把口号印在丝绸上",
+      "name_en": "Jacqmar printed silks",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "纺织品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "比艺术化织品更受欢迎的是使用政治宣传口号与战时图像制作的印刷丝织品，它们激发爱国情绪并刺激海外销售；其中很多由 1930 年代成立的英国雅克玛公司制作。",
+      "path": "terms/ch37-jacqmar.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-jane-drew",
+      "title": "简·德鲁与《厨房规划》",
+      "name_en": "Jane Drew and Kitchen Planning",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "厨房"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "简·德鲁（1911—1996）是现代主义建筑师与城镇规划师，二战期间欧洲现代主义运动的主要倡导者；1941—1943 年她担任英国商业气体联合会顾问，1944 年与该联合会共同出版《厨房规划》。",
+      "path": "terms/ch37-jane-drew.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-japan-new-order",
+      "title": "「新秩序」：把日常生活军事化",
+      "name_en": "Japan's New Order",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "国家动员"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "自 1937 年领导议会并参与对华军事攻击的近卫文麿于 1938 年提出「新秩序」，预示日本日常生活文化的重大转变，自此正式把日常生活文化作为战争动员的一部分。",
+      "path": "terms/ch37-japan-new-order.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-jeep",
+      "title": "威利斯吉普：现成件拼出的胜利工具",
+      "name_en": "the Willys Jeep",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "车辆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "陆军 1940 年中期向班塔姆与威利斯征求吉普车原型，结果只有班塔姆在规定时间内造出一辆；这辆车由汽车工程师卡尔·普洛斯特（1883—1963）设计，因开发时间短，大部分用现成零件组装。",
+      "path": "terms/ch37-jeep.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-jewish-scientists",
+      "title": "被驱逐的科学家",
+      "name_en": "the exiled Jewish scientists",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "人才"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "纳粹高官缺乏科学背景，决策更多基于直觉与自我利益的保护，而非广泛科学知识与部门协作的战略愿景；德国同时失去了许多有才华的犹太科学家，他们为躲避迫害移居英国、美国等地。",
+      "path": "terms/ch37-jewish-scientists.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-ju88",
+      "title": "容克 88：一机多能的妥协",
+      "name_en": "the Junkers Ju 88",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "容克 88 是德国空军最成功的飞机，属多功能机型：除俯冲轰炸外兼具夜战、投掷鱼雷与侦察等功能；它比德国舰队中其他轰炸机更重，却拥有更快的速度。",
+      "path": "terms/ch37-ju88.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-kaiser",
+      "title": "凯泽船厂：42 天造一艘自由轮",
+      "name_en": "Kaiser's Liberty ships",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "造船"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "造船业也进行了相似的大规模生产改革：胡佛水坝施工总承包方亨利·凯泽的工程公司引入大规模生产技术生产自由舰，重心是把斜接法替换为焊接船体部位——部件在不同地方生产，运到凯泽船厂组装。",
+      "path": "terms/ch37-kaiser.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-kharkov-bt",
+      "title": "哈尔科夫厂与 BT 快速坦克",
+      "name_en": "Kharkov and the BT series",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第37章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928 年，也就是第一个五年计划实施这年，哈尔科夫机车厂成立了一支坦克设计团队；这家 1895 年建立的工厂在革命前已生产俄罗斯帝国约 20% 的铁路发动机，掌权后开始生产拖拉机与坦克。",
+      "path": "terms/ch37-kharkov-bt.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-king-tiger",
+      "title": "虎王：坚不可摧却开不动",
+      "name_en": "the King Tiger",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "「虎王」装甲几乎坚不可摧，主炮超过 20 英尺长，可从相当远距离穿透其他车辆装甲；但它有致命缺点——发动机达不到实际需求，庞大体积使它在战场上行动迟缓并频繁故障，许多因燃料耗尽被遗弃或摧毁。",
+      "path": "terms/ch37-king-tiger.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-kogei-shikenjo",
+      "title": "工艺美术研究所：竹子替代钢铁",
+      "name_en": "the Industrial Arts Research Institute",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "材料替代"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "为顺应「新秩序」日用品要求，工艺美术研究所采用竹子与其他材料（木头、纸张、黏土）替代钢铁制作日用品，钢铁优先满足战争需要，并组织一系列展览，包括 1941 年「简约而健康的物品」生产竞赛。",
+      "path": "terms/ch37-kogei-shikenjo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-krupp-slave",
+      "title": "克虏伯与强制劳动",
+      "name_en": "Krupp and forced labour",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "工业伦理"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克虏伯是纳粹枪支、坦克与潜艇的主要制造商之一，到 1943 年年底在其船厂、枪厂、工具厂、装甲厂雇佣超过 115000 名工人；公司还使用奴工，到 1944 年年末共有 70000 多名奴工参与生产。",
+      "path": "terms/ch37-krupp-slave.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-kubelwagen",
+      "title": "酷贝尔瓦根 82 型",
+      "name_en": "the Kubelwagen Type 82",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "车辆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "保时捷 1936 年设计第一辆民用汽车样车、1938 年投产，工厂原计划生产日常用车；希特勒东扩后军用汽车替代了生活用车，1941—1944 年间约 630 辆用于纳粹战时物资运输，并被改名为 KDFWagen。",
+      "path": "terms/ch37-kubelwagen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-la5",
+      "title": "La-5：用木头对抗铝短缺",
+      "name_en": "the La-5",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "拉沃契金（1900—1960）成立实验设计局，在 La-5（后升级为 La-7）设计中发挥主要作用；La-5 在高海拔不如德国战机，但近地面战斗更胜一筹。",
+      "path": "terms/ch37-la5.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-lcvp",
+      "title": "希金斯登陆舰（LCVP）",
+      "name_en": "the Higgins LCVP",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "船舶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "运送士兵、轻型车辆与坦克的登陆舰是诺曼底与太平洋岛屿两栖攻击的关键，采用平底与可下降成斜道的前端；虽然英国早就有多年研发，1944 年 7 月诺曼底使用最广的一款却是美国本土制造、由安德烈·杰克逊·希金斯（1866—1952）设计的希金斯登陆舰。",
+      "path": "terms/ch37-lcvp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-mark1",
+      "title": "马克一号：第一台公开的计算机",
+      "name_en": "the Harvard Mark I",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "计算机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "万尼瓦尔·布什的微分分析仪压缩了计算时间但速度欠缺；被称为「马克一号」的自动顺序控制计算器取得进展，它不仅比之前的机器更大，也是呈现在公众面前的第一台计算机，许多学者认为它预示计算机时代的开始。",
+      "path": "terms/ch37-mark1.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-md1",
+      "title": "MD1：丘吉尔的玩具店",
+      "name_en": "MD1, Churchill's toyshop",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "秘密武器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "MIR 与第四处合并后，其另一部分构成新的秘密武器研发实验室 MD1，因首相的强烈兴趣被称为「温斯顿·丘吉尔的玩具店」，由米利斯·杰弗里斯（1899—1963）与发明者斯图亚特·麦克雷负责。",
+      "path": "terms/ch37-md1.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-me262",
+      "title": "Me-262：被官僚延误的喷气机",
+      "name_en": "the Me-262",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "梅塞施密特 Me-262 被认为是世界上第一架喷气式战斗机；空军部 1938 年命令梅塞施密特公司设计，1940 年机身设计已完成，迟迟未解决的发动机问题造成生产延迟，直到 1944 年样机才被制造出来。",
+      "path": "terms/ch37-me262.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-meteor",
+      "title": "流星：盟军第一种喷气战斗机",
+      "name_en": "the Gloster Meteor",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国战时军事航空的重大突破是流星式喷气战斗机，这是英国及同盟国首款喷气式战斗机，采用意大利卡普罗尼 N.1 与德国 Me-262 的技术，由乔治·卡特（1889—1969）设计、格劳斯特公司生产。",
+      "path": "terms/ch37-meteor.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-meyer",
+      "title": "汉斯·迈耶与《黑皮书》",
+      "name_en": "Hannes Meyer's Black Book",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "墨西哥",
+        "流亡设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1939 年来到墨西哥的左翼建筑师、包豪斯前主任汉斯·迈耶建立了与德国移民的联系，与流亡组织「自由德国」合作；该组织下有小型出版社「自由书」，迈耶通过它出版《欧洲的纳粹恐怖主义黑皮书》。",
+      "path": "terms/ch37-meyer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-military-industrial-complex",
+      "title": "军事工业综合体的形成",
+      "name_en": "the military-industrial complex",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "军工"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国在 1942—1945 年以近乎奇迹般的速度完成规模庞大的战略部署：科学界与军方密切合作，大量新式坦克、飞机与船只被制造出来，众多民营企业参与武器开发，以国家为单位的军事工业综合体逐渐形成。",
+      "path": "terms/ch37-military-industrial-complex.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-miller",
+      "title": "《我们能做到！》",
+      "name_en": "We Can Do It!",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "霍华德·米勒（1918—2004）为西屋公司战时生产委员会创作了一系列海报，其中工厂女工形象在视觉艺术上没有多大创新，却具有社会意义。",
+      "path": "terms/ch37-miller.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-mjolnir",
+      "title": "Mjölnir：雷神之锤",
+      "name_en": "Mjolnir (Hans Schweitzer)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "汉斯·施伟策（1901—1981）笔名「迈克尔尼尔」（Mjölnir），即日耳曼神话中雷神之锤的名字；他 1926 年左右开始与纳粹党合作，并成为宣传部短暂历史中最知名的图形艺术家。",
+      "path": "terms/ch37-mjolnir.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-moma",
+      "title": "MoMA 的海报竞赛与展览",
+      "name_en": "MoMA's wartime poster competitions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "博物馆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国博物馆中，现代艺术博物馆在战争中扮演特别重要的作用：它展出战争相关展品并赞助海报比赛；第一次「国防宣传海报」比赛于 1941 年 4 月进行，另两个主题是「美国陆军航空队」与「国防储蓄债券和邮票」。",
+      "path": "terms/ch37-moma.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-morozov",
+      "title": "莫洛佐夫与乌拉尔转移",
+      "name_en": "Morozov and the Ural evacuation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "生产迁移"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "亚历山大·莫洛佐夫曾参与 BT 快速坦克设计并为 T-34 开发传动系统，1937—1940 年在柯什金手下工作；作为 T-34 设计部门领导人，他主持工厂向乌拉尔山疏散，并监督 T-34 组件的重新设计以提高生产效率。",
+      "path": "terms/ch37-morozov.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-morrison",
+      "title": "莫里森防空室：把家具变成掩体",
+      "name_en": "the Morrison shelter",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "民防"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1939 年 5 月家庭安全部成立民防研究委员会，成员约翰·贝克在战争爆发之初加入研究与实验部门，成立设计开发小组收集建筑物遭轰炸影响的信息，并设计了莫里森屋内钢壁防空室，以内政大臣哈波特·莫里森命名。",
+      "path": "terms/ch37-morrison.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-mos",
+      "title": "供应部：三军的统一采购",
+      "name_en": "the Ministry of Supply",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "采购"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "成立于 1939 年的供应部负责对海军部、陆军部与皇家空军三个部门进行供应设备的统筹；它管理的皇家军械工厂生产炸药、推进剂、弹药、手枪与步枪，也生产坦克与装甲车。",
+      "path": "terms/ch37-mos.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-national-uniform",
+      "title": "国民统一服：用布料算国家",
+      "name_en": "national standardised dress",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "服装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大政翼赞会的核心宗旨是符合共同遵守的社会规范，其提出的国内统一服装方案从 30 年代起受多个部门关注；1940 年早期由福利部与陆军共同组织的委员会为男性生产了几款服装，40 年代初期超过 10% 的日本男子穿这种衣服。",
+      "path": "terms/ch37-national-uniform.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-nmv",
+      "title": "国家机动车计划（NMV）",
+      "name_en": "the National Motor Vehicle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "汽车"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "发明家与企业家莱斯利·亨斯菲尔德（1877—1957）提出的「国家机动车计划」与道尔顿的社会主义构想不谋而合；他起初从事泵的设计，1913 年年初就生产了一辆小型经济型汽车样机。",
+      "path": "terms/ch37-nmv.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-oboe",
+      "title": "「双簧管」：50 码精度",
+      "name_en": "Oboe",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "导航"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "弗兰克·琼斯（1914—1988）与埃里克·李维斯（1902—1971）为皇家航空研究院研发「双簧管」导航系统，能把轰炸精度控制到 50 码之内；这是二战期间使用的最精密轰炸系统，且不受敌人干扰。",
+      "path": "terms/ch37-oboe.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-ohka",
+      "title": "MXY-7 樱花：人操控的火箭",
+      "name_en": "the Yokosuka MXY-7 Ohka",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "MXY-7 自杀式攻击机由海军少将大田三郎与东京大学航空研究所学生共同设想，由航空技术厂工程师绘制图纸，专为「神风特攻队」设计：飞行员驾着满载爆炸物的滑翔机撞向目标，与之一起爆炸。",
+      "path": "terms/ch37-ohka.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-opel-gm",
+      "title": "欧宝：通用汽车的德国子公司",
+      "name_en": "Opel as a GM subsidiary",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "企业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "欧宝是通用汽车公司的子公司，为 Ju 88 战斗机生产配件，为容克飞机生产机身面板、客舱檐蓬、液压设备与起落架，也生产鱼雷雷管、飞机马达齿轮与陆军弹药。",
+      "path": "terms/ch37-opel-gm.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-opel-truck-waste",
+      "title": "欧宝三吨卡车的改造教训",
+      "name_en": "the Opel three-ton truck conversion",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国实业家认为生产新型武器不会影响旧武器生产，然而欧宝三吨卡车改造换装的实例证明，改造新产品实际上确实是一个昂贵的浪费。",
+      "path": "terms/ch37-opel-truck-waste.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-osrd",
+      "title": "OSRD：把大学实验室接进战争",
+      "name_en": "the Office of Scientific Research and Development",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "科研体制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1940 年 7 月罗斯福成立国家发展改革委员会（NDRC），进行与战争有关的武器科学研究，提议者是卡内基公司总裁、前麻省理工学院工程师万尼瓦尔·布什（1890—1974）。",
+      "path": "terms/ch37-osrd.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-p40",
+      "title": "P40：被发动机拖住的坦克",
+      "name_en": "the P40 tank",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "意大利",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "P40 坦克设计始于 1940 年，但直到 1943 年 9 月意大利与盟军签署停战协定之后才生产出少量；延迟原因之一是缺乏动力强大的发动机——菲亚特与安萨尔多垄断坦克生产，却没有像英美厂商那样在坦克上使用飞机发动机。",
+      "path": "terms/ch37-p40.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-panjandrum",
+      "title": "潘扬德朗：失控的火箭爆破车",
+      "name_en": "the Panjandrum",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "失败案例"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "「潘扬德朗」由两个大轮子与一根轴组成，上面装满炸药，靠火箭动力推进，用来破坏敌人防御工事、为坦克行进清除障碍；但如何稳定这个机器成了重要问题，一旦火箭发射它就会偏向一侧。",
+      "path": "terms/ch37-panjandrum.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-panther",
+      "title": "豹式坦克：缺实验的盲目生产",
+      "name_en": "the Panther",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "针对对苏战争，德国人在 1943 年开始豹式坦克的首版制造；缺乏足够实验的盲目生产导致许多坦克存在机械故障，问题最终得到补救，却损失了大量人力、物力与时间。",
+      "path": "terms/ch37-panther.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-perriand-critique",
+      "title": "「传统一选择一创造」展与反批评",
+      "name_en": "Perriand's exhibition and its critics",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "佩里安 1941 年春离开日本前，在东京与大阪高岛屋举办「传统一选择一创造」展，展出三类她认为值得出口的产品：手艺人的简单手工艺品、材料与技术的古为今用、以及她自己设计的家具（竹为首选材料）。",
+      "path": "terms/ch37-perriand-critique.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-perriand",
+      "title": "夏洛特·佩里安受邀日本",
+      "name_en": "Charlotte Perriand in Japan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "出口设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "竹子的使用是法国设计师夏洛特·佩里安给日本设计带来的主要贡献之一；1940 年年初，由建筑师坂仓准三提议，日本商务与文化部邀请她去日本协助设计出口产品。",
+      "path": "terms/ch37-perriand.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-piat",
+      "title": "PIAT：弹簧推动的反坦克武器",
+      "name_en": "the PIAT",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "武器设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "PIAT 是一种反坦克武器，由钢管、触发机制与环弹簧构成；它的价值在于发射靠弹簧推动，而不是常规推进剂推动。",
+      "path": "terms/ch37-piat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-plendl-radar",
+      "title": "彭德尔与雷达增强装置",
+      "name_en": "Plendl's radar aids",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "雷达"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国空军的轰炸优势仰仗于德律风根工程师约翰内斯·彭德尔（1900—1992）发明的雷达增强装置；他最初负责民用飞机与兴登堡飞艇的无线通信，因能力出众被提拔负责远程轰炸与高频研究。",
+      "path": "terms/ch37-plendl-radar.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-poster-manual",
+      "title": "《政治海报：心理反思》",
+      "name_en": "the Nazi poster manual",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "海报理论"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "纳粹党有自己的出版社，出版了各种有关宣传手段技术的教科书与手册；1938 年特别委托出版介绍海报策略的《政治海报：心理反思》，由艾文·休克尔博士撰写。",
+      "path": "terms/ch37-poster-manual.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-propaganda-media",
+      "title": "印刷让位于广播与有声电影",
+      "name_en": "print under the shadow of radio and film",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "宣传",
+        "媒介"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "海报、传单、小册子、报纸与杂志等宣传印刷品，在二战期间都受到广播与有声电影这类新媒体的冲击；飞行技术进步使投放到敌方领域的传单比一战更密集。",
+      "path": "terms/ch37-propaganda-media.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-pykrete",
+      "title": "哈巴库克与 pykrete 冰航母",
+      "name_en": "Project Habakkuk and pykrete",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "材料"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "杰弗里·派克（1893—1948）推动的哈巴库克计划，是用冰与木质纤维建造巨型航母；研究的一个结果是新材料 pykrete——水与木浆的混合物，融化慢于冰，并能承受强大的弹道冲击。",
+      "path": "terms/ch37-pykrete.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-quiet-enemy",
+      "title": "「嘘，敌人在听」",
+      "name_en": "the eavesdropper poster family",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战期间采用「小心，敌人在倾听」，二战期间被微调成「嘘，敌人在听」或仅仅是「敌人在听」，宣传部文案甚至把它精简成一个「嘘！」；三种海报都被印刷传播。",
+      "path": "terms/ch37-quiet-enemy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-radlab",
+      "title": "辐射实验室：成为「系统集成商」",
+      "name_en": "the Radiation Laboratory as systems integrator",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "系统集成"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由于反对把控制系统任务分解、分包给多个承包商，一个集成化、系统化的工作方法被提出：雷达、计算机、火力控制设备等所有零部件统一设计，个别组件的技术兼容性问题在集成工作开展前解决。",
+      "path": "terms/ch37-radlab.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-scr584",
+      "title": "SCR-584：打下 V1 的雷达",
+      "name_en": "the SCR-584",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "雷达"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "麻省理工学院辐射实验室设计的设备让飞机能用电磁波探测其他物体，第一次成功应用于 SCR-720 机载雷达；另一项重要成果是改进后的 SCR-584，它是第一个可以指挥防空炮的自动微波跟踪器。",
+      "path": "terms/ch37-scr584.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-secret-rearmament",
+      "title": "秘密重整军备与闪电战",
+      "name_en": "secret rearmament and the Blitzkrieg",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "军备"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国在一战后被限制武器生产，却在整个二三十年代秘密研制坦克、飞机与火炮；1939 年英国装甲车辆数量不足，德国已组建起领先世界的坦克军团。",
+      "path": "terms/ch37-secret-rearmament.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-semovente",
+      "title": "自行火炮：意大利最成功的武器",
+      "name_en": "the Semovente self-propelled guns",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "意大利",
+        "火炮"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利最强大的武器是自行火炮——安装在坦克机架上的大型火炮；梦幻 75/18S 在北非战役中被大量使用，并在西西里防御战中成功抵抗盟军进攻。",
+      "path": "terms/ch37-semovente.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-shahn",
+      "title": "本·沙恩与利迪策",
+      "name_en": "Ben Shahn's Lidice poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战时海报中少有视觉突出之作，但仍有精品：本·沙恩（1898—1969）的两幅作品，一幅警告纳粹在法国占领区的残暴，另一幅关于纳粹在捷克小镇利迪策对男人与儿童的大屠杀。",
+      "path": "terms/ch37-shahn.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-sharashka",
+      "title": "沙拉什卡：监狱里的设计局",
+      "name_en": "sharashkas",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "设计体制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由于设计失败与不切实际的五年计划期望，一些设计师被逮捕，被送到莫斯科的巴耶尔卡监狱，在秘密警察设立的特殊设计部门工作，或被送往集中营与劳动营；这些劳动营中的秘密研发实验室被称为「沙拉什卡斯」。",
+      "path": "terms/ch37-sharashka.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-sherman",
+      "title": "舍曼 M4：靠数量而非质量",
+      "name_en": "the Sherman M4",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "M4 中型坦克是美军使用最广泛的机械化作战车辆，以英国内战将军命名，是基于租借法案设计建造的供给坦克；前两个版本是为抗衡德国中型坦克设计的 M2 与 M3。",
+      "path": "terms/ch37-sherman.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-signal",
+      "title": "《信号》：30 种语言的画报",
+      "name_en": "Signal magazine",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国在境外发行的领先宣传杂志为《信号》，是国防军宣传处的出版物，1940 年 4 月到 1945 年 3 月办了约 6 年；发起人是国防军宣传处处长哈索·冯·韦德尔（1893—1945）。",
+      "path": "terms/ch37-signal.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-snorkel",
+      "title": "被忽视的浮潜技术",
+      "name_en": "the ignored snorkel",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "潜艇"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国海军对浮潜技术不重视：德军曾在俘获的三艘荷兰潜艇上发现这一「管道系统」，它可以让装着潜望镜的潜艇在水下使用柴油机工作。",
+      "path": "terms/ch37-snorkel.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-soe",
+      "title": "特别行动处（SOE）",
+      "name_en": "the Special Operations Executive",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "特种作战"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丘吉尔出任首相后，把军事情报研究处（MIR）与第四处合并为特别行动处（SOE），通过支持游击战争、援助当地抵抗运动对抗轴心国，方式是开发武器与使用特种设备从事间谍、破坏与侦察。",
+      "path": "terms/ch37-soe.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-speer",
+      "title": "斯佩尔的中央计划委员会",
+      "name_en": "Speer's Central Planning Board",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "生产管理"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "建筑师艾尔伯特·斯佩尔接任军需部长后，为克服部门竞争建立中央计划委员会，由它负责设计、规划与武器制造三项基本职责，但这一决策直接导致原材料分配上的激烈竞争。",
+      "path": "terms/ch37-speer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-spitfire",
+      "title": "喷火：椭圆翼的气动与工艺",
+      "name_en": "the Spitfire",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "「喷火」由航空工程师 R. J. 米切尔（1895—1937）设计；作为超级马林首席工程师，他在 1920 到 1936 年间提出 24 种飞机构想，1933 年开始打造喷火。",
+      "path": "terms/ch37-spitfire.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-standardisation",
+      "title": "29 家公司、60 种军用车",
+      "name_en": "standardising military trucks",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战时危机把不同行业联系起来以满足军队武器需求；领导军工生产委员会的唐纳德·纳尔逊认为，公司之间这种非凡合作的终极目的就是生产战争材料。",
+      "path": "terms/ch37-standardisation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-sten",
+      "title": "斯登冲锋枪：丑陋但有效",
+      "name_en": "the Sten gun",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第37章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英军从敦刻尔克撤离损失大量武器，急需补充机枪；艾菲尔德式小武器工厂的 R. V. 沙伯特少校与 H. 图尔皮以德国 MP38 为原型设计斯登冲锋枪，用钢管与容易制造的销、螺栓焊接而成。",
+      "path": "terms/ch37-sten.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-t34",
+      "title": "T-34：战时最有效的中型坦克",
+      "name_en": "the T-34",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1937 年哈尔科夫工厂创建新设计部门建造 BT 的替代品，领导人是工程师米哈伊尔·柯什金（1898—1940），他监督 T-34 的设计；T-34 被认为是整个战争时期最有效的中型坦克。",
+      "path": "terms/ch37-t34.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-taller",
+      "title": "墨西哥「热门图形工作室」",
+      "name_en": "Taller de Gráfica Popular",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "墨西哥",
+        "版画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国通过国务院泛美事务协调办公室花大量资金抗衡拉丁美洲的轴心国力量，但激进拉丁美洲艺术家——如墨西哥「热门图形工作室」成员——对美国鼓励的亲美主义并不买单：他们反对纳粹，很多人同时是共产主义者。",
+      "path": "terms/ch37-taller.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-tass",
+      "title": "塔斯社工作室：诗人与画家合作",
+      "name_en": "the TASS studio",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国发动巴巴罗萨后，艺术家切列姆内赫、丹尼索夫斯基与索科洛夫-斯卡利亚向苏联艺术家联盟主席杰拉西莫夫提议成立宣传海报工作室，类似俄国内战期为红军服务的罗斯塔；经共产党与宣传部批准、在塔斯社帮助下，塔斯工作室成立。",
+      "path": "terms/ch37-tass.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-todt",
+      "title": "托德机构：政府与私企的接口",
+      "name_en": "Fritz Todt's organisation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "组织"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "弗里兹·托德（1891—1942）1936 年负责豪普塔特·费尔技术中心办公室，两年后创立同名机构，用大型基础工程把政府与私有企业联接在一起，成为纳粹军备动员的组织模板。",
+      "path": "terms/ch37-todt.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-tupolev",
+      "title": "图波列夫与中央设计局",
+      "name_en": "Tupolev and the central design bureau",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 30 年代初苏联最杰出的飞机设计师是安德烈·图波列夫（1888—1972），1935 年设计出庞大但寿命短暂的八引擎「马克西姆·高尔基」；1929 年起任中央航空流体动力研究所首席设计师。",
+      "path": "terms/ch37-tupolev.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-type95",
+      "title": "95 式：轻到能被击穿",
+      "name_en": "the Type 95 light tank",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "坦克"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本坦克研发起步较晚，因为没有骑兵传统；根据对地方军力、交通与地形的考虑，陆军把重点放在轻型坦克上，重量限制使日军坦克比西方军队的更容易被摧毁。",
+      "path": "terms/ch37-type95.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-us-mobilisation",
+      "title": "美国动员：把研究与生产接上",
+      "name_en": "American mobilisation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "动员"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "二战期间美国建立了一个整合资源、设计与生产武器并运送到战场的有效系统，连接广泛的组织与机构网络，处理规划、研究、融资、设计与武器生产；美国战时动员的关键就是协调。",
+      "path": "terms/ch37-us-mobilisation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-ussr-gko",
+      "title": "国防委员会：一个人的选型权",
+      "name_en": "the State Defence Committee",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "决策"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国入侵一周后，苏联成立国防委员会作为战时经济指挥与控制中心，斯大林任主席，有权批准或拒绝新武器的设计与原型，「他也没浪费这项权利」。",
+      "path": "terms/ch37-ussr-gko.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-ussr-narkomat",
+      "title": "国防工业人民委员会：军工的设计总管",
+      "name_en": "the People's Commissariat of the Defence Industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "苏联",
+        "军工体制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年年底苏联成立国防工业人民委员会，监督坦克、飞机、武器装备与其他军事装备的设计与生产；德国发动攻击前 6 个月，最高苏维埃主席团把它划分为航空、造船、武器或常规武器、弹药四个独立人民委员会。",
+      "path": "terms/ch37-ussr-narkomat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-utility-clothing",
+      "title": "经济服装方案",
+      "name_en": "the Utility Clothing scheme",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "服装"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1941—1945 年贸易部任命托马斯·巴洛爵士为「便服主管」；1941 年推出「经济服装方案」，旨在以短缺的资源与劳动力为需要面对的问题来生产服装。",
+      "path": "terms/ch37-utility-clothing.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-utility-furniture-design",
+      "title": "克林与卡特勒：最少材料的家具",
+      "name_en": "Clinch and Cutler's Utility range",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "道尔顿任命杰出顾问委员会设计经济实用家具，成员包括简朴设计倡导者戈登·拉塞尔、廉租住房倡导者伊丽莎白·登比（1894—1965）与设计评论家约翰·格罗戈；委员会接触 9 名设计师，最终选择海威科姆公司的艾德文·克林与赫博特·卡特勒。",
+      "path": "terms/ch37-utility-furniture-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-utility-furniture",
+      "title": "实用家具计划",
+      "name_en": "the Utility Furniture scheme",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国贸易部大臣休·道尔顿 1942 年创立的实用家具计划有两个目的：一是为因轰炸受损的民众与刚成家的新婚夫妇提供廉价家具；二是通过非正式条款引导简单朴素的家具设计，使其成为战后家具制造的主要方向。",
+      "path": "terms/ch37-utility-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-v-sign",
+      "title": "V 字运动：从涂鸦到埃菲尔铁塔",
+      "name_en": "the V campaign",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "宣传",
+        "符号"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1941 年伦敦 BBC 鼓励被占领国家的听众在墙上或海报等处涂写字母 V 作为反抗标志，这场「争取胜利」运动取得如此成功，以至于德国人不得不开展自己的 V 运动。",
+      "path": "terms/ch37-v-sign.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-v2",
+      "title": "V1／V2 与战后的科学家迁移",
+      "name_en": "V weapons and Operation Paperclip",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "火箭"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国最雄心勃勃的武器计划是 V1 与 V2 火箭，由一组位于波罗的海附近偏远岛屿佩纳明德的科学家开发；戈培尔称这些火箭为复仇武器，寄望它们帮助德国击败英国。",
+      "path": "terms/ch37-v2.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-vichy",
+      "title": "维希：换口号就是换国家",
+      "name_en": "Vichy's language policy",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "法国",
+        "宣传"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德军占领法国北部、把南部留给法国人自己，贝当元帅在南部领导维希政权；在维希，语言的使用在建立新价值观方面表现突出：以「法国」取代「法国共和国」，把「自由、平等、博爱」换成更保守的「工作、家庭和国家」。",
+      "path": "terms/ch37-vichy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-victory-ware",
+      "title": "「胜利之皿」：配给时代的陶器",
+      "name_en": "Victory Ware",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "陶瓷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作为实用家具的补充，道尔顿推出陶器：为解决材料短缺，他设想生产廉价陶器的计划；这些被称为「胜利之皿」的陶器由韦奇伍德公司制造，这家公司从 18 世纪就开始批量生产陶器。",
+      "path": "terms/ch37-victory-ware.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-villemot",
+      "title": "维莱莫的三张维希海报",
+      "name_en": "Villemot's Vichy posters",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "法国",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "维希只能采用更年轻的艺术家与战时声誉正浓的设计师，包括梅西耶、佩伦、庞蒂、休根、德鲁埃、卡斯特尔，以及保罗·柯林的学生伯纳德·维莱莫——他也是公认的战后广告海报设计师。",
+      "path": "terms/ch37-villemot.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-war-technology",
+      "title": "技术成为战争走向的决定因素",
+      "name_en": "technology as the determinant of war",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "技术",
+        "战争"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "从 1939 年德国装甲师团进入波兰那一刻起，技术显而易见地成为战争走向的决定因素；大量因战争催生的新科技发明，在战后的和平时期依然对工业生产起作用。",
+      "path": "terms/ch37-war-technology.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-watson-watt",
+      "title": "沃森-瓦特与鲍德西研究站",
+      "name_en": "Watson-Watt at Bawdsey",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "雷达"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "雷达研究始于 1934 年航空部成立的防空科学研究委员会；1936 年蒂泽德集团迁往皇家空军鲍德西研究站，研究如何用雷达拦截敌机，负责人是雷达先驱罗伯特·沃森-瓦特（1892—1973）。",
+      "path": "terms/ch37-watson-watt.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-welbike",
+      "title": "威尔士自行车：伞兵折叠摩托",
+      "name_en": "the Welbike",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "交通工具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "第九站（1940 年 7 月成立，负责人约翰·多尔芬）专门开发军用装备；多尔芬与前赛车工程师哈里·李斯特为伞兵发明了可折叠放入降落伞空投容器的小型摩托车，代号威尔士自行车，是专为英国三军应用的最小的摩托车。",
+      "path": "terms/ch37-welbike.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-welman",
+      "title": "威尔曼微型潜艇",
+      "name_en": "the Welman submarine",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "潜艇"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "威尔曼是一种不带潜望镜的微型潜艇，只能容载一人，通过位于顶端的钢化玻璃观察；它被设计为通过磁性原理提高爆炸准确性，但功能未达预期。",
+      "path": "terms/ch37-welman.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-willow-run",
+      "title": "威洛工厂：每小时一架 B-24",
+      "name_en": "Willow Run",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "流水线"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大规模生产是把武器产量化的必要条件，对飞机与货运船尤其如此；除飞机公司外，一些改进了装配生产线的汽车厂也开始生产飞机，这需要相当大的调整，因为飞机零件多、装配空间大。",
+      "path": "terms/ch37-willow-run.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-window",
+      "title": "金属箔条：第一场电子战",
+      "name_en": "Window (chaff)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "英国",
+        "电子战"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "电信研究所的罗伯特·科克本设计了一种拦截德国无线电台的方法：把薄的金属箔条释放到空气中干扰无线电波束；箔条产生雷达回波，使德国飞行员无法发现目标。",
+      "path": "terms/ch37-window.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-wpb",
+      "title": "战时生产委员会（WPB）",
+      "name_en": "the War Production Board",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "美国",
+        "经济管制"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942 年 1 月罗斯福成立战时生产委员会，监督战时经济生产的转换，保证工业满足战时需要、把稀缺材料分配给战备物资生产，并禁止生产非必需品；它还建立汽油、金属、橡胶、纸张与塑料等关键材料的配给机制。",
+      "path": "terms/ch37-wpb.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-y-gerat",
+      "title": "Y 装置：从轰炸导航到民航",
+      "name_en": "the Y-Gerat beam",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "导航"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Y 装置并非出自彭德尔之手，它利用一个来自地面的窄光束实现飞机的地面控制引导；这种德国空军在战争中首次使用的夜间导航设备，目前被广泛运用于所有商业航班。",
+      "path": "terms/ch37-y-gerat.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-yanagi-wartime",
+      "title": "柳宗悦：把民艺接进「新秩序」",
+      "name_en": "Yanagi Soetsu in wartime",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "民艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本民艺运动发起人、民间工艺美术协会领袖柳宗悦，努力把「民艺」的美学与文化同「新秩序」颁布的战时需求结合起来；他的关键目标是让廉价手工艺品实现大规模生产。",
+      "path": "terms/ch37-yanagi-wartime.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-zero",
+      "title": "零式：轻到没有装甲",
+      "name_en": "the Mitsubishi A6M Zero",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "日本",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本最常见的战斗机是海军三菱 A6M「零式」，1937 年由三菱重工开始设计，团队由首席设计师堀越二郎（1903—1982）领导；海军要求飞机尽可能轻，他因此使用新型绝密铝合金「超硬铝」。",
+      "path": "terms/ch37-zero.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-zill",
+      "title": "齐尔的「希特勒必胜」",
+      "name_en": "Zill's Hitler poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "宣传主题从「熄灯计划」这类具体命令，到「同一个民族，同一个国家，同一个领导」「胜利或布尔什维克主义」「阿道夫·希特勒必胜」等口号；最后一种海报上有学术画家鲁道夫·格哈德·齐尔（1913—?）所绘的希特勒庄严画像。",
+      "path": "terms/ch37-zill.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch37-zuse",
+      "title": "楚泽与 Z 系列计算机",
+      "name_en": "Konrad Zuse's Z machines",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "二战",
+        "德国",
+        "计算机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "康拉德·楚泽（1910—1995）因发明第一台可以自动编程做序列的计算机而被学术界公认；他的第一台机器 Z1 于 1941 年问世，早于同类发明两年。",
+      "path": "terms/ch37-zuse.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-38-wartime.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:charkha-khadi",
       "title": "纱车、土布与「自由的制服」",
       "name_en": "the charkha, khadi and the uniform of freedom",
@@ -47212,6 +51531,1185 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ch37-aglt",
+      "target": "terms:bauhaus-table-lamp",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-arisaika",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-army-navy",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-asp",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-asworg",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-b29",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-bazooka",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-beaverbrook",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-blackett",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-boccasile",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-breda-88",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-bren-carrier",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-bren-gun",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-britain-air-defence",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-chapanis",
+      "target": "terms:bauhaus-table-lamp",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-china-cartoon",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-colossus",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-convoy",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-cr42",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-cultivator6",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-dehomag",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-design-panel",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-dmwd",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-dowding",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-dreyfuss",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-dukw",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-e-type-standard",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-eames",
+      "target": "terms:bauhaus-table-lamp",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-eniac",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-fat-gustav",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-four-year-plan",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-future-kitchen",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-games",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-gaz64",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-gee",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-goebbels",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-gothic-ban",
+      "target": "terms:caslon-type",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-hazen",
+      "target": "terms:bauhaus-table-lamp",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-hedgehog",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-hobart",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-homefront",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-hurricane",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-inkskip",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-italy-industry-weak",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-jacqmar",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-jane-drew",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-japan-new-order",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-jeep",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-jewish-scientists",
+      "target": "terms:bauhaus-manifesto-feininger",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-ju88",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-kaiser",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-kharkov-bt",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-king-tiger",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-kogei-shikenjo",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-krupp-slave",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-kubelwagen",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-la5",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-lcvp",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-mark1",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-md1",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-me262",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-meteor",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-meyer",
+      "target": "terms:bauhaus-manifesto-feininger",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-military-industrial-complex",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-miller",
+      "target": "terms:us-advertising-art-directors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-mjolnir",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-moma",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-morozov",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-morrison",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-mos",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-national-uniform",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-nmv",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-oboe",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-ohka",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-opel-gm",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-opel-truck-waste",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-osrd",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-p40",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-panjandrum",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-panther",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-perriand-critique",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-perriand",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-piat",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-plendl-radar",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-poster-manual",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-propaganda-media",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-pykrete",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-quiet-enemy",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-radlab",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-scr584",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-secret-rearmament",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-semovente",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-shahn",
+      "target": "terms:spanish-civil-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-sharashka",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-sherman",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-signal",
+      "target": "terms:soviet-posters-ussr-in-construction",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-snorkel",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-soe",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-speer",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-spitfire",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-standardisation",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-sten",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-t34",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-taller",
+      "target": "terms:spanish-civil-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-tass",
+      "target": "terms:soviet-posters-ussr-in-construction",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-todt",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-tupolev",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-type95",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-us-mobilisation",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-ussr-gko",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-ussr-narkomat",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-utility-clothing",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-utility-furniture-design",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-utility-furniture",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-v-sign",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-v2",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-vichy",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-victory-ware",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-villemot",
+      "target": "terms:cassandre-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-war-technology",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-watson-watt",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-welbike",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-welman",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-willow-run",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-window",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-wpb",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-y-gerat",
+      "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-yanagi-wartime",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-zero",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-zill",
+      "target": "terms:german-war-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch37-zuse",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:charkha-khadi",
       "target": "terms:singer-sewing-machine",
       "relation_type": "related_to",
@@ -56314,6 +61812,19 @@
         "path": "topics/c3-37-asia-japan.md"
       },
       {
+        "id": "c3-38-wartime",
+        "code": "c3-38-wartime",
+        "title": "二战时期的设计（军工体制、武器与装备、运筹学与人机工程、民防与实用方案、宣传与海报，1939—1945）",
+        "name_en": "Design in the Second World War (Armament Institutions, Weapons and Equipment, Operations Research and Ergonomics, Civil Defence and Utility Schemes, Propaganda and Posters, 1939-1945)",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-38-wartime.md"
+      },
+      {
         "id": "c3-4-classical-and-byzantine",
         "code": "c3-4-classical-and-byzantine",
         "title": "古典与拜占庭：匠人、机械与符号",
@@ -56552,31 +62063,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 1222,
-    "total_links": 1609,
-    "relation_index_total": 5702,
-    "skipped_non_unit_relations": 4093,
+    "total_nodes": 1353,
+    "total_links": 1740,
+    "relation_index_total": 6226,
+    "skipped_non_unit_relations": 4486,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 900,
+      "term": 1031,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 1222,
-      "dimension_assigned": 1222,
-      "theme_assigned": 1222,
-      "topic_assigned": 1222
+      "domain_assigned": 1353,
+      "dimension_assigned": 1353,
+      "theme_assigned": 1353,
+      "topic_assigned": 1353
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 73
+      "topics": 74
     }
   }
 }

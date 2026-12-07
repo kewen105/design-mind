@@ -6,10 +6,10 @@
   "source_assets": [
     {
       "path": "02-sources/2026-world-design-history/reading-notes.md",
-      "sha256": "sha256:ab7ee34991a7f2eb83a0172c787e0c343822f1f148cdefb5a947ca3f88389284"
+      "sha256": "sha256:4d2121842452b685556ff3912476044caee251182b7183ecac7da95a5ad45fd1"
     }
   ],
-  "input_fingerprint": "sha256:59bfe8964ac9f1f2570e13b7bdcdca99ef86b77a2eaeaf6147ec771c972e342f",
+  "input_fingerprint": "sha256:8b56dbe06aae6db086431309b73cc7d70768b09d48410831a94a403c96364e7f",
   "processing_scope": {
     "mode": "full_asset",
     "assets": [
@@ -17,33 +17,33 @@
     ]
   },
   "coverage": {
-    "source_blocks_total": 657,
-    "source_blocks_reviewed": 657,
+    "source_blocks_total": 788,
+    "source_blocks_reviewed": 788,
     "unread_blocks": 0,
     "blocks_without_candidate_review": 0,
     "scope_assets_total": 1,
     "scope_assets_reviewed": 1,
-    "scope_lines_total": 558,
-    "scope_lines_reviewed": 558
+    "scope_lines_total": 579,
+    "scope_lines_reviewed": 579
   },
   "counts": {
-    "semantic_units": 631,
-    "candidates": 726
+    "semantic_units": 762,
+    "candidates": 857
   },
   "semantic_acceptance": {
     "reread_status": "accepted_with_findings",
     "reviewer_kind": "agent",
     "reviewer_id": "MainAgent",
     "reviewed_at": "2026-12-06",
-    "source_version": "sha256:59bfe8964ac9f1f2570e13b7bdcdca99ef86b77a2eaeaf6147ec771c972e342f",
+    "source_version": "sha256:8b56dbe06aae6db086431309b73cc7d70768b09d48410831a94a403c96364e7f",
     "omission_count": 3,
     "acceptance_boundary": "主编序、作者序、总论、第 1–19 章（书内 p010–p626）、第 2 卷导论与第 20–28 章（书内 p015–p512）逐页读过；328 个单元逐条回原文比对引文与印刷页码，各轮自审全数命中（第1–23章各 10/10，第24章 12/12，第25章 18/18，第26章 14/14，第27章 23/23，第28章 31/31）。已知遗漏：总论对布罗代尔的具体引证、第 1 章各阶段分布地域、第 3 章欧洲铁器时代族群清单、第 4 章维京船型与军事工程尺寸、第 5 章各王朝年表与窑口产量、第 6 章各印本版式与工坊委托清单、第 7 章各地贸易额与殖民地行政细节、第 8 章各国产量与专利诉讼细节、第 9 章各校课程与报刊发行量、第 10–11 章各厂产量与售价、第 12 章各展获奖名单、第 13 章各公司产量与专利号、第 14 章土著族群清单与各厂产量、第 15 章各国口岸贸易额与报刊发行量、第 16 章各殖民地贸易额与展会观众数、第 17 章各国汽车产量与广告投放额、第 18 章各先锋刊物印数、第 19 章各国武器产量与海报印数；第 22–25 章各展成交额与观众数、车型与厂商产量、报刊印数未入笔记，第 24 章希腊一节、第 25 章罗马尼亚与波罗的海合并为一元。"
   },
   "output_hashes": {
-    "source-map.jsonl": "sha256:215731362cda0a91a64301d92111f4d8a506963eade7bae9c06b746fea4c008e",
-    "semantic-units.jsonl": "sha256:c30b847ab808adae576764319c424cb2ae51433c1ffc28c1ce3334668dc90133",
-    "candidate-ledger.jsonl": "sha256:c41c8c7d71afe282da38a5dc283a986f0774021d34458fed82e1f482b6433f08",
-    "summary.md": "sha256:19a36741dda07df46478dd07579154a50446ea20e48ca797a48e544982720b01"
+    "source-map.jsonl": "sha256:68e7c6d82b1bc8a125875410743a8e434cb760869841ed984344d1ff58e2c617",
+    "semantic-units.jsonl": "sha256:f11c4330537677e0170cd0d61866503da325b7277c8063df51dd2555b2dd993c",
+    "candidate-ledger.jsonl": "sha256:eae43bcc6ce17e604cdde954122a130be422c6f1b0cf0fbc348e3b1774bb5b6a",
+    "summary.md": "sha256:634d77183ba04af80127ba98b1413ffe4ab5c5aa8215bc2d25af7684a931f2c0"
   },
   "created_at": "2026-12-06",
   "updated_at": "2026-12-06"

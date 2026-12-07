@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 1196
+total: 1327
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -2429,6 +2429,792 @@ index:
   type: terms
   name_en: '"Yumeji Takehisa"'
   title: 竹久梦二：自学成才的「大众图像」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-aglt
+  type: terms
+  name_en: '"AGLT and the flight simulator"'
+  title: 自动炮火瞄准器与飞行模拟器
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-arisaika
+  type: terms
+  name_en: '"the Arisaka Type 38 rifle"'
+  title: 三八式步枪：一个设计用四十年
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-army-navy
+  type: terms
+  name_en: '"army-navy procurement rivalry"'
+  title: 陆海军分立采购的代价
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-asp
+  type: terms
+  name_en: '"the Army Supply Program"'
+  title: 军队供应计划处（ASP）
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-asworg
+  type: terms
+  name_en: '"the Antisubmarine Warfare Operations Research Group"'
+  title: ASWORG：美国运筹学的入口
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-b29
+  type: terms
+  name_en: '"the B-29 Superfortress"'
+  title: B-29：系统集成的轰炸机
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-bazooka
+  type: terms
+  name_en: '"the bazooka"'
+  title: 火箭筒：把火箭放到肩上
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-beaverbrook
+  type: terms
+  name_en: '"the Ministry of Aircraft Production"'
+  title: 飞机生产部与「喷火大锅」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-blackett
+  type: terms
+  name_en: '"Blackett''s circus and operations research"'
+  title: 布莱克特组与运筹学
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-boccasile
+  type: terms
+  name_en: '"Gino Boccasile"'
+  title: 博卡希尔：意大利的仇恨海报
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-breda-88
+  type: terms
+  name_en: '"the Breda Ba.88"'
+  title: 布雷达 Ba.88：纪录与坠毁
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-bren-carrier
+  type: terms
+  name_en: '"the Universal Carrier"'
+  title: 维克斯通用运输车
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-bren-gun
+  type: terms
+  name_en: '"the Bren gun"'
+  title: 布伦轻机枪
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-britain-air-defence
+  type: terms
+  name_en: '"Britain''s air-defence priority"'
+  title: 英国：岛国的防空优先
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-chapanis
+  type: terms
+  name_en: '"Chapanis and shape coding"'
+  title: 查帕尼斯与形状编码
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-china-cartoon
+  type: terms
+  name_en: '"China''s cartoon war"'
+  title: 中国「漫画战」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-colossus
+  type: terms
+  name_en: '"Colossus"'
+  title: 巨人：世界首台可编程电子计算机
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-convoy
+  type: terms
+  name_en: '"convoy size"'
+  title: 护航队规模：运筹学的一次胜利
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-cr42
+  type: terms
+  name_en: '"the CR.42 biplane"'
+  title: CR.42：一战式的双翼主力
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-cultivator6
+  type: terms
+  name_en: '"Cultivator No. 6"'
+  title: 耕种者 6 号：丘吉尔的挖沟装甲车
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-dehomag
+  type: terms
+  name_en: '"Dehomag and punch cards"'
+  title: 德霍玛：打孔卡与种族登记
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-design-panel
+  type: terms
+  name_en: '"the Design Panel and the CoID"'
+  title: 设计小组与工业设计理事会
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-dmwd
+  type: terms
+  name_en: '"the Directorate of Miscellaneous Weapons Development"'
+  title: DMWD：海军部的杂项武器局
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-dowding
+  type: terms
+  name_en: '"the Dowding System"'
+  title: 道丁系统：第一个集成防空系统
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-dreyfuss
+  type: terms
+  name_en: '"Dreyfuss and the gun mount"'
+  title: 德雷夫斯：把装拆时间砍掉四分之三
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-dukw
+  type: terms
+  name_en: '"the DUKW"'
+  title: DUKW：会游泳的卡车
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-e-type-standard
+  type: terms
+  name_en: '"the unstandardised E-type carrier"'
+  title: E 型运载车：没有统一标准的代价
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-eames
+  type: terms
+  name_en: '"the Eames plywood splint"'
+  title: 伊姆斯夫妇的胶合板夹板
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-eniac
+  type: terms
+  name_en: '"ENIAC"'
+  title: ENIAC：为射表而生
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-fat-gustav
+  type: terms
+  name_en: '"the Fat Gustav gun"'
+  title: 「胖子古斯塔夫」：史上最大火炮
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-four-year-plan
+  type: terms
+  name_en: '"the 1936 Four Year Plan"'
+  title: 1936 年四年计划：名为经济，实为军备
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-future-kitchen
+  type: terms
+  name_en: '"the kitchen of tomorrow"'
+  title: 「未来厨房」：战后的承诺
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-games
+  type: terms
+  name_en: '"Abram Games"'
+  title: 阿布拉姆·盖姆斯：概念性海报
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-gaz64
+  type: terms
+  name_en: '"the GAZ-64"'
+  title: GAZ-64：两个月造出的吉普
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-gee
+  type: terms
+  name_en: '"GEE radio navigation"'
+  title: GEE：让轰炸机找到回家的路
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-goebbels
+  type: terms
+  name_en: '"Goebbels and Lebensraum"'
+  title: 戈培尔与「生存空间」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-gothic-ban
+  type: terms
+  name_en: '"the 1941 ban on Fraktur"'
+  title: 1941 年黑体禁令
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-hazen
+  type: terms
+  name_en: '"Hazen''s human-centred memo"'
+  title: 哈森：先设计给人，再设计机器
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-hedgehog
+  type: terms
+  name_en: '"the Hedgehog"'
+  title: 「刺猬」反潜迫击炮
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-hobart
+  type: terms
+  name_en: '"Hobart''s Funnies"'
+  title: 霍巴特滑稽坦克
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-homefront
+  type: terms
+  name_en: '"the American home front"'
+  title: 美国国内阵线：停产与替代材料
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-hurricane
+  type: terms
+  name_en: '"the Hurricane"'
+  title: 飓风：好修、好造、好用
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-inkskip
+  type: terms
+  name_en: '"Inskip and the coordination failure"'
+  title: 英斯基普与协调失败
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-italy-industry-weak
+  type: terms
+  name_en: '"Italy''s weak industrial base"'
+  title: 意大利：机会有过，工业没跟上
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-jacqmar
+  type: terms
+  name_en: '"Jacqmar printed silks"'
+  title: 雅克玛：把口号印在丝绸上
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-jane-drew
+  type: terms
+  name_en: '"Jane Drew and Kitchen Planning"'
+  title: 简·德鲁与《厨房规划》
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-japan-new-order
+  type: terms
+  name_en: '"Japan''s New Order"'
+  title: 「新秩序」：把日常生活军事化
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-jeep
+  type: terms
+  name_en: '"the Willys Jeep"'
+  title: 威利斯吉普：现成件拼出的胜利工具
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-jewish-scientists
+  type: terms
+  name_en: '"the exiled Jewish scientists"'
+  title: 被驱逐的科学家
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-ju88
+  type: terms
+  name_en: '"the Junkers Ju 88"'
+  title: 容克 88：一机多能的妥协
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-kaiser
+  type: terms
+  name_en: '"Kaiser''s Liberty ships"'
+  title: 凯泽船厂：42 天造一艘自由轮
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-kharkov-bt
+  type: terms
+  name_en: '"Kharkov and the BT series"'
+  title: 哈尔科夫厂与 BT 快速坦克
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-king-tiger
+  type: terms
+  name_en: '"the King Tiger"'
+  title: 虎王：坚不可摧却开不动
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-kogei-shikenjo
+  type: terms
+  name_en: '"the Industrial Arts Research Institute"'
+  title: 工艺美术研究所：竹子替代钢铁
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-krupp-slave
+  type: terms
+  name_en: '"Krupp and forced labour"'
+  title: 克虏伯与强制劳动
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-kubelwagen
+  type: terms
+  name_en: '"the Kubelwagen Type 82"'
+  title: 酷贝尔瓦根 82 型
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-la5
+  type: terms
+  name_en: '"the La-5"'
+  title: La-5：用木头对抗铝短缺
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-lcvp
+  type: terms
+  name_en: '"the Higgins LCVP"'
+  title: 希金斯登陆舰（LCVP）
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-mark1
+  type: terms
+  name_en: '"the Harvard Mark I"'
+  title: 马克一号：第一台公开的计算机
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-md1
+  type: terms
+  name_en: '"MD1, Churchill''s toyshop"'
+  title: MD1：丘吉尔的玩具店
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-me262
+  type: terms
+  name_en: '"the Me-262"'
+  title: Me-262：被官僚延误的喷气机
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-meteor
+  type: terms
+  name_en: '"the Gloster Meteor"'
+  title: 流星：盟军第一种喷气战斗机
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-meyer
+  type: terms
+  name_en: '"Hannes Meyer''s Black Book"'
+  title: 汉斯·迈耶与《黑皮书》
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-military-industrial-complex
+  type: terms
+  name_en: '"the military-industrial complex"'
+  title: 军事工业综合体的形成
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-miller
+  type: terms
+  name_en: '"We Can Do It!"'
+  title: 《我们能做到！》
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-mjolnir
+  type: terms
+  name_en: '"Mjolnir (Hans Schweitzer)"'
+  title: Mjölnir：雷神之锤
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-moma
+  type: terms
+  name_en: '"MoMA''s wartime poster competitions"'
+  title: MoMA 的海报竞赛与展览
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-morozov
+  type: terms
+  name_en: '"Morozov and the Ural evacuation"'
+  title: 莫洛佐夫与乌拉尔转移
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-morrison
+  type: terms
+  name_en: '"the Morrison shelter"'
+  title: 莫里森防空室：把家具变成掩体
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-mos
+  type: terms
+  name_en: '"the Ministry of Supply"'
+  title: 供应部：三军的统一采购
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-national-uniform
+  type: terms
+  name_en: '"national standardised dress"'
+  title: 国民统一服：用布料算国家
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-nmv
+  type: terms
+  name_en: '"the National Motor Vehicle"'
+  title: 国家机动车计划（NMV）
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-oboe
+  type: terms
+  name_en: '"Oboe"'
+  title: 「双簧管」：50 码精度
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-ohka
+  type: terms
+  name_en: '"the Yokosuka MXY-7 Ohka"'
+  title: MXY-7 樱花：人操控的火箭
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-opel-gm
+  type: terms
+  name_en: '"Opel as a GM subsidiary"'
+  title: 欧宝：通用汽车的德国子公司
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-opel-truck-waste
+  type: terms
+  name_en: '"the Opel three-ton truck conversion"'
+  title: 欧宝三吨卡车的改造教训
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-osrd
+  type: terms
+  name_en: '"the Office of Scientific Research and Development"'
+  title: OSRD：把大学实验室接进战争
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-p40
+  type: terms
+  name_en: '"the P40 tank"'
+  title: P40：被发动机拖住的坦克
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-panjandrum
+  type: terms
+  name_en: '"the Panjandrum"'
+  title: 潘扬德朗：失控的火箭爆破车
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-panther
+  type: terms
+  name_en: '"the Panther"'
+  title: 豹式坦克：缺实验的盲目生产
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-perriand-critique
+  type: terms
+  name_en: '"Perriand''s exhibition and its critics"'
+  title: 「传统一选择一创造」展与反批评
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-perriand
+  type: terms
+  name_en: '"Charlotte Perriand in Japan"'
+  title: 夏洛特·佩里安受邀日本
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-piat
+  type: terms
+  name_en: '"the PIAT"'
+  title: PIAT：弹簧推动的反坦克武器
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-plendl-radar
+  type: terms
+  name_en: '"Plendl''s radar aids"'
+  title: 彭德尔与雷达增强装置
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-poster-manual
+  type: terms
+  name_en: '"the Nazi poster manual"'
+  title: 《政治海报：心理反思》
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-propaganda-media
+  type: terms
+  name_en: '"print under the shadow of radio and film"'
+  title: 印刷让位于广播与有声电影
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-pykrete
+  type: terms
+  name_en: '"Project Habakkuk and pykrete"'
+  title: 哈巴库克与 pykrete 冰航母
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-quiet-enemy
+  type: terms
+  name_en: '"the eavesdropper poster family"'
+  title: 「嘘，敌人在听」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-radlab
+  type: terms
+  name_en: '"the Radiation Laboratory as systems integrator"'
+  title: 辐射实验室：成为「系统集成商」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-scr584
+  type: terms
+  name_en: '"the SCR-584"'
+  title: SCR-584：打下 V1 的雷达
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-secret-rearmament
+  type: terms
+  name_en: '"secret rearmament and the Blitzkrieg"'
+  title: 秘密重整军备与闪电战
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-semovente
+  type: terms
+  name_en: '"the Semovente self-propelled guns"'
+  title: 自行火炮：意大利最成功的武器
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-shahn
+  type: terms
+  name_en: '"Ben Shahn''s Lidice poster"'
+  title: 本·沙恩与利迪策
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-sharashka
+  type: terms
+  name_en: '"sharashkas"'
+  title: 沙拉什卡：监狱里的设计局
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-sherman
+  type: terms
+  name_en: '"the Sherman M4"'
+  title: 舍曼 M4：靠数量而非质量
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-signal
+  type: terms
+  name_en: '"Signal magazine"'
+  title: 《信号》：30 种语言的画报
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-snorkel
+  type: terms
+  name_en: '"the ignored snorkel"'
+  title: 被忽视的浮潜技术
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-soe
+  type: terms
+  name_en: '"the Special Operations Executive"'
+  title: 特别行动处（SOE）
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-speer
+  type: terms
+  name_en: '"Speer''s Central Planning Board"'
+  title: 斯佩尔的中央计划委员会
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-spitfire
+  type: terms
+  name_en: '"the Spitfire"'
+  title: 喷火：椭圆翼的气动与工艺
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-standardisation
+  type: terms
+  name_en: '"standardising military trucks"'
+  title: 29 家公司、60 种军用车
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-sten
+  type: terms
+  name_en: '"the Sten gun"'
+  title: 斯登冲锋枪：丑陋但有效
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-t34
+  type: terms
+  name_en: '"the T-34"'
+  title: T-34：战时最有效的中型坦克
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-taller
+  type: terms
+  name_en: '"Taller de Gráfica Popular"'
+  title: 墨西哥「热门图形工作室」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-tass
+  type: terms
+  name_en: '"the TASS studio"'
+  title: 塔斯社工作室：诗人与画家合作
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-todt
+  type: terms
+  name_en: '"Fritz Todt''s organisation"'
+  title: 托德机构：政府与私企的接口
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-tupolev
+  type: terms
+  name_en: '"Tupolev and the central design bureau"'
+  title: 图波列夫与中央设计局
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-type95
+  type: terms
+  name_en: '"the Type 95 light tank"'
+  title: 95 式：轻到能被击穿
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-us-mobilisation
+  type: terms
+  name_en: '"American mobilisation"'
+  title: 美国动员：把研究与生产接上
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-ussr-gko
+  type: terms
+  name_en: '"the State Defence Committee"'
+  title: 国防委员会：一个人的选型权
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-ussr-narkomat
+  type: terms
+  name_en: '"the People''s Commissariat of the Defence Industry"'
+  title: 国防工业人民委员会：军工的设计总管
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-utility-clothing
+  type: terms
+  name_en: '"the Utility Clothing scheme"'
+  title: 经济服装方案
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-utility-furniture-design
+  type: terms
+  name_en: '"Clinch and Cutler''s Utility range"'
+  title: 克林与卡特勒：最少材料的家具
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-utility-furniture
+  type: terms
+  name_en: '"the Utility Furniture scheme"'
+  title: 实用家具计划
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-v-sign
+  type: terms
+  name_en: '"the V campaign"'
+  title: V 字运动：从涂鸦到埃菲尔铁塔
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-v2
+  type: terms
+  name_en: '"V weapons and Operation Paperclip"'
+  title: V1／V2 与战后的科学家迁移
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-vichy
+  type: terms
+  name_en: '"Vichy''s language policy"'
+  title: 维希：换口号就是换国家
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-victory-ware
+  type: terms
+  name_en: '"Victory Ware"'
+  title: 「胜利之皿」：配给时代的陶器
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-villemot
+  type: terms
+  name_en: '"Villemot''s Vichy posters"'
+  title: 维莱莫的三张维希海报
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-war-technology
+  type: terms
+  name_en: '"technology as the determinant of war"'
+  title: 技术成为战争走向的决定因素
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-watson-watt
+  type: terms
+  name_en: '"Watson-Watt at Bawdsey"'
+  title: 沃森-瓦特与鲍德西研究站
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-welbike
+  type: terms
+  name_en: '"the Welbike"'
+  title: 威尔士自行车：伞兵折叠摩托
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-welman
+  type: terms
+  name_en: '"the Welman submarine"'
+  title: 威尔曼微型潜艇
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-willow-run
+  type: terms
+  name_en: '"Willow Run"'
+  title: 威洛工厂：每小时一架 B-24
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-window
+  type: terms
+  name_en: '"Window (chaff)"'
+  title: 金属箔条：第一场电子战
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-wpb
+  type: terms
+  name_en: '"the War Production Board"'
+  title: 战时生产委员会（WPB）
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-y-gerat
+  type: terms
+  name_en: '"the Y-Gerat beam"'
+  title: Y 装置：从轰炸导航到民航
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-yanagi-wartime
+  type: terms
+  name_en: '"Yanagi Soetsu in wartime"'
+  title: 柳宗悦：把民艺接进「新秩序」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-zero
+  type: terms
+  name_en: '"the Mitsubishi A6M Zero"'
+  title: 零式：轻到没有装甲
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-zill
+  type: terms
+  name_en: '"Zill''s Hitler poster"'
+  title: 齐尔的「希特勒必胜」
+  name_original: ''
+  language_original: ''
+- slug: terms/ch37-zuse
+  type: terms
+  name_en: '"Konrad Zuse''s Z machines"'
+  title: 楚泽与 Z 系列计算机
   name_original: ''
   language_original: ''
 - slug: terms/charkha-khadi
