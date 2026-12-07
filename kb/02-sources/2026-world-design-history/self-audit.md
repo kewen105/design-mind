@@ -580,3 +580,246 @@
 | brazil-packaging-advertising | p566 | 566 | 54 | PASS |
 
 一致 32/32。
+
+## 第30章 拉丁美洲II：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭（1900—1939） 自审（书内 = PDF + 576）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| chile-nitrate-labor-politics | p578 | 578 | 2 | PASS |
+| chile-industry-sff-famae-consumer | p580 | 580 | 4 | PASS |
+| chile-us-subsidiaries-curtiss | p581 | 581 | 5 | PASS |
+| chile-corf0-1939-pavilion | p582 | 582 | 6 | PASS |
+| chile-applied-arts-school | p584 | 584 | 8 | PASS |
+| chile-indigenous-patterns-perotti | p584 | 584 | 8 | PASS |
+| chile-print-magazines-zigzag | p586 | 586 | 10 | PASS |
+| chile-cartoon-youth | p587 | 587 | 11 | PASS |
+| chile-book-design-amster | p589 | 589 | 13 | PASS |
+| chile-advertising-bofill | p589 | 589 | 13 | PASS |
+| chile-poster-school-mori | p591 | 591 | 15 | PASS |
+| chile-left-graphics | p592 | 592 | 16 | PASS |
+| argentina-middle-class-imports | p593 | 593 | 17 | PASS |
+| argentina-1900-expo-nouveau | p594 | 594 | 18 | PASS |
+| argentina-colectivo-gm | p594 | 594 | 18 | PASS |
+| argentina-bkf-furniture | p596 | 596 | 20 | PASS |
+| argentina-housing-coop-1939-pavilion | p596 | 596 | 20 | PASS |
+| argentina-caras-y-caretas | p597 | 597 | 21 | PASS |
+| argentina-mauzan-posters | p599 | 599 | 23 | PASS |
+| argentina-book-design-rossi | p601 | 601 | 25 | PASS |
+| colombia-coffee-workshops-centenary | p603 | 603 | 27 | PASS |
+| colombia-factories-schools-coltabaco | p605 | 605 | 29 | PASS |
+| colombia-trujillo-posters | p606 | 606 | 30 | PASS |
+| venezuela-oil-gomez-school | p608 | 608 | 32 | PASS |
+| venezuela-elite-guruceaga | p609 | 609 | 33 | PASS |
+| venezuela-advertising-leon | p611 | 611 | 35 | PASS |
+| uruguay-battle-art-schools | p612 | 612 | 36 | PASS |
+| uruguay-figari-regionalism | p612 | 612 | 36 | PASS |
+| uruguay-industrial-schools | p613 | 613 | 37 | PASS |
+| uruguay-magazines-torres-garcia | p616 | 616 | 40 | PASS |
+
+一致 30/30。
+
+## 第31章 英联邦国家：加拿大、澳大利亚和新西兰（1900—1939） 自审（书内 = PDF + 620）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| canada-economy-furniture | p622 | 622 | 2 | PASS |
+| canada-furniture-radio | p623 | 623 | 3 | PASS |
+| canada-1938-industrial-arts | p625 | 625 | 5 | PASS |
+| quebec-gauvreau-meuble | p625 | 625 | 5 | PASS |
+| quebec-ecole-curriculum | p626 | 626 | 6 | PASS |
+| quebec-craft-revival | p627 | 627 | 7 | PASS |
+| canada-craft-guilds | p629 | 629 | 9 | PASS |
+| canada-immigrant-crafts | p631 | 631 | 11 | PASS |
+| canada-agriculture-massey | p632 | 632 | 12 | PASS |
+| canada-rail-cars | p633 | 633 | 13 | PASS |
+| canada-cars-bombardier | p634 | 634 | 14 | PASS |
+| canada-aviation | p636 | 636 | 16 | PASS |
+| canada-1939-pavilion | p637 | 637 | 17 | PASS |
+| canada-grip-group-seven | p638 | 638 | 18 | PASS |
+| canada-macdonald-books | p640 | 640 | 20 | PASS |
+| canada-cpr-posters | p641 | 641 | 21 | PASS |
+| australia-industry-ampl | p644 | 644 | 24 | PASS |
+| australia-appliances-radio | p645 | 645 | 25 | PASS |
+| australia-harvesters-design-profession | p647 | 647 | 27 | PASS |
+| australia-holden-rail | p650 | 650 | 30 | PASS |
+| australia-wirraway | p651 | 651 | 31 | PASS |
+| australia-arts-crafts | p652 | 652 | 32 | PASS |
+| australia-griffin-furniture | p654 | 654 | 34 | PASS |
+| australia-ward-retail | p655 | 655 | 35 | PASS |
+| australia-indigenous-patterns | p656 | 656 | 36 | PASS |
+| australia-advertising | p657 | 657 | 37 | PASS |
+| australia-northfield-tourism | p659 | 659 | 39 | PASS |
+| australia-magazines | p663 | 663 | 43 | PASS |
+| australia-home-1939-pavilion | p666 | 666 | 46 | PASS |
+| nz-welfare-imports | p671 | 671 | 51 | PASS |
+| nz-maori-motifs-furniture | p672 | 672 | 52 | PASS |
+| nz-inventors-exhibitions | p674 | 674 | 54 | PASS |
+| nz-ambrico-radio | p676 | 676 | 56 | PASS |
+| nz-print-posters | p678 | 678 | 58 | PASS |
+
+一致 34/34。
+
+## 第32章 近东及中东地区（1900—1939） 自审（书内 = PDF + 692）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| ottoman-tanzimat | p694 | 694 | 2 | PASS |
+| ottoman-shoes-carpet | p695 | 695 | 3 | PASS |
+| ottoman-railways-industry-law | p695 | 695 | 3 | PASS |
+| turkey-kemal-banks-guilds | p696 | 696 | 4 | PASS |
+| turkey-tomtas-tcdd | p696 | 696 | 4 | PASS |
+| turkey-cultural-reforms | p697 | 697 | 5 | PASS |
+| turkey-six-arrows-sumerbank | p698 | 698 | 6 | PASS |
+| turkey-savings-fairs | p699 | 699 | 7 | PASS |
+| turkey-cubic-kitchen | p700 | 700 | 8 | PASS |
+| turkey-gorey-raki | p701 | 701 | 9 | PASS |
+| turkey-gorey-state | p702 | 702 | 10 | PASS |
+| turkey-magazines | p705 | 705 | 13 | PASS |
+| egypt-cromer-industry | p706 | 706 | 14 | PASS |
+| egypt-department-stores | p706 | 706 | 14 | PASS |
+| egypt-union-misr | p707 | 707 | 15 | PASS |
+| egypt-household-manuals | p707 | 707 | 15 | PASS |
+| egypt-cars-roads | p708 | 708 | 16 | PASS |
+| egypt-railway-airline | p709 | 709 | 17 | PASS |
+| egypt-academy-press | p710 | 710 | 18 | PASS |
+| egypt-linotype | p711 | 711 | 19 | PASS |
+| egypt-magazines | p711 | 711 | 19 | PASS |
+| egypt-advertising | p714 | 714 | 22 | PASS |
+| egypt-cinema-tourism | p715 | 715 | 23 | PASS |
+| iraq-midhat | p716 | 716 | 24 | PASS |
+| iraq-crafts-boats-oil | p717 | 717 | 25 | PASS |
+| transjordan-school | p718 | 718 | 26 | PASS |
+| palestine-origins | p718 | 718 | 26 | PASS |
+| bezalel-founding | p719 | 719 | 27 | PASS |
+| bezalel-images-shops | p720 | 720 | 28 | PASS |
+| mandate-ashbee | p722 | 722 | 30 | PASS |
+| ashbee-crafts-dome | p723 | 723 | 31 | PASS |
+| government-house-wembley | p724 | 724 | 32 | PASS |
+| badran-orphanage | p725 | 725 | 33 | PASS |
+| bezalel-postwar | p726 | 726 | 34 | PASS |
+| stein-telaviv | p727 | 727 | 35 | PASS |
+| palbell-kibbutz | p728 | 728 | 36 | PASS |
+| new-bezalel | p728 | 728 | 36 | PASS |
+| new-bezalel-faculty | p729 | 729 | 37 | PASS |
+| levant-fair | p730 | 730 | 38 | PASS |
+| fair-team-raviv | p731 | 731 | 39 | PASS |
+| ny-1939-wartime | p731 | 731 | 39 | PASS |
+| palestine-textualizing | p734 | 734 | 42 | PASS |
+| palestine-gill | p735 | 735 | 43 | PASS |
+| zionist-lilien-raban | p737 | 737 | 45 | PASS |
+| irshay-krausz | p740 | 740 | 48 | PASS |
+| deutsch-shamir-wallish | p743 | 743 | 51 | PASS |
+| film-posters | p745 | 745 | 53 | PASS |
+| frank-ruhl | p747 | 747 | 55 | PASS |
+| haim-lewitt | p748 | 748 | 56 | PASS |
+| syria-mandate | p751 | 751 | 59 | PASS |
+| lebanon-printing | p752 | 752 | 60 | PASS |
+| arabia-yemen | p755 | 755 | 63 | PASS |
+| iran-qajar | p756 | 756 | 64 | PASS |
+| iran-no-industry | p757 | 757 | 65 | PASS |
+| iran-1921-railway | p758 | 758 | 66 | PASS |
+| iran-aircraft-press | p759 | 759 | 67 | PASS |
+| iran-press-emruz | p761 | 761 | 69 | PASS |
+
+一致 57/57。
+
+## 第33章 非洲（1900—1945） 自审（书内 = PDF + 772）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| africa-berlin-conference | p774 | 774 | 2 | PASS |
+| africa-colonial-economy | p775 | 775 | 3 | PASS |
+| africa-peripheral-capitalism | p775 | 775 | 3 | PASS |
+| nupe-crafts-guilds | p776 | 776 | 4 | PASS |
+| nupe-bida-glass | p777 | 777 | 5 | PASS |
+| africa-tourism-art | p777 | 777 | 5 | PASS |
+| africa-indian-artisans | p777 | 777 | 5 | PASS |
+| africa-imports-uac | p778 | 778 | 6 | PASS |
+| lever-lagos-store | p778 | 778 | 6 | PASS |
+| africa-hopkins-debate | p778 | 778 | 6 | PASS |
+| africa-blacksmiths | p779 | 779 | 7 | PASS |
+| africa-plough-resistance | p780 | 780 | 8 | PASS |
+| mission-craft-schools | p780 | 780 | 8 | PASS |
+| makerere-achimota | p781 | 781 | 9 | PASS |
+| trowell-african-arts | p781 | 781 | 9 | PASS |
+| meyerowitz-achimota | p782 | 782 | 10 | PASS |
+| harry-davis-cardew | p782 | 782 | 10 | PASS |
+| allidina-visram | p782 | 782 | 10 | PASS |
+| nigeria-furniture-factory | p782 | 782 | 10 | PASS |
+| essuman-gwira-press | p783 | 783 | 11 | PASS |
+| miller-pioneer-press | p783 | 783 | 11 | PASS |
+| garvey-unia | p784 | 784 | 12 | PASS |
+| tetteh-ansa-danquah | p784 | 784 | 12 | PASS |
+| jonnart-algeria | p785 | 785 | 13 | PASS |
+| algeria-office-arts | p786 | 786 | 14 | PASS |
+| lyautey-morocco | p786 | 786 | 14 | PASS |
+| casablanca-fair-1915 | p786 | 786 | 14 | PASS |
+| ricard-carpet-catalogues | p786 | 786 | 14 | PASS |
+| casablanca-fine-arts | p787 | 787 | 15 | PASS |
+| tripoli-trade-fair | p788 | 788 | 16 | PASS |
+| libya-indigenous-arts | p789 | 789 | 17 | PASS |
+| balbo-muslim-school | p790 | 790 | 18 | PASS |
+| rava-colonial-modernism | p790 | 790 | 18 | PASS |
+| rava-triennale-1940 | p790 | 790 | 18 | PASS |
+| sannc-dube-ohlange | p791 | 791 | 19 | PASS |
+| zulu-crafts | p791 | 791 | 19 | PASS |
+| cape-furniture | p792 | 792 | 20 | PASS |
+| duros-ospovat | p793 | 793 | 21 | PASS |
+| joburg-empire-exhibition | p794 | 794 | 22 | PASS |
+| southern-rhodesia-industry | p795 | 795 | 23 | PASS |
+| africa-three-graphic-forms | p795 | 795 | 23 | PASS |
+| africa-syllabaries | p798 | 798 | 26 | PASS |
+| njoya-bamum | p798 | 798 | 26 | PASS |
+| menelik-press | p797 | 797 | 25 | PASS |
+| jabavu-imvo | p798 | 798 | 26 | PASS |
+| bantu-world | p799 | 799 | 27 | PASS |
+| claridade | p801 | 801 | 29 | PASS |
+| africa-cloth-labels | p802 | 802 | 30 | PASS |
+| tourism-posters-plm | p803 | 803 | 31 | PASS |
+| broders-posters | p805 | 805 | 33 | PASS |
+| etal-libya | p806 | 806 | 34 | PASS |
+| sunlight-soap | p808 | 808 | 36 | PASS |
+| banania | p809 | 809 | 37 | PASS |
+| arab-imagery-ads | p809 | 809 | 37 | PASS |
+
+一致 54/54。
+
+## 第34章 亚洲：印度、缅甸及其他地区（1900—1945） 自审（书内 = PDF + 818）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| india-industry-dilemma | p820 | 820 | 2 | PASS |
+| india-crafts-weakening | p820 | 820 | 2 | PASS |
+| india-urban-workshops | p821 | 821 | 3 | PASS |
+| gandhi-four-stages | p821 | 821 | 3 | PASS |
+| swadeshi-movement | p822 | 822 | 4 | PASS |
+| swadeshi-shops | p822 | 822 | 4 | PASS |
+| havel-madras | p823 | 823 | 5 | PASS |
+| havel-1912-book | p823 | 823 | 5 | PASS |
+| coomaraswamy-craftsman | p824 | 824 | 6 | PASS |
+| manik-bagh | p826 | 826 | 8 | PASS |
+| bombay-deco | p826 | 826 | 8 | PASS |
+| gandhi-ruskin | p827 | 827 | 9 | PASS |
+| charkha-khadi | p827 | 827 | 9 | PASS |
+| balaram-symbol | p828 | 828 | 10 | PASS |
+| curzon-commerce | p828 | 828 | 10 | PASS |
+| chatterton-aluminium | p829 | 829 | 11 | PASS |
+| tisco-jamshedpur | p831 | 831 | 13 | PASS |
+| tata-subsidiaries | p832 | 832 | 14 | PASS |
+| hindustan-aircraft | p832 | 832 | 14 | PASS |
+| india-print-culture | p833 | 833 | 15 | PASS |
+| kali-calendar | p833 | 833 | 15 | PASS |
+| dhurandhar-advertising | p835 | 835 | 17 | PASS |
+| ravi-varma | p835 | 835 | 17 | PASS |
+| indian-railways-posters | p837 | 837 | 19 | PASS |
+| phalke-film | p837 | 837 | 19 | PASS |
+| painter-film-poster | p838 | 838 | 20 | PASS |
+| acharekar-deco | p838 | 838 | 20 | PASS |
+| aw-boon-haw | p839 | 839 | 21 | PASS |
+| hk-1906-exhibition | p840 | 840 | 22 | PASS |
+| hk-cma-1934 | p840 | 840 | 22 | PASS |
+| kwan-wai-nung | p840 | 840 | 22 | PASS |
+| kwong-sang-hong | p841 | 841 | 23 | PASS |
+| hk-medicine-packaging | p841 | 841 | 23 | PASS |
+
+一致 33/33。

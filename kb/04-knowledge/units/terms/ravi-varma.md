@@ -1,18 +1,18 @@
 ---
-title: 瓦尔玛：把神像做成可复制商品
-name_en: "Raja Ravi Varma"
-term_original: "瓦尔玛：把神像做成可复制商品"
-term_zh: "瓦尔玛：把神像做成可复制商品"
+title: 拉维·瓦尔马：第一个靠商业美术赚钱的画家
+name_en: "Ravi Varma, the first commercially profitable painter"
+term_original: "拉维·瓦尔马：第一个靠商业美术赚钱的画家"
+term_zh: "拉维·瓦尔马：第一个靠商业美术赚钱的画家"
 academic_translation_status: "established"
 type: term
 sub_type: concept
 sources:
   - citation: "马格林. 世界设计史（第1卷）[M]. 汪芸, 译. 南京: 江苏凤凰美术出版社, 2020."
-    location: "书内 p513"
+    location: "书内 p835"
     evidence_ref:
       doc_id: "2026-world-design-history"
       source_file: "02-sources/2026-world-design-history/reading-notes.md"
-      chapter_id: "ch16"
+      chapter_id: "ch34"
       chunk_id: null
 created: 2026-12-06
 updated: 2026-12-06
@@ -29,38 +29,35 @@ primary_dimension: C
 primary_theme: C.3
 role_in_theme: term_anchor
 topic_memberships:
-  - topic: c3-17-asia-africa-preindustrial.md
+  - topic: c3-35-asia-india-burma-hongkong.md
     role: term_anchor
     primary: true
-    scope_note: "第16章 亚非地区及前工业化国家（1750—1900）：书内 p513"
+    scope_note: "第34章 亚洲：印度、缅甸及其他地区（1900—1945）：书内 p835"
 hierarchy_scope_note: "只覆盖本书已读部分，不外推。"
-tags: [石版, 宗教图像, 广告]
+tags: [印度, 月份牌, 王公]
 relations:
   - target: terms/mucha-poster.md
     target_type: term
     relation_type: related_to
     claim_id: c-ravi-varma
-    note: "石版复制绘画转为商业图像"
+    note: "商业美术与印刷"
     confidence: medium
     relation_source: explicit
 ---
 
 ## 描述
 
-神话绘画最著名的艺术家是瓦尔玛（1848—1906）。作为一位训练有素的画家，他赢得许多国内外大奖，作品采用欧洲历史绘画的惯例描绘印度教神殿中的神和女神。1894 年他在孟买成立打印工作室即 Ravi Varma 出版社，并将他的画作为大众消费品予以销售。
+Ravi Varma 也许是印度第一位通过商业美术盈利的画家，直至 1906 年去世后其画作仍盛行于广告业；尽管作品常出现神话题材，他对肖像画等其他流派也有浓厚兴趣。
 
 ## 核心内容
 
-- **技术**：用油画式石版画复制绘画——以油画颜色进行平版印刷以模仿绘画。
-- **广告转化**：想在印度市场销售产品的外国制造商偶尔付费复制他的油画做广告海报；《沙坤塔拉的诞生》的海报版中，他加了一箱包装好的梅林牌婴儿食品与两个奶瓶，在人物身后画了一头奶牛，还加了门帘框架以凸显人物。
-- **格式固化**：比海报更甚的是把画作复制到商业日历上，并已形成这种广告形式的固定格式。
-- **参照**：皮尔斯肥皂公司购买米莱斯一幅肖像做肥皂广告，画面是拿着气泡管的年轻男孩——同一套「名画转广告」的逻辑。
-- **设计史意义**：宗教图像→复制品→广告版式的三级跳，比任何设计教育都更早地建立起印度的大众视觉消费。
+- **王公香烟**：他为班加罗尔市烟草公司的王公香烟(Maharaja Cigarettes) 创作广告月份牌时绘制了迈索尔王公形象；此案例中受众多为受过教育的印度人，因此对人民社会需求给予承诺的贵族王公形象，可能更具温和的民族主义吸引力。
+- **柯达对照**：柯达 1931 年手册展现另一种方法——因相机更具现代性而非传统性，手册图片画一位被英国化的印度女性手持柯达相机站在耍蛇人面前，身后其他女性头顶陶罐行走；如耍蛇人一样，他们在手持相机的现代女性映衬下成为印度文化「充满异国情调的象征」。
 
 ## 在层级体系中的位置
 
-- primary_dimension: C / primary_theme: C.3 / topic: c3-17
-- 自审命中：PDF p13 → 书内 p513
+- primary_dimension: C / primary_theme: C.3 / topic: c3-35
+- 自审命中：PDF p17 → 书内 p835
 
 ## 验证状态
 

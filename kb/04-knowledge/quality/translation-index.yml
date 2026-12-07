@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 830
+total: 1037
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -919,6 +919,12 @@ index:
   title: 适应域
   name_original: ''
   language_original: ''
+- slug: terms/acharekar-deco
+  type: terms
+  name_en: '"Acharekar and the airbrush Deco poster"'
+  title: 阿奇卡尔与喷枪：装饰艺术进入印度海报
+  name_original: ''
+  language_original: ''
 - slug: terms/acheulean-industry
   type: terms
   name_en: '"Acheulean industry"'
@@ -949,6 +955,78 @@ index:
   title: 给予性（AFFORDANCE）
   name_original: ''
   language_original: ''
+- slug: terms/africa-berlin-conference
+  type: terms
+  name_en: '"the Berlin Conference of 1884"'
+  title: 1884 年柏林会议与瓜分规则
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-blacksmiths
+  type: terms
+  name_en: '"blacksmiths from smelting to car parts"'
+  title: 铁匠：从炼铁到加工汽车零件
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-cloth-labels
+  type: terms
+  name_en: '"cloth labels: umfaan and Chaka"'
+  title: 棉布标签：umfaan、查卡与「正面」的刻板
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-colonial-economy
+  type: terms
+  name_en: '"railways for export and the policy of non-industrialisation"'
+  title: 为出口而修的铁路与「不工业化的政策」
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-hopkins-debate
+  type: terms
+  name_en: '"Hopkins on why crafts survived"'
+  title: 霍普金斯：手工业为何没有消失
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-imports-uac
+  type: terms
+  name_en: '"the three trading giants and import dependence"'
+  title: 三大贸易公司垄断与进口依赖
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-indian-artisans
+  type: terms
+  name_en: '"Indian artisans and intermediate technology"'
+  title: 印度工匠：介于手工与工厂之间的中间技术
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-peripheral-capitalism
+  type: terms
+  name_en: '"Amin''s peripheral capitalism and the missing middle class"'
+  title: 阿明的「外围资本主义」与缺席的中产
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-plough-resistance
+  type: terms
+  name_en: '"why farmers refused the plough"'
+  title: 农民为何拒绝犁：奥斯丁的地形论
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-syllabaries
+  type: terms
+  name_en: '"invented syllabaries from Mende to Loma"'
+  title: 自创音节文字：从门德到洛马
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-three-graphic-forms
+  type: terms
+  name_en: '"three graphic registers"'
+  title: 三种图形：对非洲人、对欧洲人、用非洲图像
+  name_original: ''
+  language_original: ''
+- slug: terms/africa-tourism-art
+  type: terms
+  name_en: '"tourist art and the double standard of quality"'
+  title: 「旅游艺术」与质量的双重标准
+  name_original: ''
+  language_original: ''
 - slug: terms/agit-train
   type: terms
   name_en: '"the agit-train"'
@@ -965,6 +1043,18 @@ index:
   type: terms
   name_en: '"al-Jazari''s water clock"'
   title: 艾尔·加扎利的水钟
+  name_original: ''
+  language_original: ''
+- slug: terms/algeria-office-arts
+  type: terms
+  name_en: '"pattern books, showroom and the 1924 Oeuvre"'
+  title: 图案书、陈列室与 1924 年 Oeuvre d'Artisanat
+  name_original: ''
+  language_original: ''
+- slug: terms/allidina-visram
+  type: terms
+  name_en: '"Allidina Visram''s enterprise cluster"'
+  title: 维斯兰：印度商人的企业群
   name_original: ''
   language_original: ''
 - slug: terms/american-designers-gallery-audac
@@ -1027,10 +1117,70 @@ index:
   title: 阿波利奈尔：图像诗
   name_original: ''
   language_original: ''
+- slug: terms/arab-imagery-ads
+  type: terms
+  name_en: '"Arab imagery: a more sympathetic face"'
+  title: 阿拉伯形象：更同情的商品面孔
+  name_original: ''
+  language_original: ''
+- slug: terms/arabia-yemen
+  type: terms
+  name_en: '"the Peninsula and Yemen: sambuqs, Jewish craftsmen, oil states"'
+  title: 半岛与也门：单桅帆船、犹太工匠与石油国家
+  name_original: ''
+  language_original: ''
 - slug: terms/ard-plough
   type: terms
   name_en: '"ard plough"'
   title: 犁（ard）
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-1900-expo-nouveau
+  type: terms
+  name_en: '"the 1910 centenary exhibition and Art Nouveau villas"'
+  title: 1910 百年博览会与新艺术别墅
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-bkf-furniture
+  type: terms
+  name_en: '"the BKF chair, Comte group and workers'' housing cooperatives"'
+  title: BKF 椅、孔德小组与工人住房合作社
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-book-design-rossi
+  type: terms
+  name_en: '"Argentine book design: Claridad, Losada and Rossi"'
+  title: 阿根廷书籍设计：明晰、洛萨达与罗西
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-caras-y-caretas
+  type: terms
+  name_en: '"Caras y Caretas and Argentine commercial artists"'
+  title: 《面孔与面具》与阿根廷商业艺术家
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-colectivo-gm
+  type: terms
+  name_en: '"GM''s assembly line and the colectivo"'
+  title: 通用装配线与「集体」巴士
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-housing-coop-1939-pavilion
+  type: terms
+  name_en: '"Argentina''s 1939 New York pavilion"'
+  title: 1939 纽约世博会阿根廷馆
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-mauzan-posters
+  type: terms
+  name_en: '"Mauzan and the leap of Argentine poster art"'
+  title: 马泽西与阿根廷海报的视觉跃迁
+  name_original: ''
+  language_original: ''
+- slug: terms/argentina-middle-class-imports
+  type: terms
+  name_en: '"Argentina: a middle-class market of imports"'
+  title: 阿根廷：中产市场、百货与进口
   name_original: ''
   language_original: ''
 - slug: terms/art-deco-style
@@ -1075,6 +1225,12 @@ index:
   title: 工艺美术运动（Arts and Crafts Movement）
   name_original: ''
   language_original: ''
+- slug: terms/ashbee-crafts-dome
+  type: terms
+  name_en: '"Hebron glass and the Dome of the Rock Potteries"'
+  title: 希伯伦玻璃与圆顶清真寺陶瓷
+  name_original: ''
+  language_original: ''
 - slug: terms/ashbee-guild
   type: terms
   name_en: '"Ashbee''s Guild and School of Handicraft"'
@@ -1093,6 +1249,84 @@ index:
   title: 1930 年斯德哥尔摩展与「接受」宣言
   name_original: ''
   language_original: ''
+- slug: terms/australia-advertising
+  type: terms
+  name_en: '"Weston, Paton and Smith & Julius"'
+  title: 韦斯顿、帕顿与史密斯-朱利叶斯
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-appliances-radio
+  type: terms
+  name_en: '"Hecla appliances and AWA radio"'
+  title: 赫克拉电器与 AWA 收音机
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-arts-crafts
+  type: terms
+  name_en: '"arts and crafts societies and the 1907 women''s exhibition"'
+  title: 工艺美术协会与 1907 年妇女作品展
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-griffin-furniture
+  type: terms
+  name_en: '"Griffin''s Cafe Australia and Newman College"'
+  title: 格里芬的「澳大利亚咖啡厅」与纽曼学院
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-harvesters-design-profession
+  type: terms
+  name_en: '"Sunshine harvesters, the rotary hoe and the unnamed discipline"'
+  title: 阳光收割机、旋转锄与「无名的设计」
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-holden-rail
+  type: terms
+  name_en: '"Holden bodies, the ute and the Spirit of Progress"'
+  title: 霍尔顿车身、本土皮卡与「进步之魂」
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-home-1939-pavilion
+  type: terms
+  name_en: '"The Home, the Collingses and the 1939 New York pavilion"'
+  title: 《家》杂志、柯林斯夫妇与 1939 纽约馆
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-indigenous-patterns
+  type: terms
+  name_en: '"Preston and the commercialisation of Aboriginal motifs"'
+  title: 普雷斯顿与原住民图案的商业化
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-industry-ampl
+  type: terms
+  name_en: '"White Australia and the Made Preference movement"'
+  title: 澳大利亚：白澳政策与「制造优先」运动
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-magazines
+  type: terms
+  name_en: '"the Bulletin, Lone Hand and Smith''s Weekly"'
+  title: 《公报》《孤独之手》与《史密斯周报》
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-northfield-tourism
+  type: terms
+  name_en: '"Northfield, trademarks and ANTA posters"'
+  title: 诺斯菲尔德、商标与 ANTA 旅游海报
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-ward-retail
+  type: terms
+  name_en: '"Ward, the Kangaroo chair and nationalist glass"'
+  title: 沃德、袋鼠椅与民族主义玻璃
+  name_original: ''
+  language_original: ''
+- slug: terms/australia-wirraway
+  type: terms
+  name_en: '"the Wirraway and the Commonwealth Aircraft Corporation"'
+  title: 维勒威与联邦飞机公司
+  name_original: ''
+  language_original: ''
 - slug: terms/autobahn-volkswagen-kdf
   type: terms
   name_en: '"Autobahn, the people''s car and the Hindenburg"'
@@ -1105,10 +1339,40 @@ index:
   title: 汽车款式设计
   name_original: ''
   language_original: ''
+- slug: terms/aw-boon-haw
+  type: terms
+  name_en: '"Aw Boon Haw and Tiger Balm"'
+  title: 胡文虎：虎标万金油与跨文化广告
+  name_original: ''
+  language_original: ''
 - slug: terms/axe-improvement
   type: terms
   name_en: '"New England axe and scythe improvements"'
   title: 新英格兰的斧与长柄镰刀改良
+  name_original: ''
+  language_original: ''
+- slug: terms/badran-orphanage
+  type: terms
+  name_en: '"Badran and the orphanage technical school"'
+  title: 巴德朗与伊斯兰孤儿院技术学校
+  name_original: ''
+  language_original: ''
+- slug: terms/balaram-symbol
+  type: terms
+  name_en: '"Balaram on the symbolism of khadi"'
+  title: 巴拉拉姆：土布的象征经济学
+  name_original: ''
+  language_original: ''
+- slug: terms/balbo-muslim-school
+  type: terms
+  name_en: '"Balbo''s Muslim craft school and Suq al-Mushir"'
+  title: 巴尔博的穆斯林工艺学校与苏克穆西尔
+  name_original: ''
+  language_original: ''
+- slug: terms/banania
+  type: terms
+  name_en: '"Banania: from Antillean woman to tirailleur"'
+  title: Banania：从安替列女性到塞内加尔狙击兵
   name_original: ''
   language_original: ''
 - slug: terms/banausoi
@@ -1121,6 +1385,12 @@ index:
   type: terms
   name_en: '"the Bangkok printing press"'
   title: 曼谷的印刷所：无工业的现代性
+  name_original: ''
+  language_original: ''
+- slug: terms/bantu-world
+  type: terms
+  name_en: '"Bantu World: beauty contests and photo journalism"'
+  title: 《班图世界》：选美、照片与专业分工
   name_original: ''
   language_original: ''
 - slug: terms/bata-zlin-corporate-town
@@ -1201,6 +1471,24 @@ index:
   title: 贝宁王国的工匠行会
   name_original: ''
   language_original: ''
+- slug: terms/bezalel-founding
+  type: terms
+  name_en: '"the Alliance school and the founding of Bezalel"'
+  title: 全球犹太教联盟学校与贝扎雷建校
+  name_original: ''
+  language_original: ''
+- slug: terms/bezalel-images-shops
+  type: terms
+  name_en: '"three image systems and nine Bezalel studios"'
+  title: 三种图像系统与九家「贝扎雷」工作室
+  name_original: ''
+  language_original: ''
+- slug: terms/bezalel-postwar
+  type: terms
+  name_en: '"the 1921 article, the 1926 New York show and closure"'
+  title: 贝扎雷的 1921 年文章、1926 年纽约展与关闭
+  name_original: ''
+  language_original: ''
 - slug: terms/biedermeier
   type: terms
   name_en: '"Biedermeier"'
@@ -1235,6 +1523,12 @@ index:
   type: terms
   name_en: '"the satirical journals of 1905"'
   title: 1905 年的讽刺期刊：革命的平面预演
+  name_original: ''
+  language_original: ''
+- slug: terms/bombay-deco
+  type: terms
+  name_en: '"Bombay Art Deco and the 1937 ideal home show"'
+  title: 孟买装饰艺术住宅与 1937 年梦想家居展
   name_original: ''
   language_original: ''
 - slug: terms/bon-marche
@@ -1351,6 +1645,12 @@ index:
   title: 瓦西里椅：钢管进入室内
   name_original: ''
   language_original: ''
+- slug: terms/broders-posters
+  type: terms
+  name_en: '"Broders: narrative posters and the desert Renault"'
+  title: 布罗代尔：叙事的海报与雷诺沙漠车
+  name_original: ''
+  language_original: ''
 - slug: terms/buckminster-fuller-dymaxion
   type: terms
   name_en: '"Fuller: Dymaxion house, car and deployment unit"'
@@ -1369,6 +1669,90 @@ index:
   title: 卡尔金斯：从广告到工业造型部
   name_original: ''
   language_original: ''
+- slug: terms/canada-1938-industrial-arts
+  type: terms
+  name_en: '"the 1938 Canadian Industrial Arts exhibition"'
+  title: 1938 年加拿大工业艺术展
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-1939-pavilion
+  type: terms
+  name_en: '"Canada at the 1939 New York fair: resources or industry?"'
+  title: 1939 纽约加拿大馆：资源还是工业？
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-agriculture-massey
+  type: terms
+  name_en: '"the farm-machinery trio and the No. 20 combine"'
+  title: 农具三巨头与 20 号联合收割机
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-aviation
+  type: terms
+  name_en: '"from Silver Dart to Canuck and Maple Leaf II"'
+  title: 从「银箭」到克纳克与枫叶 II
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-cars-bombardier
+  type: terms
+  name_en: '"the Fossmobile and Bombardier''s snowmobile"'
+  title: 福斯汽车与庞巴迪雪地车
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-cpr-posters
+  type: terms
+  name_en: '"the CPR publicity machine"'
+  title: 加拿大太平洋铁路的宣传机器
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-craft-guilds
+  type: terms
+  name_en: '"craft guilds, Phillips and ''Made in Canada''"'
+  title: 工艺行会、菲利普斯与「加拿大制造」
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-economy-furniture
+  type: terms
+  name_en: '"Canada: resource economy and licensed production"'
+  title: 加拿大：资源经济与授权生产
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-furniture-radio
+  type: terms
+  name_en: '"institutional furniture, rattan and the Rogers radio"'
+  title: 机构家具、藤艺与罗杰斯收音机
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-grip-group-seven
+  type: terms
+  name_en: '"Grip Ltd and the Group of Seven"'
+  title: 格瑞普有限公司与七人画派
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-immigrant-crafts
+  type: terms
+  name_en: '"immigrant craftspeople: Renzius, Deichmann, Bulow"'
+  title: 移民工匠：瑞恩祖斯、戴克兰德与布洛
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-macdonald-books
+  type: terms
+  name_en: '"the MacDonalds and Canadian book design"'
+  title: 麦克唐纳父子的书籍设计
+  name_original: ''
+  language_original: ''
+- slug: terms/canada-rail-cars
+  type: terms
+  name_en: '"diesel locomotives and the grain car unloader"'
+  title: 柴油机车与粮食卸货机
+  name_original: ''
+  language_original: ''
+- slug: terms/cape-furniture
+  type: terms
+  name_en: '"Cape furniture: austere taste and steam power"'
+  title: 开普家具：清冷审美与蒸汽工厂
+  name_original: ''
+  language_original: ''
 - slug: terms/cardenas-ejido-oil-meyer
   type: terms
   name_en: '"Cárdenas: oil nationalisation, Meyer and hospital standards"'
@@ -1385,6 +1769,18 @@ index:
   type: terms
   name_en: '"Carrying Dimensions, Center of Gravity and Handles"'
   title: 携带尺寸、重心与提手柄
+  name_original: ''
+  language_original: ''
+- slug: terms/casablanca-fair-1915
+  type: terms
+  name_en: '"the 1915 Casablanca Franco-Moroccan Fair"'
+  title: 1915 年卡萨布兰卡法摩展览会
+  name_original: ''
+  language_original: ''
+- slug: terms/casablanca-fine-arts
+  type: terms
+  name_en: '"the Casablanca School of Fine Arts"'
+  title: 卡萨布兰卡美院：为法国建筑师培养绘图助手
   name_original: ''
   language_original: ''
 - slug: terms/caslon-type
@@ -1417,10 +1813,94 @@ index:
   title: 1933 年世纪进程展：科学的动态展示
   name_original: ''
   language_original: ''
+- slug: terms/charkha-khadi
+  type: terms
+  name_en: '"the charkha, khadi and the uniform of freedom"'
+  title: 纱车、土布与「自由的制服」
+  name_original: ''
+  language_original: ''
+- slug: terms/chatterton-aluminium
+  type: terms
+  name_en: '"Chatterton: aluminium, tanning, Salem"'
+  title: 查特顿：铝器、制革与塞伦纺织厂
+  name_original: ''
+  language_original: ''
 - slug: terms/cheret-poster
   type: terms
   name_en: '"Cheret and the modern poster"'
   title: 谢雷特与现代海报
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-advertising-bofill
+  type: terms
+  name_en: '"agencies, trademarks and poster competitions"'
+  title: 广告公司、商标与海报竞赛
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-applied-arts-school
+  type: terms
+  name_en: '"from the decorative arts school to the applied arts school"'
+  title: 从装饰艺术学校到应用艺术学院
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-book-design-amster
+  type: terms
+  name_en: '"book design: Carrasco and Amster"'
+  title: 书籍设计：卡拉斯科与阿姆斯特
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-cartoon-youth
+  type: terms
+  name_en: '"cartoonists, El Peneca and Core"'
+  title: 漫画家、《青年》与「核心」
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-corf0-1939-pavilion
+  type: terms
+  name_en: '"the development ministry, ''Choose Chilean Products'' and CORFO"'
+  title: 发展部、「选择智利产品」与 CORFO
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-indigenous-patterns-perotti
+  type: terms
+  name_en: '"Dibujos Indígenas de Chile and the industrialisation of pattern"'
+  title: 《智利土著绘画》与图案工业化
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-industry-sff-famae-consumer
+  type: terms
+  name_en: '"the SFF, FAMAE and domestic consumer goods"'
+  title: 工业促进协会、军工厂与国产消费品
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-left-graphics
+  type: terms
+  name_en: '"left graphics: Marcos, Corvalán and Estudios Norte"'
+  title: 左翼图形：马科斯、科瓦兰与北方工作室
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-nitrate-labor-politics
+  type: terms
+  name_en: '"nitrate, labour and parliamentary democracy in Chile"'
+  title: 智利的硝酸盐、工人运动与议会民主
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-poster-school-mori
+  type: terms
+  name_en: '"the poster school: Georgi, Cabezón, Cortés and Mori"'
+  title: 海报学院：乔治、卡韦松、科尔特斯与莫里
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-print-magazines-zigzag
+  type: terms
+  name_en: '"printing, picture magazines and the Zig-Zag group"'
+  title: 印刷、画报与《蜿蜒》出版集团
+  name_original: ''
+  language_original: ''
+- slug: terms/chile-us-subsidiaries-curtiss
+  type: terms
+  name_en: '"US subsidiaries and the Curtiss-Wright aircraft plant"'
+  title: 美国子公司与柯蒂斯-莱特飞机厂
   name_original: ''
   language_original: ''
 - slug: terms/chrysler-airflow-independent-makers
@@ -1447,6 +1927,12 @@ index:
   title: 城市车
   name_original: ''
   language_original: ''
+- slug: terms/claridade
+  type: terms
+  name_en: '"Claridade: modernist layout in Cape Verde"'
+  title: 《光》：佛得角的现代主义排版
+  name_original: ''
+  language_original: ''
 - slug: terms/classic-revival
   type: terms
   name_en: '"Classic Revival / Neoclassicism"'
@@ -1469,6 +1955,24 @@ index:
   type: terms
   name_en: '"Colbert''s state manufacture system"'
   title: 柯尔贝尔的国家制造体系
+  name_original: ''
+  language_original: ''
+- slug: terms/colombia-coffee-workshops-centenary
+  type: terms
+  name_en: '"Colombia: coffee, workshops and the 1910 centenary"'
+  title: 哥伦比亚：咖啡、作坊与 1910 百年展
+  name_original: ''
+  language_original: ''
+- slug: terms/colombia-factories-schools-coltabaco
+  type: terms
+  name_en: '"Medellín factories, art schools and Coltabaco''s ad department"'
+  title: 麦德林工厂、艺术学校与柯塔巴科的广告部
+  name_original: ''
+  language_original: ''
+- slug: terms/colombia-trujillo-posters
+  type: terms
+  name_en: '"Trujillo and the 1938 Bolivarian Games posters"'
+  title: 特鲁希略与 1938 玻利瓦尔运动会海报
   name_original: ''
   language_original: ''
 - slug: terms/colonial-art-schools-india
@@ -1535,6 +2039,12 @@ index:
   type: terms
   name_en: '"the Coolgardie safe"'
   title: 库尔加迪保冷食柜
+  name_original: ''
+  language_original: ''
+- slug: terms/coomaraswamy-craftsman
+  type: terms
+  name_en: '"Coomaraswamy''s Indian Craftsman"'
+  title: 库马拉斯瓦米《印度工匠》与阿什比序
   name_original: ''
   language_original: ''
 - slug: terms/corporate-identity
@@ -1625,6 +2135,12 @@ index:
   type: terms
   name_en: '"cuneiform"'
   title: 楔形文字（cuneiform）
+  name_original: ''
+  language_original: ''
+- slug: terms/curzon-commerce
+  type: terms
+  name_en: '"Curzon''s Department of Commerce and Industry"'
+  title: 柯曾的工商部与被架空的工业政策
   name_original: ''
   language_original: ''
 - slug: terms/cylinder-seal
@@ -1747,10 +2263,22 @@ index:
   title: 设计师作为应用者
   name_original: ''
   language_original: ''
+- slug: terms/deutsch-shamir-wallish
+  type: terms
+  name_en: '"Deutsch, the Shamirs, Wallish and Yoel-Berlin"'
+  title: 多伊奇、沙米尔兄弟、万里斯与约尔-柏林
+  name_original: ''
+  language_original: ''
 - slug: terms/deutscher-werkbund
   type: terms
   name_en: '"the Deutscher Werkbund and the 1914 standardization debate"'
   title: 德意志制造联盟与 1914 年标准之争
+  name_original: ''
+  language_original: ''
+- slug: terms/dhurandhar-advertising
+  type: terms
+  name_en: '"Dhurandhar: Krishna''s butter and gripe water"'
+  title: 杜兰代：黑天偷黄油与婴儿肠痛水
   name_original: ''
   language_original: ''
 - slug: terms/didot-greek-type
@@ -1801,6 +2329,12 @@ index:
   title: 现成品：语境即设计
   name_original: ''
   language_original: ''
+- slug: terms/duros-ospovat
+  type: terms
+  name_en: '"Duros: Paris Art Deco, mass-produced"'
+  title: 杜洛斯：巴黎装饰艺术的南非批量版
+  name_original: ''
+  language_original: ''
 - slug: terms/dutch-functionalism-gispen
   type: terms
   name_en: '"Dutch functionalism and Gispen"'
@@ -1823,6 +2357,72 @@ index:
   type: terms
   name_en: '"eco-community"'
   title: 生态共同体
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-academy-press
+  type: terms
+  name_en: '"the Arabic Language Academy and Syrian publishers"'
+  title: 阿拉伯语言研究院与叙利亚人办报
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-advertising
+  type: terms
+  name_en: '"SOP, imported goods and patriotic consumption"'
+  title: SOP、进口商品与「国货即爱国」
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-cars-roads
+  type: terms
+  name_en: '"cars, taxis and intercity roads"'
+  title: 汽车、出租车与城际公路
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-cinema-tourism
+  type: terms
+  name_en: '"studios, lithographed film posters and railway tourism"'
+  title: 埃及制片厂、石印电影海报与铁路旅游海报
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-cromer-industry
+  type: terms
+  name_en: '"Cromer, tariffs and the literacy of 1907"'
+  title: 克罗莫、关税与 1907 年的识字率
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-department-stores
+  type: terms
+  name_en: '"Sednaoui and the Paris of the Middle East"'
+  title: Sednaoui 百货与「法国的麦加」
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-household-manuals
+  type: terms
+  name_en: '"household manuals: cleanliness, efficiency, order"'
+  title: 家政教科书：清洁、效率与秩序
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-linotype
+  type: terms
+  name_en: '"Arabic linotype and the 180-key problem"'
+  title: 1911 年阿拉伯语整行排字与 180 键的问题
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-magazines
+  type: terms
+  name_en: '"al-Hilal, al-Musawar, al-Ithnayn and the satirical press"'
+  title: 《新月》《插画》《星期一》与讽刺画报
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-railway-airline
+  type: terms
+  name_en: '"Egyptian State Railways and Misr Airwork"'
+  title: 埃及国家铁路与 Misr 航空
+  name_original: ''
+  language_original: ''
+- slug: terms/egypt-union-misr
+  type: terms
+  name_en: '"the craft union, Misr Bank and the spinning company"'
+  title: 手工业者联盟、Misr Bank 与纺纱织造公司
   name_original: ''
   language_original: ''
 - slug: terms/egyptian-folding-stool
@@ -1903,6 +2503,18 @@ index:
   title: 爱立信电话机
   name_original: ''
   language_original: ''
+- slug: terms/essuman-gwira-press
+  type: terms
+  name_en: '"Gwira''s hand press and refused funding"'
+  title: 维拉的手压机与被拒绝的资助
+  name_original: ''
+  language_original: ''
+- slug: terms/etal-libya
+  type: terms
+  name_en: '"ETAL: photomontage and the Libya monthly"'
+  title: ETAL：摄影蒙太奇与《利比亚》月刊
+  name_original: ''
+  language_original: ''
 - slug: terms/experience-design
   type: terms
   name_en: '"Experience Design"'
@@ -1919,6 +2531,12 @@ index:
   type: terms
   name_en: '"Eye Tracker"'
   title: 眼动仪
+  name_original: ''
+  language_original: ''
+- slug: terms/fair-team-raviv
+  type: terms
+  name_en: '"Raviv''s montages and the Flying Camel"'
+  title: 拉维夫的蒙太奇与「飞行中的骆驼」
   name_original: ''
   language_original: ''
 - slug: terms/family-sedan
@@ -1957,6 +2575,12 @@ index:
   title: 菲亚特：灵格托、巴利拉与「米老鼠」
   name_original: ''
   language_original: ''
+- slug: terms/film-posters
+  type: terms
+  name_en: '"Tel Aviv film posters and linocut colour printing"'
+  title: 特拉维夫电影海报与麻胶版套色
+  name_original: ''
+  language_original: ''
 - slug: terms/finnish-craft-ornamo-brummer
   type: terms
   name_en: '"Finnish craft ideology: Ornamo and Brummer"'
@@ -1981,6 +2605,12 @@ index:
   title: 福克射击协调装置：让子弹穿过螺旋桨
   name_original: ''
   language_original: ''
+- slug: terms/frank-ruhl
+  type: terms
+  name_en: '"Frank-Rühl and the Hebrew type reform of 1908"'
+  title: Frank-Rühl：1908 年希伯来字体改革
+  name_original: ''
+  language_original: ''
 - slug: terms/frankfurt-kitchen
   type: terms
   name_en: '"the Frankfurt Kitchen"'
@@ -1997,6 +2627,24 @@ index:
   type: terms
   name_en: '"Munari and Ricas: from Futurist graphics to the New Typography"'
   title: 莫那与瑞卡斯：未来主义平面转向新版式
+  name_original: ''
+  language_original: ''
+- slug: terms/gandhi-four-stages
+  type: terms
+  name_en: '"Gandhi''s four stages of workshop growth"'
+  title: 甘地的四阶段：从供货到小工厂
+  name_original: ''
+  language_original: ''
+- slug: terms/gandhi-ruskin
+  type: terms
+  name_en: '"Gandhi, Ruskin and the Tolstoy Farm"'
+  title: 甘地与拉斯金：从《给未来者言》到托尔斯泰农场
+  name_original: ''
+  language_original: ''
+- slug: terms/garvey-unia
+  type: terms
+  name_en: '"Garvey, enterprise and the Negro World"'
+  title: 加维：企业与「黑人世界」
   name_original: ''
   language_original: ''
 - slug: terms/gatcpac-midva-barcelona
@@ -2051,6 +2699,12 @@ index:
   type: terms
   name_en: '"the Gorrell Report and the Council for Art and Industry"'
   title: 戈雷尔报告：把优秀设计变成政府议程
+  name_original: ''
+  language_original: ''
+- slug: terms/government-house-wembley
+  type: terms
+  name_en: '"Government House interiors and the Wembley pavilion"'
+  title: 政府大厦装修与 1924 年温布利巴勒斯坦馆
   name_original: ''
   language_original: ''
 - slug: terms/graphic-design
@@ -2113,6 +2767,12 @@ index:
   title: 习惯分析
   name_original: ''
   language_original: ''
+- slug: terms/haim-lewitt
+  type: terms
+  name_en: '"the Haim sans serif and the Latinisation debate"'
+  title: 「哈伊姆」无衬线体与拉丁化之争
+  name_original: ''
+  language_original: ''
 - slug: terms/hammer-and-sickle-emblem
   type: terms
   name_en: '"the hammer and sickle emblem"'
@@ -2155,6 +2815,12 @@ index:
   title: 1902 河内博览会：在殖民地办世博
   name_original: ''
   language_original: ''
+- slug: terms/harry-davis-cardew
+  type: terms
+  name_en: '"Davis and Cardew: pottery as enterprise"'
+  title: 戴维斯与卡迪尤：阿奇莫塔的陶瓷企业
+  name_original: ''
+  language_original: ''
 - slug: terms/hatchback
   type: terms
   name_en: '"Hatchback"'
@@ -2165,6 +2831,18 @@ index:
   type: terms
   name_en: '"Haussmann''s Paris"'
   title: 奥斯曼的巴黎改造
+  name_original: ''
+  language_original: ''
+- slug: terms/havel-1912-book
+  type: terms
+  name_en: '"Havell''s 1912 manifesto"'
+  title: 1912 年《印度之艺术基础与工业复兴》
+  name_original: ''
+  language_original: ''
+- slug: terms/havel-madras
+  type: terms
+  name_en: '"Havell at Madras and Calcutta"'
+  title: 哈弗尔：从马德拉斯到加尔各答艺校
   name_original: ''
   language_original: ''
 - slug: terms/heal-machine
@@ -2207,6 +2885,30 @@ index:
   type: terms
   name_en: '"High Tech"'
   title: 高科技风格
+  name_original: ''
+  language_original: ''
+- slug: terms/hindustan-aircraft
+  type: terms
+  name_en: '"Hindustan Aircraft and the will to make everything"'
+  title: 1940 年印度斯坦飞机公司与「造一切」的抱负
+  name_original: ''
+  language_original: ''
+- slug: terms/hk-1906-exhibition
+  type: terms
+  name_en: '"the 1906 Hong Kong Arts and Crafts Exhibition"'
+  title: 1906 年香港艺术及手工艺展
+  name_original: ''
+  language_original: ''
+- slug: terms/hk-cma-1934
+  type: terms
+  name_en: '"the 1934 Chinese Manufacturers Association"'
+  title: 1934 年中国制造商协会与两届工业产品展
+  name_original: ''
+  language_original: ''
+- slug: terms/hk-medicine-packaging
+  type: terms
+  name_en: '"Chinese medicine packaging"'
+  title: 中药包装：创始人照片、穴位图与防伪证书
   name_original: ''
   language_original: ''
 - slug: terms/horse-collar
@@ -2311,10 +3013,40 @@ index:
   title: 弱势使用者测试
   name_original: ''
   language_original: ''
+- slug: terms/india-crafts-weakening
+  type: terms
+  name_en: '"Manchester cloth and the retreat of Indian crafts"'
+  title: 曼彻斯特棉布与印度手工业的退守
+  name_original: ''
+  language_original: ''
+- slug: terms/india-industry-dilemma
+  type: terms
+  name_en: '"India''s industrial dilemma"'
+  title: 印度工业化的两难：资本、市场与甘地
+  name_original: ''
+  language_original: ''
+- slug: terms/india-print-culture
+  type: terms
+  name_en: '"lithography, type and five hundred papers"'
+  title: 石印、字体与五百种报刊
+  name_original: ''
+  language_original: ''
+- slug: terms/india-urban-workshops
+  type: terms
+  name_en: '"from village craft to urban workshop"'
+  title: 从村匠到城市小厂：厨具、家具与锁
+  name_original: ''
+  language_original: ''
 - slug: terms/indian-double-deck-carriage
   type: terms
   name_en: '"the double-deck third-class carriage"'
   title: 双层三等车厢：用颜色替代识字
+  name_original: ''
+  language_original: ''
+- slug: terms/indian-railways-posters
+  type: terms
+  name_en: '"Indian State Railways posters"'
+  title: 印度国家铁路：寺庙、尘埃与开伯尔山口
   name_original: ''
   language_original: ''
 - slug: terms/indo-european-furniture
@@ -2353,6 +3085,54 @@ index:
   title: 发明作为设计新事物的活动
   name_original: ''
   language_original: ''
+- slug: terms/iran-1921-railway
+  type: terms
+  name_en: '"the 1921 coup, Bank Melli and the trans-Iranian railway"'
+  title: 1921 年政变、国家银行与横贯铁路
+  name_original: ''
+  language_original: ''
+- slug: terms/iran-aircraft-press
+  type: terms
+  name_en: '"the Shahbaz aircraft plant and Persian printing"'
+  title: 沙赫巴兹飞机厂与波斯印刷传统
+  name_original: ''
+  language_original: ''
+- slug: terms/iran-no-industry
+  type: terms
+  name_en: '"a country without factories: three failed starts"'
+  title: 没有工厂的波斯：火柴、玻璃与棉纺三次失败
+  name_original: ''
+  language_original: ''
+- slug: terms/iran-press-emruz
+  type: terms
+  name_en: '"Ettela''at, Iran-e Bastan and Iran-e Emruz"'
+  title: 《信息》《古代伊朗》与《今日伊朗》
+  name_original: ''
+  language_original: ''
+- slug: terms/iran-qajar
+  type: terms
+  name_en: '"the Qajars: Dar al-Fonoun and the failed constitution"'
+  title: 卡扎尔王朝：Dar al-Fonoun 与立宪失败
+  name_original: ''
+  language_original: ''
+- slug: terms/iraq-crafts-boats-oil
+  type: terms
+  name_en: '"gufas, kalaks and the oil of Kirkuk"'
+  title: 库筏、卡拉克与 1927 年基尔库克出油
+  name_original: ''
+  language_original: ''
+- slug: terms/iraq-midhat
+  type: terms
+  name_en: '"Midhat Pasha''s municipal programme in Baghdad"'
+  title: 米德哈特帕夏的巴格达市政工程
+  name_original: ''
+  language_original: ''
+- slug: terms/irshay-krausz
+  type: terms
+  name_en: '"Irshay, Krausz and commercial graphics in Tel Aviv"'
+  title: 埃沙、克劳兹与特拉维夫商业图形
+  name_original: ''
+  language_original: ''
 - slug: terms/isokon-lawn-road
   type: terms
   name_en: '"Isokon and the Lawn Road Flats"'
@@ -2383,6 +3163,12 @@ index:
   title: 伊兹尼克瓷砖
   name_original: ''
   language_original: ''
+- slug: terms/jabavu-imvo
+  type: terms
+  name_en: '"Jabavu and the first black-run newspaper"'
+  title: 伽巴乌与第一份黑人掌管报纸
+  name_original: ''
+  language_original: ''
 - slug: terms/japanese-modernism
   type: terms
   name_en: '"Japanese Modern Design"'
@@ -2407,6 +3193,12 @@ index:
   title: 序破急
   name_original: ''
   language_original: ''
+- slug: terms/joburg-empire-exhibition
+  type: terms
+  name_en: '"the 1936 Empire Exhibition"'
+  title: 1936 年帝国展：灯塔、网格字与 ISCOR
+  name_original: ''
+  language_original: ''
 - slug: terms/jomon-pottery
   type: terms
   name_en: '"Jomon pottery"'
@@ -2417,6 +3209,12 @@ index:
   type: terms
   name_en: '"Jones''s The Grammar of Ornament"'
   title: 琼斯的《装饰法则》
+  name_original: ''
+  language_original: ''
+- slug: terms/jonnart-algeria
+  type: terms
+  name_en: '"Jonnart''s 1900 craft-industry programme"'
+  title: 若纳尔 1900 年的阿尔及利亚工艺工业计划
   name_original: ''
   language_original: ''
 - slug: terms/jugendstil-magazine
@@ -2435,6 +3233,12 @@ index:
   type: terms
   name_en: '"the Junkers J1"'
   title: 容克斯 J1：全金属单翼的起点
+  name_original: ''
+  language_original: ''
+- slug: terms/kali-calendar
+  type: terms
+  name_en: '"the 1908 Kali cigarette calendar"'
+  title: 1908 年卡莉香烟月份牌：女神与卧狮
   name_original: ''
   language_original: ''
 - slug: terms/kana-syllabaries
@@ -2503,6 +3307,18 @@ index:
   title: 克虏伯的钢炮与无缝车轮
   name_original: ''
   language_original: ''
+- slug: terms/kwan-wai-nung
+  type: terms
+  name_en: '"Kwan Wai Nung and the Asiatic Litho Printing Press"'
+  title: 关蕙农：从《真相画报》到亚洲石印局
+  name_original: ''
+  language_original: ''
+- slug: terms/kwong-sang-hong
+  type: terms
+  name_en: '"Kwong Sang Hong''s twin beauties"'
+  title: 广生行双姝：从梦到美国止咳水商标
+  name_original: ''
+  language_original: ''
 - slug: terms/latam-export-economy-us-sphere
   type: terms
   name_en: '"export economies, patchwork industrialisation, the US sphere"'
@@ -2515,6 +3331,24 @@ index:
   title: 新精神馆：把住宅当机器
   name_original: ''
   language_original: ''
+- slug: terms/lebanon-printing
+  type: terms
+  name_en: '"Lebanon: mission presses, Americani type and PLM posters"'
+  title: 黎巴嫩：宗教印刷、Americani 字模与 PLM 海报
+  name_original: ''
+  language_original: ''
+- slug: terms/levant-fair
+  type: terms
+  name_en: '"the 1934 Levant Fair"'
+  title: 1934 年列万特展：74 个展馆与 60 万观众
+  name_original: ''
+  language_original: ''
+- slug: terms/lever-lagos-store
+  type: terms
+  name_en: '"Lever''s failed Woolworth experiment in Lagos"'
+  title: 利华在拉各斯的「伍尔沃思」实验失败
+  name_original: ''
+  language_original: ''
 - slug: terms/lewis-blast
   type: terms
   name_en: '"Wyndham Lewis''s Blast"'
@@ -2525,6 +3359,12 @@ index:
   type: terms
   name_en: '"Liberty & Co. and the Cymric/Tudric ranges"'
   title: 利伯提与 Cymric／Tudric 系列
+  name_original: ''
+  language_original: ''
+- slug: terms/libya-indigenous-arts
+  type: terms
+  name_en: '"the Government Office of Indigenous Applied Arts"'
+  title: 「本土应用艺术政府办公室」与殖民村
   name_original: ''
   language_original: ''
 - slug: terms/lighting-environment
@@ -2587,6 +3427,12 @@ index:
   title: 吕西安·亨利与本土植物装饰
   name_original: ''
   language_original: ''
+- slug: terms/lyautey-morocco
+  type: terms
+  name_en: '"Lyautey: protecting craft, absorbing it"'
+  title: 利奥泰的摩洛哥：保护工艺、融入法国生产
+  name_original: ''
+  language_original: ''
 - slug: terms/lydian-coin
   type: terms
   name_en: '"Lydian coinage"'
@@ -2599,6 +3445,12 @@ index:
   title: 机械美学
   name_original: ''
   language_original: ''
+- slug: terms/makerere-achimota
+  type: terms
+  name_en: '"Makerere and Achimota: two exceptions"'
+  title: 马凯雷雷与阿奇莫塔：两个例外
+  name_original: ''
+  language_original: ''
 - slug: terms/mallarme-un-coup-de-des
   type: terms
   name_en: '"Mallarmé''s Un coup de dés"'
@@ -2609,6 +3461,18 @@ index:
   type: terms
   name_en: '"the management of constraints"'
   title: 限度的管理
+  name_original: ''
+  language_original: ''
+- slug: terms/mandate-ashbee
+  type: terms
+  name_en: '"Storrs''s prohibitions and Ashbee''s craft survey"'
+  title: 斯托尔斯的禁令与阿什比的工艺报告
+  name_original: ''
+  language_original: ''
+- slug: terms/manik-bagh
+  type: terms
+  name_en: '"Manik Bagh: Muthesius in Indore"'
+  title: 马尼克花园：穆特修斯为印多尔王公造宅
   name_original: ''
   language_original: ''
 - slug: terms/maori-craft
@@ -2669,6 +3533,12 @@ index:
   type: terms
   name_en: '"mechanical clock"'
   title: 机械钟
+  name_original: ''
+  language_original: ''
+- slug: terms/menelik-press
+  type: terms
+  name_en: '"Menelik II''s government press"'
+  title: 孟尼利克二世 1911 年的政府出版社
   name_original: ''
   language_original: ''
 - slug: terms/mergenthaler-linotype
@@ -2737,10 +3607,28 @@ index:
   title: 波费里奥时代：外资、铁路与世博形象
   name_original: ''
   language_original: ''
+- slug: terms/meyerowitz-achimota
+  type: terms
+  name_en: '"Meyerowitz: from craft department to research institute"'
+  title: 迈耶罗维茨：从工艺系到研究所
+  name_original: ''
+  language_original: ''
+- slug: terms/miller-pioneer-press
+  type: terms
+  name_en: '"the Miller Hand Press and the Pioneer Oil Mill"'
+  title: 米勒手压机与先锋油磨
+  name_original: ''
+  language_original: ''
 - slug: terms/mingei-movement
   type: terms
   name_en: Mingei Movement
   title: 民艺运动（Mingei Movement）
+  name_original: ''
+  language_original: ''
+- slug: terms/mission-craft-schools
+  type: terms
+  name_en: '"mission craft training and colonial trade schools"'
+  title: 传教士的工艺培训与殖民技校
   name_original: ''
   language_original: ''
 - slug: terms/mock-up-model
@@ -2869,6 +3757,18 @@ index:
   title: 新现代
   name_original: ''
   language_original: ''
+- slug: terms/new-bezalel-faculty
+  type: terms
+  name_en: '"Budko, Deutsch, Schechter and Wolpert"'
+  title: 布德科、多伊奇、舍希特尔与沃尔珀特
+  name_original: ''
+  language_original: ''
+- slug: terms/new-bezalel
+  type: terms
+  name_en: '"the New Bezalel of 1935 and Mendelsohn"'
+  title: 1935 年新贝扎雷与门德尔松
+  name_original: ''
+  language_original: ''
 - slug: terms/new-german-design
   type: terms
   name_en: '"Neue Deutsche Design"'
@@ -2885,6 +3785,18 @@ index:
   type: terms
   name_en: '"the 1939 New York World''s Fair"'
   title: 1939 纽约世博会：「建设明日世界」
+  name_original: ''
+  language_original: ''
+- slug: terms/nigeria-furniture-factory
+  type: terms
+  name_en: '"the Lagos furniture factory"'
+  title: 拉各斯家具厂：一战造成的进口替代
+  name_original: ''
+  language_original: ''
+- slug: terms/njoya-bamum
+  type: terms
+  name_en: '"King Njoya''s Bamum script and manuscripts"'
+  title: 恩乔亚国王的巴姆穆文字与手稿
   name_original: ''
   language_original: ''
 - slug: terms/noise-environment
@@ -2911,10 +3823,58 @@ index:
   title: 「20 世纪艺术运动」与庞蒂的陶瓷、多姆斯·诺娃
   name_original: ''
   language_original: ''
+- slug: terms/nupe-bida-glass
+  type: terms
+  name_en: '"Bida glassmakers recycling bottles"'
+  title: 比达玻璃匠：以玻璃瓶为原料
+  name_original: ''
+  language_original: ''
+- slug: terms/nupe-crafts-guilds
+  type: terms
+  name_en: '"Nupe guilds, individual artisans and Bida"'
+  title: 努佩：行会、个体匠人与比达
+  name_original: ''
+  language_original: ''
+- slug: terms/ny-1939-wartime
+  type: terms
+  name_en: '"the 1939 New York pavilion and wartime production"'
+  title: 1939 年纽约巴勒斯坦馆与战时生产
+  name_original: ''
+  language_original: ''
+- slug: terms/nz-ambrico-radio
+  type: terms
+  name_en: '"Ambrico ceramics and wartime radio"'
+  title: 阿波利克陶器与战时收音机
+  name_original: ''
+  language_original: ''
 - slug: terms/nz-design-schools
   type: terms
   name_en: '"why the art schools missed industry"'
   title: 新西兰设计教育的三重错位
+  name_original: ''
+  language_original: ''
+- slug: terms/nz-inventors-exhibitions
+  type: terms
+  name_en: '"inventors, Anscombe and the two great exhibitions"'
+  title: 发明家、安斯科姆与两次大展
+  name_original: ''
+  language_original: ''
+- slug: terms/nz-maori-motifs-furniture
+  type: terms
+  name_en: '"Maori motifs in middle-class homes"'
+  title: 毛利母题与中产家庭的「拼凑」
+  name_original: ''
+  language_original: ''
+- slug: terms/nz-print-posters
+  type: terms
+  name_en: '"private presses and the Railways Studios"'
+  title: 私人出版社与铁路工作室海报
+  name_original: ''
+  language_original: ''
+- slug: terms/nz-welfare-imports
+  type: terms
+  name_en: '"New Zealand: welfare state, British imports and Arts and Crafts"'
+  title: 新西兰：福利国家、英国进口与工艺美术
   name_original: ''
   language_original: ''
 - slug: terms/observation-method
@@ -2977,6 +3937,54 @@ index:
   title: 安那托利亚织毯：出口决定图案
   name_original: ''
   language_original: ''
+- slug: terms/ottoman-railways-industry-law
+  type: terms
+  name_en: '"the Hijaz and Baghdad railways and the industrial laws"'
+  title: 汉志与巴格达铁路、1909—1913 年工业立法
+  name_original: ''
+  language_original: ''
+- slug: terms/ottoman-shoes-carpet
+  type: terms
+  name_en: '"shoe workshops and the Oriental Carpet Manufacturers"'
+  title: 制鞋作坊与东方地毯公司
+  name_original: ''
+  language_original: ''
+- slug: terms/ottoman-tanzimat
+  type: terms
+  name_en: '"The Ottoman Empire: Tanzimat, Young Turks and dissolution"'
+  title: 奥斯曼帝国：坦志麦特、青年土耳其与解体
+  name_original: ''
+  language_original: ''
+- slug: terms/painter-film-poster
+  type: terms
+  name_en: '"Painter''s Kalyan Khajina poster"'
+  title: 佩因特《卡利安的珍宝》与关键场景法
+  name_original: ''
+  language_original: ''
+- slug: terms/palbell-kibbutz
+  type: terms
+  name_en: '"Pal-Bell patina, kibbutz industry and the Histadrut"'
+  title: Pal-Bell 的铜绿、基布兹工业与总工会
+  name_original: ''
+  language_original: ''
+- slug: terms/palestine-gill
+  type: terms
+  name_en: '"Eric Gill''s Arabic type for the GPO"'
+  title: 埃里克·吉尔为政府印刷局设计阿拉伯字体
+  name_original: ''
+  language_original: ''
+- slug: terms/palestine-origins
+  type: terms
+  name_en: '"Ottoman Palestine, the immigrations and Schatz''s proposal"'
+  title: 奥斯曼的巴勒斯坦、移民潮与贝扎雷的提议
+  name_original: ''
+  language_original: ''
+- slug: terms/palestine-textualizing
+  type: terms
+  name_en: '"trilingual signage and the textualising of public space"'
+  title: 三语标识与公共区域的「文本化」
+  name_original: ''
+  language_original: ''
 - slug: terms/parametricism
   type: terms
   name_en: '"Parametricism"'
@@ -3023,6 +4031,12 @@ index:
   type: terms
   name_en: '"Pevsner''s Enquiry into Industrial Art"'
   title: 佩夫斯纳调查：设计在工厂里缺席
+  name_original: ''
+  language_original: ''
+- slug: terms/phalke-film
+  type: terms
+  name_en: '"Raja Harishchandra and the film industry"'
+  title: 1913 年《哈里什昌德拉国王》与电影业
   name_original: ''
   language_original: ''
 - slug: terms/philips-design-organisation
@@ -3199,6 +4213,24 @@ index:
   title: 按钮尺寸与间距
   name_original: ''
   language_original: ''
+- slug: terms/quebec-craft-revival
+  type: terms
+  name_en: '"the Quebec craft revival and the small-industry strategy"'
+  title: 魁北克工艺品复兴与「小产业」战略
+  name_original: ''
+  language_original: ''
+- slug: terms/quebec-ecole-curriculum
+  type: terms
+  name_en: '"the Boulle-style curriculum, Parizeau and Saint-Jacques"'
+  title: 布勒式课程、帕利苏与圣雅克
+  name_original: ''
+  language_original: ''
+- slug: terms/quebec-gauvreau-meuble
+  type: terms
+  name_en: '"Gauvreau and the École du Meuble"'
+  title: 高夫雷与蒙特利尔家具学院
+  name_original: ''
+  language_original: ''
 - slug: terms/quipu
   type: terms
   name_en: '"quipu"'
@@ -3217,10 +4249,22 @@ index:
   title: 七人组与「电屋」：理性主义进入三年展
   name_original: ''
   language_original: ''
+- slug: terms/rava-colonial-modernism
+  type: terms
+  name_en: '"Rava: Mediterranean modernism and colonial equipment"'
+  title: 拉瓦：地中海现代主义与殖民地设备
+  name_original: ''
+  language_original: ''
+- slug: terms/rava-triennale-1940
+  type: terms
+  name_en: '"knock-down bedroom, mosquito-net bed, particleboard"'
+  title: 可拆装卧室、蚊帐床与刨花板
+  name_original: ''
+  language_original: ''
 - slug: terms/ravi-varma
   type: terms
-  name_en: '"Raja Ravi Varma"'
-  title: 瓦尔玛：把神像做成可复制商品
+  name_en: '"Ravi Varma, the first commercially profitable painter"'
+  title: 拉维·瓦尔马：第一个靠商业美术赚钱的画家
   name_original: ''
   language_original: ''
 - slug: terms/re-design
@@ -3245,6 +4289,12 @@ index:
   type: terms
   name_en: '"Response Feel"'
   title: 应答感
+  name_original: ''
+  language_original: ''
+- slug: terms/ricard-carpet-catalogues
+  type: terms
+  name_en: '"the four-volume carpet catalogue"'
+  title: 四卷本地毯目录与被边缘化的「古怪设计」
   name_original: ''
   language_original: ''
 - slug: terms/rococo
@@ -3365,6 +4415,12 @@ index:
   type: terms
   name_en: '"Sampling Survey"'
   title: 抽样调查
+  name_original: ''
+  language_original: ''
+- slug: terms/sannc-dube-ohlange
+  type: terms
+  name_en: '"Dube, Ohlange and the SANNC"'
+  title: 杜比、欧兰芝研究所与 SANNC
   name_original: ''
   language_original: ''
 - slug: terms/satisfaction-rate
@@ -3517,6 +4573,12 @@ index:
   title: 《跨西伯利亚散文》：色彩与文本同步
   name_original: ''
   language_original: ''
+- slug: terms/southern-rhodesia-industry
+  type: terms
+  name_en: '"Southern Rhodesia: brewery, armoured trains, 300 firms"'
+  title: 南罗得西亚：啤酒厂、装甲列车与 300 家企业
+  name_original: ''
+  language_original: ''
 - slug: terms/soviet-metro-zis-aircraft
   type: terms
   name_en: '"the metro, ZIS cars and giant aircraft"'
@@ -3551,6 +4613,12 @@ index:
   type: terms
   name_en: '"Static Anthropometry"'
   title: 静态人体尺寸
+  name_original: ''
+  language_original: ''
+- slug: terms/stein-telaviv
+  type: terms
+  name_en: '"Stein''s workshop and the industry of Tel Aviv"'
+  title: 斯泰因的作坊与特拉维夫工业
   name_original: ''
   language_original: ''
 - slug: terms/stepanova-production-clothing
@@ -3595,6 +4663,12 @@ index:
   title: 萨默利艺术产品公司
   name_original: ''
   language_original: ''
+- slug: terms/sunlight-soap
+  type: terms
+  name_en: '"the Sunlight Soap joke"'
+  title: 阳光肥皂广告：把匮乏讲成笑话
+  name_original: ''
+  language_original: ''
 - slug: terms/survey-method
   type: terms
   name_en: '"Survey Method"'
@@ -3617,6 +4691,18 @@ index:
   type: terms
   name_en: '"Sutnar and Krasna jizba"'
   title: 苏特纳尔与美丽家装：把商店做成分发装置
+  name_original: ''
+  language_original: ''
+- slug: terms/swadeshi-movement
+  type: terms
+  name_en: '"the 1905 partition and Swadeshi"'
+  title: 1905 年孟加拉分区与斯瓦德希运动
+  name_original: ''
+  language_original: ''
+- slug: terms/swadeshi-shops
+  type: terms
+  name_en: '"swadeshi stores and exhibitions"'
+  title: 国货商店、展览与 1905 年后的加尔各答
   name_original: ''
   language_original: ''
 - slug: terms/swadeshi
@@ -3649,6 +4735,12 @@ index:
   title: 瑞士国际主义平面设计风格
   name_original: ''
   language_original: ''
+- slug: terms/syria-mandate
+  type: terms
+  name_en: '"French Syria: roads, trade schools and 164 ploughs"'
+  title: 法属叙利亚：道路、职校与 164 种犁
+  name_original: ''
+  language_original: ''
 - slug: terms/system-design
   type: terms
   name_en: '"System Design"'
@@ -3665,6 +4757,12 @@ index:
   type: terms
   name_en: '"Victor Horta and the Hotel Tassel"'
   title: 霍塔与塔赛尔公馆
+  name_original: ''
+  language_original: ''
+- slug: terms/tata-subsidiaries
+  type: terms
+  name_en: '"Tata subsidiaries: ploughs fail, tinplate works"'
+  title: 塔塔子公司：农具的失败与马口铁的成功
   name_original: ''
   language_original: ''
 - slug: terms/tatlin-monument
@@ -3697,6 +4795,12 @@ index:
   title: 兵马俑的模块化生产
   name_original: ''
   language_original: ''
+- slug: terms/tetteh-ansa-danquah
+  type: terms
+  name_en: '"the 1920 National Congress and Danquah''s pamphlet"'
+  title: 1920 年英属西非国民议会与丹卡的小册子
+  name_original: ''
+  language_original: ''
 - slug: terms/thermal-environment
   type: terms
   name_en: '"Thermal Environment"'
@@ -3727,6 +4831,18 @@ index:
   title: 蒂芙尼与法夫赖尔玻璃
   name_original: ''
   language_original: ''
+- slug: terms/tisco-jamshedpur
+  type: terms
+  name_en: '"Tata Steel: German machines, Indian posts"'
+  title: 塔塔钢铁：德国机器、美国专家、印度岗位
+  name_original: ''
+  language_original: ''
+- slug: terms/tourism-posters-plm
+  type: terms
+  name_en: '"colonial tourism posters"'
+  title: 殖民旅游海报：政府与企业的合谋
+  name_original: ''
+  language_original: ''
 - slug: terms/trans-high-tech
   type: terms
   name_en: '"Trans High Tech"'
@@ -3739,10 +4855,82 @@ index:
   title: 可变状态模型
   name_original: ''
   language_original: ''
+- slug: terms/transjordan-school
+  type: terms
+  name_en: '"Transjordan: a craft school and the absence of power"'
+  title: 外约旦：工艺美术学校与缺电的工厂
+  name_original: ''
+  language_original: ''
+- slug: terms/tripoli-trade-fair
+  type: terms
+  name_en: '"the Tripoli Trade Fair, 1927-1939"'
+  title: 的黎波里贸易博览会（1927—1939）
+  name_original: ''
+  language_original: ''
+- slug: terms/trowell-african-arts
+  type: terms
+  name_en: '"Trowell''s African Arts and Crafts (1937)"'
+  title: 特罗韦尔：1937 年《非洲艺术与手工艺》
+  name_original: ''
+  language_original: ''
 - slug: terms/tschichold-new-typography
   type: terms
   name_en: '"the New Typography"'
   title: 新版式：十条准则与它的政治代价
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-cubic-kitchen
+  type: terms
+  name_en: '"cubic architecture, the furniture gap and the Frankfurt kitchen"'
+  title: 立方体建筑、家具缺口与法兰克福厨房
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-cultural-reforms
+  type: terms
+  name_en: '"hats, veils and the Latin alphabet of 1928"'
+  title: 毡帽、面纱与 1928 年拉丁字母
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-gorey-raki
+  type: terms
+  name_en: '"Görey: the rakı label and class in portraiture"'
+  title: 戈里：拉克酒标与「人物即阶级」
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-gorey-state
+  type: terms
+  name_en: '"Görey and the state image: lottery, banks, aviation, Alfabe"'
+  title: 戈里与国家形象：彩票、银行、航空与《Alfabe》
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-kemal-banks-guilds
+  type: terms
+  name_en: '"Kemal, İş Bankası and the restored guilds"'
+  title: 凯末尔、İş Bankası 与恢复的行会
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-magazines
+  type: terms
+  name_en: '"magazines and the official photo magazine"'
+  title: 《邻里之间》与官方摄影杂志《基马尔主义的土耳其》
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-savings-fairs
+  type: terms
+  name_en: '"the 1933 national economy fair and the Izmir fair"'
+  title: 1933 年国民经济博览会与伊兹密尔博览会
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-six-arrows-sumerbank
+  type: terms
+  name_en: '"the Six Arrows, Sümerbank and the five-year plans"'
+  title: 六支箭、苏美尔银行与两个五年计划
+  name_original: ''
+  language_original: ''
+- slug: terms/turkey-tomtas-tcdd
+  type: terms
+  name_en: '"TOMTAŞ, TCDD and the 1927 incentive law"'
+  title: TOMTAŞ、TCDD 与 1927 年工业鼓励法
   name_original: ''
   language_original: ''
 - slug: terms/u-boat-campaign
@@ -3773,6 +4961,30 @@ index:
   type: terms
   name_en: '"Universal Design"'
   title: 全设计
+  name_original: ''
+  language_original: ''
+- slug: terms/uruguay-battle-art-schools
+  type: terms
+  name_en: '"Uruguay: Batlle''s industrialism and the Círculo de Bellas Artes"'
+  title: 乌拉圭：巴特列的工业主义与「美术圈」
+  name_original: ''
+  language_original: ''
+- slug: terms/uruguay-figari-regionalism
+  type: terms
+  name_en: '"Figari''s regionalism and the Vaz Ferreira house"'
+  title: 菲加里的地域主义与瓦斯·费雷拉住宅
+  name_original: ''
+  language_original: ''
+- slug: terms/uruguay-industrial-schools
+  type: terms
+  name_en: '"industrial schools, Laborde''s ornament and Caviglia"'
+  title: 工业学校、拉博德的装饰画与卡维利亚
+  name_original: ''
+  language_original: ''
+- slug: terms/uruguay-magazines-torres-garcia
+  type: terms
+  name_en: '"Anales, Mundo Uruguayo and Torres-García"'
+  title: 《年鉴》《乌拉圭世界》与托雷斯-加西亚
   name_original: ''
   language_original: ''
 - slug: terms/us-advertising-art-directors
@@ -3923,6 +5135,24 @@ index:
   type: terms
   name_en: '"Venetian Arsenal"'
   title: 威尼斯军械厂
+  name_original: ''
+  language_original: ''
+- slug: terms/venezuela-advertising-leon
+  type: terms
+  name_en: '"advertising studios and the satire of Mascaras"'
+  title: 广告工作室与《面具》的讽刺
+  name_original: ''
+  language_original: ''
+- slug: terms/venezuela-elite-guruceaga
+  type: terms
+  name_en: '"Tipografía Vargas, Elite and Rivero Oramas"'
+  title: 瓦加斯活版印刷、《精英》与里奥罗·奥拉马斯
+  name_original: ''
+  language_original: ''
+- slug: terms/venezuela-oil-gomez-school
+  type: terms
+  name_en: '"Venezuela: oil, Gómez and the school of plastic arts"'
+  title: 委内瑞拉：石油、戈麦斯与造型艺术学院
   name_original: ''
   language_original: ''
 - slug: terms/vertical-integration
@@ -4103,6 +5333,18 @@ index:
   type: terms
   name_en: '"Zeppelin and the R80"'
   title: 齐柏林与 R80：流线型的军事起源
+  name_original: ''
+  language_original: ''
+- slug: terms/zionist-lilien-raban
+  type: terms
+  name_en: '"Lilien''s biblical style and Raban''s Industrial Art Studio"'
+  title: 利林的圣经风格与罗宾的工业艺术工作室
+  name_original: ''
+  language_original: ''
+- slug: terms/zulu-crafts
+  type: terms
+  name_en: '"Zulu crafts: beehive huts, sleeping mats, bead language"'
+  title: 祖鲁工艺：蜂窝屋、睡垫与珠语
   name_original: ''
   language_original: ''
 - slug: publications/bosoni-antonelli-italian-design-2008

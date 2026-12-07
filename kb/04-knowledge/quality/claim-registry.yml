@@ -1,4 +1,4 @@
-# total: 566
+# total: 773
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -8499,6 +8499,3111 @@
     - "04-knowledge/units/terms/brazil-packaging-advertising.md"
   attachment: topic
   topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-nitrate-labor-politics
+  claim_type: interpretive_claim
+  statement_zh: "智利工业化是硝酸盐国家的副产品。"
+  statement_en: "Industrialisation as a nitrate by-product."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p578"
+  supported_by:
+    - "04-knowledge/units/terms/chile-nitrate-labor-politics.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-industry-sff-famae-consumer
+  claim_type: interpretive_claim
+  statement_zh: "能力长在军需与替代进口上，缺连续订单。"
+  statement_en: "Capability grew on military demand; orders were missing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p580"
+  supported_by:
+    - "04-knowledge/units/terms/chile-industry-sff-famae-consumer.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-us-subsidiaries-curtiss
+  claim_type: interpretive_claim
+  statement_zh: "外资给装配线，不给产品定义。"
+  statement_en: "Assembly lines without product definition."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p581"
+  supported_by:
+    - "04-knowledge/units/terms/chile-us-subsidiaries-curtiss.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-corf0-1939-pavilion
+  claim_type: interpretive_claim
+  statement_zh: "国家形象与国家信贷是同一件事。"
+  statement_en: "Image and credit fused."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p582"
+  supported_by:
+    - "04-knowledge/units/terms/chile-corf0-1939-pavilion.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-applied-arts-school
+  claim_type: interpretive_claim
+  statement_zh: "教育从装饰转向应用，落地在海报。"
+  statement_en: "From decoration to application, landing in the poster."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p584"
+  supported_by:
+    - "04-knowledge/units/terms/chile-applied-arts-school.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-indigenous-patterns-perotti
+  claim_type: interpretive_claim
+  statement_zh: "民族形式是图库工程。"
+  statement_en: "National form as a pattern library."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p584"
+  supported_by:
+    - "04-knowledge/units/terms/chile-indigenous-patterns-perotti.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-print-magazines-zigzag
+  claim_type: interpretive_claim
+  statement_zh: "设备进口、艺术家本地。"
+  statement_en: "Imported presses, local artists."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p586"
+  supported_by:
+    - "04-knowledge/units/terms/chile-print-magazines-zigzag.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-cartoon-youth
+  claim_type: interpretive_claim
+  statement_zh: "现代图像是角色化的。"
+  statement_en: "Modern imagery was character-based."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p587"
+  supported_by:
+    - "04-knowledge/units/terms/chile-cartoon-youth.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-book-design-amster
+  claim_type: interpretive_claim
+  statement_zh: "关键人物都是流亡者。"
+  statement_en: "Key figures were émigrés."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p589"
+  supported_by:
+    - "04-knowledge/units/terms/chile-book-design-amster.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-advertising-bofill
+  claim_type: interpretive_claim
+  statement_zh: "瓶颈在供给而非客户。"
+  statement_en: "Supply-constrained advertising."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p589"
+  supported_by:
+    - "04-knowledge/units/terms/chile-advertising-bofill.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-poster-school-mori
+  claim_type: interpretive_claim
+  statement_zh: "智利把海报当设计来教。"
+  statement_en: "The poster taught as design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p591"
+  supported_by:
+    - "04-knowledge/units/terms/chile-poster-school-mori.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chile-left-graphics
+  claim_type: interpretive_claim
+  statement_zh: "夜校成为政治传播训练场。"
+  statement_en: "Night school as political training."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p592"
+  supported_by:
+    - "04-knowledge/units/terms/chile-left-graphics.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-middle-class-imports
+  claim_type: interpretive_claim
+  statement_zh: "最大中产与最弱本地产品设计并存。"
+  statement_en: "Largest middle class, weakest product design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p593"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-middle-class-imports.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-1900-expo-nouveau
+  claim_type: interpretive_claim
+  statement_zh: "新艺术停在立面与铁艺。"
+  statement_en: "Art Nouveau stayed on facades."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p594"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-1900-expo-nouveau.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-colectivo-gm
+  claim_type: interpretive_claim
+  statement_zh: "colectivo 的意义在车身。"
+  statement_en: "The body was the point."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p594"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-colectivo-gm.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-bkf-furniture
+  claim_type: interpretive_claim
+  statement_zh: "BKF 用皮革做材料套利。"
+  statement_en: "Leather as material arbitrage."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p596"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-bkf-furniture.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-housing-coop-1939-pavilion
+  claim_type: interpretive_claim
+  statement_zh: "对外工业成绩单，对内压制工会。"
+  statement_en: "Industrial report card abroad, repression at home."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p596"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-housing-coop-1939-pavilion.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-caras-y-caretas
+  claim_type: interpretive_claim
+  statement_zh: "周刊生态训练出商业艺术家。"
+  statement_en: "Weeklies trained commercial artists."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p597"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-caras-y-caretas.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-mauzan-posters
+  claim_type: interpretive_claim
+  statement_zh: "从好看推进到品牌语气。"
+  statement_en: "From prettiness to brand voice."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p599"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-mauzan-posters.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-argentina-book-design-rossi
+  claim_type: interpretive_claim
+  statement_zh: "出版中心靠流亡者的标准。"
+  statement_en: "A publishing centre built on émigré standards."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p601"
+  supported_by:
+    - "04-knowledge/units/terms/argentina-book-design-rossi.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-colombia-coffee-workshops-centenary
+  claim_type: interpretive_claim
+  statement_zh: "作坊加高关税起步，百年展是自画像。"
+  statement_en: "Workshops plus tariffs; the centenary as self-portrait."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p603"
+  supported_by:
+    - "04-knowledge/units/terms/colombia-coffee-workshops-centenary.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-colombia-factories-schools-coltabaco
+  claim_type: interpretive_claim
+  statement_zh: "职业从公司广告部开始。"
+  statement_en: "The profession began in ad departments."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p605"
+  supported_by:
+    - "04-knowledge/units/terms/colombia-factories-schools-coltabaco.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-colombia-trujillo-posters
+  claim_type: interpretive_claim
+  statement_zh: "现代平面在庆典与教育部刊物里成型。"
+  statement_en: "Graphics formed in state festivals and journals."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p606"
+  supported_by:
+    - "04-knowledge/units/terms/colombia-trujillo-posters.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-venezuela-oil-gomez-school
+  claim_type: interpretive_claim
+  statement_zh: "石油让设计最晚起步。"
+  statement_en: "Oil delayed design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p608"
+  supported_by:
+    - "04-knowledge/units/terms/venezuela-oil-gomez-school.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-venezuela-elite-guruceaga
+  claim_type: interpretive_claim
+  statement_zh: "平面身份由一家印刷厂定义。"
+  statement_en: "Identity defined by one printing house."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p609"
+  supported_by:
+    - "04-knowledge/units/terms/venezuela-elite-guruceaga.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-venezuela-advertising-leon
+  claim_type: interpretive_claim
+  statement_zh: "广告与讽刺共用一批人。"
+  statement_en: "Same hands sold goods and attacked dictators."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p611"
+  supported_by:
+    - "04-knowledge/units/terms/venezuela-advertising-leon.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-uruguay-battle-art-schools
+  claim_type: interpretive_claim
+  statement_zh: "工业艺术是社会政策的一部分。"
+  statement_en: "Industrial art as social policy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p612"
+  supported_by:
+    - "04-knowledge/units/terms/uruguay-battle-art-schools.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-uruguay-figari-regionalism
+  claim_type: interpretive_claim
+  statement_zh: "地域主义是可施工的母题系统。"
+  statement_en: "Regionalism as a buildable motif system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p612"
+  supported_by:
+    - "04-knowledge/units/terms/uruguay-figari-regionalism.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-uruguay-industrial-schools
+  claim_type: interpretive_claim
+  statement_zh: "教育供给室内与家具，不是工业品。"
+  statement_en: "Education fed interiors, not industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p613"
+  supported_by:
+    - "04-knowledge/units/terms/uruguay-industrial-schools.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-uruguay-magazines-torres-garcia
+  claim_type: interpretive_claim
+  statement_zh: "一半模仿杂志，一半自造语法。"
+  statement_en: "Half magazine mimicry, half invented grammar."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p616"
+  supported_by:
+    - "04-knowledge/units/terms/uruguay-magazines-torres-garcia.md"
+  attachment: topic
+  topic_ref: "c3-31-latin-america-south-cone-andes.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-economy-furniture
+  claim_type: interpretive_claim
+  statement_zh: "能力是装配加授权。"
+  statement_en: "Assembly under licence."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p622"
+  supported_by:
+    - "04-knowledge/units/terms/canada-economy-furniture.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-furniture-radio
+  claim_type: interpretive_claim
+  statement_zh: "现代家具先进机构再进家庭。"
+  statement_en: "Institutions before homes."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p623"
+  supported_by:
+    - "04-knowledge/units/terms/canada-furniture-radio.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-1938-industrial-arts
+  claim_type: interpretive_claim
+  statement_zh: "无过程的展览只证明工艺品存在。"
+  statement_en: "Craft, not design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p625"
+  supported_by:
+    - "04-knowledge/units/terms/canada-1938-industrial-arts.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-quebec-gauvreau-meuble
+  claim_type: interpretive_claim
+  statement_zh: "反批量生产被制度化。"
+  statement_en: "Anti-mass-production institutionalised."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p625"
+  supported_by:
+    - "04-knowledge/units/terms/quebec-gauvreau-meuble.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-quebec-ecole-curriculum
+  claim_type: interpretive_claim
+  statement_zh: "选布勒而非包豪斯。"
+  statement_en: "Boulle over Bauhaus."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p626"
+  supported_by:
+    - "04-knowledge/units/terms/quebec-ecole-curriculum.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-quebec-craft-revival
+  claim_type: interpretive_claim
+  statement_zh: "工艺复兴是区域产业政策。"
+  statement_en: "Craft as regional policy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p627"
+  supported_by:
+    - "04-knowledge/units/terms/quebec-craft-revival.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-craft-guilds
+  claim_type: interpretive_claim
+  statement_zh: "行会把工艺做成社会福利。"
+  statement_en: "Craft as welfare."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p629"
+  supported_by:
+    - "04-knowledge/units/terms/canada-craft-guilds.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-immigrant-crafts
+  claim_type: interpretive_claim
+  statement_zh: "工艺现代性由移民带来。"
+  statement_en: "Craft modernity came with immigrants."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p631"
+  supported_by:
+    - "04-knowledge/units/terms/canada-immigrant-crafts.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-agriculture-massey
+  claim_type: interpretive_claim
+  statement_zh: "自主设计出现在农具。"
+  statement_en: "Autonomy in farm machinery."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p632"
+  supported_by:
+    - "04-knowledge/units/terms/canada-agriculture-massey.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-rail-cars
+  claim_type: interpretive_claim
+  statement_zh: "设计被推向装卸效率。"
+  statement_en: "Design pushed toward throughput."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p633"
+  supported_by:
+    - "04-knowledge/units/terms/canada-rail-cars.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-cars-bombardier
+  claim_type: interpretive_claim
+  statement_zh: "自主产品诞生于地形。"
+  statement_en: "Invention from terrain."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p634"
+  supported_by:
+    - "04-knowledge/units/terms/canada-cars-bombardier.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-aviation
+  claim_type: interpretive_claim
+  statement_zh: "改造几个部件到极致。"
+  statement_en: "Reworking a few components."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p636"
+  supported_by:
+    - "04-knowledge/units/terms/canada-aviation.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-1939-pavilion
+  claim_type: interpretive_claim
+  statement_zh: "有能力造，却在形象上只承认资源。"
+  statement_en: "Capable but marketed as resources."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p637"
+  supported_by:
+    - "04-knowledge/units/terms/canada-1939-pavilion.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-grip-group-seven
+  claim_type: interpretive_claim
+  statement_zh: "平面设计从商业工作室长出。"
+  statement_en: "From commercial studios."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p638"
+  supported_by:
+    - "04-knowledge/units/terms/canada-grip-group-seven.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-macdonald-books
+  claim_type: interpretive_claim
+  statement_zh: "书籍标准靠父子两代维持。"
+  statement_en: "Two generations held the standard."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p640"
+  supported_by:
+    - "04-knowledge/units/terms/canada-macdonald-books.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-canada-cpr-posters
+  claim_type: interpretive_claim
+  statement_zh: "CPR 是加拿大第一个内部设计部门。"
+  statement_en: "Canada's first in-house department."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p641"
+  supported_by:
+    - "04-knowledge/units/terms/canada-cpr-posters.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-industry-ampl
+  claim_type: interpretive_claim
+  statement_zh: "先造市场，再造产品。"
+  statement_en: "Market first, product second."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p644"
+  supported_by:
+    - "04-knowledge/units/terms/australia-industry-ampl.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-appliances-radio
+  claim_type: interpretive_claim
+  statement_zh: "第一批产品设计部门在收音机厂。"
+  statement_en: "First design departments in radio."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p645"
+  supported_by:
+    - "04-knowledge/units/terms/australia-appliances-radio.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-harvesters-design-profession
+  claim_type: interpretive_claim
+  statement_zh: "发明家做设计，协会事后命名。"
+  statement_en: "A discipline without a name."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p647"
+  supported_by:
+    - "04-knowledge/units/terms/australia-harvesters-design-profession.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-holden-rail
+  claim_type: interpretive_claim
+  statement_zh: "车身与内饰本地造。"
+  statement_en: "Bodies and interiors, local."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p650"
+  supported_by:
+    - "04-knowledge/units/terms/australia-holden-rail.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-wirraway
+  claim_type: interpretive_claim
+  statement_zh: "许可改良而非从零设计。"
+  statement_en: "Licensed modification."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p651"
+  supported_by:
+    - "04-knowledge/units/terms/australia-wirraway.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-arts-crafts
+  claim_type: interpretive_claim
+  statement_zh: "女性提供审美，百货提供市场。"
+  statement_en: "Women and department stores."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p652"
+  supported_by:
+    - "04-knowledge/units/terms/australia-arts-crafts.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-griffin-furniture
+  claim_type: interpretive_claim
+  statement_zh: "美国人用一间咖啡厅改写本地品味。"
+  statement_en: "Two Americans rewrote local taste."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p654"
+  supported_by:
+    - "04-knowledge/units/terms/australia-griffin-furniture.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-ward-retail
+  claim_type: interpretive_claim
+  statement_zh: "现代由零售商定义。"
+  statement_en: "Defined by retailers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p655"
+  supported_by:
+    - "04-knowledge/units/terms/australia-ward-retail.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-indigenous-patterns
+  claim_type: interpretive_claim
+  statement_zh: "原住民图案既是来源也是面具。"
+  statement_en: "Source and mask."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p656"
+  supported_by:
+    - "04-knowledge/units/terms/australia-indigenous-patterns.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-advertising
+  claim_type: interpretive_claim
+  statement_zh: "广告现代化靠工作室制。"
+  statement_en: "The studio system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p657"
+  supported_by:
+    - "04-knowledge/units/terms/australia-advertising.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-northfield-tourism
+  claim_type: interpretive_claim
+  statement_zh: "最强的设计门类由国家资助。"
+  statement_en: "A state-funded genre."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p659"
+  supported_by:
+    - "04-knowledge/units/terms/australia-northfield-tourism.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-magazines
+  claim_type: interpretive_claim
+  statement_zh: "国民形象先在漫画周刊定型。"
+  statement_en: "Type fixed in comic weeklies."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p663"
+  supported_by:
+    - "04-knowledge/units/terms/australia-magazines.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-australia-home-1939-pavilion
+  claim_type: interpretive_claim
+  statement_zh: "杂志训练读者，展馆训练国家。"
+  statement_en: "Magazine and pavilion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p666"
+  supported_by:
+    - "04-knowledge/units/terms/australia-home-1939-pavilion.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nz-welfare-imports
+  claim_type: interpretive_claim
+  statement_zh: "福利国家建房，英国进口填房。"
+  statement_en: "Houses by the state, goods from Britain."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p671"
+  supported_by:
+    - "04-knowledge/units/terms/nz-welfare-imports.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nz-maori-motifs-furniture
+  claim_type: interpretive_claim
+  statement_zh: "毛利母题是殖民趣味。"
+  statement_en: "Colonial taste."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p672"
+  supported_by:
+    - "04-knowledge/units/terms/nz-maori-motifs-furniture.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nz-inventors-exhibitions
+  claim_type: interpretive_claim
+  statement_zh: "能量流向单件发明。"
+  statement_en: "One-off invention."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p674"
+  supported_by:
+    - "04-knowledge/units/terms/nz-inventors-exhibitions.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nz-ambrico-radio
+  claim_type: interpretive_claim
+  statement_zh: "标准化随战争订单到来。"
+  statement_en: "Standardisation with war orders."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p676"
+  supported_by:
+    - "04-knowledge/units/terms/nz-ambrico-radio.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nz-print-posters
+  claim_type: interpretive_claim
+  statement_zh: "高峰在私人印刷与国家海报。"
+  statement_en: "Private presses and state posters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p678"
+  supported_by:
+    - "04-knowledge/units/terms/nz-print-posters.md"
+  attachment: topic
+  topic_ref: "c3-32-commonwealth-canada-australia-new-zealand.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ottoman-tanzimat
+  claim_type: interpretive_claim
+  statement_zh: "帝国的现代化是借入的现代化：制度先改、产业未改。"
+  statement_en: "Modernisation was borrowed: institutions first, industry never."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p694"
+  supported_by:
+    - "04-knowledge/units/terms/ottoman-tanzimat.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ottoman-shoes-carpet
+  claim_type: interpretive_claim
+  statement_zh: "唯一不依赖进口的行业，恰是最没有工厂的行业。"
+  statement_en: "The only import-free sector was the least industrial."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p695"
+  supported_by:
+    - "04-knowledge/units/terms/ottoman-shoes-carpet.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ottoman-railways-industry-law
+  claim_type: interpretive_claim
+  statement_zh: "帝国把资本投在铁路上，把工业留给了立法与杂志。"
+  statement_en: "Capital went to rails, industry to laws and magazines."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p695"
+  supported_by:
+    - "04-knowledge/units/terms/ottoman-railways-industry-law.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-kemal-banks-guilds
+  claim_type: interpretive_claim
+  statement_zh: "国家用银行和行会两只手同时抓工业与手艺。"
+  statement_en: "Banks for industry, guilds for craft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p696"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-kemal-banks-guilds.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-tomtas-tcdd
+  claim_type: interpretive_claim
+  statement_zh: "航空与汽车停在组装，只有铁路修配厂积累出制造能力。"
+  statement_en: "Assembly stalled; only the railway works accumulated manufacturing skill."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p696"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-tomtas-tcdd.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-cultural-reforms
+  claim_type: interpretive_claim
+  statement_zh: "文字改革是最彻底的一次界面重设计：换字母即换读者。"
+  statement_en: "Changing the alphabet changed the readership."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p697"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-cultural-reforms.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-six-arrows-sumerbank
+  claim_type: interpretive_claim
+  statement_zh: "六支箭把消费、企业与个人价值一起编进国家建设。"
+  statement_en: "Consumption and personhood were folded into state-building."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p698"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-six-arrows-sumerbank.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-savings-fairs
+  claim_type: interpretive_claim
+  statement_zh: "展览是先演示现代生活、再等工业追上的治理工具。"
+  statement_en: "Fairs demonstrated modernity ahead of industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p699"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-savings-fairs.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-cubic-kitchen
+  claim_type: interpretive_claim
+  statement_zh: "「立方体建筑」没有配套家具，暴露现代化只到外壳。"
+  statement_en: "Cubic architecture without furniture: a shell of modernity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p700"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-cubic-kitchen.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-gorey-raki
+  claim_type: interpretive_claim
+  statement_zh: "标签卖的不是酒，是晚礼服：人物把商品阶级化。"
+  statement_en: "The label sold evening dress, not liquor."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p701"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-gorey-raki.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-gorey-state
+  claim_type: interpretive_claim
+  statement_zh: "国家形象不是宣传部做的，是一个商业艺术家一人包办的。"
+  statement_en: "One commercial artist built the state image."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p702"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-gorey-state.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-turkey-magazines
+  claim_type: interpretive_claim
+  statement_zh: "杂志把「现代」当课程教，而不是当既成事实展示。"
+  statement_en: "Modernity was taught as a curriculum, not shown as fact."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p705"
+  supported_by:
+    - "04-knowledge/units/terms/turkey-magazines.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-cromer-industry
+  claim_type: interpretive_claim
+  statement_zh: "埃及的工业史是被关税政策掐断的：不是没有工厂，是不许有。"
+  statement_en: "Industry was strangled by tariff policy, not by absence of factories."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p706"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-cromer-industry.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-department-stores
+  claim_type: interpretive_claim
+  statement_zh: "埃及的现代品味由百货公司进口，而不是由本地工厂生产。"
+  statement_en: "Modern taste was imported by department stores."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p706"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-department-stores.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-union-misr
+  claim_type: interpretive_claim
+  statement_zh: "埃及用一家银行造出一个工业集团，这是民族工业的模板。"
+  statement_en: "One bank built an industrial group."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p707"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-union-misr.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-household-manuals
+  claim_type: interpretive_claim
+  statement_zh: "没有风格纲领的现代化，最后落到干净、效率、秩序。"
+  statement_en: "Without a style programme, modernity became hygiene and order."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p707"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-household-manuals.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-cars-roads
+  claim_type: interpretive_claim
+  statement_zh: "汽车在埃及先带来道路与旅游，再谈制造。"
+  statement_en: "Cars brought roads and tourism before manufacture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p708"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-cars-roads.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-railway-airline
+  claim_type: interpretive_claim
+  statement_zh: "国旗航空把阿拉伯字母与古埃及缝在同一张图上。"
+  statement_en: "Arabic letters and pharaonic Egypt stitched into one logo."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p709"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-railway-airline.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-academy-press
+  claim_type: interpretive_claim
+  statement_zh: "字母改革失败，出版业却赢了：埃及成了阿拉伯世界的印刷首都。"
+  statement_en: "Alphabet reform failed; publishing won."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p710"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-academy-press.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-linotype
+  claim_type: interpretive_claim
+  statement_zh: "阿拉伯文的排版难题是键位预算问题：减键即减美。"
+  statement_en: "Fewer keys, less beauty."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p711"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-linotype.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-magazines
+  claim_type: interpretive_claim
+  statement_zh: "埃及的现代视觉语言在讽刺画报里练成，不在广告公司里。"
+  statement_en: "The visual language was learned in satirical weeklies."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p711"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-magazines.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-advertising
+  claim_type: interpretive_claim
+  statement_zh: "广告把进口写成现代、把国货写成爱国，两种现代性同时开卖。"
+  statement_en: "Import as modern, local as patriotic."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p714"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-advertising.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-egypt-cinema-tourism
+  claim_type: interpretive_claim
+  statement_zh: "电影海报卖明星，旅游海报卖永恒的东方。"
+  statement_en: "Film posters sold stars; tourism posters sold an eternal Orient."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p715"
+  supported_by:
+    - "04-knowledge/units/terms/egypt-cinema-tourism.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iraq-midhat
+  claim_type: interpretive_claim
+  statement_zh: "伊拉克的现代化是一次总督级别的市政工程，没有留下工业。"
+  statement_en: "Modernisation as municipal works, without industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p716"
+  supported_by:
+    - "04-knowledge/units/terms/iraq-midhat.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iraq-crafts-boats-oil
+  claim_type: interpretive_claim
+  statement_zh: "石油是伊拉克工业化的替代品，而不是燃料。"
+  statement_en: "Oil substituted for industrialisation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p717"
+  supported_by:
+    - "04-knowledge/units/terms/iraq-crafts-boats-oil.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-transjordan-school
+  claim_type: interpretive_claim
+  statement_zh: "设计教育先于电力到来：学校在等电网。"
+  statement_en: "Design education arrived before electricity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p718"
+  supported_by:
+    - "04-knowledge/units/terms/transjordan-school.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-palestine-origins
+  claim_type: interpretive_claim
+  statement_zh: "贝扎雷不是一所学校，是一个民族方案的落点。"
+  statement_en: "Bezalel was a national project with a school attached."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p718"
+  supported_by:
+    - "04-knowledge/units/terms/palestine-origins.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bezalel-founding
+  claim_type: interpretive_claim
+  statement_zh: "贝扎雷的冲突从一开始就是商品与文化的冲突。"
+  statement_en: "Merchandise versus culture from day one."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p719"
+  supported_by:
+    - "04-knowledge/units/terms/bezalel-founding.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bezalel-images-shops
+  claim_type: interpretive_claim
+  statement_zh: "九个工作室用圣经名字做品牌，把民族叙事做成了产品线。"
+  statement_en: "Nine studios branded the national narrative."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p720"
+  supported_by:
+    - "04-knowledge/units/terms/bezalel-images-shops.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mandate-ashbee
+  claim_type: interpretive_claim
+  statement_zh: "托管政府用手工艺保护耶路撒冷的外观，也用政策锁住它的工业。"
+  statement_en: "Craft preserved the look; policy froze the industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p722"
+  supported_by:
+    - "04-knowledge/units/terms/mandate-ashbee.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ashbee-crafts-dome
+  claim_type: interpretive_claim
+  statement_zh: "修复圣殿山瓷砖的是亚美尼亚人——「本地工艺」本身就是移民的。"
+  statement_en: "The restorers were Armenian: local craft was itself immigrant."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p723"
+  supported_by:
+    - "04-knowledge/units/terms/ashbee-crafts-dome.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-government-house-wembley
+  claim_type: interpretive_claim
+  statement_zh: "政府大厦证明工艺可以装修权力，温布利证明工艺可以被展成无工业的民族。"
+  statement_en: "Craft decorated power, then was exhibited as a people without industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p724"
+  supported_by:
+    - "04-knowledge/units/terms/government-house-wembley.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-badran-orphanage
+  claim_type: interpretive_claim
+  statement_zh: "托管期的阿拉伯设计靠奖学金与孤儿院技校两条腿走路。"
+  statement_en: "Scholarships and an orphanage school carried Arab design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p725"
+  supported_by:
+    - "04-knowledge/units/terms/badran-orphanage.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bezalel-postwar
+  claim_type: interpretive_claim
+  statement_zh: "贝扎雷死于理想主义账本：它算的是文化，不是现金流。"
+  statement_en: "Bezalel died of an idealist ledger."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p726"
+  supported_by:
+    - "04-knowledge/units/terms/bezalel-postwar.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-stein-telaviv
+  claim_type: interpretive_claim
+  statement_zh: "特拉维夫的工业是从修理水泵开始的。"
+  statement_en: "Tel Aviv's industry began with pump repairs."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p727"
+  supported_by:
+    - "04-knowledge/units/terms/stein-telaviv.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-palbell-kibbutz
+  claim_type: interpretive_claim
+  statement_zh: "巴勒斯坦的设计有两条根：移民的欧洲现代主义与基布兹的实用自造。"
+  statement_en: "Immigrant modernism and kibbutz self-making."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p728"
+  supported_by:
+    - "04-knowledge/units/terms/palbell-kibbutz.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-new-bezalel
+  claim_type: interpretive_claim
+  statement_zh: "新贝扎雷换了美学，没换手工艺学校的骨架。"
+  statement_en: "New aesthetics, same craft-school skeleton."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p728"
+  supported_by:
+    - "04-knowledge/units/terms/new-bezalel.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-new-bezalel-faculty
+  claim_type: interpretive_claim
+  statement_zh: "包豪斯毕业生管教学，书法家管字母：现代主义与希伯来传统分工。"
+  statement_en: "Bauhaus for teaching, a scribe for letters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p729"
+  supported_by:
+    - "04-knowledge/units/terms/new-bezalel-faculty.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-levant-fair
+  claim_type: interpretive_claim
+  statement_zh: "列万特展是用白色现代主义在沙地上建一个国。"
+  statement_en: "A nation built in white modernism on sand."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p730"
+  supported_by:
+    - "04-knowledge/units/terms/levant-fair.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-fair-team-raviv
+  claim_type: interpretive_claim
+  statement_zh: "「飞行中的骆驼」是巴勒斯坦最成功的一枚国家标志，也是最自我说服的一枚。"
+  statement_en: "The Flying Camel: the most successful, most self-persuading logo."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p731"
+  supported_by:
+    - "04-knowledge/units/terms/fair-team-raviv.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ny-1939-wartime
+  claim_type: interpretive_claim
+  statement_zh: "纽约馆把沙漠变花园讲成国家神话，战争订单则把它变成工厂。"
+  statement_en: "The pavilion told a myth; war orders turned it into factories."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p731"
+  supported_by:
+    - "04-knowledge/units/terms/ny-1939-wartime.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-palestine-textualizing
+  claim_type: interpretive_claim
+  statement_zh: "三语标识不是多元象征，是三方各自宣示主权的界面。"
+  statement_en: "Trilingual signs were three claims to sovereignty."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p734"
+  supported_by:
+    - "04-knowledge/units/terms/palestine-textualizing.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-palestine-gill
+  claim_type: interpretive_claim
+  statement_zh: "一个英国雕刻家差一点替阿拉伯文造出第一套现代印刷字体。"
+  statement_en: "A British sculptor almost gave Arabic its modern type."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p735"
+  supported_by:
+    - "04-knowledge/units/terms/palestine-gill.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-zionist-lilien-raban
+  claim_type: interpretive_claim
+  statement_zh: "复国主义图形先用圣经人物建立合法古代，再用工作室把它商品化。"
+  statement_en: "Biblical antiquity first, merchandising second."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p737"
+  supported_by:
+    - "04-knowledge/units/terms/zionist-lilien-raban.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-irshay-krausz
+  claim_type: interpretive_claim
+  statement_zh: "巴勒斯坦的现代图形由移民一次带来，跳过本地渐进。"
+  statement_en: "Modern graphics arrived in one migration wave."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p740"
+  supported_by:
+    - "04-knowledge/units/terms/irshay-krausz.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-deutsch-shamir-wallish
+  claim_type: interpretive_claim
+  statement_zh: "一个行业公会把商业艺术写成了职业身份。"
+  statement_en: "A guild turned commercial art into a profession."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p743"
+  supported_by:
+    - "04-knowledge/units/terms/deutsch-shamir-wallish.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-film-posters
+  claim_type: interpretive_claim
+  statement_zh: "彩色麻胶版海报的消失，是影院老板用效率杀死设计的一刻。"
+  statement_en: "Efficiency killed the hand-cut colour poster."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p745"
+  supported_by:
+    - "04-knowledge/units/terms/film-posters.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-frank-ruhl
+  claim_type: interpretive_claim
+  statement_zh: "一套 1908 年的商业字体，成了以色列的国家正文。"
+  statement_en: "A 1908 commercial face became the national text face."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p747"
+  supported_by:
+    - "04-knowledge/units/terms/frank-ruhl.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-haim-lewitt
+  claim_type: interpretive_claim
+  statement_zh: "希伯来文的现代性靠无衬线完成，拉丁化则输在内部无法统一。"
+  statement_en: "Sans serif won; Latinisation lost to internal dissent."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p748"
+  supported_by:
+    - "04-knowledge/units/terms/haim-lewitt.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-syria-mandate
+  claim_type: interpretive_claim
+  statement_zh: "法国给叙利亚修了路，却不给它工业：基础设施与工业化被故意分开。"
+  statement_en: "Roads without industry, by design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p751"
+  supported_by:
+    - "04-knowledge/units/terms/syria-mandate.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lebanon-printing
+  claim_type: interpretive_claim
+  statement_zh: "黎巴嫩的印刷业先为宗教、再为政治、最后为旅游服务。"
+  statement_en: "Mission, then politics, then tourism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p752"
+  supported_by:
+    - "04-knowledge/units/terms/lebanon-printing.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-arabia-yemen
+  claim_type: interpretive_claim
+  statement_zh: "半岛的设计史写在船上和首饰上，不在工厂里。"
+  statement_en: "Design history on boats and jewellery, not in factories."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p755"
+  supported_by:
+    - "04-knowledge/units/terms/arabia-yemen.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iran-qajar
+  claim_type: interpretive_claim
+  statement_zh: "伊朗的立宪与工业化同时被外部势力截断。"
+  statement_en: "Constitution and industry were cut off together."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p756"
+  supported_by:
+    - "04-knowledge/units/terms/iran-qajar.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iran-no-industry
+  claim_type: interpretive_claim
+  statement_zh: "波斯的唯一先进工业是外国人建的炼油厂。"
+  statement_en: "The only advanced industry was a foreign refinery."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p757"
+  supported_by:
+    - "04-knowledge/units/terms/iran-no-industry.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iran-1921-railway
+  claim_type: interpretive_claim
+  statement_zh: "铁路是伊朗唯一真正完成的大工业，因为它绕开了本地工业基础。"
+  statement_en: "The railway succeeded by bypassing local industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p758"
+  supported_by:
+    - "04-knowledge/units/terms/iran-1921-railway.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iran-aircraft-press
+  claim_type: interpretive_claim
+  statement_zh: "伊朗的军工是组装外国设计，印刷是外包外国工艺。"
+  statement_en: "Aircraft assembled, printing outsourced."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p759"
+  supported_by:
+    - "04-knowledge/units/terms/iran-aircraft-press.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-iran-press-emruz
+  claim_type: interpretive_claim
+  statement_zh: "伊朗的现代女性形象是国策产物，先出现在杂志封面，再出现在街头。"
+  statement_en: "The modern woman appeared in magazines before the streets."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p761"
+  supported_by:
+    - "04-knowledge/units/terms/iran-press-emruz.md"
+  attachment: topic
+  topic_ref: "c3-33-near-and-middle-east.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-berlin-conference
+  claim_type: factual_claim
+  statement_zh: "非洲的现代国界是 1884 年柏林会议上按欧洲利益画出的。"
+  statement_en: "Modern African borders were drawn at Berlin in 1884."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p774"
+  supported_by:
+    - "04-knowledge/units/terms/africa-berlin-conference.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-colonial-economy
+  claim_type: interpretive_claim
+  statement_zh: "殖民地铁路是抽血管道，不是经济网络。"
+  statement_en: "Colonial railways were extraction pipes, not networks."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p775"
+  supported_by:
+    - "04-knowledge/units/terms/africa-colonial-economy.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-peripheral-capitalism
+  claim_type: interpretive_claim
+  statement_zh: "「外围资本主义」解释了为什么有铁路、有矿、却没有中产。"
+  statement_en: "Railways and mines without a middle class."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p775"
+  supported_by:
+    - "04-knowledge/units/terms/africa-peripheral-capitalism.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nupe-crafts-guilds
+  claim_type: factual_claim
+  statement_zh: "努佩的手工业不是「原始工艺」，而是有行会、有学徒制、有分工的生产系统。"
+  statement_en: "Guilds, apprenticeships and division of labour."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p776"
+  supported_by:
+    - "04-knowledge/units/terms/nupe-crafts-guilds.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nupe-bida-glass
+  claim_type: factual_claim
+  statement_zh: "比达的玻璃业建立在回收进口瓶子上——殖民贸易的废料成了本地原料。"
+  statement_en: "Imported bottles became local raw material."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p777"
+  supported_by:
+    - "04-knowledge/units/terms/nupe-bida-glass.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-tourism-art
+  claim_type: interpretive_claim
+  statement_zh: "「旅游艺术」不是退化，是市场关系替换了社会关系之后的必然产物。"
+  statement_en: "Tourist art follows when market relations replace social ones."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p777"
+  supported_by:
+    - "04-knowledge/units/terms/africa-tourism-art.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-indian-artisans
+  claim_type: interpretive_claim
+  statement_zh: "东非的「中间技术」层由移民少数群体承担，本土工匠被夹在两边。"
+  statement_en: "A migrant minority occupied the middle rung."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p777"
+  supported_by:
+    - "04-knowledge/units/terms/africa-indian-artisans.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-imports-uac
+  claim_type: interpretive_claim
+  statement_zh: "三家公司的垄断把「进口替代」的可能性提前掐死了。"
+  statement_en: "Monopoly foreclosed import substitution."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p778"
+  supported_by:
+    - "04-knowledge/units/terms/africa-imports-uac.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lever-lagos-store
+  claim_type: interpretive_claim
+  statement_zh: "自助式零售在拉各斯失败，说明零售形式是城市社会结构的函数。"
+  statement_en: "Retail form is a function of urban society."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p778"
+  supported_by:
+    - "04-knowledge/units/terms/lever-lagos-store.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-hopkins-debate
+  claim_type: interpretive_claim
+  statement_zh: "霍普金斯的修正提醒：进口品替代的是品类，不是全部手艺。"
+  statement_en: "Imports replaced categories, not all craft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p778"
+  supported_by:
+    - "04-knowledge/units/terms/africa-hopkins-debate.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-blacksmiths
+  claim_type: interpretive_claim
+  statement_zh: "废铁轨与旧汽车成了非洲铁匠的「新矿石」。"
+  statement_en: "Scrap rails and old cars became the new ore."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p779"
+  supported_by:
+    - "04-knowledge/units/terms/africa-blacksmiths.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-plough-resistance
+  claim_type: interpretive_claim
+  statement_zh: "拒绝犁不是保守，是对地形、畜力与维修体系的一次正确评估。"
+  statement_en: "Refusing the plough was a correct assessment."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p780"
+  supported_by:
+    - "04-knowledge/units/terms/africa-plough-resistance.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mission-craft-schools
+  claim_type: interpretive_claim
+  statement_zh: "传教士的工艺学校训练的是「够用的手」，不是「能设计的人」。"
+  statement_en: "Training hands that suffice, not minds that design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p780"
+  supported_by:
+    - "04-knowledge/units/terms/mission-craft-schools.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-makerere-achimota
+  claim_type: interpretive_claim
+  statement_zh: "两所学院的工艺课把「传统」变成了课程里的标本。"
+  statement_en: "Tradition became a specimen in the curriculum."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p781"
+  supported_by:
+    - "04-knowledge/units/terms/makerere-achimota.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-trowell-african-arts
+  claim_type: interpretive_claim
+  statement_zh: "特罗韦尔把「连续性」带进殖民地的艺术课，等于用教育学反驳了殖民文化等级。"
+  statement_en: "Continuity as a rebuttal of colonial hierarchy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p781"
+  supported_by:
+    - "04-knowledge/units/terms/trowell-african-arts.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-meyerowitz-achimota
+  claim_type: interpretive_claim
+  statement_zh: "把工艺系升级成「研究所＋孵化器」，是殖民地里罕见的产业设计思路。"
+  statement_en: "A craft department turned incubator."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p782"
+  supported_by:
+    - "04-knowledge/units/terms/meyerowitz-achimota.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-harry-davis-cardew
+  claim_type: interpretive_claim
+  statement_zh: "阿奇莫塔的陶艺不是工艺品，是进口替代的工业试验。"
+  statement_en: "Pottery as import substitution, not craft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p782"
+  supported_by:
+    - "04-knowledge/units/terms/harry-davis-cardew.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-allidina-visram
+  claim_type: factual_claim
+  statement_zh: "东非第一批工厂是从给铁路工人供饭开始的。"
+  statement_en: "The first factories fed railway workers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p782"
+  supported_by:
+    - "04-knowledge/units/terms/allidina-visram.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-nigeria-furniture-factory
+  claim_type: interpretive_claim
+  statement_zh: "战争切断了进口，才让殖民地第一次承认本地可以造。"
+  statement_en: "War broke the import chain and proved local making."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p782"
+  supported_by:
+    - "04-knowledge/units/terms/nigeria-furniture-factory.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-essuman-gwira-press
+  claim_type: interpretive_claim
+  statement_zh: "被拒绝的不是一台机器，是「非洲人可以设计」这个前提。"
+  statement_en: "What was refused was the premise, not the machine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p783"
+  supported_by:
+    - "04-knowledge/units/terms/essuman-gwira-press.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-miller-pioneer-press
+  claim_type: interpretive_claim
+  statement_zh: "效率更高的油磨，先淘汰的是女性从业者。"
+  statement_en: "The efficient press displaced women first."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p783"
+  supported_by:
+    - "04-knowledge/units/terms/miller-pioneer-press.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-garvey-unia
+  claim_type: interpretive_claim
+  statement_zh: "加维把「办企业」变成了泛非主义的口号与行动纲领。"
+  statement_en: "Enterprise became the programme of Pan-Africanism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p784"
+  supported_by:
+    - "04-knowledge/units/terms/garvey-unia.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tetteh-ansa-danquah
+  claim_type: interpretive_claim
+  statement_zh: "「我们必须使我们的国家工业化」在 1943 年还是一句没有资本支撑的口号。"
+  statement_en: "Industrialise! — without capital, in 1943."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p784"
+  supported_by:
+    - "04-knowledge/units/terms/tetteh-ansa-danquah.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jonnart-algeria
+  claim_type: interpretive_claim
+  statement_zh: "法国殖民工艺政策一开始就带着悖论：保护传统，同时把它搬进法国学校。"
+  statement_en: "Preserve tradition, relocate it into French schools."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p785"
+  supported_by:
+    - "04-knowledge/units/terms/jonnart-algeria.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-algeria-office-arts
+  claim_type: interpretive_claim
+  statement_zh: "「图案书＋陈列室＋模型复制」是殖民工艺政策的标准三件套。"
+  statement_en: "Pattern book, showroom, copy the model."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p786"
+  supported_by:
+    - "04-knowledge/units/terms/algeria-office-arts.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-lyautey-morocco
+  claim_type: interpretive_claim
+  statement_zh: "利奥泰保护的是一种被指定为「传统」的生产，而非工匠的自主。"
+  statement_en: "Protecting a designated tradition, not autonomy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p786"
+  supported_by:
+    - "04-knowledge/units/terms/lyautey-morocco.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-casablanca-fair-1915
+  claim_type: interpretive_claim
+  statement_zh: "展览会同时是市场调研、样品筛选与殖民合法化的三重装置。"
+  statement_en: "Fair as market research, sampling and legitimation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p786"
+  supported_by:
+    - "04-knowledge/units/terms/casablanca-fair-1915.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ricard-carpet-catalogues
+  claim_type: interpretive_claim
+  statement_zh: "产品目录是筛选器：它让地毯好卖，同时把不合规格的创造力逐出市场。"
+  statement_en: "The catalogue was a filter, not an archive."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p786"
+  supported_by:
+    - "04-knowledge/units/terms/ricard-carpet-catalogues.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-casablanca-fine-arts
+  claim_type: interpretive_claim
+  statement_zh: "同一所美院里，欧洲人学画画，摩洛哥人学木工——这是被制度化的分工。"
+  statement_en: "One school, two destinies."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p787"
+  supported_by:
+    - "04-knowledge/units/terms/casablanca-fine-arts.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tripoli-trade-fair
+  claim_type: interpretive_claim
+  statement_zh: "的黎波里博览会把「罗马」做成了展会的建筑入口。"
+  statement_en: "Rome became the fair's entrance."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p788"
+  supported_by:
+    - "04-knowledge/units/terms/tripoli-trade-fair.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-libya-indigenous-arts
+  claim_type: interpretive_claim
+  statement_zh: "「真实」是被布展出来的：殖民村就是最早的文化主题馆。"
+  statement_en: "Authenticity was curated as a pavilion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p789"
+  supported_by:
+    - "04-knowledge/units/terms/libya-indigenous-arts.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-balbo-muslim-school
+  claim_type: interpretive_claim
+  statement_zh: "许可证制度把「手工艺」变成了可统计、可控制的劳动力。"
+  statement_en: "Licensing turned craft into countable labour."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p790"
+  supported_by:
+    - "04-knowledge/units/terms/balbo-muslim-school.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rava-colonial-modernism
+  claim_type: interpretive_claim
+  statement_zh: "殖民现代主义的「现代」是给统治者的，不是给移民农民的。"
+  statement_en: "Modernism for administrators, not settlers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p790"
+  supported_by:
+    - "04-knowledge/units/terms/rava-colonial-modernism.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-rava-triennale-1940
+  claim_type: interpretive_claim
+  statement_zh: "刨花板可拆家具是殖民地设计的真正发明，比「罗马入口」更持久。"
+  statement_en: "The knock-down board bed outlived the Roman entrance."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p790"
+  supported_by:
+    - "04-knowledge/units/terms/rava-triennale-1940.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sannc-dube-ohlange
+  claim_type: interpretive_claim
+  statement_zh: "塔斯克基模式在南非成了绕过种族教育禁令的一条侧门。"
+  statement_en: "Tuskegee as a side door around segregation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p791"
+  supported_by:
+    - "04-knowledge/units/terms/sannc-dube-ohlange.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-zulu-crafts
+  claim_type: interpretive_claim
+  statement_zh: "珠饰是社会语言，amasumpa 是身份标记——它们不是装饰，是编码。"
+  statement_en: "Beadwork and amasumpa encode, not decorate."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p791"
+  supported_by:
+    - "04-knowledge/units/terms/zulu-crafts.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cape-furniture
+  claim_type: interpretive_claim
+  statement_zh: "开普家具的清教式简洁是宗教趣味的产物，不是现代主义。"
+  statement_en: "Cape austerity came from Calvinism, not modernism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p792"
+  supported_by:
+    - "04-knowledge/units/terms/cape-furniture.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-duros-ospovat
+  claim_type: interpretive_claim
+  statement_zh: "杜洛斯证明了南非能批量生产「装饰艺术」的风格外壳，但还不能生产它的观念。"
+  statement_en: "Mass-producing the shell of Art Deco."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p793"
+  supported_by:
+    - "04-knowledge/units/terms/duros-ospovat.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-joburg-empire-exhibition
+  claim_type: interpretive_claim
+  statement_zh: "帝国展把铁匠放进钢铁馆，是为了让「进步」有一个可见的起点。"
+  statement_en: "The blacksmith was staged to give progress a baseline."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p794"
+  supported_by:
+    - "04-knowledge/units/terms/joburg-empire-exhibition.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-southern-rhodesia-industry
+  claim_type: interpretive_claim
+  statement_zh: "南罗得西亚的工业能力首先是被战争订单验证的。"
+  statement_en: "War orders first proved the industrial capacity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p795"
+  supported_by:
+    - "04-knowledge/units/terms/southern-rhodesia-industry.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-three-graphic-forms
+  claim_type: interpretive_claim
+  statement_zh: "同一块殖民地里，三种观众看到三套不同的非洲。"
+  statement_en: "Three audiences, three Africas."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p795"
+  supported_by:
+    - "04-knowledge/units/terms/africa-three-graphic-forms.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-syllabaries
+  claim_type: interpretive_claim
+  statement_zh: "文字在非洲不只是传教的工具，也是保密、逃避与族群自决的工具。"
+  statement_en: "Writing served secrecy and survival too."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p798"
+  supported_by:
+    - "04-knowledge/units/terms/africa-syllabaries.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-njoya-bamum
+  claim_type: factual_claim
+  statement_zh: "巴姆穆的手稿是非洲本土的图文排版传统，被殖民战争烧掉了。"
+  statement_en: "An indigenous manuscript tradition, burned."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p798"
+  supported_by:
+    - "04-knowledge/units/terms/njoya-bamum.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-menelik-press
+  claim_type: interpretive_claim
+  statement_zh: "埃塞俄比亚的印刷是国王的现代化工程，不是市场需求的结果。"
+  statement_en: "Printing as a royal modernisation project."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p797"
+  supported_by:
+    - "04-knowledge/units/terms/menelik-press.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-jabavu-imvo
+  claim_type: interpretive_claim
+  statement_zh: "黑人报纸一诞生就带着双重束缚：白人资本的支持与自己族群的批评空间。"
+  statement_en: "Black press: funded by whites, speaking for blacks."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p798"
+  supported_by:
+    - "04-knowledge/units/terms/jabavu-imvo.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bantu-world
+  claim_type: interpretive_claim
+  statement_zh: "《班图世界》是现代黑人中产趣味的训练场，也是白人资本的资产。"
+  statement_en: "A training ground owned by white capital."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p799"
+  supported_by:
+    - "04-knowledge/units/terms/bantu-world.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-claridade
+  claim_type: interpretive_claim
+  statement_zh: "《光》证明非洲的现代主义排版不是模仿，而是与民族文学同时诞生的。"
+  statement_en: "Modernist layout born with a national literature."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p801"
+  supported_by:
+    - "04-knowledge/units/terms/claridade.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-africa-cloth-labels
+  claim_type: interpretive_claim
+  statement_zh: "最「尊重」的非洲图像，恰恰是最有效的服从装置。"
+  statement_en: "The most admiring image was the most effective control."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p802"
+  supported_by:
+    - "04-knowledge/units/terms/africa-cloth-labels.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tourism-posters-plm
+  claim_type: interpretive_claim
+  statement_zh: "旅游海报是殖民地的自我证明装置：让被统治者出现在「服务」的位置上。"
+  statement_en: "Tourism posters staged consent."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p803"
+  supported_by:
+    - "04-knowledge/units/terms/tourism-posters-plm.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-broders-posters
+  claim_type: interpretive_claim
+  statement_zh: "布罗代尔把殖民地画成可驾驶的风景，汽车因此成了帝国的脚。"
+  statement_en: "The colony as drivable scenery."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p805"
+  supported_by:
+    - "04-knowledge/units/terms/broders-posters.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-etal-libya
+  claim_type: interpretive_claim
+  statement_zh: "ETAL 用蒙太奇把「舒适」与「真实」拼在同一页上——这是旅游宣传的原罪。"
+  statement_en: "Comfort and authenticity pasted on one page."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p806"
+  supported_by:
+    - "04-knowledge/units/terms/etal-libya.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sunlight-soap
+  claim_type: interpretive_claim
+  statement_zh: "「洗白」不是比喻，是 20 世纪初肥皂广告的视觉语法。"
+  statement_en: "Whitening was a visual grammar, not a metaphor."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p808"
+  supported_by:
+    - "04-knowledge/units/terms/sunlight-soap.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-banania
+  claim_type: interpretive_claim
+  statement_zh: "Banania 的狙击兵越改越只剩一张脸——广告把殖民士兵压缩成了表情。"
+  statement_en: "The tirailleur shrank to a face."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p809"
+  supported_by:
+    - "04-knowledge/units/terms/banania.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-arab-imagery-ads
+  claim_type: interpretive_claim
+  statement_zh: "同情的程度取决于市场的距离：越靠近销售地，形象越体面。"
+  statement_en: "Sympathy tracked market proximity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p809"
+  supported_by:
+    - "04-knowledge/units/terms/arab-imagery-ads.md"
+  attachment: topic
+  topic_ref: "c3-34-africa.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-india-industry-dilemma
+  claim_type: interpretive_claim
+  statement_zh: "印度工业化被三重缺口卡住：资本、技术、以及一个买得起货的市场。"
+  statement_en: "Capital, skill and a market that could buy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p820"
+  supported_by:
+    - "04-knowledge/units/terms/india-industry-dilemma.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-india-crafts-weakening
+  claim_type: factual_claim
+  statement_zh: "印度手工业的对手不只是英国布，还有本国的黄铜匠与搪瓷进口。"
+  statement_en: "Rivals were domestic brass as much as British cloth."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p820"
+  supported_by:
+    - "04-knowledge/units/terms/india-crafts-weakening.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-india-urban-workshops
+  claim_type: interpretive_claim
+  statement_zh: "火车站的糖果车是印度手工业的「综合体」：木、铁、玻璃三种匠人在一件商品上会合。"
+  statement_en: "Three trades converge in one station cart."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p821"
+  supported_by:
+    - "04-knowledge/units/terms/india-urban-workshops.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gandhi-four-stages
+  claim_type: interpretive_claim
+  statement_zh: "甘地把「商人包买制」看成一个连续谱，而不是资本主义的突然降临。"
+  statement_en: "Putting-out as a continuum, not a rupture."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p821"
+  supported_by:
+    - "04-knowledge/units/terms/gandhi-four-stages.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-swadeshi-movement
+  claim_type: interpretive_claim
+  statement_zh: "斯瓦德希把「买什么」变成了政治表态。"
+  statement_en: "Consumption became a political act."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p822"
+  supported_by:
+    - "04-knowledge/units/terms/swadeshi-movement.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-swadeshi-shops
+  claim_type: interpretive_claim
+  statement_zh: "国货商店是民族主义最早的空间装置：把货架变成投票箱。"
+  statement_en: "The shop shelf as ballot box."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p822"
+  supported_by:
+    - "04-knowledge/units/terms/swadeshi-shops.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-havel-madras
+  claim_type: interpretive_claim
+  statement_zh: "哈弗尔一边复兴手工，一边推销飞梭——浪漫主义与产能焦虑并存。"
+  statement_en: "Reviving craft while pushing the fly shuttle."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p823"
+  supported_by:
+    - "04-knowledge/units/terms/havel-madras.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-havel-1912-book
+  claim_type: interpretive_claim
+  statement_zh: "哈弗尔的方案里没有工厂，也就没有就业——这是他无法回答的问题。"
+  statement_en: "No factory, no jobs: the question he could not answer."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p823"
+  supported_by:
+    - "04-knowledge/units/terms/havel-1912-book.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-coomaraswamy-craftsman
+  claim_type: interpretive_claim
+  statement_zh: "把种姓说成「工艺连续性的保障」，是这本名作最大的道德盲点。"
+  statement_en: "Caste reframed as continuity: the great blind spot."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p824"
+  supported_by:
+    - "04-knowledge/units/terms/coomaraswamy-craftsman.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-manik-bagh
+  claim_type: interpretive_claim
+  statement_zh: "马尼克花园是欧洲现代主义在殖民地的一次「全套交付」：房子、车厢、飞机、船屋。"
+  statement_en: "Modernism delivered as a complete set."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p826"
+  supported_by:
+    - "04-knowledge/units/terms/manik-bagh.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bombay-deco
+  claim_type: interpretive_claim
+  statement_zh: "装饰艺术在孟买是「新中产住宅」的默认风格，由英国公司铺货完成。"
+  statement_en: "Art Deco arrived as a catalogue default."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p826"
+  supported_by:
+    - "04-knowledge/units/terms/bombay-deco.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gandhi-ruskin
+  claim_type: interpretive_claim
+  statement_zh: "甘地的政治经济学是从一本英国书里长出来的，再被南非的实验做成了日常。"
+  statement_en: "A British book, tested as daily life in South Africa."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p827"
+  supported_by:
+    - "04-knowledge/units/terms/gandhi-ruskin.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-charkha-khadi
+  claim_type: interpretive_claim
+  statement_zh: "纱车不是生产工具的效率选择，是把「非暴力」变成可重复的日常动作。"
+  statement_en: "The charkha made non-violence repeatable."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p827"
+  supported_by:
+    - "04-knowledge/units/terms/charkha-khadi.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-balaram-symbol
+  claim_type: interpretive_claim
+  statement_zh: "土布的经济失败与符号成功，是同一件事的两面。"
+  statement_en: "Economic failure, symbolic success: one fact."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p828"
+  supported_by:
+    - "04-knowledge/units/terms/balaram-symbol.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-curzon-commerce
+  claim_type: interpretive_claim
+  statement_zh: "「促进工业化」的部门只服务英国企业——这是一场制度化的假动作。"
+  statement_en: "A department that industrialised the metropole."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p828"
+  supported_by:
+    - "04-knowledge/units/terms/curzon-commerce.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-chatterton-aluminium
+  claim_type: interpretive_claim
+  statement_zh: "铝锅项目证明殖民地能工业化，Morley 的关停证明它不被允许。"
+  statement_en: "The aluminium pot proved it possible; Morley proved it forbidden."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p829"
+  supported_by:
+    - "04-knowledge/units/terms/chatterton-aluminium.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tisco-jamshedpur
+  claim_type: interpretive_claim
+  statement_zh: "塔塔的关键发明不是钢，是「印度人能管工厂」这件事本身。"
+  statement_en: "The real invention was Indian management."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p831"
+  supported_by:
+    - "04-knowledge/units/terms/tisco-jamshedpur.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-tata-subsidiaries
+  claim_type: interpretive_claim
+  statement_zh: "塔塔造得出钢，却打不过村铁匠——因为价格，也因为设计。"
+  statement_en: "Steel could not beat the village smith."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p832"
+  supported_by:
+    - "04-knowledge/units/terms/tata-subsidiaries.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hindustan-aircraft
+  claim_type: interpretive_claim
+  statement_zh: "「造一切」的抱负先撞上的是资本与人才的墙，而不是技术的墙。"
+  statement_en: "Capital and skills, not technology, were the wall."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p832"
+  supported_by:
+    - "04-knowledge/units/terms/hindustan-aircraft.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-india-print-culture
+  claim_type: interpretive_claim
+  statement_zh: "印度的图像印刷同时服务文盲与海外侨民——它绕过了识字率这个门槛。"
+  statement_en: "Print bypassed literacy altogether."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p833"
+  supported_by:
+    - "04-knowledge/units/terms/india-print-culture.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kali-calendar
+  claim_type: interpretive_claim
+  statement_zh: "一头卧狮、一个无头士兵：殖民审查读不懂的，正是这套图像的力量。"
+  statement_en: "The lion and the headless soldier: a code the censor missed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p833"
+  supported_by:
+    - "04-knowledge/units/terms/kali-calendar.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-dhurandhar-advertising
+  claim_type: interpretive_claim
+  statement_zh: "把黑天偷黄油改写成「孩子吃黄油会病」，是印度广告最典型的神话转译。"
+  statement_en: "Myth translated into a product claim."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p835"
+  supported_by:
+    - "04-knowledge/units/terms/dhurandhar-advertising.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-indian-railways-posters
+  claim_type: interpretive_claim
+  statement_zh: "同一套海报里，印度人既是比例尺也是叙事道具。"
+  statement_en: "Scale marker and narrative prop."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p837"
+  supported_by:
+    - "04-knowledge/units/terms/indian-railways-posters.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-phalke-film
+  claim_type: interpretive_claim
+  statement_zh: "印度电影一开始就借了日历画的视觉语法——银幕继承了石印。"
+  statement_en: "Cinema inherited chromolithography."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p837"
+  supported_by:
+    - "04-knowledge/units/terms/phalke-film.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-painter-film-poster
+  claim_type: interpretive_claim
+  statement_zh: "「画最关键的一场戏」——这条 19 世纪戏剧规则，决定了印度电影海报的百年格式。"
+  statement_en: "Paint the key scene: a rule that lasted a century."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p838"
+  supported_by:
+    - "04-knowledge/units/terms/painter-film-poster.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-acharekar-deco
+  claim_type: interpretive_claim
+  statement_zh: "装饰艺术在印度没有随西方退潮，因为它被当成了「现代」的同义词。"
+  statement_en: "Deco stayed because it meant modern."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p838"
+  supported_by:
+    - "04-knowledge/units/terms/acharekar-deco.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-aw-boon-haw
+  claim_type: interpretive_claim
+  statement_zh: "虎标万金油是亚洲第一个「本土品牌打败外资广告」的案例。"
+  statement_en: "The first Asian brand to out-advertise the foreign firms."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p839"
+  supported_by:
+    - "04-knowledge/units/terms/aw-boon-haw.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hk-1906-exhibition
+  claim_type: interpretive_claim
+  statement_zh: "香港的工业设计起点不是「本地风格」，而是「替别人做」的出口能力。"
+  statement_en: "Export capability came before local style."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p840"
+  supported_by:
+    - "04-knowledge/units/terms/hk-1906-exhibition.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hk-cma-1934
+  claim_type: interpretive_claim
+  statement_zh: "「工业设计」在香港是以协会与展会的形式被引入的，不是以学校。"
+  statement_en: "Design entered Hong Kong through fairs, not schools."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p840"
+  supported_by:
+    - "04-knowledge/units/terms/hk-cma-1934.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kwan-wai-nung
+  claim_type: interpretive_claim
+  statement_zh: "「四到五天一张月份牌」——香港平面设计的竞争力首先是印刷产能。"
+  statement_en: "Capacity, four days a calendar poster."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p840"
+  supported_by:
+    - "04-knowledge/units/terms/kwan-wai-nung.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-kwong-sang-hong
+  claim_type: interpretive_claim
+  statement_zh: "一个商标的二十年，就是香港女性形象被重新设计的一次完整记录。"
+  statement_en: "Twenty years of one trademark, one redesign of womanhood."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p841"
+  supported_by:
+    - "04-knowledge/units/terms/kwong-sang-hong.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hk-medicine-packaging
+  claim_type: interpretive_claim
+  statement_zh: "中药包装是最早的「说明书设计」：它必须同时是广告、教材与防伪证。"
+  statement_en: "Package as ad, manual and anti-counterfeit seal."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p841"
+  supported_by:
+    - "04-knowledge/units/terms/hk-medicine-packaging.md"
+  attachment: topic
+  topic_ref: "c3-35-asia-india-burma-hongkong.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
