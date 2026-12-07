@@ -1,8 +1,8 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-07 18:30
-> Structural health: 124/130
+> Snapshot: 2026-12-07 18:48
+> Structural health: 120/130
 > Knowledge units: 1353
 > Maturity metrics: unscored_semantic_maturity
 
@@ -14,7 +14,7 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-DATAFLOW | source-to-processing dataflow is incomplete | 3 findings | open |
+| P1-DATAFLOW | source-to-processing dataflow is incomplete | 6 findings | open |
 | P0-SOURCE-DRIFT | source fingerprint drift reopened ingest state | drift=0, reopened=1 | open |
 | P1-CONTENT-SECTIONS | required content sections missing | 9 files | open |
 

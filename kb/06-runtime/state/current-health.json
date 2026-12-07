@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T18:30:20",
+  "timestamp": "2026-12-07T18:48:17",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -165,7 +165,10 @@
   "dataflow_issues": [
     "2026-world-design-history: compact-v4 missing source asset hash drift: 02-sources/2026-world-design-history/reading-notes.md",
     "2026-world-design-history: compact-v4 missing manifest input_fingerprint does not match current source assets",
-    "2026-world-design-history: compact-v4 missing effective_status=reopened_source_drift"
+    "2026-world-design-history: compact-v4 missing effective_status=reopened_source_drift",
+    "2026-world-design-history: compact-v4 missing processing scope asset has uncovered lines: 02-sources/2026-world-design-history/reading-notes.md: [(580, 590)]",
+    "2026-world-design-history: compact-v4 missing coverage.scope_assets_reviewed=1, observed=0",
+    "2026-world-design-history: compact-v4 missing coverage.scope_lines_total=579, observed=590"
   ],
   "snapshot_disclaimer_missing": [],
   "current_health_exists": true,
@@ -373,12 +376,12 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 124,
+    "total": 120,
     "rule_authority": 20,
     "frontmatter": 20,
     "verification_semantics": 20,
     "traceability": 15,
-    "dataflow": 4,
+    "dataflow": 0,
     "report_freshness": 10,
     "engineering_safety": 5,
     "recall_quality": 15,
