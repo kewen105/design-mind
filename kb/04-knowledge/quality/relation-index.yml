@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-07
-# total: 5290
-# sources: {'inferred_by_rule': 1663, 'explicit': 3627}
+# total: 5702
+# sources: {'inferred_by_rule': 1766, 'explicit': 3936}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -16653,6 +16653,2581 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/century-of-progress-1933.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-akadama.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 摄影与身体越界
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-akadama
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-akadama.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-appliance-gap.md
+  source_type: term
+  target: terms/singer-sewing-machine.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 家电普及的落差
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-appliance-gap
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-appliance-gap.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-asia-express.md
+  source_type: term
+  target: terms/streamlined-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 殖民地的流线型
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-asia-express
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-asia-express.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-auto-law-1936.md
+  source_type: term
+  target: terms/fiat-streamlining-italy.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 法规与产业保护
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-auto-law-1936
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-auto-law-1936.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-aviation.md
+  source_type: term
+  target: terms/fiat-streamlining-italy.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 航空的逆向工程
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-aviation
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-aviation.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-bauhaus-reception.md
+  source_type: term
+  target: terms/bauhaus-manifesto-feininger.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 包豪斯的三条入口
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-bauhaus-reception
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-bauhaus-reception.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-bijinga-mitsukoshi.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 美人画海报商业发明
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-bijinga-mitsukoshi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-bijinga-mitsukoshi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-book-window.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 书籍设计刊物
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-book-window
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-book-window.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-c51-locomotive.md
+  source_type: term
+  target: terms/streamlined-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 机车的工业造型
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-c51-locomotive
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-c51-locomotive.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-dc2-at2.md
+  source_type: term
+  target: terms/streamlined-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 军民两用许可生产
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-dc2-at2
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-dc2-at2.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-early-cars.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 军用补助下的汽车
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-early-cars
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-early-cars.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-ford-gm-japan.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 外资带来的体系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-ford-gm-japan
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-ford-gm-japan.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-fujishima.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 诗集封面
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-fujishima
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-fujishima.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hamada.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业美术教育
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-hamada
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hamada.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hangul.md
+  source_type: term
+  target: terms/wang-zhen-rotary-typeset.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 混合文字排版
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-hangul
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hangul.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hani-kitchen.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 厨房作为工作系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-hani-kitchen
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hani-kitchen.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hara-sapporo.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 照片加手绘
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-hara-sapporo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hara-sapporo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hara.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 反盲目抄袭
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-hara
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hara.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hashiguchi.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 多色石版工序
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-hashiguchi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hashiguchi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-horino.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 城市作为机器
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-horino
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-horino.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-iari-1928.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家设计机构
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-iari-1928
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-iari-1928.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-iari-sendai-journal.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 刊物与展览传播
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-iari-sendai-journal
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-iari-sendai-journal.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-industrial-rationalization.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 泰勒制与福特制
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-industrial-rationalization
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-industrial-rationalization.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-japan-magazine.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家形象的摄影外交
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-japan-magazine
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-japan-magazine.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-japan-workshop.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 宣传的设计总部
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-japan-workshop
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-japan-workshop.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kanamaru.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业摄影工作室
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-kanamaru
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kanamaru.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kao.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 全国性品牌与广告
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-kao
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kao.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-keiji-kobo.md
+  source_type: term
+  target: terms/thonet-no14.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 标准化家具与邮购
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-keiji-kobo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-keiji-kobo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kimura.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 整版广告与社会纪实
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-kimura
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kimura.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kirin-poster-1903.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 日本商业海报起点
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-kirin-poster-1903
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kirin-poster-1903.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-koga.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 摄影回到社会
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-koga
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-koga.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kogure-furniture.md
+  source_type: term
+  target: terms/thonet-no14.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 椅子的民主论
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-kogure-furniture
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kogure-furniture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kono.md
+  source_type: term
+  target: terms/film-posters.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 现代主义电影海报
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-kono
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kono.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-colonial.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 基础设施作为掠夺
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-korea-colonial
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-colonial.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-consumer.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 买国货与合作社
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-korea-consumer
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-consumer.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-magazines.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 文学杂志的版面实验
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-korea-magazines
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-magazines.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-march-first.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 运动换来的出版空间
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-korea-march-first
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-march-first.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-press.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 文字选择的政治
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-korea-press
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-press.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-textiles.md
+  source_type: term
+  target: terms/thonet-no14.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 民族资本的纺织入口
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-korea-textiles
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-textiles.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-makino-noten.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家展览制度
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-makino-noten
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-makino-noten.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-manchuria.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 满铁与殖民治理
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-manchuria
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-manchuria.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-matsumoto-morris.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 莫里斯在东京
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-matsumoto-morris
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-matsumoto-morris.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mavo.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 日本前卫的同步参与
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mavo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mavo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mci-yoshino.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 通商官僚的合理化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mci-yoshino
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mci-yoshino.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-meiji-export-strategy.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 出口品质与工艺标准
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-meiji-export-strategy
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-meiji-export-strategy.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-meiji-taisho-zaibatsu.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家与企业的技术联盟
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-meiji-taisho-zaibatsu
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-meiji-taisho-zaibatsu.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mincho-gothic.md
+  source_type: term
+  target: terms/caslon-type.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 明朝体与哥特体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mincho-gothic
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mincho-gothic.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mingei-1937.md
+  source_type: term
+  target: terms/fap-posters-government-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 民艺转向国策
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mingei-1937
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mingei-1937.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mingei-guild.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 行会与新兴民艺
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mingei-guild
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mingei-guild.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsubishi-aircraft.md
+  source_type: term
+  target: terms/streamlined-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 赶超宣言
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mitsubishi-aircraft
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsubishi-aircraft.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-brand.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 自有品牌与样板间
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mitsukoshi-brand
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-brand.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-french-deco.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 百货引进装饰艺术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mitsukoshi-french-deco
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-french-deco.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-hayashi.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 百货室内与折中风格
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mitsukoshi-hayashi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-hayashi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-moriya-expressionism.md
+  source_type: term
+  target: terms/bauhaus-table-lamp.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 表现主义室内
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-moriya-expressionism
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-moriya-expressionism.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-morning-star.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 小杂志的美术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-morning-star
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-morning-star.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mukei-craft-modernism.md
+  source_type: term
+  target: terms/art-deco.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工艺现代主义
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-mukei-craft-modernism
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mukei-craft-modernism.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-murota.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告编辑与选集
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-murota
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-murota.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nakamura-nishikimaru.md
+  source_type: term
+  target: terms/art-deco.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 和洋折衷的船舱
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-nakamura-nishikimaru
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nakamura-nishikimaru.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-namiki-pilot.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工艺作坊的品牌化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-namiki-pilot
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-namiki-pilot.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-new-photo.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 新摄影的德语进口
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-new-photo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-new-photo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nissan-toyota.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国产化与品牌命名
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-nissan-toyota
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nissan-toyota.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nouveau-reception.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 新艺术的日本接收
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-nouveau-reception
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nouveau-reception.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nyk-liners.md
+  source_type: term
+  target: terms/fiat-streamlining-italy.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 客船与移动国家馆
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-nyk-liners
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nyk-liners.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-okuyama.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 浮世绘作为广告语法
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-okuyama
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-okuyama.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-onchi-arusu.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 实验书籍与版式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-onchi-arusu
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-onchi-arusu.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-onchi.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 书籍设计的现代主义
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-onchi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-onchi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-paris-1925-pavilion.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 巴黎博览会的两种日本
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-paris-1925-pavilion
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-paris-1925-pavilion.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-parts-industry.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 零件与质量控制
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-parts-industry
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-parts-industry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-pilot-dunhill.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 改名与出口品牌
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-pilot-dunhill
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-pilot-dunhill.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-printing-tech.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 平版与凹版引进
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-printing-tech
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-printing-tech.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-proletarian-art.md
+  source_type: term
+  target: terms/soviet-posters-ussr-in-construction.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 无产阶级美术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-proletarian-art
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-proletarian-art.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-rail-nationalization.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国有铁路系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-rail-nationalization
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-rail-nationalization.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sakakura-1937.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 现代主义国家馆
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-sakakura-1937
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sakakura-1937.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-seikatsu-kaizen.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 生活方式的国家工程
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-seikatsu-kaizen
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-seikatsu-kaizen.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sharp-line.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 小件流水线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-sharp-line
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sharp-line.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sharp-radio.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 消费电子的造型起点
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-sharp-radio
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sharp-radio.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shichinin.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 设计师协会与年展
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-shichinin
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shichinin.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shikei-sengen.md
+  source_type: term
+  target: terms/lissitzky-soviet-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 字体作为声音
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-shikei-sengen
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shikei-sengen.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shipbuilding.md
+  source_type: term
+  target: terms/fiat-streamlining-italy.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 军舰作为最早的系统设计
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-shipbuilding
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shipbuilding.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shiseido-logo.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 企业识别系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-shiseido-logo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shiseido-logo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shochiku.md
+  source_type: term
+  target: terms/film-posters.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 电影海报工业化
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-shochiku
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shochiku.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-showa-war-economy.md
+  source_type: term
+  target: terms/fap-posters-government-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 战争与国家形象
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-showa-war-economy
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-showa-war-economy.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-small-firms-structure.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 大厂之外的日用品生产
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-small-firms-structure
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-small-firms-structure.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-streamlined-loco.md
+  source_type: term
+  target: terms/streamlined-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 流线型试验与放弃
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-streamlined-loco
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-streamlined-loco.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sugiura.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 企业设计师与样板间
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-sugiura
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sugiura.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-assimilation.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同化政策与教育
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taiwan-assimilation
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-assimilation.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-education.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 殖民制图与手工艺课
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taiwan-education
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-education.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-expo.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 殖民博览会
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taiwan-expo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-expo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-light-rail.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 低成本适用交通
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taiwan-light-rail
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-light-rail.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-mingei.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 民艺与殖民地乡村经济
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taiwan-mingei
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-mingei.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taut-1933.md
+  source_type: term
+  target: terms/bauhaus-manifesto-feininger.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 现代主义者的东方
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taut-1933
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taut-1933.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taut-critique.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 反模仿与民族工艺
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-taut-critique
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taut-critique.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-electric.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 电气化与家电外观
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-tokyo-electric
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-electric.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-kogei-1922.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国立工艺学校
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-tokyo-kogei-1922
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-kogei-1922.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-puck.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 漫画杂志与彩印
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-tokyo-puck
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-puck.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-typewriter-1929.md
+  source_type: term
+  target: terms/wang-zhen-rotary-typeset.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 汉字打字机与横排
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-typewriter-1929
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-typewriter-1929.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-ukiyo-e-litho.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 浮世绘到石版
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-ukiyo-e-litho
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-ukiyo-e-litho.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yajima-type.md
+  source_type: term
+  target: terms/wang-zhen-rotary-typeset.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 字体指南与汉字系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-yajima-type
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yajima-type.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yamakiyo.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 法国风的转译
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-yamakiyo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yamakiyo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanagi-mingei.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 无名工匠之美
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-yanagi-mingei
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanagi-mingei.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanagi-pavilion.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 民艺馆与农庄
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-yanagi-pavilion
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanagi-pavilion.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanase.md
+  source_type: term
+  target: terms/soviet-posters-ussr-in-construction.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 红手掌与召唤
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-yanase
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanase.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yumeji.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 大众商业插画
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-yumeji
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yumeji.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -65043,6 +67618,2684 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-siam-beer-calendar-ads -> terms/siam-beer-calendar-ads.md'
   evidence_ref: *id829
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-meiji-taisho-zaibatsu.md
+  source_type: term
+  target: claim/c-ch36-meiji-taisho-zaibatsu
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-meiji-taisho-zaibatsu -> terms/ch36-meiji-taisho-zaibatsu.md'
+  evidence_ref: &id830
+    doc_id: 2026-world-design-history
+    source_span: 书内 p882
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-meiji-taisho-zaibatsu
+  source_type: claim
+  target: terms/ch36-meiji-taisho-zaibatsu.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-meiji-taisho-zaibatsu -> terms/ch36-meiji-taisho-zaibatsu.md'
+  evidence_ref: *id830
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-small-firms-structure.md
+  source_type: term
+  target: claim/c-ch36-small-firms-structure
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-small-firms-structure -> terms/ch36-small-firms-structure.md'
+  evidence_ref: &id831
+    doc_id: 2026-world-design-history
+    source_span: 书内 p882
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-small-firms-structure
+  source_type: claim
+  target: terms/ch36-small-firms-structure.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-small-firms-structure -> terms/ch36-small-firms-structure.md'
+  evidence_ref: *id831
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-showa-war-economy.md
+  source_type: term
+  target: claim/c-ch36-showa-war-economy
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-showa-war-economy -> terms/ch36-showa-war-economy.md'
+  evidence_ref: &id832
+    doc_id: 2026-world-design-history
+    source_span: 书内 p883
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-showa-war-economy
+  source_type: claim
+  target: terms/ch36-showa-war-economy.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-showa-war-economy -> terms/ch36-showa-war-economy.md'
+  evidence_ref: *id832
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-meiji-export-strategy.md
+  source_type: term
+  target: claim/c-ch36-meiji-export-strategy
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-meiji-export-strategy -> terms/ch36-meiji-export-strategy.md'
+  evidence_ref: &id833
+    doc_id: 2026-world-design-history
+    source_span: 书内 p883
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-meiji-export-strategy
+  source_type: claim
+  target: terms/ch36-meiji-export-strategy.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-meiji-export-strategy -> terms/ch36-meiji-export-strategy.md'
+  evidence_ref: *id833
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-makino-noten.md
+  source_type: term
+  target: claim/c-ch36-makino-noten
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-makino-noten -> terms/ch36-makino-noten.md'
+  evidence_ref: &id834
+    doc_id: 2026-world-design-history
+    source_span: 书内 p883
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-makino-noten
+  source_type: claim
+  target: terms/ch36-makino-noten.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-makino-noten -> terms/ch36-makino-noten.md'
+  evidence_ref: *id834
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nouveau-reception.md
+  source_type: term
+  target: claim/c-ch36-nouveau-reception
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-nouveau-reception -> terms/ch36-nouveau-reception.md'
+  evidence_ref: &id835
+    doc_id: 2026-world-design-history
+    source_span: 书内 p884
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-nouveau-reception
+  source_type: claim
+  target: terms/ch36-nouveau-reception.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-nouveau-reception -> terms/ch36-nouveau-reception.md'
+  evidence_ref: *id835
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-paris-1925-pavilion.md
+  source_type: term
+  target: claim/c-ch36-paris-1925-pavilion
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-paris-1925-pavilion -> terms/ch36-paris-1925-pavilion.md'
+  evidence_ref: &id836
+    doc_id: 2026-world-design-history
+    source_span: 书内 p884
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-paris-1925-pavilion
+  source_type: claim
+  target: terms/ch36-paris-1925-pavilion.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-paris-1925-pavilion -> terms/ch36-paris-1925-pavilion.md'
+  evidence_ref: *id836
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mukei-craft-modernism.md
+  source_type: term
+  target: claim/c-ch36-mukei-craft-modernism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mukei-craft-modernism -> terms/ch36-mukei-craft-modernism.md'
+  evidence_ref: &id837
+    doc_id: 2026-world-design-history
+    source_span: 书内 p884
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mukei-craft-modernism
+  source_type: claim
+  target: terms/ch36-mukei-craft-modernism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mukei-craft-modernism -> terms/ch36-mukei-craft-modernism.md'
+  evidence_ref: *id837
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-namiki-pilot.md
+  source_type: term
+  target: claim/c-ch36-namiki-pilot
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-namiki-pilot -> terms/ch36-namiki-pilot.md'
+  evidence_ref: &id838
+    doc_id: 2026-world-design-history
+    source_span: 书内 p885
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-namiki-pilot
+  source_type: claim
+  target: terms/ch36-namiki-pilot.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-namiki-pilot -> terms/ch36-namiki-pilot.md'
+  evidence_ref: *id838
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-pilot-dunhill.md
+  source_type: term
+  target: claim/c-ch36-pilot-dunhill
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-pilot-dunhill -> terms/ch36-pilot-dunhill.md'
+  evidence_ref: &id839
+    doc_id: 2026-world-design-history
+    source_span: 书内 p885
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-pilot-dunhill
+  source_type: claim
+  target: terms/ch36-pilot-dunhill.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-pilot-dunhill -> terms/ch36-pilot-dunhill.md'
+  evidence_ref: *id839
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-french-deco.md
+  source_type: term
+  target: claim/c-ch36-mitsukoshi-french-deco
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mitsukoshi-french-deco -> terms/ch36-mitsukoshi-french-deco.md'
+  evidence_ref: &id840
+    doc_id: 2026-world-design-history
+    source_span: 书内 p885
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mitsukoshi-french-deco
+  source_type: claim
+  target: terms/ch36-mitsukoshi-french-deco.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mitsukoshi-french-deco -> terms/ch36-mitsukoshi-french-deco.md'
+  evidence_ref: *id840
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mci-yoshino.md
+  source_type: term
+  target: claim/c-ch36-mci-yoshino
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mci-yoshino -> terms/ch36-mci-yoshino.md'
+  evidence_ref: &id841
+    doc_id: 2026-world-design-history
+    source_span: 书内 p886
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mci-yoshino
+  source_type: claim
+  target: terms/ch36-mci-yoshino.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mci-yoshino -> terms/ch36-mci-yoshino.md'
+  evidence_ref: *id841
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-industrial-rationalization.md
+  source_type: term
+  target: claim/c-ch36-industrial-rationalization
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-industrial-rationalization -> terms/ch36-industrial-rationalization.md'
+  evidence_ref: &id842
+    doc_id: 2026-world-design-history
+    source_span: 书内 p886
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-industrial-rationalization
+  source_type: claim
+  target: terms/ch36-industrial-rationalization.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-industrial-rationalization -> terms/ch36-industrial-rationalization.md'
+  evidence_ref: *id842
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-iari-1928.md
+  source_type: term
+  target: claim/c-ch36-iari-1928
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-iari-1928 -> terms/ch36-iari-1928.md'
+  evidence_ref: &id843
+    doc_id: 2026-world-design-history
+    source_span: 书内 p886
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-iari-1928
+  source_type: claim
+  target: terms/ch36-iari-1928.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-iari-1928 -> terms/ch36-iari-1928.md'
+  evidence_ref: *id843
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-iari-sendai-journal.md
+  source_type: term
+  target: claim/c-ch36-iari-sendai-journal
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-iari-sendai-journal -> terms/ch36-iari-sendai-journal.md'
+  evidence_ref: &id844
+    doc_id: 2026-world-design-history
+    source_span: 书内 p886
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-iari-sendai-journal
+  source_type: claim
+  target: terms/ch36-iari-sendai-journal.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-iari-sendai-journal -> terms/ch36-iari-sendai-journal.md'
+  evidence_ref: *id844
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-kogei-1922.md
+  source_type: term
+  target: claim/c-ch36-tokyo-kogei-1922
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-tokyo-kogei-1922 -> terms/ch36-tokyo-kogei-1922.md'
+  evidence_ref: &id845
+    doc_id: 2026-world-design-history
+    source_span: 书内 p886
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-tokyo-kogei-1922
+  source_type: claim
+  target: terms/ch36-tokyo-kogei-1922.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-tokyo-kogei-1922 -> terms/ch36-tokyo-kogei-1922.md'
+  evidence_ref: *id845
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taut-1933.md
+  source_type: term
+  target: claim/c-ch36-taut-1933
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taut-1933 -> terms/ch36-taut-1933.md'
+  evidence_ref: &id846
+    doc_id: 2026-world-design-history
+    source_span: 书内 p887
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taut-1933
+  source_type: claim
+  target: terms/ch36-taut-1933.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taut-1933 -> terms/ch36-taut-1933.md'
+  evidence_ref: *id846
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taut-critique.md
+  source_type: term
+  target: claim/c-ch36-taut-critique
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taut-critique -> terms/ch36-taut-critique.md'
+  evidence_ref: &id847
+    doc_id: 2026-world-design-history
+    source_span: 书内 p887
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taut-critique
+  source_type: claim
+  target: terms/ch36-taut-critique.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taut-critique -> terms/ch36-taut-critique.md'
+  evidence_ref: *id847
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kogure-furniture.md
+  source_type: term
+  target: claim/c-ch36-kogure-furniture
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-kogure-furniture -> terms/ch36-kogure-furniture.md'
+  evidence_ref: &id848
+    doc_id: 2026-world-design-history
+    source_span: 书内 p887
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-kogure-furniture
+  source_type: claim
+  target: terms/ch36-kogure-furniture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-kogure-furniture -> terms/ch36-kogure-furniture.md'
+  evidence_ref: *id848
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-moriya-expressionism.md
+  source_type: term
+  target: claim/c-ch36-moriya-expressionism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-moriya-expressionism -> terms/ch36-moriya-expressionism.md'
+  evidence_ref: &id849
+    doc_id: 2026-world-design-history
+    source_span: 书内 p888
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-moriya-expressionism
+  source_type: claim
+  target: terms/ch36-moriya-expressionism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-moriya-expressionism -> terms/ch36-moriya-expressionism.md'
+  evidence_ref: *id849
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-keiji-kobo.md
+  source_type: term
+  target: claim/c-ch36-keiji-kobo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-keiji-kobo -> terms/ch36-keiji-kobo.md'
+  evidence_ref: &id850
+    doc_id: 2026-world-design-history
+    source_span: 书内 p888
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-keiji-kobo
+  source_type: claim
+  target: terms/ch36-keiji-kobo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-keiji-kobo -> terms/ch36-keiji-kobo.md'
+  evidence_ref: *id850
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-bauhaus-reception.md
+  source_type: term
+  target: claim/c-ch36-bauhaus-reception
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-bauhaus-reception -> terms/ch36-bauhaus-reception.md'
+  evidence_ref: &id851
+    doc_id: 2026-world-design-history
+    source_span: 书内 p888
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-bauhaus-reception
+  source_type: claim
+  target: terms/ch36-bauhaus-reception.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-bauhaus-reception -> terms/ch36-bauhaus-reception.md'
+  evidence_ref: *id851
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sakakura-1937.md
+  source_type: term
+  target: claim/c-ch36-sakakura-1937
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-sakakura-1937 -> terms/ch36-sakakura-1937.md'
+  evidence_ref: &id852
+    doc_id: 2026-world-design-history
+    source_span: 书内 p889
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-sakakura-1937
+  source_type: claim
+  target: terms/ch36-sakakura-1937.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-sakakura-1937 -> terms/ch36-sakakura-1937.md'
+  evidence_ref: *id852
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-hayashi.md
+  source_type: term
+  target: claim/c-ch36-mitsukoshi-hayashi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mitsukoshi-hayashi -> terms/ch36-mitsukoshi-hayashi.md'
+  evidence_ref: &id853
+    doc_id: 2026-world-design-history
+    source_span: 书内 p890
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mitsukoshi-hayashi
+  source_type: claim
+  target: terms/ch36-mitsukoshi-hayashi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mitsukoshi-hayashi -> terms/ch36-mitsukoshi-hayashi.md'
+  evidence_ref: *id853
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsukoshi-brand.md
+  source_type: term
+  target: claim/c-ch36-mitsukoshi-brand
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mitsukoshi-brand -> terms/ch36-mitsukoshi-brand.md'
+  evidence_ref: &id854
+    doc_id: 2026-world-design-history
+    source_span: 书内 p890
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mitsukoshi-brand
+  source_type: claim
+  target: terms/ch36-mitsukoshi-brand.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mitsukoshi-brand -> terms/ch36-mitsukoshi-brand.md'
+  evidence_ref: *id854
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-electric.md
+  source_type: term
+  target: claim/c-ch36-tokyo-electric
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-tokyo-electric -> terms/ch36-tokyo-electric.md'
+  evidence_ref: &id855
+    doc_id: 2026-world-design-history
+    source_span: 书内 p890
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-tokyo-electric
+  source_type: claim
+  target: terms/ch36-tokyo-electric.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-tokyo-electric -> terms/ch36-tokyo-electric.md'
+  evidence_ref: *id855
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hani-kitchen.md
+  source_type: term
+  target: claim/c-ch36-hani-kitchen
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-hani-kitchen -> terms/ch36-hani-kitchen.md'
+  evidence_ref: &id856
+    doc_id: 2026-world-design-history
+    source_span: 书内 p890
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-hani-kitchen
+  source_type: claim
+  target: terms/ch36-hani-kitchen.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-hani-kitchen -> terms/ch36-hani-kitchen.md'
+  evidence_ref: *id856
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-appliance-gap.md
+  source_type: term
+  target: claim/c-ch36-appliance-gap
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-appliance-gap -> terms/ch36-appliance-gap.md'
+  evidence_ref: &id857
+    doc_id: 2026-world-design-history
+    source_span: 书内 p891
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-appliance-gap
+  source_type: claim
+  target: terms/ch36-appliance-gap.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-appliance-gap -> terms/ch36-appliance-gap.md'
+  evidence_ref: *id857
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sharp-radio.md
+  source_type: term
+  target: claim/c-ch36-sharp-radio
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-sharp-radio -> terms/ch36-sharp-radio.md'
+  evidence_ref: &id858
+    doc_id: 2026-world-design-history
+    source_span: 书内 p891
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-sharp-radio
+  source_type: claim
+  target: terms/ch36-sharp-radio.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-sharp-radio -> terms/ch36-sharp-radio.md'
+  evidence_ref: *id858
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sharp-line.md
+  source_type: term
+  target: claim/c-ch36-sharp-line
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-sharp-line -> terms/ch36-sharp-line.md'
+  evidence_ref: &id859
+    doc_id: 2026-world-design-history
+    source_span: 书内 p891
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-sharp-line
+  source_type: claim
+  target: terms/ch36-sharp-line.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-sharp-line -> terms/ch36-sharp-line.md'
+  evidence_ref: *id859
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-seikatsu-kaizen.md
+  source_type: term
+  target: claim/c-ch36-seikatsu-kaizen
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-seikatsu-kaizen -> terms/ch36-seikatsu-kaizen.md'
+  evidence_ref: &id860
+    doc_id: 2026-world-design-history
+    source_span: 书内 p891
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-seikatsu-kaizen
+  source_type: claim
+  target: terms/ch36-seikatsu-kaizen.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-seikatsu-kaizen -> terms/ch36-seikatsu-kaizen.md'
+  evidence_ref: *id860
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanagi-mingei.md
+  source_type: term
+  target: claim/c-ch36-yanagi-mingei
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-yanagi-mingei -> terms/ch36-yanagi-mingei.md'
+  evidence_ref: &id861
+    doc_id: 2026-world-design-history
+    source_span: 书内 p892
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-yanagi-mingei
+  source_type: claim
+  target: terms/ch36-yanagi-mingei.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-yanagi-mingei -> terms/ch36-yanagi-mingei.md'
+  evidence_ref: *id861
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-matsumoto-morris.md
+  source_type: term
+  target: claim/c-ch36-matsumoto-morris
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-matsumoto-morris -> terms/ch36-matsumoto-morris.md'
+  evidence_ref: &id862
+    doc_id: 2026-world-design-history
+    source_span: 书内 p892
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-matsumoto-morris
+  source_type: claim
+  target: terms/ch36-matsumoto-morris.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-matsumoto-morris -> terms/ch36-matsumoto-morris.md'
+  evidence_ref: *id862
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanagi-pavilion.md
+  source_type: term
+  target: claim/c-ch36-yanagi-pavilion
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-yanagi-pavilion -> terms/ch36-yanagi-pavilion.md'
+  evidence_ref: &id863
+    doc_id: 2026-world-design-history
+    source_span: 书内 p892
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-yanagi-pavilion
+  source_type: claim
+  target: terms/ch36-yanagi-pavilion.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-yanagi-pavilion -> terms/ch36-yanagi-pavilion.md'
+  evidence_ref: *id863
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mingei-guild.md
+  source_type: term
+  target: claim/c-ch36-mingei-guild
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mingei-guild -> terms/ch36-mingei-guild.md'
+  evidence_ref: &id864
+    doc_id: 2026-world-design-history
+    source_span: 书内 p892
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mingei-guild
+  source_type: claim
+  target: terms/ch36-mingei-guild.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mingei-guild -> terms/ch36-mingei-guild.md'
+  evidence_ref: *id864
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mingei-1937.md
+  source_type: term
+  target: claim/c-ch36-mingei-1937
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mingei-1937 -> terms/ch36-mingei-1937.md'
+  evidence_ref: &id865
+    doc_id: 2026-world-design-history
+    source_span: 书内 p893
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mingei-1937
+  source_type: claim
+  target: terms/ch36-mingei-1937.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mingei-1937 -> terms/ch36-mingei-1937.md'
+  evidence_ref: *id865
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shipbuilding.md
+  source_type: term
+  target: claim/c-ch36-shipbuilding
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-shipbuilding -> terms/ch36-shipbuilding.md'
+  evidence_ref: &id866
+    doc_id: 2026-world-design-history
+    source_span: 书内 p893
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-shipbuilding
+  source_type: claim
+  target: terms/ch36-shipbuilding.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-shipbuilding -> terms/ch36-shipbuilding.md'
+  evidence_ref: *id866
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nyk-liners.md
+  source_type: term
+  target: claim/c-ch36-nyk-liners
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-nyk-liners -> terms/ch36-nyk-liners.md'
+  evidence_ref: &id867
+    doc_id: 2026-world-design-history
+    source_span: 书内 p894
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-nyk-liners
+  source_type: claim
+  target: terms/ch36-nyk-liners.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-nyk-liners -> terms/ch36-nyk-liners.md'
+  evidence_ref: *id867
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nakamura-nishikimaru.md
+  source_type: term
+  target: claim/c-ch36-nakamura-nishikimaru
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-nakamura-nishikimaru -> terms/ch36-nakamura-nishikimaru.md'
+  evidence_ref: &id868
+    doc_id: 2026-world-design-history
+    source_span: 书内 p894
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-nakamura-nishikimaru
+  source_type: claim
+  target: terms/ch36-nakamura-nishikimaru.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-nakamura-nishikimaru -> terms/ch36-nakamura-nishikimaru.md'
+  evidence_ref: *id868
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-rail-nationalization.md
+  source_type: term
+  target: claim/c-ch36-rail-nationalization
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-rail-nationalization -> terms/ch36-rail-nationalization.md'
+  evidence_ref: &id869
+    doc_id: 2026-world-design-history
+    source_span: 书内 p894
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-rail-nationalization
+  source_type: claim
+  target: terms/ch36-rail-nationalization.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-rail-nationalization -> terms/ch36-rail-nationalization.md'
+  evidence_ref: *id869
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-c51-locomotive.md
+  source_type: term
+  target: claim/c-ch36-c51-locomotive
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-c51-locomotive -> terms/ch36-c51-locomotive.md'
+  evidence_ref: &id870
+    doc_id: 2026-world-design-history
+    source_span: 书内 p894
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-c51-locomotive
+  source_type: claim
+  target: terms/ch36-c51-locomotive.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-c51-locomotive -> terms/ch36-c51-locomotive.md'
+  evidence_ref: *id870
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-streamlined-loco.md
+  source_type: term
+  target: claim/c-ch36-streamlined-loco
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-streamlined-loco -> terms/ch36-streamlined-loco.md'
+  evidence_ref: &id871
+    doc_id: 2026-world-design-history
+    source_span: 书内 p895
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-streamlined-loco
+  source_type: claim
+  target: terms/ch36-streamlined-loco.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-streamlined-loco -> terms/ch36-streamlined-loco.md'
+  evidence_ref: *id871
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-early-cars.md
+  source_type: term
+  target: claim/c-ch36-early-cars
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-early-cars -> terms/ch36-early-cars.md'
+  evidence_ref: &id872
+    doc_id: 2026-world-design-history
+    source_span: 书内 p895
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-early-cars
+  source_type: claim
+  target: terms/ch36-early-cars.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-early-cars -> terms/ch36-early-cars.md'
+  evidence_ref: *id872
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-ford-gm-japan.md
+  source_type: term
+  target: claim/c-ch36-ford-gm-japan
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-ford-gm-japan -> terms/ch36-ford-gm-japan.md'
+  evidence_ref: &id873
+    doc_id: 2026-world-design-history
+    source_span: 书内 p895
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-ford-gm-japan
+  source_type: claim
+  target: terms/ch36-ford-gm-japan.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-ford-gm-japan -> terms/ch36-ford-gm-japan.md'
+  evidence_ref: *id873
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-parts-industry.md
+  source_type: term
+  target: claim/c-ch36-parts-industry
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-parts-industry -> terms/ch36-parts-industry.md'
+  evidence_ref: &id874
+    doc_id: 2026-world-design-history
+    source_span: 书内 p896
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-parts-industry
+  source_type: claim
+  target: terms/ch36-parts-industry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-parts-industry -> terms/ch36-parts-industry.md'
+  evidence_ref: *id874
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-nissan-toyota.md
+  source_type: term
+  target: claim/c-ch36-nissan-toyota
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-nissan-toyota -> terms/ch36-nissan-toyota.md'
+  evidence_ref: &id875
+    doc_id: 2026-world-design-history
+    source_span: 书内 p896
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-nissan-toyota
+  source_type: claim
+  target: terms/ch36-nissan-toyota.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-nissan-toyota -> terms/ch36-nissan-toyota.md'
+  evidence_ref: *id875
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-auto-law-1936.md
+  source_type: term
+  target: claim/c-ch36-auto-law-1936
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-auto-law-1936 -> terms/ch36-auto-law-1936.md'
+  evidence_ref: &id876
+    doc_id: 2026-world-design-history
+    source_span: 书内 p896
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-auto-law-1936
+  source_type: claim
+  target: terms/ch36-auto-law-1936.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-auto-law-1936 -> terms/ch36-auto-law-1936.md'
+  evidence_ref: *id876
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-aviation.md
+  source_type: term
+  target: claim/c-ch36-aviation
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-aviation -> terms/ch36-aviation.md'
+  evidence_ref: &id877
+    doc_id: 2026-world-design-history
+    source_span: 书内 p897
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-aviation
+  source_type: claim
+  target: terms/ch36-aviation.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-aviation -> terms/ch36-aviation.md'
+  evidence_ref: *id877
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mitsubishi-aircraft.md
+  source_type: term
+  target: claim/c-ch36-mitsubishi-aircraft
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mitsubishi-aircraft -> terms/ch36-mitsubishi-aircraft.md'
+  evidence_ref: &id878
+    doc_id: 2026-world-design-history
+    source_span: 书内 p897
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mitsubishi-aircraft
+  source_type: claim
+  target: terms/ch36-mitsubishi-aircraft.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mitsubishi-aircraft -> terms/ch36-mitsubishi-aircraft.md'
+  evidence_ref: *id878
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-dc2-at2.md
+  source_type: term
+  target: claim/c-ch36-dc2-at2
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-dc2-at2 -> terms/ch36-dc2-at2.md'
+  evidence_ref: &id879
+    doc_id: 2026-world-design-history
+    source_span: 书内 p898
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-dc2-at2
+  source_type: claim
+  target: terms/ch36-dc2-at2.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-dc2-at2 -> terms/ch36-dc2-at2.md'
+  evidence_ref: *id879
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-ukiyo-e-litho.md
+  source_type: term
+  target: claim/c-ch36-ukiyo-e-litho
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-ukiyo-e-litho -> terms/ch36-ukiyo-e-litho.md'
+  evidence_ref: &id880
+    doc_id: 2026-world-design-history
+    source_span: 书内 p898
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-ukiyo-e-litho
+  source_type: claim
+  target: terms/ch36-ukiyo-e-litho.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-ukiyo-e-litho -> terms/ch36-ukiyo-e-litho.md'
+  evidence_ref: *id880
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kirin-poster-1903.md
+  source_type: term
+  target: claim/c-ch36-kirin-poster-1903
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-kirin-poster-1903 -> terms/ch36-kirin-poster-1903.md'
+  evidence_ref: &id881
+    doc_id: 2026-world-design-history
+    source_span: 书内 p898
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-kirin-poster-1903
+  source_type: claim
+  target: terms/ch36-kirin-poster-1903.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-kirin-poster-1903 -> terms/ch36-kirin-poster-1903.md'
+  evidence_ref: *id881
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-tokyo-puck.md
+  source_type: term
+  target: claim/c-ch36-tokyo-puck
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-tokyo-puck -> terms/ch36-tokyo-puck.md'
+  evidence_ref: &id882
+    doc_id: 2026-world-design-history
+    source_span: 书内 p898
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-tokyo-puck
+  source_type: claim
+  target: terms/ch36-tokyo-puck.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-tokyo-puck -> terms/ch36-tokyo-puck.md'
+  evidence_ref: *id882
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-printing-tech.md
+  source_type: term
+  target: claim/c-ch36-printing-tech
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-printing-tech -> terms/ch36-printing-tech.md'
+  evidence_ref: &id883
+    doc_id: 2026-world-design-history
+    source_span: 书内 p898
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-printing-tech
+  source_type: claim
+  target: terms/ch36-printing-tech.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-printing-tech -> terms/ch36-printing-tech.md'
+  evidence_ref: *id883
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mincho-gothic.md
+  source_type: term
+  target: claim/c-ch36-mincho-gothic
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mincho-gothic -> terms/ch36-mincho-gothic.md'
+  evidence_ref: &id884
+    doc_id: 2026-world-design-history
+    source_span: 书内 p899
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mincho-gothic
+  source_type: claim
+  target: terms/ch36-mincho-gothic.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mincho-gothic -> terms/ch36-mincho-gothic.md'
+  evidence_ref: *id884
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yajima-type.md
+  source_type: term
+  target: claim/c-ch36-yajima-type
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-yajima-type -> terms/ch36-yajima-type.md'
+  evidence_ref: &id885
+    doc_id: 2026-world-design-history
+    source_span: 书内 p899
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-yajima-type
+  source_type: claim
+  target: terms/ch36-yajima-type.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-yajima-type -> terms/ch36-yajima-type.md'
+  evidence_ref: *id885
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-typewriter-1929.md
+  source_type: term
+  target: claim/c-ch36-typewriter-1929
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-typewriter-1929 -> terms/ch36-typewriter-1929.md'
+  evidence_ref: &id886
+    doc_id: 2026-world-design-history
+    source_span: 书内 p899
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-typewriter-1929
+  source_type: claim
+  target: terms/ch36-typewriter-1929.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-typewriter-1929 -> terms/ch36-typewriter-1929.md'
+  evidence_ref: *id886
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-morning-star.md
+  source_type: term
+  target: claim/c-ch36-morning-star
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-morning-star -> terms/ch36-morning-star.md'
+  evidence_ref: &id887
+    doc_id: 2026-world-design-history
+    source_span: 书内 p899
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-morning-star
+  source_type: claim
+  target: terms/ch36-morning-star.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-morning-star -> terms/ch36-morning-star.md'
+  evidence_ref: *id887
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-fujishima.md
+  source_type: term
+  target: claim/c-ch36-fujishima
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-fujishima -> terms/ch36-fujishima.md'
+  evidence_ref: &id888
+    doc_id: 2026-world-design-history
+    source_span: 书内 p900
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-fujishima
+  source_type: claim
+  target: terms/ch36-fujishima.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-fujishima -> terms/ch36-fujishima.md'
+  evidence_ref: *id888
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yumeji.md
+  source_type: term
+  target: claim/c-ch36-yumeji
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-yumeji -> terms/ch36-yumeji.md'
+  evidence_ref: &id889
+    doc_id: 2026-world-design-history
+    source_span: 书内 p900
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-yumeji
+  source_type: claim
+  target: terms/ch36-yumeji.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-yumeji -> terms/ch36-yumeji.md'
+  evidence_ref: *id889
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-onchi.md
+  source_type: term
+  target: claim/c-ch36-onchi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-onchi -> terms/ch36-onchi.md'
+  evidence_ref: &id890
+    doc_id: 2026-world-design-history
+    source_span: 书内 p902
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-onchi
+  source_type: claim
+  target: terms/ch36-onchi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-onchi -> terms/ch36-onchi.md'
+  evidence_ref: *id890
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-onchi-arusu.md
+  source_type: term
+  target: claim/c-ch36-onchi-arusu
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-onchi-arusu -> terms/ch36-onchi-arusu.md'
+  evidence_ref: &id891
+    doc_id: 2026-world-design-history
+    source_span: 书内 p902
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-onchi-arusu
+  source_type: claim
+  target: terms/ch36-onchi-arusu.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-onchi-arusu -> terms/ch36-onchi-arusu.md'
+  evidence_ref: *id891
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-book-window.md
+  source_type: term
+  target: claim/c-ch36-book-window
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-book-window -> terms/ch36-book-window.md'
+  evidence_ref: &id892
+    doc_id: 2026-world-design-history
+    source_span: 书内 p902
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-book-window
+  source_type: claim
+  target: terms/ch36-book-window.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-book-window -> terms/ch36-book-window.md'
+  evidence_ref: *id892
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-bijinga-mitsukoshi.md
+  source_type: term
+  target: claim/c-ch36-bijinga-mitsukoshi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-bijinga-mitsukoshi -> terms/ch36-bijinga-mitsukoshi.md'
+  evidence_ref: &id893
+    doc_id: 2026-world-design-history
+    source_span: 书内 p902
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-bijinga-mitsukoshi
+  source_type: claim
+  target: terms/ch36-bijinga-mitsukoshi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-bijinga-mitsukoshi -> terms/ch36-bijinga-mitsukoshi.md'
+  evidence_ref: *id893
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hashiguchi.md
+  source_type: term
+  target: claim/c-ch36-hashiguchi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-hashiguchi -> terms/ch36-hashiguchi.md'
+  evidence_ref: &id894
+    doc_id: 2026-world-design-history
+    source_span: 书内 p903
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-hashiguchi
+  source_type: claim
+  target: terms/ch36-hashiguchi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-hashiguchi -> terms/ch36-hashiguchi.md'
+  evidence_ref: *id894
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-sugiura.md
+  source_type: term
+  target: claim/c-ch36-sugiura
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-sugiura -> terms/ch36-sugiura.md'
+  evidence_ref: &id895
+    doc_id: 2026-world-design-history
+    source_span: 书内 p903
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-sugiura
+  source_type: claim
+  target: terms/ch36-sugiura.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-sugiura -> terms/ch36-sugiura.md'
+  evidence_ref: *id895
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-akadama.md
+  source_type: term
+  target: claim/c-ch36-akadama
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-akadama -> terms/ch36-akadama.md'
+  evidence_ref: &id896
+    doc_id: 2026-world-design-history
+    source_span: 书内 p904
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-akadama
+  source_type: claim
+  target: terms/ch36-akadama.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-akadama -> terms/ch36-akadama.md'
+  evidence_ref: *id896
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shichinin.md
+  source_type: term
+  target: claim/c-ch36-shichinin
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-shichinin -> terms/ch36-shichinin.md'
+  evidence_ref: &id897
+    doc_id: 2026-world-design-history
+    source_span: 书内 p905
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-shichinin
+  source_type: claim
+  target: terms/ch36-shichinin.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-shichinin -> terms/ch36-shichinin.md'
+  evidence_ref: *id897
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hamada.md
+  source_type: term
+  target: claim/c-ch36-hamada
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-hamada -> terms/ch36-hamada.md'
+  evidence_ref: &id898
+    doc_id: 2026-world-design-history
+    source_span: 书内 p905
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-hamada
+  source_type: claim
+  target: terms/ch36-hamada.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-hamada -> terms/ch36-hamada.md'
+  evidence_ref: *id898
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-murota.md
+  source_type: term
+  target: claim/c-ch36-murota
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-murota -> terms/ch36-murota.md'
+  evidence_ref: &id899
+    doc_id: 2026-world-design-history
+    source_span: 书内 p905
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-murota
+  source_type: claim
+  target: terms/ch36-murota.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-murota -> terms/ch36-murota.md'
+  evidence_ref: *id899
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shiseido-logo.md
+  source_type: term
+  target: claim/c-ch36-shiseido-logo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-shiseido-logo -> terms/ch36-shiseido-logo.md'
+  evidence_ref: &id900
+    doc_id: 2026-world-design-history
+    source_span: 书内 p905
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-shiseido-logo
+  source_type: claim
+  target: terms/ch36-shiseido-logo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-shiseido-logo -> terms/ch36-shiseido-logo.md'
+  evidence_ref: *id900
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yamakiyo.md
+  source_type: term
+  target: claim/c-ch36-yamakiyo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-yamakiyo -> terms/ch36-yamakiyo.md'
+  evidence_ref: &id901
+    doc_id: 2026-world-design-history
+    source_span: 书内 p906
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-yamakiyo
+  source_type: claim
+  target: terms/ch36-yamakiyo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-yamakiyo -> terms/ch36-yamakiyo.md'
+  evidence_ref: *id901
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-okuyama.md
+  source_type: term
+  target: claim/c-ch36-okuyama
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-okuyama -> terms/ch36-okuyama.md'
+  evidence_ref: &id902
+    doc_id: 2026-world-design-history
+    source_span: 书内 p907
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-okuyama
+  source_type: claim
+  target: terms/ch36-okuyama.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-okuyama -> terms/ch36-okuyama.md'
+  evidence_ref: *id902
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shochiku.md
+  source_type: term
+  target: claim/c-ch36-shochiku
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-shochiku -> terms/ch36-shochiku.md'
+  evidence_ref: &id903
+    doc_id: 2026-world-design-history
+    source_span: 书内 p908
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-shochiku
+  source_type: claim
+  target: terms/ch36-shochiku.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-shochiku -> terms/ch36-shochiku.md'
+  evidence_ref: *id903
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kono.md
+  source_type: term
+  target: claim/c-ch36-kono
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-kono -> terms/ch36-kono.md'
+  evidence_ref: &id904
+    doc_id: 2026-world-design-history
+    source_span: 书内 p908
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-kono
+  source_type: claim
+  target: terms/ch36-kono.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-kono -> terms/ch36-kono.md'
+  evidence_ref: *id904
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-mavo.md
+  source_type: term
+  target: claim/c-ch36-mavo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-mavo -> terms/ch36-mavo.md'
+  evidence_ref: &id905
+    doc_id: 2026-world-design-history
+    source_span: 书内 p909
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-mavo
+  source_type: claim
+  target: terms/ch36-mavo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-mavo -> terms/ch36-mavo.md'
+  evidence_ref: *id905
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-shikei-sengen.md
+  source_type: term
+  target: claim/c-ch36-shikei-sengen
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-shikei-sengen -> terms/ch36-shikei-sengen.md'
+  evidence_ref: &id906
+    doc_id: 2026-world-design-history
+    source_span: 书内 p909
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-shikei-sengen
+  source_type: claim
+  target: terms/ch36-shikei-sengen.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-shikei-sengen -> terms/ch36-shikei-sengen.md'
+  evidence_ref: *id906
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-proletarian-art.md
+  source_type: term
+  target: claim/c-ch36-proletarian-art
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-proletarian-art -> terms/ch36-proletarian-art.md'
+  evidence_ref: &id907
+    doc_id: 2026-world-design-history
+    source_span: 书内 p910
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-proletarian-art
+  source_type: claim
+  target: terms/ch36-proletarian-art.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-proletarian-art -> terms/ch36-proletarian-art.md'
+  evidence_ref: *id907
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-yanase.md
+  source_type: term
+  target: claim/c-ch36-yanase
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-yanase -> terms/ch36-yanase.md'
+  evidence_ref: &id908
+    doc_id: 2026-world-design-history
+    source_span: 书内 p910
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-yanase
+  source_type: claim
+  target: terms/ch36-yanase.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-yanase -> terms/ch36-yanase.md'
+  evidence_ref: *id908
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-new-photo.md
+  source_type: term
+  target: claim/c-ch36-new-photo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-new-photo -> terms/ch36-new-photo.md'
+  evidence_ref: &id909
+    doc_id: 2026-world-design-history
+    source_span: 书内 p911
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-new-photo
+  source_type: claim
+  target: terms/ch36-new-photo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-new-photo -> terms/ch36-new-photo.md'
+  evidence_ref: *id909
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-horino.md
+  source_type: term
+  target: claim/c-ch36-horino
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-horino -> terms/ch36-horino.md'
+  evidence_ref: &id910
+    doc_id: 2026-world-design-history
+    source_span: 书内 p911
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-horino
+  source_type: claim
+  target: terms/ch36-horino.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-horino -> terms/ch36-horino.md'
+  evidence_ref: *id910
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kanamaru.md
+  source_type: term
+  target: claim/c-ch36-kanamaru
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-kanamaru -> terms/ch36-kanamaru.md'
+  evidence_ref: &id911
+    doc_id: 2026-world-design-history
+    source_span: 书内 p911
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-kanamaru
+  source_type: claim
+  target: terms/ch36-kanamaru.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-kanamaru -> terms/ch36-kanamaru.md'
+  evidence_ref: *id911
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kao.md
+  source_type: term
+  target: claim/c-ch36-kao
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-kao -> terms/ch36-kao.md'
+  evidence_ref: &id912
+    doc_id: 2026-world-design-history
+    source_span: 书内 p912
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-kao
+  source_type: claim
+  target: terms/ch36-kao.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-kao -> terms/ch36-kao.md'
+  evidence_ref: *id912
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-kimura.md
+  source_type: term
+  target: claim/c-ch36-kimura
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-kimura -> terms/ch36-kimura.md'
+  evidence_ref: &id913
+    doc_id: 2026-world-design-history
+    source_span: 书内 p912
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-kimura
+  source_type: claim
+  target: terms/ch36-kimura.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-kimura -> terms/ch36-kimura.md'
+  evidence_ref: *id913
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-koga.md
+  source_type: term
+  target: claim/c-ch36-koga
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-koga -> terms/ch36-koga.md'
+  evidence_ref: &id914
+    doc_id: 2026-world-design-history
+    source_span: 书内 p912
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-koga
+  source_type: claim
+  target: terms/ch36-koga.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-koga -> terms/ch36-koga.md'
+  evidence_ref: *id914
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hara.md
+  source_type: term
+  target: claim/c-ch36-hara
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-hara -> terms/ch36-hara.md'
+  evidence_ref: &id915
+    doc_id: 2026-world-design-history
+    source_span: 书内 p913
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-hara
+  source_type: claim
+  target: terms/ch36-hara.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-hara -> terms/ch36-hara.md'
+  evidence_ref: *id915
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hara-sapporo.md
+  source_type: term
+  target: claim/c-ch36-hara-sapporo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-hara-sapporo -> terms/ch36-hara-sapporo.md'
+  evidence_ref: &id916
+    doc_id: 2026-world-design-history
+    source_span: 书内 p913
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-hara-sapporo
+  source_type: claim
+  target: terms/ch36-hara-sapporo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-hara-sapporo -> terms/ch36-hara-sapporo.md'
+  evidence_ref: *id916
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-japan-workshop.md
+  source_type: term
+  target: claim/c-ch36-japan-workshop
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-japan-workshop -> terms/ch36-japan-workshop.md'
+  evidence_ref: &id917
+    doc_id: 2026-world-design-history
+    source_span: 书内 p913
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-japan-workshop
+  source_type: claim
+  target: terms/ch36-japan-workshop.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-japan-workshop -> terms/ch36-japan-workshop.md'
+  evidence_ref: *id917
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-japan-magazine.md
+  source_type: term
+  target: claim/c-ch36-japan-magazine
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-japan-magazine -> terms/ch36-japan-magazine.md'
+  evidence_ref: &id918
+    doc_id: 2026-world-design-history
+    source_span: 书内 p914
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-japan-magazine
+  source_type: claim
+  target: terms/ch36-japan-magazine.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-japan-magazine -> terms/ch36-japan-magazine.md'
+  evidence_ref: *id918
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-manchuria.md
+  source_type: term
+  target: claim/c-ch36-manchuria
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-manchuria -> terms/ch36-manchuria.md'
+  evidence_ref: &id919
+    doc_id: 2026-world-design-history
+    source_span: 书内 p914
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-manchuria
+  source_type: claim
+  target: terms/ch36-manchuria.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-manchuria -> terms/ch36-manchuria.md'
+  evidence_ref: *id919
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-asia-express.md
+  source_type: term
+  target: claim/c-ch36-asia-express
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-asia-express -> terms/ch36-asia-express.md'
+  evidence_ref: &id920
+    doc_id: 2026-world-design-history
+    source_span: 书内 p915
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-asia-express
+  source_type: claim
+  target: terms/ch36-asia-express.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-asia-express -> terms/ch36-asia-express.md'
+  evidence_ref: *id920
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-assimilation.md
+  source_type: term
+  target: claim/c-ch36-taiwan-assimilation
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-assimilation -> terms/ch36-taiwan-assimilation.md'
+  evidence_ref: &id921
+    doc_id: 2026-world-design-history
+    source_span: 书内 p916
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taiwan-assimilation
+  source_type: claim
+  target: terms/ch36-taiwan-assimilation.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-assimilation -> terms/ch36-taiwan-assimilation.md'
+  evidence_ref: *id921
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-education.md
+  source_type: term
+  target: claim/c-ch36-taiwan-education
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-education -> terms/ch36-taiwan-education.md'
+  evidence_ref: &id922
+    doc_id: 2026-world-design-history
+    source_span: 书内 p916
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taiwan-education
+  source_type: claim
+  target: terms/ch36-taiwan-education.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-education -> terms/ch36-taiwan-education.md'
+  evidence_ref: *id922
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-light-rail.md
+  source_type: term
+  target: claim/c-ch36-taiwan-light-rail
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-light-rail -> terms/ch36-taiwan-light-rail.md'
+  evidence_ref: &id923
+    doc_id: 2026-world-design-history
+    source_span: 书内 p916
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taiwan-light-rail
+  source_type: claim
+  target: terms/ch36-taiwan-light-rail.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-light-rail -> terms/ch36-taiwan-light-rail.md'
+  evidence_ref: *id923
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-mingei.md
+  source_type: term
+  target: claim/c-ch36-taiwan-mingei
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-mingei -> terms/ch36-taiwan-mingei.md'
+  evidence_ref: &id924
+    doc_id: 2026-world-design-history
+    source_span: 书内 p916
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taiwan-mingei
+  source_type: claim
+  target: terms/ch36-taiwan-mingei.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-mingei -> terms/ch36-taiwan-mingei.md'
+  evidence_ref: *id924
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-taiwan-expo.md
+  source_type: term
+  target: claim/c-ch36-taiwan-expo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-expo -> terms/ch36-taiwan-expo.md'
+  evidence_ref: &id925
+    doc_id: 2026-world-design-history
+    source_span: 书内 p919
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-taiwan-expo
+  source_type: claim
+  target: terms/ch36-taiwan-expo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-taiwan-expo -> terms/ch36-taiwan-expo.md'
+  evidence_ref: *id925
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-colonial.md
+  source_type: term
+  target: claim/c-ch36-korea-colonial
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-korea-colonial -> terms/ch36-korea-colonial.md'
+  evidence_ref: &id926
+    doc_id: 2026-world-design-history
+    source_span: 书内 p919
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-korea-colonial
+  source_type: claim
+  target: terms/ch36-korea-colonial.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-korea-colonial -> terms/ch36-korea-colonial.md'
+  evidence_ref: *id926
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-textiles.md
+  source_type: term
+  target: claim/c-ch36-korea-textiles
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-korea-textiles -> terms/ch36-korea-textiles.md'
+  evidence_ref: &id927
+    doc_id: 2026-world-design-history
+    source_span: 书内 p920
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-korea-textiles
+  source_type: claim
+  target: terms/ch36-korea-textiles.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-korea-textiles -> terms/ch36-korea-textiles.md'
+  evidence_ref: *id927
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-march-first.md
+  source_type: term
+  target: claim/c-ch36-korea-march-first
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-korea-march-first -> terms/ch36-korea-march-first.md'
+  evidence_ref: &id928
+    doc_id: 2026-world-design-history
+    source_span: 书内 p921
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-korea-march-first
+  source_type: claim
+  target: terms/ch36-korea-march-first.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-korea-march-first -> terms/ch36-korea-march-first.md'
+  evidence_ref: *id928
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-consumer.md
+  source_type: term
+  target: claim/c-ch36-korea-consumer
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-korea-consumer -> terms/ch36-korea-consumer.md'
+  evidence_ref: &id929
+    doc_id: 2026-world-design-history
+    source_span: 书内 p921
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-korea-consumer
+  source_type: claim
+  target: terms/ch36-korea-consumer.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-korea-consumer -> terms/ch36-korea-consumer.md'
+  evidence_ref: *id929
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-hangul.md
+  source_type: term
+  target: claim/c-ch36-hangul
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-hangul -> terms/ch36-hangul.md'
+  evidence_ref: &id930
+    doc_id: 2026-world-design-history
+    source_span: 书内 p921
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-hangul
+  source_type: claim
+  target: terms/ch36-hangul.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-hangul -> terms/ch36-hangul.md'
+  evidence_ref: *id930
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-press.md
+  source_type: term
+  target: claim/c-ch36-korea-press
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-korea-press -> terms/ch36-korea-press.md'
+  evidence_ref: &id931
+    doc_id: 2026-world-design-history
+    source_span: 书内 p922
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-korea-press
+  source_type: claim
+  target: terms/ch36-korea-press.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-korea-press -> terms/ch36-korea-press.md'
+  evidence_ref: *id931
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ch36-korea-magazines.md
+  source_type: term
+  target: claim/c-ch36-korea-magazines
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-ch36-korea-magazines -> terms/ch36-korea-magazines.md'
+  evidence_ref: &id932
+    doc_id: 2026-world-design-history
+    source_span: 书内 p922
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-ch36-korea-magazines
+  source_type: claim
+  target: terms/ch36-korea-magazines.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-ch36-korea-magazines -> terms/ch36-korea-magazines.md'
+  evidence_ref: *id932
   confidence: high
   relation_source: explicit
   bidirectional_required: false

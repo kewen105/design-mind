@@ -1,4 +1,4 @@
-# total: 829
+# total: 932
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -12444,6 +12444,1551 @@
     - "04-knowledge/units/terms/siam-beer-calendar-ads.md"
   attachment: topic
   topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-meiji-taisho-zaibatsu
+  claim_type: interpretive_claim
+  statement_zh: "日本的现代设计议题从第一天就是「国家—财阀—小厂」的三层结构。"
+  statement_en: "State, zaibatsu, small workshop."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p882"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-meiji-taisho-zaibatsu.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-small-firms-structure
+  claim_type: factual_claim
+  statement_zh: "日本的日用品设计没有大企业设计部，只有成千上万家十人小厂。"
+  statement_en: "No corporate design departments, only ten-person workshops."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p882"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-small-firms-structure.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-showa-war-economy
+  claim_type: interpretive_claim
+  statement_zh: "1931 年之后，日本的设计政策与军事扩张变成同一件事。"
+  statement_en: "Design policy merged with military expansion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p883"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-showa-war-economy.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-meiji-export-strategy
+  claim_type: interpretive_claim
+  statement_zh: "日本的现代设计是被「换外汇」逼出来的，不是被国内市场拉出来的。"
+  statement_en: "Design driven by foreign exchange, not domestic demand."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p883"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-meiji-export-strategy.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-makino-noten
+  claim_type: interpretive_claim
+  statement_zh: "诺滕展运行了 26 年，却始终只服务出口——日本的设计制度从一开始就是外向的。"
+  statement_en: "An export institution for 26 years."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p883"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-makino-noten.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-nouveau-reception
+  claim_type: interpretive_claim
+  statement_zh: "新艺术在日本不是「风格输入」，而是「出口产品的包装升级」。"
+  statement_en: "A style imported to upgrade exports."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p884"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-nouveau-reception.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-paris-1925-pavilion
+  claim_type: interpretive_claim
+  statement_zh: "巴黎博览会把日本劈成两半：官方卖「民艺的日本」，年轻工艺师要「现代的个人」。"
+  statement_en: "Official folk Japan versus modern individualism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p884"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-paris-1925-pavilion.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mukei-craft-modernism
+  claim_type: interpretive_claim
+  statement_zh: "无相的困境是日本现代设计的原型困境：技术是日本的，语法是欧洲的，纲领是空的。"
+  statement_en: "Japanese technique, European grammar, no programme."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p884"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mukei-craft-modernism.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-namiki-pilot
+  claim_type: interpretive_claim
+  statement_zh: "400 支钢笔：日本现代设计最早的「高附加值小众市场」样本。"
+  statement_en: "400 pens: the first high-value niche."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p885"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-namiki-pilot.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-pilot-dunhill
+  claim_type: interpretive_claim
+  statement_zh: "「并木」变「Pilot」：一次改名就把工艺品公司改成了现代制造商。"
+  statement_en: "A rename from craft house to manufacturer."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p885"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-pilot-dunhill.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mitsukoshi-french-deco
+  claim_type: interpretive_claim
+  statement_zh: "装饰艺术在日本是百货公司引进的「生活方式商品」，而不是建筑运动。"
+  statement_en: "Deco arrived as retail merchandise."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p885"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mitsukoshi-french-deco.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mci-yoshino
+  claim_type: interpretive_claim
+  statement_zh: "日本的设计政策不是从美学来的，是从「贸易赤字」这份诊断书来的。"
+  statement_en: "Policy began as a trade-deficit diagnosis."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p886"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mci-yoshino.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-industrial-rationalization
+  claim_type: interpretive_claim
+  statement_zh: "日本先学的是「怎么造得便宜」，再学「怎么造得好看」——顺序不能颠倒。"
+  statement_en: "Cheapness first, appearance later."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p886"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-industrial-rationalization.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-iari-1928
+  claim_type: interpretive_claim
+  statement_zh: "IARI 是日本第一个「国家设计中心」，它的 KPI 是出口额。"
+  statement_en: "A national design centre measured by exports."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p886"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-iari-1928.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-iari-sendai-journal
+  claim_type: interpretive_claim
+  statement_zh: "把研究所放在林业县而不是东京，说明它一开始服务的是「地方出口产业」。"
+  statement_en: "Placed in a forestry region, not the capital."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p886"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-iari-sendai-journal.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-tokyo-kogei-1922
+  claim_type: interpretive_claim
+  statement_zh: "1922 年之后，日本的设计师有了文凭，也有了国家标准。"
+  statement_en: "Design acquired a diploma and a national standard."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p886"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-tokyo-kogei-1922.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taut-1933
+  claim_type: interpretive_claim
+  statement_zh: "日本请一位德国现代主义者来批评「模仿西方」——这件事本身就是日本现代的悖论。"
+  statement_en: "A German modernist told Japan to stop copying the West."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p887"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taut-1933.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taut-critique
+  claim_type: interpretive_claim
+  statement_zh: "陶特把「竹子」指定为日本的现代性——这是东方主义最典型的一次设计立法。"
+  statement_en: "Bamboo legislated as Japanese modernity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p887"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taut-critique.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-kogure-furniture
+  claim_type: interpretive_claim
+  statement_zh: "在日本，椅子先是民主主张，然后才是家具。"
+  statement_en: "The chair as a democratic argument."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p887"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-kogure-furniture.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-moriya-expressionism
+  claim_type: interpretive_claim
+  statement_zh: "日本现代家具的起点不是包豪斯，而是德国表现主义加日本纹样。"
+  statement_en: "Expressionism plus Japanese motifs."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p888"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-moriya-expressionism.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-keiji-kobo
+  claim_type: interpretive_claim
+  statement_zh: "「邮购」是形而工坊真正的发明：没有百货公司，就自己造一条渠道。"
+  statement_en: "Mail order as a design channel."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p888"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-keiji-kobo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-bauhaus-reception
+  claim_type: interpretive_claim
+  statement_zh: "包豪斯进日本走的不是建筑，是「杂志—留学生—私立夜校」这条细线。"
+  statement_en: "Magazines, students, a private school."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p888"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-bauhaus-reception.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-sakakura-1937
+  claim_type: interpretive_claim
+  statement_zh: "1937 年的日本馆是「柯布西耶骨架＋日本网格」——国家形象终于换成现代主义。"
+  statement_en: "Corbusian frame with Japanese screens."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p889"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-sakakura-1937.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mitsukoshi-hayashi
+  claim_type: interpretive_claim
+  statement_zh: "日本百货的「西式」从来不是真的西式，而是可被识别的西式符号。"
+  statement_en: "Recognisable Western signs, not Western space."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p890"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mitsukoshi-hayashi.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mitsukoshi-brand
+  claim_type: interpretive_claim
+  statement_zh: "三越卖的不是家具，是「中产阶级生活」的样板间。"
+  statement_en: "Not furniture, but a middle-class template."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p890"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mitsukoshi-brand.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-tokyo-electric
+  claim_type: interpretive_claim
+  statement_zh: "日本的现代设计是从一盏台灯开始的，而不是从一台冰箱开始的。"
+  statement_en: "It began with a table lamp, not a refrigerator."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p890"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-tokyo-electric.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-hani-kitchen
+  claim_type: interpretive_claim
+  statement_zh: "日本的厨房改革是从「站起来」这个身体动作开始的。"
+  statement_en: "It started with standing up."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p890"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-hani-kitchen.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-appliance-gap
+  claim_type: factual_claim
+  statement_zh: "1937 年日本冰箱普及率 1%、洗衣机 0.2%，美国已 50%——差距是设计问题的根源。"
+  statement_en: "1% fridges against America's 50%."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p891"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-appliance-gap.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-sharp-radio
+  claim_type: interpretive_claim
+  statement_zh: "日本消费电子的第一件「造型作品」是收音机，不是家电。"
+  statement_en: "The radio, not the appliance, came first."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p891"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-sharp-radio.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-sharp-line
+  claim_type: interpretive_claim
+  statement_zh: "日本式「小件流水线」从收音机开始，比丰田早二十多年。"
+  statement_en: "Small-goods assembly line before Toyota."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p891"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-sharp-line.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-seikatsu-kaizen
+  claim_type: interpretive_claim
+  statement_zh: "「生活方式改善」是日本版的设计政策：改的不是产品，是起居姿势。"
+  statement_en: "Reform targeted posture, not products."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p891"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-seikatsu-kaizen.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-yanagi-mingei
+  claim_type: interpretive_claim
+  statement_zh: "民艺是日本对「现代设计」的第一个反命题：美属于无名者。"
+  statement_en: "Beauty belongs to the anonymous."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p892"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-yanagi-mingei.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-matsumoto-morris
+  claim_type: interpretive_claim
+  statement_zh: "莫里斯在日本只活了几个月：没有市场的手工艺理想，只能当翻译。"
+  statement_en: "Morris survived a few months in Tokyo."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p892"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-matsumoto-morris.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-yanagi-pavilion
+  claim_type: interpretive_claim
+  statement_zh: "民艺馆是「把农村搬进博览会」，也是「把博览会搬回农村」的双向装置。"
+  statement_en: "The farmhouse as exhibition device."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p892"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-yanagi-pavilion.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mingei-guild
+  claim_type: interpretive_claim
+  statement_zh: "「新兴民艺」是民艺运动的商业化阶段：无名工匠的美，被装进了百货公司的货架。"
+  statement_en: "Anonymous beauty on a department-store shelf."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p892"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mingei-guild.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mingei-1937
+  claim_type: interpretive_claim
+  statement_zh: "民艺的终点是国策：反现代的美学，最后被现代国家收编。"
+  statement_en: "Anti-modern aesthetics absorbed by the state."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p893"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mingei-1937.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-shipbuilding
+  claim_type: interpretive_claim
+  statement_zh: "日本现代设计的第一个「用户」是海军：军舰是最早被系统设计的日本工业产品。"
+  statement_en: "The navy was Japan's first design client."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p893"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-shipbuilding.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-nyk-liners
+  claim_type: interpretive_claim
+  statement_zh: "船是日本最早的「国家展厅」：一等国客舱就是移动的日本馆。"
+  statement_en: "A first-class cabin as a travelling pavilion."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p894"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-nyk-liners.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-nakamura-nishikimaru
+  claim_type: interpretive_claim
+  statement_zh: "「和洋折衷」不是妥协，是日本现代设计最稳定的配方。"
+  statement_en: "Not a compromise but a formula."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p894"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-nakamura-nishikimaru.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-rail-nationalization
+  claim_type: interpretive_claim
+  statement_zh: "铁路国有化＝日本第一次由国家统一设计一个系统。"
+  statement_en: "Nationalisation as the first system design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p894"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-rail-nationalization.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-c51-locomotive
+  claim_type: interpretive_claim
+  statement_zh: "日本机车在 1935 年试过流线型外壳，然后放弃了——技术保守主义压过造型冲动。"
+  statement_en: "Streamlining tried, then abandoned."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p894"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-c51-locomotive.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-streamlined-loco
+  claim_type: interpretive_claim
+  statement_zh: "流线型在日本是「殖民地专用」的形象工程，本土不用。"
+  statement_en: "Streamlining for the colonies, not the homeland."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p895"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-streamlined-loco.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-early-cars
+  claim_type: interpretive_claim
+  statement_zh: "日本汽车是军费养大的，不是市场养大的。"
+  statement_en: "Raised on military subsidies."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p895"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-early-cars.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-ford-gm-japan
+  claim_type: interpretive_claim
+  statement_zh: "日本汽车设计的第一课是「别和美国轿车正面打」——于是选了卡车。"
+  statement_en: "Choose trucks, avoid sedans."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p895"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-ford-gm-japan.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-parts-industry
+  claim_type: interpretive_claim
+  statement_zh: "外资留下的最大遗产不是车，是公差表。"
+  statement_en: "Tolerances, not cars."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p896"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-parts-industry.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-nissan-toyota
+  claim_type: interpretive_claim
+  statement_zh: "「大产」改名是为了避讳，「丰田」改名是为了好念——日本汽车品牌从一开始就是市场设计。"
+  statement_en: "Brand naming as market design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p896"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-nissan-toyota.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-auto-law-1936
+  claim_type: interpretive_claim
+  statement_zh: "1936 年这部法把外资赶走，也把日本汽车锁进了「军车优先」的轨道。"
+  statement_en: "Foreign firms out, military trucks first."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p896"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-auto-law-1936.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-aviation
+  claim_type: interpretive_claim
+  statement_zh: "日本航空的起点是「模型—逆向—实验室」，与造船完全同构。"
+  statement_en: "Models, reverse engineering, a lab."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p897"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-aviation.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mitsubishi-aircraft
+  claim_type: interpretive_claim
+  statement_zh: "「赶超世界水平」这句话，是 1936 年日本设计自信的顶点，也是灾难的起点。"
+  statement_en: "The zenith of confidence, 1936."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p897"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mitsubishi-aircraft.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-dc2-at2
+  claim_type: interpretive_claim
+  statement_zh: "同一张图纸，30 架载客、300 架轰炸——这就是「军需国家」的设计伦理。"
+  statement_en: "One drawing, 30 airliners and 300 bombers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p898"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-dc2-at2.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-ukiyo-e-litho
+  claim_type: interpretive_claim
+  statement_zh: "日本平面设计不是从零开始，是从浮世绘的色谱上接线到平版机。"
+  statement_en: "Ukiyo-e re-plugged into lithography."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p898"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-ukiyo-e-litho.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-kirin-poster-1903
+  claim_type: factual_claim
+  statement_zh: "1903 年麒麟海报是日本商业海报的起点。"
+  statement_en: "The first Japanese lithographic ad poster."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p898"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-kirin-poster-1903.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-tokyo-puck
+  claim_type: interpretive_claim
+  statement_zh: "日本漫画的祖谱是「美国杂志＋澳洲老师＋日本彩印」。"
+  statement_en: "American magazine, Australian teacher, Japanese colour printing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p898"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-tokyo-puck.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-printing-tech
+  claim_type: factual_claim
+  statement_zh: "1906 年两种印刷机同时进入日本，直接决定了此后三十年的广告质量。"
+  statement_en: "Two presses, thirty years of advertising."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p898"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-printing-tech.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mincho-gothic
+  claim_type: interpretive_claim
+  statement_zh: "几千个字形的字体系统，是日本平面设计独有的技术门槛。"
+  statement_en: "Thousands of glyphs as a design problem."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p899"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mincho-gothic.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-yajima-type
+  claim_type: interpretive_claim
+  statement_zh: "字体被宣布为「现代化的象征」——这是日本设计理论第一次把字提到国家层面。"
+  statement_en: "Type declared a symbol of modernity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p899"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-yajima-type.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-typewriter-1929
+  claim_type: interpretive_claim
+  statement_zh: "日本的横排是从左还是从右，最后由政府一纸规定解决。"
+  statement_en: "Reading direction settled by decree."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p899"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-typewriter-1929.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-morning-star
+  claim_type: interpretive_claim
+  statement_zh: "日本现代平面设计的入口不是广告公司，是几本文学小杂志。"
+  statement_en: "Literary little magazines, not ad agencies."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p899"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-morning-star.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-fujishima
+  claim_type: interpretive_claim
+  statement_zh: "日本现代封面设计的第一件名作，是为一本女性诗集做的情欲图像。"
+  statement_en: "An erotic image for a woman poet's book."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p900"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-fujishima.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-yumeji
+  claim_type: interpretive_claim
+  statement_zh: "梦二是日本第一个「不服务国家、只服务市场」的设计师。"
+  statement_en: "The first designer serving only the market."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p900"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-yumeji.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-onchi
+  claim_type: interpretive_claim
+  statement_zh: "「一本书一种字体」是日本书籍设计最早的系统性主张。"
+  statement_en: "One book, one typeface."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p902"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-onchi.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-onchi-arusu
+  claim_type: interpretive_claim
+  statement_zh: "恩地把「书」当成一件完整的工业产品来设计：版式、字体、纸、图一体。"
+  statement_en: "The book as an integrated product."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p902"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-onchi-arusu.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-book-window
+  claim_type: factual_claim
+  statement_zh: "《书籍之窗》是日本第一本专业书籍设计杂志。"
+  statement_en: "Japan's first book-design journal."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p902"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-book-window.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-bijinga-mitsukoshi
+  claim_type: interpretive_claim
+  statement_zh: "美人画海报是日本第一种「国民级商业图像」，它把浮世绘的看与被看关系移植到百货橱窗。"
+  statement_en: "Ukiyo-e's gaze moved to the department store."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p902"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-bijinga-mitsukoshi.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-hashiguchi
+  claim_type: interpretive_claim
+  statement_zh: "35 道工序不是为了美，是为了让和服的色阶可以被「比较」。"
+  statement_en: "35 passes so that kimono could be compared."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p903"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-hashiguchi.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-sugiura
+  claim_type: interpretive_claim
+  statement_zh: "杉浦非水把海报变成了「样板间平面图」。"
+  statement_en: "The poster as a show-flat plan."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p903"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-sugiura.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-akadama
+  claim_type: interpretive_claim
+  statement_zh: "日本广告的「现代性」是靠一张半裸照片完成的：技术、身体与欲望同时越界。"
+  statement_en: "Technology, body, desire cross the line together."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p904"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-akadama.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-shichinin
+  claim_type: interpretive_claim
+  statement_zh: "1926 年日本设计师第一次有了自己的组织、刊物与年展：职业化完成。"
+  statement_en: "Association, journal, annual show: professionalised."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p905"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-shichinin.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-hamada
+  claim_type: interpretive_claim
+  statement_zh: "滨田做的是「设计的设计」：把全世界的商业图像编成教材。"
+  statement_en: "Compiling the world's commercial images into a curriculum."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p905"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-hamada.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-murota
+  claim_type: interpretive_claim
+  statement_zh: "日本设计职业化靠三个人：一个在企业、一个在学校、一个在出版社。"
+  statement_en: "One in a firm, one in a school, one in a press."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p905"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-murota.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-shiseido-logo
+  claim_type: interpretive_claim
+  statement_zh: "资生堂是日本第一个把「标志—包装—广告—橱窗—杂志」打通的企业。"
+  statement_en: "The first integrated identity in Japan."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p905"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-shiseido-logo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-yamakiyo
+  claim_type: interpretive_claim
+  statement_zh: "资生堂的「日本性」是经比亚兹莱转译过的法国线条。"
+  statement_en: "Japanese-ness via Beardsley."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p906"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-yamakiyo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-okuyama
+  claim_type: interpretive_claim
+  statement_zh: "冈山证明浮世绘可以直接变成现代广告语法，而不只是怀旧素材。"
+  statement_en: "Ukiyo-e as modern advertising syntax."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p907"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-okuyama.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-shochiku
+  claim_type: interpretive_claim
+  statement_zh: "日本电影海报是第一批「必须每周生产」的平面设计，它把设计师变成了工业流程的一环。"
+  statement_en: "Weekly output turned designers into a production step."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p908"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-shochiku.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-kono
+  claim_type: interpretive_claim
+  statement_zh: "河野的海报「看欧洲但不抄欧洲」——这是日本现代平面设计成年的标志。"
+  statement_en: "Looking at Europe without copying it."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p908"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-kono.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-mavo
+  claim_type: interpretive_claim
+  statement_zh: "马沃是日本唯一一次「同步」进入欧洲前卫：不是学习，而是参与。"
+  statement_en: "Not learning the avant-garde but joining it."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p909"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-mavo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-shikei-sengen
+  claim_type: interpretive_claim
+  statement_zh: "《死刑宣告》是日本第一次把「字」当作「声音与图形」而非「意义」来设计。"
+  statement_en: "Type as sound and shape, not meaning."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p909"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-shikei-sengen.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-proletarian-art
+  claim_type: interpretive_claim
+  statement_zh: "日本的构成主义不是风格选择，是政治罪行。"
+  statement_en: "Constructivism as a criminal offence."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p910"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-proletarian-art.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-yanase
+  claim_type: interpretive_claim
+  statement_zh: "红手掌是日本平面设计史上最直接的一次「召唤读者」实验。"
+  statement_en: "The most direct call-to-reader in Japanese graphics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p910"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-yanase.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-new-photo
+  claim_type: interpretive_claim
+  statement_zh: "日本的现代摄影是「德语进口」：纳吉的版面理论比相机更早到达。"
+  statement_en: "Nagy's layout theory arrived before the cameras."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p911"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-new-photo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-horino
+  claim_type: interpretive_claim
+  statement_zh: "《东京特色》是日本第一本「把首都当机器看」的摄影作品。"
+  statement_en: "The capital seen as a machine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p911"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-horino.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-kanamaru
+  claim_type: interpretive_claim
+  statement_zh: "商业摄影工作室的出现，使日本广告从「画得好」转向「拍得准」。"
+  statement_en: "From well-drawn to well-shot."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p911"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-kanamaru.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-kao
+  claim_type: interpretive_claim
+  statement_zh: "花王把「品牌」第一次变成全国性的视觉制度：标志、广告、整版报纸一起上。"
+  statement_en: "Brand as a national visual institution."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p912"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-kao.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-kimura
+  claim_type: interpretive_claim
+  statement_zh: "把灾后棚屋放进肥皂广告：日本广告第一次有了「社会纪实」的伦理。"
+  statement_en: "Disaster housing inside a soap ad."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p912"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-kimura.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-koga
+  claim_type: interpretive_claim
+  statement_zh: "《古贺》的口号是「回到摄影」——其实是要摄影回到日本的现实。"
+  statement_en: "Back to photography meant back to Japanese reality."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p912"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-koga.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-hara
+  claim_type: interpretive_claim
+  statement_zh: "原村的「反抄袭」不是保守，而是要求现代主义本地化。"
+  statement_en: "Anti-copying as localisation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p913"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-hara.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-hara-sapporo
+  claim_type: interpretive_claim
+  statement_zh: "一张照片加一条手绘围巾：日本现代平面设计的「温度配方」。"
+  statement_en: "Photo plus hand-painted scarf."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p913"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-hara-sapporo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-japan-workshop
+  claim_type: interpretive_claim
+  statement_zh: "日本工作室把前卫、新闻、广告与国家宣传缝在同一条生产线上。"
+  statement_en: "Avant-garde, press, ads, propaganda on one line."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p913"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-japan-workshop.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-japan-magazine
+  claim_type: interpretive_claim
+  statement_zh: "《日本》是日本国家形象的「摄影外交」：和服与工厂在同一页。"
+  statement_en: "Kimono and factories on the same page."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p914"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-japan-magazine.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-manchuria
+  claim_type: interpretive_claim
+  statement_zh: "满铁不是铁路公司，是日本在东北的「设计与治理总包」。"
+  statement_en: "Not a railway but a design-and-governance contractor."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p914"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-manchuria.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-asia-express
+  claim_type: interpretive_claim
+  statement_zh: "流线型在日本本土失败，却在殖民地成功——因为它服务的对象是西方游客。"
+  statement_en: "Streamlining succeeded only where foreigners were watching."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p915"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-asia-express.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taiwan-assimilation
+  claim_type: interpretive_claim
+  statement_zh: "「能不能同化」是日本殖民设计的核心问题，教育则是它的主要工具。"
+  statement_en: "Assimilability as the colonial design question."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p916"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taiwan-assimilation.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taiwan-education
+  claim_type: interpretive_claim
+  statement_zh: "台湾现代设计的第一代技术人，是殖民制图课教出来的。"
+  statement_en: "The first generation trained by colonial drafting classes."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p916"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taiwan-education.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taiwan-light-rail
+  claim_type: interpretive_claim
+  statement_zh: "轻便轨道是殖民地里少见的「低技术适用设计」：用人力解决最后一公里。"
+  statement_en: "Low-tech appropriate design under colonial rule."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p916"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taiwan-light-rail.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taiwan-mingei
+  claim_type: interpretive_claim
+  statement_zh: "民艺在台湾既是文化保存，也是殖民地的乡村经济政策。"
+  statement_en: "Folk craft as rural economic policy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p916"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taiwan-mingei.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-taiwan-expo
+  claim_type: interpretive_claim
+  statement_zh: "1935 年博览会是殖民设计的总检阅：展馆是政治，海报是广告，鸽子是和平修辞。"
+  statement_en: "Exhibition as political audit."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p919"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-taiwan-expo.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-korea-colonial
+  claim_type: interpretive_claim
+  statement_zh: "朝鲜的现代基础设施是为「运走东西」而建的，不是为「住人」而建的。"
+  statement_en: "Infrastructure built to extract, not to inhabit."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p919"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-korea-colonial.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-korea-textiles
+  claim_type: interpretive_claim
+  statement_zh: "纺织是朝鲜民族资本的唯一入口——因为它技术门槛低、市场就在本地。"
+  statement_en: "Textiles as the only entry for national capital."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p920"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-korea-textiles.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-korea-march-first
+  claim_type: interpretive_claim
+  statement_zh: "三一运动换来短暂的出版自由，也换来朝鲜现代报刊与设计的第一波。"
+  statement_en: "A short press freedom, a first wave of print design."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p921"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-korea-march-first.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-korea-consumer
+  claim_type: interpretive_claim
+  statement_zh: "「买国货」运动是朝鲜最早的本土品牌设计动员。"
+  statement_en: "Buy-local as the first branding campaign."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p921"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-korea-consumer.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-hangul
+  claim_type: interpretive_claim
+  statement_zh: "朝鲜的字体问题不是「选哪种字」，而是「两种字如何排在一起」。"
+  statement_en: "The problem was mixed script, not script choice."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p921"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-hangul.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-korea-press
+  claim_type: interpretive_claim
+  statement_zh: "朝鲜现代报刊史就是一部「用哪种文字印」的政治史。"
+  statement_en: "Press history as script politics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p922"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-korea-press.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ch36-korea-magazines
+  claim_type: interpretive_claim
+  statement_zh: "朝鲜现代设计的第一次「版面实验」发生在文学杂志里，而不是广告里。"
+  statement_en: "The first layout experiments were literary."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p922"
+  supported_by:
+    - "04-knowledge/units/terms/ch36-korea-magazines.md"
+  attachment: topic
+  topic_ref: "c3-37-asia-japan.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

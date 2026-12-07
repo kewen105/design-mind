@@ -13451,6 +13451,3399 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:ch36-akadama",
+      "title": "1922 年赤玉波特酒：打破美人画传统",
+      "name_en": "the 1922 Akadama Port poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "摄影"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1899 年鸟井信治郎创立寿屋白酒公司，1922 年该公司推出一张上半身半裸女性的海报（图 36.06）；它不仅是日本首次有意暴露女性身体的海报，也是日本首张运用凹版印刷技术的海报。",
+      "path": "terms/ch36-akadama.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-appliance-gap",
+      "title": "家电普及的鸿沟：1937 年的 1%",
+      "name_en": "the appliance gap",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "家电",
+        "统计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本的家电生产在 20 世纪 20 至 30 年代没有取得像美国那样的成功；尽管早期日本公司有能力生产电饭煲与电冰箱等，但到 1937 年日本只有 1% 的家庭拥有电冰箱，0.2% 的家庭拥有洗衣机，而此时美国已有 50% 的家庭拥有电冰箱。",
+      "path": "terms/ch36-appliance-gap.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-asia-express",
+      "title": "「亚细亚号」：流线型的殖民展示",
+      "name_en": "the Asia Express",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "满洲",
+        "流线型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "为鼓励日本及其他国家游客游览中国东北，列车设计采用先进艺术手法，把重点放在改进流线型「亚细亚号」列车的速度与舒适度上；流线型手法首次运用，是在日本建造的两列大型列车设计上，目的是提高 1934 年在东北首次运营的载货列车的现代感与速度（图 36.12）。",
+      "path": "terms/ch36-asia-express.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-auto-law-1936",
+      "title": "1936 年《汽车制造企业法》与外资退场",
+      "name_en": "the 1936 Automobile Manufacturing Act",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "汽车",
+        "产业政策"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年日本通过《汽车制造企业法》，规定年产 3000 辆以上的企业可占据大量市场份额并获得政府保护；该法使日本福特与日本通用无法满足条件而停产，并于 1939 年退出日本市场。",
+      "path": "terms/ch36-auto-law-1936.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-aviation",
+      "title": "从二宫忠八到东京大学航空实验室",
+      "name_en": "early Japanese aviation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "航空",
+        "军事"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1893 年二宫忠八（1866—1936）设计了飞行器草图和模型，装配螺旋桨与起落架，完成飞机首次制作；莱特兄弟成功后被日本重视，日本成立研究组，通过逆向研究法国法尔芒框架造出第一架单引擎飞机。",
+      "path": "terms/ch36-aviation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-bauhaus-reception",
+      "title": "包豪斯在日本的三个入口",
+      "name_en": "three routes of the Bauhaus into Japan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "包豪斯",
+        "教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "欧洲现代设计给予形而工坊深厚影响，但没有明确证据表明包豪斯对该工作室有具体影响；1924 年作为少数到访魏玛学校的日本人，艺术家与批评家中田真之介（1888—1970）在艺术杂志《米佐》发表系列文章，包豪斯由此在日本崭露头角。",
+      "path": "terms/ch36-bauhaus-reception.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-bijinga-mitsukoshi",
+      "title": "美人画海报：三越的商业发明",
+      "name_en": "bijin-ga posters at Mitsukoshi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "三越"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "「美人画」本义指 18 世纪江户木版画中的妓女形象，后来以印刷、平版或绘画方式形容身着传统服饰的日本女性；20 世纪初美人图用于广告海报，创造了本土商业艺术形式。东京三越百货是领军者：1907 年重新设计冈田三郎助（1869—1939）的《贵妇画像》，添上羽饰并以彩色平版印刷。",
+      "path": "terms/ch36-bijinga-mitsukoshi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-book-window",
+      "title": "1935 年《书籍之窗》",
+      "name_en": "the Book Window, 1935",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "刊物",
+        "书籍设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1935 年恩地孝四郎与岛井芋创立书籍设计月刊《书籍之窗》，以书籍样式、排版、字体与插画文章为特色，成为国外书籍设计的论坛与信息载体，1943 年停刊。",
+      "path": "terms/ch36-book-window.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-c51-locomotive",
+      "title": "C51「太平洋」型机车：1919—1928",
+      "name_en": "the C51 Pacific locomotive",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "机车",
+        "工业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代日本铁路建成高效系统；「太平洋 C51」型机车 1919—1928 年间生产 300 多台，作为当时最广泛运用的引擎，具有长条锅炉、钟形烟囱与大嵌板的车身特征，1930 年代由 C50 型接续。",
+      "path": "terms/ch36-c51-locomotive.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-dc2-at2",
+      "title": "DC2／AT-2：军民两用的许可生产",
+      "name_en": "Douglas DC2 and AT-2",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "航空",
+        "许可生产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1934 年晚期日本航空运输公司开始从美国进口道格拉斯 DC2 用于商业航线；取得许可后中岛开始生产，1936 年启用中岛双引擎 DC2（AT-2）设计。",
+      "path": "terms/ch36-dc2-at2.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-early-cars",
+      "title": "从田栗号到 DAT：日本汽车的前史",
+      "name_en": "from Tachikawa-go to DAT",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "汽车",
+        "逆向工程"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1901 年美国机车公司在东京开设销售展览室；1902 年北山冈介用美国马达造出日本第一辆车，1907 年「田栗号」被公认为日本第一辆汽油引擎汽车（皮革座椅仿欧洲豪车），但东京汽车制造所只能生产 10 辆。",
+      "path": "terms/ch36-early-cars.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-ford-gm-japan",
+      "title": "1925 年福特、通用进入日本",
+      "name_en": "Ford and GM set up in Japan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "汽车",
+        "外资"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年福特与通用汽车在日本开办分公司（日本福特、日本通用），带来传送带与批量生产线、零件供应产业、质量控制、维修与备件经销体系，以及月付款销售方式。",
+      "path": "terms/ch36-ford-gm-japan.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-fujishima",
+      "title": "1901 年藤岛武二与谢野晶子诗集封面",
+      "name_en": "Fujishima's 1901 cover",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "书籍设计",
+        "新艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1905 年藤岛武二赴欧继续学习前是一名书籍封面设计师，主要为女性诗人谢野晶子设计封面；1901 年他在其感性诗集封面上画了一颗箭穿过的心，心里面绘制了女人的脸庞和散落的头发（图 36.03）。",
+      "path": "terms/ch36-fujishima.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-hamada",
+      "title": "滨田益二与《商业艺术》",
+      "name_en": "Hamada Masuji and Commercial Art",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "商业美术",
+        "出版"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "滨田益二在杉浦创办七人帮同年创办商业艺术家协会，成员同样每年办展；1930 年他们开始发表日本第一本美术设计杂志《商业艺术》，1932 年滨田开办个人商业艺术所并开设三年制商业艺术家培训项目。",
+      "path": "terms/ch36-hamada.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-hangul",
+      "title": "谚文：从公文到被禁",
+      "name_en": "Hangul's official career",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "文字"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用于书写朝鲜语的谚文诞生于 15 世纪；受朝鲜民族主义影响及西方传教士推动，谚文于 1894 年首次运用于韩国公文中，并出现在次年的小学课本；尽管文学名人们仍坚持汉字书写传统，19 世纪末大部分朝鲜人仍是文盲。",
+      "path": "terms/ch36-hangul.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-hani-kitchen",
+      "title": "羽仁元子与「高效厨房」",
+      "name_en": "Hani Motoko and the efficient kitchen",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "厨房",
+        "家务"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1915 年前后克里斯丁·弗雷德里克的家务效率思想在日本产生影响，日本改革者羽仁元子（1873—1957）创办女性杂志《女性指南》，主张从蹲坐的工作模式转型为站着工作的模式，并推广节省劳力的设备以减少厨房工作时间。",
+      "path": "terms/ch36-hani-kitchen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-hara-sapporo",
+      "title": "1935 年札幌人体模特展海报",
+      "name_en": "the 1935 Sapporo poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "摄影"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1935 年原村弘为札幌人体模特展设计海报：在夹杂日文与英文的白色背景上，刻画木村伊兵卫拍摄的人体模特照片；他在功能主义的骨架上加入诗意元素，用模特颈部手绘的多彩围巾作为视觉焦点。",
+      "path": "terms/ch36-hara-sapporo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-hara",
+      "title": "原村弘：反对盲目抄袭的现代主义者",
+      "name_en": "Hara Hiromu",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "摄影",
+        "现代主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "原村弘强调摄影的重要性并列出摄影的主要类型，这些观点体现在他为 1937 年世界展会日本展区与 1939 年纽约世界展会设计的海报与摄影展览品中；他虽崇拜奇肖尔德的新摄影术，却不是严格意义上的功能主义者。",
+      "path": "terms/ch36-hara.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-hashiguchi",
+      "title": "桥口五叶：35 道工序的海报",
+      "name_en": "Hashiguchi Goyo's 35-pass poster",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "印刷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1911 年三越美人画海报比赛的获胜者是桥口五叶（1880—1921），他曾就读东京美术学院日本画与西洋画专业，后成为书籍设计师与插画家；1905 年因替夏目漱石《我是猫》设计排版与插画而声名大噪。",
+      "path": "terms/ch36-hashiguchi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-horino",
+      "title": "堀野正雄《东京特色—动力之城》",
+      "name_en": "Horino Masao's Tokyo",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "摄影",
+        "城市"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "深受纳吉理论影响的日本摄影家堀野正雄（1907—2000）1931 年在《中央周刊》发表个人版本的纳吉式摄影文章《东京特色—动力之城》（图 36.10）；次年出版《摄影机、眼睛和钢铁：构造》，从不同角度呈现轮船、桥、容器、铁塔与建筑等钢铁制品。",
+      "path": "terms/ch36-horino.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-iari-1928",
+      "title": "1928 年工业艺术研究所（IARI）",
+      "name_en": "the Institute of Industrial Art",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "IARI",
+        "出口"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928 年 3 月在吉野信次大力支持下，商工部成立工业艺术研究所（IARI），以提高出口产品质量、调整日本收支平衡；同年大量日本制成品流入亚洲工业欠发达地区，包括其殖民地与东北九省以谋取经济利益。",
+      "path": "terms/ch36-iari-1928.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-iari-sendai-journal",
+      "title": "仙台选址与《工业艺术指南》",
+      "name_en": "Sendai and the Industrial Art Guide",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "IARI",
+        "刊物"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工业艺术研究所最初成立于日本北部城市仙台，1930 年迁往东京；选址仙台不是为了着眼国际都市，而是为了关注不同中心地区的活动——仙台坐落于林业区，具有农业出口的巨大发展潜力。",
+      "path": "terms/ch36-iari-sendai-journal.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-industrial-rationalization",
+      "title": "工业合理化：泰勒、福特与德国信托",
+      "name_en": "industrial rationalization",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "合理化",
+        "泰勒"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "商工部评议委员会建设性地为日本工业引进「工业合理化」概念；这个概念来自美国弗雷德里克·温斯洛·泰勒与亨利·福特的高效战略，以及德国信托与卡耐尔公司改良工业效率的主张。",
+      "path": "terms/ch36-industrial-rationalization.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-japan-magazine",
+      "title": "1934 年《日本》：对外宣传的图像机器",
+      "name_en": "the magazine Japan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "宣传",
+        "杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本工作室把重点放在宣传类期刊出版上，1934 年《日本》杂志进入大众视野；该杂志一年发行 4 次，目标读者为外国人，发行目的是促进日本旅游业，大部分内容宣传日本文化——寺庙、樱花、穿和服的女郎与传统木屐。",
+      "path": "terms/ch36-japan-magazine.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-japan-workshop",
+      "title": "1933 年日本工作室：宣传的设计总部",
+      "name_en": "Nippon Kobo, 1933",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "工作室",
+        "宣传"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1933 年新闻摄影记者名取之助（1910—1962）成立多用途设计小组「日本工作室」，为广告、展会与出版物提供摄影作品；他 1928—1932 年在德国学习商业应用艺术与新闻摄影，曾在乌尔斯坦出版社（《柏林画报》出版方）工作。",
+      "path": "terms/ch36-japan-workshop.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-kanamaru",
+      "title": "1926 年金丸与「金瑞沙」摄影工作室",
+      "name_en": "Kanamaru's commercial studio",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "摄影",
+        "广告"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "到 20 世纪 20 年代中期，摄影开始撼动插画与图标在广告中的地位；1926 年摄影家金丸（1900—1977）与杉浦康平一起成立日本第一家商业摄影工作室「金瑞沙」，金丸曾是杉浦康平七人帮成员之一。",
+      "path": "terms/ch36-kanamaru.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-kao",
+      "title": "花王肥皂：日本第一家广告摄影客户",
+      "name_en": "Kao Soap and ad photography",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "广告",
+        "品牌"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "花王肥皂公司是日本第一家拍摄广告的公司；1890 年长瀬创立这家肥皂公司，到 1910 年它一度成为日本的国有肥皂品牌——当时许多日本产品甚至没有品牌名称与知名度。花王标志是一轮新月，公司成立时创始人选择新月，并在 1925 年前周期性更新。",
+      "path": "terms/ch36-kao.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-keiji-kobo",
+      "title": "1928 年形而工坊：邮购标准化家具",
+      "name_en": "Keiji Kobo, 1928",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "家具",
+        "邮购"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928 年 10 月，工业艺术研究所成立仅数月后，东京艺术与技术高校室内设计教授藏田周忠（1895—1966）成立新设计工作室「形而工坊」，成员有学生丰口克平、小林登与松本正雄，1940 年解散。",
+      "path": "terms/ch36-keiji-kobo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-kimura",
+      "title": "木村伊兵卫的整版广告与「生活」",
+      "name_en": "Kimura Ihei's full-page ad",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "广告",
+        "纪实摄影"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伊藤聘用金丸拍出震撼的新闻广告，表现花王肥皂雇员状况，这是日本历史上最早的占据整版报纸的广告；他同时聘请木村伊兵卫加入团队，因为熟悉其东京式细节摄影技巧。",
+      "path": "terms/ch36-kimura.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-kirin-poster-1903",
+      "title": "1903 年麒麟啤酒石版海报",
+      "name_en": "the 1903 Kirin lithograph",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "啤酒"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1903 年日本第一幅石版印刷的麒麟啤酒宣传海报诞生，标志日本商业海报从木版与凸版转向彩色石版；这一技术前提直接催生了后来的美人画海报繁荣。",
+      "path": "terms/ch36-kirin-poster-1903.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-koga",
+      "title": "1932 年《古贺》：摄影回到社会",
+      "name_en": "Koga, 1932",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "摄影",
+        "刊物"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1932 年受摄影展会影响，一批摄影家与评论家成立《古贺》摄影周刊；创办者包括热衷现代摄影术的野岛康三（1889—1964）、中山、木村伊兵卫与评论家伊奈信夫。伊奈在第一期发表《回到摄影》，呼吁摄影家抛掉摄影技术，回归真实的社会生活。",
+      "path": "terms/ch36-koga.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-kogure-furniture",
+      "title": "小暮穰一：西式家具是「民主生活」",
+      "name_en": "Kogure Joichi on furniture and democracy",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "家具",
+        "生活方式"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在陶特来日本之前，东京艺术与技术高校的小暮穰一（1882—1943）与森谷延雄（1893—1927）教授已积极参与工业合理化运动，通过西式家具与室内装饰设计，试图在日本倡导西式生活方式。",
+      "path": "terms/ch36-kogure-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-kono",
+      "title": "河野贵至与《女人和胡子》",
+      "name_en": "Kono Takashi at Shochiku",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "电影",
+        "现代主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1929 年松竹聘用东京艺术学校毕业生河野贵至（1906—1999）担任创意部部长，负责戏剧集、舞蹈表演、电影与广告创作、电影海报；他的海报革新了电影海报媒介，主要特色为插画与紧凑杂乱的字体，偏向概念化与象征性字体风格，塑造了 50、60 年代的现代主义。",
+      "path": "terms/ch36-kono.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-korea-colonial",
+      "title": "朝鲜殖民：基础设施作为掠夺工具",
+      "name_en": "colonial Korea",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "殖民"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "18 世纪后期，受益于对外贸易，朝鲜汉城成为东亚第一个拥有电力、汽车与电报系统的城市，这得益于韩美合资的汉阳电力公司与汉阳电车公司；直到 1910 年日本占领朝鲜并将其变为殖民地。",
+      "path": "terms/ch36-korea-colonial.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-korea-consumer",
+      "title": "朝鲜消费者合作社与「买国货」",
+      "name_en": "consumer co-operatives in Korea",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "消费"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "作为对日本产品涌入的轻微抵制，20 世纪 20 年代朝鲜兴起消费者合作运动，「买朝鲜货」运动同时进行；运动领袖李昌卡（1904—1974）参与南部洪城社区运动，在洪城建立学校并创办消费者协会与信用合作社。",
+      "path": "terms/ch36-korea-consumer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-korea-magazines",
+      "title": "1920 年代朝鲜文学杂志潮",
+      "name_en": "Korean literary magazines",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "三一运动后《高丽日报》《通亚日报》等新报刊出现，表达民众呼声；同期许多杂志进入市场，《新妇女》与《新女性》同為女性杂志，后者从更宽泛角度讨论女性话题；大量文学杂志涌现，为朝鲜现代文学提供渠道。",
+      "path": "terms/ch36-korea-magazines.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-korea-march-first",
+      "title": "1919 年三一运动与「文化统治」",
+      "name_en": "the 1919 March First Movement",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "民族运动"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "受到本地资本支持，20 世纪 20 年代朝鲜企业家开始抵制日本货物涌入；1919 年三一运动后，企业家开展一系列爱国救亡运动，200 多万朝鲜人游行示威抵抗日本侵略，许多人被杀或被捕。",
+      "path": "terms/ch36-korea-march-first.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-korea-press",
+      "title": "从《汉城新闻报》到《韩国日报》",
+      "name_en": "Korean newspapers",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "报刊"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1881 年日本在朝鲜出版第一份现代报纸《高丽新闻》，文章由汉文与日文组成；第一份韩文报纸 1883 年发行，在朝鲜进步党努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》，以汉字排版并用不同字号创造视觉层次。",
+      "path": "terms/ch36-korea-press.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-korea-textiles",
+      "title": "朝鲜民族工业：纺织先行",
+      "name_en": "Korean textile ventures",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "朝鲜",
+        "纺织"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代后期到 30 年代初，日本着力建设朝鲜工业基础设施，尤其是化学、钢铁与军需品等重工业；一战之后日本对国内大型公司施以经济援助鼓励海外投资，三井、三菱、野口等财阀陆续在朝鲜建厂，多与战争产业相关。",
+      "path": "terms/ch36-korea-textiles.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-makino-noten",
+      "title": "1911 年牧野提案与 1913 年诺滕展",
+      "name_en": "the 1911 Makino proposal and Noten",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "出口",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1911 年农业与商业部长牧野伸显（1861—1949）提出加快日本工业品市场化的提案以促进对外出口；东京高等工艺美院两位教授提交的提案包含一系列建议：在外交部设立官方工艺品局、开设工艺品展览并设优秀设计奖并把作品用于出口生产、建立工艺品博物馆展出日本与世界其他地区的工艺品。",
+      "path": "terms/ch36-makino-noten.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-manchuria",
+      "title": "满铁：殖民地的设计基础设施",
+      "name_en": "the South Manchuria Railway",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "满洲",
+        "殖民"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1904—1905 年日俄战争后俄国战败，日本强行夺取中国东北控制权；1906 年日本控制东北长春至大连段铁路，将其建设为「南满洲铁道株式会社」，推动日本旅游业发展、提高当地日本人生活质量。1931 年日本侵占东北三省，次年建立伪满政府。",
+      "path": "terms/ch36-manchuria.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-matsumoto-morris",
+      "title": "松本健一：把莫里斯搬进东京",
+      "name_en": "Matsumoto Keiichi imports Morris",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "莫里斯",
+        "工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1891 年威廉·莫里斯的作品已被译介到日本；陶工松本健一 1912 年出版莫里斯传记（强调莫里斯作为设计师而非政治家的面向），1914 年按 Morris & Co. 模式在东京成立自己的设计工作室，经营墙纸、室内、家具、陶瓷、纺织、金属、漆器、舞台、书籍与广告。",
+      "path": "terms/ch36-matsumoto-morris.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mavo",
+      "title": "1923 年马沃（Mavo）：日本前卫的枢纽",
+      "name_en": "Mavo, 1923",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "前卫",
+        "构成主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20—30 年代，日本艺术家积极参与欧洲前卫运动，从法国立体主义、未来主义到德国表现主义、达达主义与苏维埃构成主义；中心人物是多面手艺术家村山知义（1901—1977），他 1921—1923 年在柏林接触欧洲前卫，回国后成立马沃（Mavo）小组。",
+      "path": "terms/ch36-mavo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mci-yoshino",
+      "title": "1925 年商工部分立与吉野信次",
+      "name_en": "the MCI and Yoshino Shinji",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "通商产业",
+        "中小企业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年 3 月农商部一分为二，农业事务转交新设农林部，商业事务转交商工部（MCI）；一些旧部官员主张分立，认为经济与贸易在过度强调农业的影响下黯然失色。20 世纪 20 年代，农商部工业航空局部门主管吉野信次（1888—1971）开始把目光聚焦在日本的中小企业上。",
+      "path": "terms/ch36-mci-yoshino.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-meiji-export-strategy",
+      "title": "明治的出口战略：重工优先，工艺垫底",
+      "name_en": "Meiji's export strategy",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "出口",
+        "工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "明治时期日本把提高出口产品质量作为向工业化国家转变的战略，但这一时期日本在工业上最大的成功不是大规模生产消费品（它认为这不是经济发展主要方面），而是发展重工业与生产制造军事装备；1881 年成立的农业与商业部仍对国际贸易表现出重大兴趣。",
+      "path": "terms/ch36-meiji-export-strategy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-meiji-taisho-zaibatsu",
+      "title": "明治崛起、大正开放与财阀结构",
+      "name_en": "Meiji rise, Taisho opening, zaibatsu",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "明治",
+        "财阀"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本在 1868—1912 年明治时代崛起为亚洲主要的经济军事强国，积极工业化、刺激重工业增长，并在甲午与日俄战争中取胜；大正时代（1912—1926）政治相对开放，是建立现代化格局的时期，接受现代化的青年被称「现代男孩」（mobo），女友称「现代女孩」（moga）。",
+      "path": "terms/ch36-meiji-taisho-zaibatsu.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mincho-gothic",
+      "title": "明朝体、哥特体与汉字排字的难题",
+      "name_en": "Mincho and Gothic",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "字体",
+        "排字"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本印刷字体中，汉字、平假名、片假名三体系一般表现为起源于 14 世纪明朝书法的明朝体，变体包括加粗、斜体、延长、压缩与加轮廓；1916 年日本出现明朝体的替代字体「哥特体」，即无衬线体，笔画更连续。",
+      "path": "terms/ch36-mincho-gothic.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mingei-1937",
+      "title": "1937 年后：民艺转向民族凝聚力",
+      "name_en": "mingei after 1937",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "民艺",
+        "战争"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1937 年后，民艺运动不再向特权阶级宣传一种新的城市生活方式，而是转为强调民族凝聚力的手段，并服务于「大东亚共荣圈」的文化论述；柳宗悦本人 1943 年在台湾停留一个月学习台湾民间艺术，回日本后参加民俗艺术博物馆的原始纺织展览。",
+      "path": "terms/ch36-mingei-1937.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mingei-guild",
+      "title": "民间艺术工会与「新兴民间艺术」",
+      "name_en": "the mingei guild and neo-mingei",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第36章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928 年博览会末年，柳宗悦发文表明对批量生产桌子、椅子和其他西式家具的支持，但强调这些家具必须有日本特色；1931 年前后民艺运动推出「新兴民间艺术」，把农村作坊与城市企业家、活动家连接起来，东京宅美、密苏泽、米纳托亚及大百货公司参与其中。",
+      "path": "terms/ch36-mingei-guild.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mitsubishi-aircraft",
+      "title": "三菱 A5M 与 G3M：赶超的宣言",
+      "name_en": "Mitsubishi A5M and G3M",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "航空",
+        "三菱"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1935 年三菱集团设计出 A5M「克劳德」战机与 G3M「内尔」远程轰炸机，1936 年开始投产；日本航空业由此认为不仅赶上、更超越了世界飞机制造标准。1937 年 8 月，日本位于台北的 G3M 飞行 1200 英里轰炸中国大陆，被称为史上首次跨洋空袭。",
+      "path": "terms/ch36-mitsubishi-aircraft.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mitsukoshi-brand",
+      "title": "1910 年三越自有品牌家具与家具竞赛",
+      "name_en": "Mitsukoshi's own-brand furniture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "百货",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1910 年三越开始生产自有品牌家具，并宣传家具产品能让生活更美好；这些家具（椅子、桌子与床）所代表的新生活方式正变得可行，促进西式家具发展，并使其成为中产阶级现实的生活方式。",
+      "path": "terms/ch36-mitsukoshi-brand.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mitsukoshi-french-deco",
+      "title": "三越 1928 年法国艺术展与装饰艺术",
+      "name_en": "Mitsukoshi's 1928 French art exhibition",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "百货",
+        "装饰艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在日本，装饰艺术风格又称法国现代风格，由百货公司引入；以三越百货为例，1928 年在那里举办法国艺术展，包括法国政府极力向海外推广的艺术风格作品。",
+      "path": "terms/ch36-mitsukoshi-french-deco.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mitsukoshi-hayashi",
+      "title": "三越与林小平：把「西式」改造成「三越式」",
+      "name_en": "Mitsukoshi hires its first interior designer",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "百货",
+        "室内设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "三越百货商店 1673 年创立，是最古老的和服商店，在发展过程中深受巴黎乐蓬马歇百货影响，至 1900 年成为重要的日本百货公司；1906 年聘用室内设计师林小平成为第一家拥有室内设计师的百货商场。",
+      "path": "terms/ch36-mitsukoshi-hayashi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-moriya-expressionism",
+      "title": "森谷延雄：表现主义而非功能主义",
+      "name_en": "Moriya Nobuo's expressionism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "室内设计",
+        "表现主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920—1922 年训练有素的设计师森谷延雄以教育部成员身份游历欧美，学习家具制图方法与生产、设计、教育流程，参观工艺博物馆；回国后与小暮穰一在东京艺术与技术高校教授室内设计与木工设计。",
+      "path": "terms/ch36-moriya-expressionism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-morning-star",
+      "title": "《晨星》与《白桦》：小杂志的美术",
+      "name_en": "Myojo and Shirakaba",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "杂志",
+        "新艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪初日本新的平面设计风格主要模范为《晨星》《白桦》等小杂志，它们发表西方文学与艺术新趋势及受其影响的日本文化；虽无固定版面，但封面多以画家与版画家的作品为特色，大量利用新艺术、表现主义等西方运动的视觉技术。",
+      "path": "terms/ch36-morning-star.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-mukei-craft-modernism",
+      "title": "无相的工艺现代主义：金属、漆与船室",
+      "name_en": "Mukei's craft modernism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "无相",
+        "漆艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "无相工艺师的创作特点是现代风格与形态的结合，起源于西方，并结合日本的工艺技术；山崎 1934 年的木盒作品展示深厚喷漆技术，设计重点强调风格化树叶造型与不同颜色的森林。",
+      "path": "terms/ch36-mukei-craft-modernism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-murota",
+      "title": "室田库造与《广告世界》",
+      "name_en": "Murota Kurazo",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "广告",
+        "编辑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "另一位日本现代美术设计的推动者是室田库造，作为 1924 到 1941 年发行杂志《广告世界》的编辑，他先后为其设计许多现代封面；像滨田一样，他也出版作品集《商店设计选择》，介绍可用于商业的现代美术设计典范。",
+      "path": "terms/ch36-murota.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-nakamura-nishikimaru",
+      "title": "中村顺平与西石丸号的「和洋折衷」",
+      "name_en": "Nakamura Junpei's modern liner cabin",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "室内设计",
+        "船舶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "中村顺平为西石丸号设计的豪华船舱把现代艺术风格与日本材料结合，将传统与现代完美融合；他早年在巴黎美术学院学习，属于日本早期分离派建筑师。",
+      "path": "terms/ch36-nakamura-nishikimaru.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-namiki-pilot",
+      "title": "并木制作所：漆艺钢笔的小众市场",
+      "name_en": "Namiki lacquer pens",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "漆艺",
+        "产品"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "松田权六从属于无相团体，并成为并木制造公司的艺术总监，开发一系列漆艺钢笔并在全世界推出；并木公司 1918 年成立，创立者南野之郎（1888—1954）是研发金笔尖与钛合金笔体的工程师，此项研发特别适合日本文字书写。",
+      "path": "terms/ch36-namiki-pilot.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-new-photo",
+      "title": "德国「新摄影」进入日本",
+      "name_en": "New Photography arrives",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "摄影",
+        "新客观主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与画意摄影不同，德国新摄影将重心放在画面、新颖的拍摄角度与城市印象方面，因此受到日本人追捧；画刊中的报道摄影如《柏林画报》、慕尼黑图片发布会的作品，以及《新线》《新女性》等生活杂志的摄影同样深受欢迎。",
+      "path": "terms/ch36-new-photo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-nissan-toyota",
+      "title": "日产、丰田与「大产」改名",
+      "name_en": "Nissan, Toyota and the Datsun rename",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "汽车",
+        "丰田"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1930 年代日本形成五十铃、日产、丰田三大企业；1933 年日产由「达特之子」制造商升级，1932 年因「达特之子」发音不吉利改名「大产」（Datsun）；丰田喜一郎（1894—1952）1933 年在丰田自动织机下创设汽车部，仿克莱斯勒「气流」造 A-1（仅 3 辆），1936 年推出大众市场车丰田 AA 的模型。",
+      "path": "terms/ch36-nissan-toyota.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-nouveau-reception",
+      "title": "新艺术进入日本：板谷波山与福田正一",
+      "name_en": "Art Nouveau's Japanese reception",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "新艺术",
+        "陶艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "19 世纪末一些日本艺术家与工艺师开始对西方绘画与装饰艺术感兴趣；陶艺家板谷波山（1872—1963）基于在英国设计杂志《工作室》看到的图片，使用新艺术风格元素；1901 年曾在巴黎学习艺术的评论家、编辑与设计教育者福田正一（1862—1909）组织了新艺术风格的日本展览。",
+      "path": "terms/ch36-nouveau-reception.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-nyk-liners",
+      "title": "浅间丸、龙田丸与船上室内设计",
+      "name_en": "NYK liners and their interiors",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第36章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代末日本邮船会社建造浅间丸（1929 年服役）与龙田丸（1930 年），由三菱造船承建，设有豪华公共舱、客舱与甲板泳池；内装采用欧洲风格：英国 Waring & Gillow 公司负责餐厅与书室，川岛织物负责头等舱窗帷。",
+      "path": "terms/ch36-nyk-liners.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-okuyama",
+      "title": "冈山义八郎与日毛羊毛海报",
+      "name_en": "Okuyama Gihachiro",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "浮世绘"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1931 年版画家冈山（1907—1981）活跃于现代印刷运动，成立商业艺术工作室「东京广告艺术协会」，后改名东京广告创造者俱乐部；客户包括日本羊毛公司与日本毛织股份有限公司。",
+      "path": "terms/ch36-okuyama.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-onchi-arusu",
+      "title": "Arusu 出版社与《飞行官能》",
+      "name_en": "Onchi at Arusu",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "书籍设计",
+        "出版社"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "恩地孝四郎为专业出版商 Arusu 设计的书籍一般为欧洲文学日译版与日本诗人新作；以杜飞、德兰等艺术家插图的欧洲收藏家书籍为参照，他常用 3 到 4 种颜色在封面绘制抽象图案，创作新颖版式与木版插画。",
+      "path": "terms/ch36-onchi-arusu.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-onchi",
+      "title": "恩地孝四郎：一本书一种字体",
+      "name_en": "Onchi Koshiro",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "书籍设计",
+        "版画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "恩地孝四郎（1891—1955）被视为日本现代印刷运动「创作版画」（Sosaku Hanga）之父；他曾就读东京美术学院却未完成学位，对抽象艺术很感兴趣，1913 年左右开始设计书籍插画，30 年代后期成为知名书籍设计师。",
+      "path": "terms/ch36-onchi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-paris-1925-pavilion",
+      "title": "1925 年巴黎博览会日本馆与「无相」",
+      "name_en": "the 1925 Paris pavilion and Mukei",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "巴黎博览会",
+        "现代主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年装饰艺术博览会的日本馆处处诠释着巴黎新现代风格：一座传统木质房子，内部充满手工艺制品元素，包括复古装饰布置、竹子和喷漆家具。居住巴黎的日本艺术家试图成为国际现代主义协会的一部分，因而批判日本馆的民间特点。",
+      "path": "terms/ch36-paris-1925-pavilion.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-parts-industry",
+      "title": "零件产业与质量控制的外溢",
+      "name_en": "the parts industry spillover",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "第36章章节"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "福特与通用的本地化生产迫使日本建立零件供应产业，日本也因此建立了质量控制系统、维修与备件经销网络与月付款销售方式；这些制度性能力后来成为丰田、日产的基础。",
+      "path": "terms/ch36-parts-industry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-pilot-dunhill",
+      "title": "1929 年登喜路并木与 1938 年改名 Pilot",
+      "name_en": "Dunhill-Namiki and the Pilot rename",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "品牌",
+        "出口"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1929 年并木与伦敦艾尔弗雷德·登喜路公司签署协议，以「登喜路并木」的名称分销产品，包括铅笔、钟表、成套桌椅、照明器具与钢笔；1938 年并木更改公司名称为「飞行员制笔公司」（Pilot Pen Company），在最大可能上避免日本协会遵从的日本对华战争宣言。",
+      "path": "terms/ch36-pilot-dunhill.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-printing-tech",
+      "title": "1906 年平版与轮转凹版同时引进",
+      "name_en": "offset and rotogravure, 1906",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "印刷",
+        "技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1906 年美国发明的平版印刷引进日本，同年轮转凹版印刷也引进；平版主要用于印刷艺术作品，与石版运用相同原理，但图像通过凸版逼真转印；轮转凹版则通过凹雕方式把图像刻在金属圆柱上。",
+      "path": "terms/ch36-printing-tech.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-proletarian-art",
+      "title": "无产阶级美术：地下先锋的设计",
+      "name_en": "proletarian art movement",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "无产阶级",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "大正时代马沃兴盛的同时，一场相对自由的无产阶级艺术运动开始；昭和早期则开辟了与政治议政对立的军国主义与独裁统治。1925 年无产阶级文学艺术联盟成立，村山与柳瀬正梦成为第一批成员；1928 年 11 月东京举行首次无产阶级艺术展，反映苏联无产阶级现代主义的重大影响。",
+      "path": "terms/ch36-proletarian-art.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-rail-nationalization",
+      "title": "1906 年铁路国有化与前史",
+      "name_en": "railway nationalisation, 1906",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "铁路",
+        "国有化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1906 年日本出台《铁路国有法案》，把主要铁路收归国有；1872 年日本靠进口设备开始铁路运营，1893 年神户造出第一辆蒸汽火车（外形同英国），1888 年英国工程师理查德·弗朗西斯·特里维希克（1850—1931，其祖父造出世界第一辆蒸汽火车）赴日负责全部车辆生产。",
+      "path": "terms/ch36-rail-nationalization.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-sakakura-1937",
+      "title": "坂仓准三 1937 年巴黎日本馆",
+      "name_en": "Sakakura's 1937 Paris pavilion",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "展馆",
+        "柯布西耶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1937 年日本政府明白向国际社会展现日本现代化形象的重要性，委派建筑师坂仓准三（1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本馆；他 1931—1936 年在勒·柯布西耶工作室任助手，掌握大量现代建筑设计技巧。",
+      "path": "terms/ch36-sakakura-1937.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-seikatsu-kaizen",
+      "title": "1919 年「生活方式展」与促进同盟",
+      "name_en": "the lifestyle reform movement",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "生活方式",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1919 年教育部赞助了促进生活方式展，并成立生活方式促进同盟，从住房、服饰、食物到社交联盟，展览面向广泛民众；木桧恕一（小暮穰一）在改善住房委员会中参与其中。",
+      "path": "terms/ch36-seikatsu-kaizen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-sharp-line",
+      "title": "传送带上的收音机：一分钟装配",
+      "name_en": "conveyor assembly at Sharp",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "量产",
+        "传送带"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "夏普是非汽车行业里最早在产线上安装传送带的公司之一，收音机的装配时间被压缩到一分钟之内；这一做法直接借用福特式流水线，但产品是小型电子消费品。",
+      "path": "terms/ch36-sharp-line.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-sharp-radio",
+      "title": "早川德次与夏普收音机",
+      "name_en": "Hayakawa and Sharp radios",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "收音机",
+        "夏普"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年日本第一家广播台开始播音，早川德次（1894—1980）生产并出售了日本第一批矿石收音机「夏普-达因」；1928 年他生产真空管收音机，1929 年生产出最著名的收音机，1930 年夏普-达因 31 型收音机开始附带喇叭出售。",
+      "path": "terms/ch36-sharp-radio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-shichinin",
+      "title": "1926 年「七人帮」与《海报》",
+      "name_en": "the Seven Men Society",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "设计师组织",
+        "杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代后期，在设计师杉浦非水与理论家滨田益二（1892—1938）推动下，美术设计成为日本普遍认可的专业；杉浦在三越工作 24 年，1926 年成立设计师协会并命名为「七人帮」。",
+      "path": "terms/ch36-shichinin.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-shikei-sengen",
+      "title": "《死刑宣告》：用字排版做诗",
+      "name_en": "the Death Sentence manifesto",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "前卫",
+        "字体"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马沃期刊排版涉及多种达达主义与构成主义手法——颠倒文字、黑色加深线条分隔、拼接、蒙太奇图片与报纸册；标题用罗马字体，最初 4 张封面为独特加粗体，字体末端不用衬线而用奇特勾线。除罗马字体外，马沃由日本片假名音节拼成，构成封面设计的主要部分（图 36.09）。",
+      "path": "terms/ch36-shikei-sengen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-shipbuilding",
+      "title": "造船与海军：技术学习的军事路径",
+      "name_en": "shipbuilding and the navy",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "造船",
+        "海军"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "明治晚期，日本钢铁与化工业开始吸收西方技术，20 世纪初大幅减少对西方专家的依赖；工程师多受训于东京大学。1894—1895 年日本海军仅耗费一天就摧毁中国船舰，1904—1905 年又展示大型高速舰，证明技术学习成功。",
+      "path": "terms/ch36-shipbuilding.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-shiseido-logo",
+      "title": "资生堂：日本第一个完整企业识别",
+      "name_en": "Shiseido's corporate identity",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "资生堂",
+        "企业识别"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1872 年资生堂成立为日本第一家西式制药厂，后逐步转向美容产品，1915 年成为日本领先化妆品制造商；福原信三（1883—1948）任社长，1915 年设计资生堂标志——方框内两朵山茶花，令人想起日本传统饰章，并把公司名设计成个性化罗马字体、把 S 设计成波浪形。",
+      "path": "terms/ch36-shiseido-logo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-shochiku",
+      "title": "松竹与山田信一：电影海报的工业化",
+      "name_en": "Shochiku and Yamada Shinkichi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "电影",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪 20 年代电影成为日本最流行的娱乐形式，大型工作室同时掌控生产与发行，成为纵向一体化公司，拥有自己的演员、导演与影院，并雇佣艺术家设计报纸广告、海报与作品集；松竹起初是戏剧公司，1920 年进入电影。",
+      "path": "terms/ch36-shochiku.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-showa-war-economy",
+      "title": "昭和军国主义与「大东亚共荣圈」",
+      "name_en": "Showa militarism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "昭和",
+        "战争"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "昭和时代始于 1926 年年底裕仁天皇登基，之初继承大正改革与西化风气，但不久主导权落入信奉极端民族主义与军国主义的人手中；1931 年关东军制造九一八事变夺占中国东北，次年建立「日伪政府」，继续掠夺资源作为日本商品的补充市场并输送移民。",
+      "path": "terms/ch36-showa-war-economy.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-small-firms-structure",
+      "title": "财阀做重工，日用品归小厂",
+      "name_en": "big firms in heavy industry, small firms in daily goods",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "小企业",
+        "消费"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本财阀控制领域主要集中于重工业与军事技术，而维持国内日常生活的消费品大多由小公司生产，这一点非常不同于美欧——在美欧，通用电气、西屋、西门子与 AEG 这类大公司占据庞大的消费市场。",
+      "path": "terms/ch36-small-firms-structure.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-streamlined-loco",
+      "title": "流线型的失败：C51 包壳试验",
+      "name_en": "the failed streamlining of C51",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "流线型",
+        "铁路"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1935 年日本把 C51 型机车镶嵌于金属外壳内，试图获得流线型外观与速度感；结果效果不佳、维护费用高昂，次年试改 C55 后放弃，说明流线型在日本铁路并未成为稳定范式。",
+      "path": "terms/ch36-streamlined-loco.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-sugiura",
+      "title": "杉浦非水：从画家到企业设计师",
+      "name_en": "Sugiura Hisui joins Mitsukoshi",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "三越",
+        "企业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1913 年平冈仿桥口方式画持琵琶女子；次年杉浦非水（1876—1965）以同样方法画宣传和服与家具的海报：女子穿现代三越和服坐在新艺术布料椅上，旁边摆放三越宣传的分离派椅桌与新艺术花瓶，墙上欧洲印花。",
+      "path": "terms/ch36-sugiura.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taiwan-assimilation",
+      "title": "台湾殖民三阶段与「同化政策」",
+      "name_en": "colonial Taiwan's three phases",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "台湾",
+        "殖民"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本占领台湾后进行殖民统治，可分三阶段：第一阶段自 1895 年抵台到 1915 年西来庵事件，日军遵循总督儿玉源太郎的想法，认为台湾人不能被同化，因此建立新法律法规约束台湾公民；1918 年新首相原敬上台后反对此政策，认为中国人及韩国人与日本人相似，可用同一套法律约束。",
+      "path": "terms/ch36-taiwan-assimilation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taiwan-education",
+      "title": "殖民教育里的制图与手工艺课程",
+      "name_en": "drafting and craft in colonial schools",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "台湾",
+        "设计教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本统治最显著的特征是自上而下的改革，利用殖民政府官员发动社会变革、影响普通公民思想；教育体制被视为同化台湾居民的途径之一：日语被定为学校必修语言课程，并引入机械制图与手工艺品制作培训等实用课程。",
+      "path": "terms/ch36-taiwan-education.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taiwan-expo",
+      "title": "1935 年台湾博览会：四十个展馆",
+      "name_en": "the 1935 Taiwan Exposition",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "台湾",
+        "博览会"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "殖民时期最重要的展会是 1935 年台湾博览会，由日本总督为纪念侵占台湾 40 年而办，持续两个月，既庆祝统治成果，也推进「南方扩张主义」的新政治议程；展会模仿国外大型庆典展览，共四个展馆、40 多个不同展区。",
+      "path": "terms/ch36-taiwan-expo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taiwan-light-rail",
+      "title": "轻便轨道：台湾的「小交通」设计",
+      "name_en": "Taiwan's light railway",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "台湾",
+        "交通"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本政府引入的技术之一是轻便轨道，在侵占台湾期间一直使用；人力车与人力货车「轻车」与蒸汽机动车系统形成互补：轻车是与铁路车轮相接的简单平台，行驶于狭窄轨道之间，车后两根拉杆供人力推动。",
+      "path": "terms/ch36-taiwan-light-rail.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taiwan-mingei",
+      "title": "台湾民艺：柳宗悦、金関丈夫与颜水龙",
+      "name_en": "mingei in Taiwan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "台湾",
+        "民艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1908 年日本在台湾建立博物馆，开始分类收集民族艺术品，民间艺术引发日本民艺运动；1943 年柳宗悦在台湾停留一个月学习台湾民间艺术，回日本后参加民俗艺术博物馆的原始纺织展览——在他的影响下，台湾民艺运动开始兴起。",
+      "path": "terms/ch36-taiwan-mingei.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taut-1933",
+      "title": "布鲁诺·陶特 1933 年赴日",
+      "name_en": "Bruno Taut in Japan, 1933",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "陶特",
+        "现代主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1933 年工业艺术研究所聘请德国建筑师布鲁诺·陶特担任数月设计顾问；他在苏联短暂停留后为躲避纳粹迫害来到日本，直到 1936 年成为伊斯坦布尔建筑教授。陶特曾为魏玛设计一批重要住宅工程，此后开始空想主义生涯，主张在高山中建立紧密结合的农村社区。",
+      "path": "terms/ch36-taut-1933.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-taut-critique",
+      "title": "陶特的东方主义：竹子与桂离宫",
+      "name_en": "Taut's orientalism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "陶特",
+        "东方主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在陶特看来，研究所的设计模型质量几乎都令人大失所望，他指出大部分模型都是欧美产品的粗劣仿制品；洋子菊地等设计师指出，作为顾问的陶特采用一种「现代东方学者」的视角看待日本工艺，并提出一系列革新现代化日本风格的建议。",
+      "path": "terms/ch36-taut-critique.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-tokyo-electric",
+      "title": "东京电灯与台灯：电气化的日用品入口",
+      "name_en": "Tokyo Electric and domestic lamps",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "家电",
+        "照明"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战前西方公司如通用电气已进入日本市场，其子公司东京电灯为日本生产了大量家居台灯；1927 年通用电气白炽灯泡专利到期后，日本公司才得以进入这一市场，1931 年东京电灯建起自给自足的工厂。",
+      "path": "terms/ch36-tokyo-electric.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-tokyo-kogei-1922",
+      "title": "东京高等工艺学校：设计师的摇篮",
+      "name_en": "Tokyo Higher Polytechnic, 1922",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "设计教育",
+        "东京"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工业艺术研究所的设计师主要来源于东京学校，大部分就读于东京高等艺术与技术大学；该学校成立于 1922 年，由政府出资赞助。",
+      "path": "terms/ch36-tokyo-kogei-1922.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-tokyo-puck",
+      "title": "1905 年《东京小精灵》与北泽乐天",
+      "name_en": "Tokyo Puck and Rakuten Kitazawa",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "漫画",
+        "杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1905 年插画幽默杂志《东京小精灵》开始发行，名字源自美国早期杂志，以政治卡通与连环画为特色，成为众多日本插画家的精神之源；它充分利用日本在彩色印刷领域的优势，成为日本首批发行广泛的出版物，除日文版外还发行英文与中文版。",
+      "path": "terms/ch36-tokyo-puck.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-typewriter-1929",
+      "title": "杉本京太的汉字打字机与横排之争",
+      "name_en": "Sugimoto's Japanese typewriter",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "打字机",
+        "横排"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1929 年杉本京太发明可打 2400 个汉字的打字机，同年日文排字机引入日本；传统上日语是垂直书写与印刷，但到 20 世纪 20 年代，排字机打印西文时需要水平印刷文本。",
+      "path": "terms/ch36-typewriter-1929.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-ukiyo-e-litho",
+      "title": "浮世绘底子上的日本平面设计",
+      "name_en": "ukiyo-e as the base",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "浮世绘",
+        "印刷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "自 20 世纪起欧洲新艺术与设计运动深刻影响日本平面设计，而这些运动早在 19 世纪就已适应了日本视觉文化：江户时代凸版印刷兴盛，18 世纪彩色木刻版画即浮世绘发展成熟；19 世纪晚期各种技术被用于书籍插画、广告与包装印刷。",
+      "path": "terms/ch36-ukiyo-e-litho.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-yajima-type",
+      "title": "1926 年矢岛周一《字体指南》",
+      "name_en": "Yajima's 1926 type guide",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "字体",
+        "出版"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1926 年矢岛周一发表《字体指南》，介绍不同现代文字的明朝体与哥特体设计风格；京都技术大学美术项目负责人武田五一（1872—1938）为该书撰写简介，他早年在欧洲游历，是马金托什与维也纳分离派的追随者。",
+      "path": "terms/ch36-yajima-type.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-yamakiyo",
+      "title": "山明清贵：从法国风到「孩子气」",
+      "name_en": "Yamakiyo Kiyotaka at Shiseido",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "资生堂",
+        "插画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1929 年资生堂聘用山明清贵（1897—1980）后，资生堂广告不再是往日法国时尚插画风格；他先在大阪学西洋画，后就职于普拉登公司成为西式杂志出版者，是第一位为资生堂打造独具特色品牌形象的设计师。",
+      "path": "terms/ch36-yamakiyo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-yanagi-mingei",
+      "title": "柳宗悦与民艺的严格定义",
+      "name_en": "Yanagi Soetsu defines mingei",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "民艺",
+        "柳宗悦"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "柳宗悦（原文作「柳宗悦」）把民间艺术严格定义为默默无闻的手工艺家创造的家庭日用品；他反对西方现代主义，对民间艺术产生兴趣，一方面受威廉·莫里斯与约翰·拉斯金思想影响，另一方面融合佛学思想。",
+      "path": "terms/ch36-yanagi-mingei.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-yanagi-pavilion",
+      "title": "1928 年上野博览会民艺馆",
+      "name_en": "the 1928 mingei pavilion",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "民艺",
+        "展馆"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "柳宗悦的文章 1927 年结集为《工艺品工艺》出版，公众这才对民间艺术熟悉起来；1928 年他在上野「帝国博览会」设计民艺馆，以茶坊、排屋与农庄元素构成，并掺入英国都铎式砖木风格。",
+      "path": "terms/ch36-yanagi-pavilion.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-yanase",
+      "title": "柳瀬正梦：红手掌与《战斗的旗帜》",
+      "name_en": "Yanase Masamu's red hand",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "海报",
+        "社会主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "虽然苏联结构主义持续为柳瀬正梦、冈本唐贵（1903—1986）等设计师提供源泉，但社会主义现代主义对日本设计师影响最明显；柳瀬采取更进取的绘画风格，令人想起德米特里·摩尔、维克托·德尼与波里斯·克斯托依列夫为苏联革命设计的首批海报。",
+      "path": "terms/ch36-yanase.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:ch36-yumeji",
+      "title": "竹久梦二：自学成才的「大众图像」",
+      "name_en": "Yumeji Takehisa",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "日本",
+        "插画",
+        "大众文化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "竹久梦二（1884—1934）是自学成才的艺术家，先后为报纸、杂志、明信片与乐谱设计商业插画（图 36.04《请爱我》），并以设计包装布与花纹纸著称；一些人称他是「现代的喜多川歌麿」与日本的图卢兹-劳特累克。",
+      "path": "terms/ch36-yumeji.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-37-asia-japan.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:charkha-khadi",
       "title": "纱车、土布与「自由的制服」",
       "name_en": "the charkha, khadi and the uniform of freedom",
@@ -42892,6 +46285,933 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ch36-akadama",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-appliance-gap",
+      "target": "terms:singer-sewing-machine",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-asia-express",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-auto-law-1936",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-aviation",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-bauhaus-reception",
+      "target": "terms:bauhaus-manifesto-feininger",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-bijinga-mitsukoshi",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-book-window",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-c51-locomotive",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-dc2-at2",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-early-cars",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-ford-gm-japan",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-fujishima",
+      "target": "terms:art-nouveau",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-hamada",
+      "target": "terms:us-advertising-art-directors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-hangul",
+      "target": "terms:wang-zhen-rotary-typeset",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-hani-kitchen",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-hara-sapporo",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-hara",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-hashiguchi",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-horino",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-iari-1928",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-iari-sendai-journal",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-industrial-rationalization",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-japan-magazine",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-japan-workshop",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-kanamaru",
+      "target": "terms:us-advertising-art-directors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-kao",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-keiji-kobo",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-kimura",
+      "target": "terms:us-advertising-art-directors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-kirin-poster-1903",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-koga",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-kogure-furniture",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-kono",
+      "target": "terms:film-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-korea-colonial",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-korea-consumer",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-korea-magazines",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-korea-march-first",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-korea-press",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-korea-textiles",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-makino-noten",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-manchuria",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-matsumoto-morris",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mavo",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mci-yoshino",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-meiji-export-strategy",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-meiji-taisho-zaibatsu",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mincho-gothic",
+      "target": "terms:caslon-type",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mingei-1937",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mingei-guild",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mitsubishi-aircraft",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mitsukoshi-brand",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mitsukoshi-french-deco",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mitsukoshi-hayashi",
+      "target": "terms:self-service-store",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-moriya-expressionism",
+      "target": "terms:bauhaus-table-lamp",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-morning-star",
+      "target": "terms:art-nouveau",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-mukei-craft-modernism",
+      "target": "terms:art-deco",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-murota",
+      "target": "terms:us-advertising-art-directors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-nakamura-nishikimaru",
+      "target": "terms:art-deco",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-namiki-pilot",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-new-photo",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-nissan-toyota",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-nouveau-reception",
+      "target": "terms:art-nouveau",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-nyk-liners",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-okuyama",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-onchi-arusu",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-onchi",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-paris-1925-pavilion",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-parts-industry",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-pilot-dunhill",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-printing-tech",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-proletarian-art",
+      "target": "terms:soviet-posters-ussr-in-construction",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-rail-nationalization",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-sakakura-1937",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-seikatsu-kaizen",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-sharp-line",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-sharp-radio",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-shichinin",
+      "target": "terms:us-advertising-art-directors",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-shikei-sengen",
+      "target": "terms:lissitzky-soviet-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-shipbuilding",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-shiseido-logo",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-shochiku",
+      "target": "terms:film-posters",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-showa-war-economy",
+      "target": "terms:fap-posters-government-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-small-firms-structure",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-streamlined-loco",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-sugiura",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taiwan-assimilation",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taiwan-education",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taiwan-expo",
+      "target": "terms:bayer-dorland-exhibitions",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taiwan-light-rail",
+      "target": "terms:imperial-railways-india",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taiwan-mingei",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taut-1933",
+      "target": "terms:bauhaus-manifesto-feininger",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-taut-critique",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-tokyo-electric",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-tokyo-kogei-1922",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-tokyo-puck",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-typewriter-1929",
+      "target": "terms:wang-zhen-rotary-typeset",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-ukiyo-e-litho",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-yajima-type",
+      "target": "terms:wang-zhen-rotary-typeset",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-yamakiyo",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-yanagi-mingei",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-yanagi-pavilion",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-yanase",
+      "target": "terms:soviet-posters-ussr-in-construction",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ch36-yumeji",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:charkha-khadi",
       "target": "terms:singer-sewing-machine",
       "relation_type": "related_to",
@@ -51981,6 +56301,19 @@
         "path": "topics/c3-36-asia-china-siam.md"
       },
       {
+        "id": "c3-37-asia-japan",
+        "code": "c3-37-asia-japan",
+        "title": "亚洲：日本的设计（出口工艺、工业合理化、民艺、重工交通、平面设计与殖民设计，1900—1937）",
+        "name_en": "Asia: Design in Japan (Export Craft, Industrial Rationalisation, Mingei, Heavy Industry and Transport, Graphic Design, Colonial Design, 1900-1937)",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-37-asia-japan.md"
+      },
+      {
         "id": "c3-4-classical-and-byzantine",
         "code": "c3-4-classical-and-byzantine",
         "title": "古典与拜占庭：匠人、机械与符号",
@@ -52219,31 +56552,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 1119,
-    "total_links": 1506,
-    "relation_index_total": 5290,
-    "skipped_non_unit_relations": 3784,
+    "total_nodes": 1222,
+    "total_links": 1609,
+    "relation_index_total": 5702,
+    "skipped_non_unit_relations": 4093,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 797,
+      "term": 900,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 1119,
-      "dimension_assigned": 1119,
-      "theme_assigned": 1119,
-      "topic_assigned": 1119
+      "domain_assigned": 1222,
+      "dimension_assigned": 1222,
+      "theme_assigned": 1222,
+      "topic_assigned": 1222
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 72
+      "topics": 73
     }
   }
 }
