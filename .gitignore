@@ -1,0 +1,11 @@
+# 原书扫描件不入公开仓库（版权），仅存本机
+*.pdf
+*.PDF
+
+# 系统与工具
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+*.log
