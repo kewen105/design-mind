@@ -38,7 +38,7 @@ tags: [装饰艺术, 博览会, 法国]
 relations:
   - target: terms/deutscher-werkbund.md
     target_type: term
-    relation_type: contrasts_with
+    relation_type: related_to
     claim_id: c-sad-1925-exposition
     note: "奢侈品国家路线对照批量生产联盟"
     confidence: medium

@@ -38,7 +38,7 @@ tags: [设计政策, 戈雷尔报告, 展览]
 relations:
   - target: terms/deutscher-werkbund.md
     target_type: term
-    relation_type: contrasts_with
+    relation_type: related_to
     claim_id: c-gorrell-report-1933
     note: "政府任命机构对照自愿联盟"
     confidence: medium

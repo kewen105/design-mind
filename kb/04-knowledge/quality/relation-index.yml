@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-07
-# total: 3768
-# sources: {'inferred_by_rule': 1282, 'explicit': 2486}
+# total: 3839
+# sources: {'inferred_by_rule': 1300, 'explicit': 2539}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -13616,6 +13616,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/bata-zlin-corporate-town.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 福特流水线的捷克移植
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bata-zlin-corporate-town
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bata-zlin-corporate-town.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/bauhaus-manifesto-feininger.md
   source_type: term
   target: terms/deutscher-werkbund.md
@@ -14153,6 +14178,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/brahmi-script.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bratislava-applied-arts-school.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 按材料与功能分系的学校制度
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-bratislava-applied-arts-school
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bratislava-applied-arts-school.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -15263,6 +15313,56 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/czech-applied-arts-kotera-arteil.md
+  source_type: term
+  target: terms/vienna-secession.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 科特拉把维也纳分离派倾向带回布拉格
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-czech-applied-arts-kotera-arteil
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-applied-arts-kotera-arteil.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-automobiles-skoda-tatra.md
+  source_type: term
+  target: terms/streamlined-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 空气动力学车身的捷克版本
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-czech-automobiles-skoda-tatra
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-automobiles-skoda-tatra.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/czech-cubism-pud.md
   source_type: term
   target: terms/deutscher-werkbund.md
@@ -15278,6 +15378,56 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/czech-cubism-pud.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-cubism-rondo-cubism.md
+  source_type: term
+  target: terms/czech-cubism-pud.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 同一立体主义工作坊脉络的两种记述
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-czech-cubism-rondo-cubism
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-cubism-rondo-cubism.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-functionalism-furniture-vanek.md
+  source_type: term
+  target: terms/breuer-wassily-chair.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 钢管家具进入捷克功能主义谱系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-czech-functionalism-furniture-vanek
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-functionalism-furniture-vanek.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -16008,6 +16158,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/east-central-europe-nation-states.md
+  source_type: term
+  target: terms/machine-aesthetics.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 民族主义优先于机器美学的国际主义
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-east-central-europe-nation-states
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/east-central-europe-nation-states.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -17040,7 +17215,7 @@
   source_type: term
   target: terms/deutscher-werkbund.md
   target_type: term
-  relation_type: contrasts_with
+  relation_type: related_to
   inverse_relation_type: null
   note: 政府任命机构对照自愿联盟
   evidence: ''
@@ -18250,6 +18425,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hungary-avant-garde-and-industry.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 匈牙利商业海报的德国实物海报来源
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-hungary-avant-garde-and-industry
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hungary-avant-garde-and-industry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -21485,7 +21685,7 @@
   source_type: term
   target: terms/deutscher-werkbund.md
   target_type: term
-  relation_type: contrasts_with
+  relation_type: related_to
   inverse_relation_type: null
   note: 德国有联盟标准，英国缺设计职能
   evidence: ''
@@ -21800,6 +22000,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/plecnik-prague-castle-ljubljana.md
+  source_type: term
+  target: terms/vienna-secession.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 瓦格纳—分离派脉络中的布拉格分支
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-plecnik-prague-castle-ljubljana
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/plecnik-prague-castle-ljubljana.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/poiret-martine-pattern.md
   source_type: term
   target: terms/mucha-poster.md
@@ -21815,6 +22040,81 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/poiret-martine-pattern.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-constructivism-blok-praesens.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 波兰构成主义与「形式绝对客观主义」
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-poland-constructivism-blok-praesens
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-constructivism-blok-praesens.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-national-style-krakow-lad.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 维特凯维奇自比莫里斯红房子的整体艺术住宅
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-poland-national-style-krakow-lad
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-national-style-krakow-lad.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-poster-gronowski.md
+  source_type: term
+  target: terms/cassandre-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 卡桑德尔对格诺夫斯基概念化海报的影响
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-poland-poster-gronowski
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-poster-gronowski.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -22582,6 +22882,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/red-vienna-social-housing.md
+  source_type: term
+  target: terms/frankfurt-kitchen.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 维也纳住宅对法兰克福厨房的取舍
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-red-vienna-social-housing
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/red-vienna-social-housing.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/response-feel.md
   source_type: term
   target: terms/material-tactility.md
@@ -22876,6 +23201,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/romania-baltic-avant-garde-craft.md
+  source_type: term
+  target: terms/thonet-no14.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 胶合板弯曲家具与弯木量产传统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-romania-baltic-avant-garde-craft
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/romania-baltic-avant-garde-craft.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/rosta-windows.md
   source_type: term
   target: terms/bradley-poster.md
@@ -23066,7 +23416,7 @@
   source_type: term
   target: terms/deutscher-werkbund.md
   target_type: term
-  relation_type: contrasts_with
+  relation_type: related_to
   inverse_relation_type: null
   note: 奢侈品国家路线对照批量生产联盟
   evidence: ''
@@ -23755,7 +24105,7 @@
   source_type: term
   target: terms/sachplakat.md
   target_type: term
-  relation_type: contrasts_with
+  relation_type: related_to
   inverse_relation_type: null
   note: 实物海报转为政治蒙太奇
   evidence: ''
@@ -24171,6 +24521,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/sutnar-krasna-jizba.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商店作为品牌与销售的统一载体
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-sutnar-krasna-jizba
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sutnar-krasna-jizba.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/swadeshi.md
   source_type: term
   target: terms/viswakarma-crafts.md
@@ -24400,6 +24775,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/tatlin-monument.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/teige-devetsil-poetism-typofoto.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 构成主义作为生活基础、诗学主义作为生命之冠
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-teige-devetsil-poetism-typofoto
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/teige-devetsil-poetism-typofoto.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -25285,6 +25685,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/vienna-workshop-frank-thonet.md
+  source_type: term
+  target: terms/wiener-werkstatte.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 贝奇时期工坊的装饰路线与终结
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vienna-workshop-frank-thonet
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vienna-workshop-frank-thonet.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/villard-sketchbook.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
@@ -25875,20 +26300,6 @@
   review_status: auto_validated
 - source: terms/write-ball.md
   source_type: term
-  target: terms/braille.md
-  target_type: term
-  relation_type: related_to
-  inverse_relation_type: null
-  note: 为无障碍而设计的读写装置
-  evidence: ''
-  evidence_ref: null
-  claim_id: c-write-ball
-  confidence: medium
-  relation_source: explicit
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/write-ball.md
-  source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
   relation_type: member_of
@@ -25913,6 +26324,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/yuefenpai.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/yugoslavia-zagreb-zenit-tank.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 萨格勒布新艺术海报的慕夏式来源
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-yugoslavia-zagreb-zenit-tank
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/yugoslavia-zagreb-zenit-tank.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -45640,6 +46076,474 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-spanish-civil-war-posters -> terms/spanish-civil-war-posters.md'
   evidence_ref: *id448
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/east-central-europe-nation-states.md
+  source_type: term
+  target: claim/c-east-central-europe-nation-states
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-east-central-europe-nation-states -> terms/east-central-europe-nation-states.md'
+  evidence_ref: &id449
+    doc_id: 2026-world-design-history
+    source_span: 书内 p244
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-east-central-europe-nation-states
+  source_type: claim
+  target: terms/east-central-europe-nation-states.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-east-central-europe-nation-states -> terms/east-central-europe-nation-states.md'
+  evidence_ref: *id449
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-applied-arts-kotera-arteil.md
+  source_type: term
+  target: claim/c-czech-applied-arts-kotera-arteil
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-czech-applied-arts-kotera-arteil -> terms/czech-applied-arts-kotera-arteil.md'
+  evidence_ref: &id450
+    doc_id: 2026-world-design-history
+    source_span: 书内 p245
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-czech-applied-arts-kotera-arteil
+  source_type: claim
+  target: terms/czech-applied-arts-kotera-arteil.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-czech-applied-arts-kotera-arteil -> terms/czech-applied-arts-kotera-arteil.md'
+  evidence_ref: *id450
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-cubism-rondo-cubism.md
+  source_type: term
+  target: claim/c-czech-cubism-rondo-cubism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-czech-cubism-rondo-cubism -> terms/czech-cubism-rondo-cubism.md'
+  evidence_ref: &id451
+    doc_id: 2026-world-design-history
+    source_span: 书内 p246
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-czech-cubism-rondo-cubism
+  source_type: claim
+  target: terms/czech-cubism-rondo-cubism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-czech-cubism-rondo-cubism -> terms/czech-cubism-rondo-cubism.md'
+  evidence_ref: *id451
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/plecnik-prague-castle-ljubljana.md
+  source_type: term
+  target: claim/c-plecnik-prague-castle-ljubljana
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-plecnik-prague-castle-ljubljana -> terms/plecnik-prague-castle-ljubljana.md'
+  evidence_ref: &id452
+    doc_id: 2026-world-design-history
+    source_span: 书内 p247
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-plecnik-prague-castle-ljubljana
+  source_type: claim
+  target: terms/plecnik-prague-castle-ljubljana.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-plecnik-prague-castle-ljubljana -> terms/plecnik-prague-castle-ljubljana.md'
+  evidence_ref: *id452
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/teige-devetsil-poetism-typofoto.md
+  source_type: term
+  target: claim/c-teige-devetsil-poetism-typofoto
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-teige-devetsil-poetism-typofoto -> terms/teige-devetsil-poetism-typofoto.md'
+  evidence_ref: &id453
+    doc_id: 2026-world-design-history
+    source_span: 书内 p248
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-teige-devetsil-poetism-typofoto
+  source_type: claim
+  target: terms/teige-devetsil-poetism-typofoto.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-teige-devetsil-poetism-typofoto -> terms/teige-devetsil-poetism-typofoto.md'
+  evidence_ref: *id453
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-functionalism-furniture-vanek.md
+  source_type: term
+  target: claim/c-czech-functionalism-furniture-vanek
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-czech-functionalism-furniture-vanek -> terms/czech-functionalism-furniture-vanek.md'
+  evidence_ref: &id454
+    doc_id: 2026-world-design-history
+    source_span: 书内 p250
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-czech-functionalism-furniture-vanek
+  source_type: claim
+  target: terms/czech-functionalism-furniture-vanek.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-czech-functionalism-furniture-vanek -> terms/czech-functionalism-furniture-vanek.md'
+  evidence_ref: *id454
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/sutnar-krasna-jizba.md
+  source_type: term
+  target: claim/c-sutnar-krasna-jizba
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-sutnar-krasna-jizba -> terms/sutnar-krasna-jizba.md'
+  evidence_ref: &id455
+    doc_id: 2026-world-design-history
+    source_span: 书内 p251
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-sutnar-krasna-jizba
+  source_type: claim
+  target: terms/sutnar-krasna-jizba.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-sutnar-krasna-jizba -> terms/sutnar-krasna-jizba.md'
+  evidence_ref: *id455
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bata-zlin-corporate-town.md
+  source_type: term
+  target: claim/c-bata-zlin-corporate-town
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bata-zlin-corporate-town -> terms/bata-zlin-corporate-town.md'
+  evidence_ref: &id456
+    doc_id: 2026-world-design-history
+    source_span: 书内 p252
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bata-zlin-corporate-town
+  source_type: claim
+  target: terms/bata-zlin-corporate-town.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bata-zlin-corporate-town -> terms/bata-zlin-corporate-town.md'
+  evidence_ref: *id456
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bratislava-applied-arts-school.md
+  source_type: term
+  target: claim/c-bratislava-applied-arts-school
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-bratislava-applied-arts-school -> terms/bratislava-applied-arts-school.md'
+  evidence_ref: &id457
+    doc_id: 2026-world-design-history
+    source_span: 书内 p253
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-bratislava-applied-arts-school
+  source_type: claim
+  target: terms/bratislava-applied-arts-school.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-bratislava-applied-arts-school -> terms/bratislava-applied-arts-school.md'
+  evidence_ref: *id457
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/czech-automobiles-skoda-tatra.md
+  source_type: term
+  target: claim/c-czech-automobiles-skoda-tatra
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-czech-automobiles-skoda-tatra -> terms/czech-automobiles-skoda-tatra.md'
+  evidence_ref: &id458
+    doc_id: 2026-world-design-history
+    source_span: 书内 p254
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-czech-automobiles-skoda-tatra
+  source_type: claim
+  target: terms/czech-automobiles-skoda-tatra.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-czech-automobiles-skoda-tatra -> terms/czech-automobiles-skoda-tatra.md'
+  evidence_ref: *id458
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-national-style-krakow-lad.md
+  source_type: term
+  target: claim/c-poland-national-style-krakow-lad
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-poland-national-style-krakow-lad -> terms/poland-national-style-krakow-lad.md'
+  evidence_ref: &id459
+    doc_id: 2026-world-design-history
+    source_span: 书内 p266
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-poland-national-style-krakow-lad
+  source_type: claim
+  target: terms/poland-national-style-krakow-lad.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-poland-national-style-krakow-lad -> terms/poland-national-style-krakow-lad.md'
+  evidence_ref: *id459
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-constructivism-blok-praesens.md
+  source_type: term
+  target: claim/c-poland-constructivism-blok-praesens
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-poland-constructivism-blok-praesens -> terms/poland-constructivism-blok-praesens.md'
+  evidence_ref: &id460
+    doc_id: 2026-world-design-history
+    source_span: 书内 p269
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-poland-constructivism-blok-praesens
+  source_type: claim
+  target: terms/poland-constructivism-blok-praesens.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-poland-constructivism-blok-praesens -> terms/poland-constructivism-blok-praesens.md'
+  evidence_ref: *id460
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/poland-poster-gronowski.md
+  source_type: term
+  target: claim/c-poland-poster-gronowski
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-poland-poster-gronowski -> terms/poland-poster-gronowski.md'
+  evidence_ref: &id461
+    doc_id: 2026-world-design-history
+    source_span: 书内 p273
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-poland-poster-gronowski
+  source_type: claim
+  target: terms/poland-poster-gronowski.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-poland-poster-gronowski -> terms/poland-poster-gronowski.md'
+  evidence_ref: *id461
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/red-vienna-social-housing.md
+  source_type: term
+  target: claim/c-red-vienna-social-housing
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-red-vienna-social-housing -> terms/red-vienna-social-housing.md'
+  evidence_ref: &id462
+    doc_id: 2026-world-design-history
+    source_span: 书内 p280
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-red-vienna-social-housing
+  source_type: claim
+  target: terms/red-vienna-social-housing.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-red-vienna-social-housing -> terms/red-vienna-social-housing.md'
+  evidence_ref: *id462
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vienna-workshop-frank-thonet.md
+  source_type: term
+  target: claim/c-vienna-workshop-frank-thonet
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vienna-workshop-frank-thonet -> terms/vienna-workshop-frank-thonet.md'
+  evidence_ref: &id463
+    doc_id: 2026-world-design-history
+    source_span: 书内 p283
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vienna-workshop-frank-thonet
+  source_type: claim
+  target: terms/vienna-workshop-frank-thonet.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vienna-workshop-frank-thonet -> terms/vienna-workshop-frank-thonet.md'
+  evidence_ref: *id463
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hungary-avant-garde-and-industry.md
+  source_type: term
+  target: claim/c-hungary-avant-garde-and-industry
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-hungary-avant-garde-and-industry -> terms/hungary-avant-garde-and-industry.md'
+  evidence_ref: &id464
+    doc_id: 2026-world-design-history
+    source_span: 书内 p290
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-hungary-avant-garde-and-industry
+  source_type: claim
+  target: terms/hungary-avant-garde-and-industry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-hungary-avant-garde-and-industry -> terms/hungary-avant-garde-and-industry.md'
+  evidence_ref: *id464
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/yugoslavia-zagreb-zenit-tank.md
+  source_type: term
+  target: claim/c-yugoslavia-zagreb-zenit-tank
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-yugoslavia-zagreb-zenit-tank -> terms/yugoslavia-zagreb-zenit-tank.md'
+  evidence_ref: &id465
+    doc_id: 2026-world-design-history
+    source_span: 书内 p295
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-yugoslavia-zagreb-zenit-tank
+  source_type: claim
+  target: terms/yugoslavia-zagreb-zenit-tank.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-yugoslavia-zagreb-zenit-tank -> terms/yugoslavia-zagreb-zenit-tank.md'
+  evidence_ref: *id465
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/romania-baltic-avant-garde-craft.md
+  source_type: term
+  target: claim/c-romania-baltic-avant-garde-craft
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-romania-baltic-avant-garde-craft -> terms/romania-baltic-avant-garde-craft.md'
+  evidence_ref: &id466
+    doc_id: 2026-world-design-history
+    source_span: 书内 p302
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-romania-baltic-avant-garde-craft
+  source_type: claim
+  target: terms/romania-baltic-avant-garde-craft.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-romania-baltic-avant-garde-craft -> terms/romania-baltic-avant-garde-craft.md'
+  evidence_ref: *id466
   confidence: high
   relation_source: explicit
   bidirectional_required: false

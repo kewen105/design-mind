@@ -1,4 +1,4 @@
-# total: 448
+# total: 466
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -3593,7 +3593,7 @@
   supported_by:
     - "04-knowledge/units/terms/guild-system.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3608,7 +3608,7 @@
   supported_by:
     - "04-knowledge/units/terms/horse-collar.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3623,7 +3623,7 @@
   supported_by:
     - "04-knowledge/units/terms/mechanical-clock.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3638,7 +3638,7 @@
   supported_by:
     - "04-knowledge/units/terms/cathedral-building-team.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3653,7 +3653,7 @@
   supported_by:
     - "04-knowledge/units/terms/villard-sketchbook.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3668,7 +3668,7 @@
   supported_by:
     - "04-knowledge/units/terms/book-of-kells.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3683,7 +3683,7 @@
   supported_by:
     - "04-knowledge/units/terms/carolingian-minuscule.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3698,7 +3698,7 @@
   supported_by:
     - "04-knowledge/units/terms/heraldry-emblem.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3713,7 +3713,7 @@
   supported_by:
     - "04-knowledge/units/terms/ibn-muqlah-proportioned-script.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3728,7 +3728,7 @@
   supported_by:
     - "04-knowledge/units/terms/al-jazari-water-clock.md"
   attachment: topic
-  topic_ref: "c3-5-medieval-and-islamic-world.md"
+  topic_ref: "topics/c3-5-medieval-and-islamic-world.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3743,7 +3743,7 @@
   supported_by:
     - "04-knowledge/units/terms/terracotta-army-modules.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3758,7 +3758,7 @@
   supported_by:
     - "04-knowledge/units/terms/song-paper-money.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3773,7 +3773,7 @@
   supported_by:
     - "04-knowledge/units/terms/movable-type-bisheng.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3788,7 +3788,7 @@
   supported_by:
     - "04-knowledge/units/terms/wang-zhen-rotary-typeset.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3803,7 +3803,7 @@
   supported_by:
     - "04-knowledge/units/terms/kana-syllabaries.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3818,7 +3818,7 @@
   supported_by:
     - "04-knowledge/units/terms/viswakarma-crafts.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3833,7 +3833,7 @@
   supported_by:
     - "04-knowledge/units/terms/brahmi-script.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3848,7 +3848,7 @@
   supported_by:
     - "04-knowledge/units/terms/igbo-ukwu-bronze.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3863,7 +3863,7 @@
   supported_by:
     - "04-knowledge/units/terms/teotihuacan-molds.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3878,7 +3878,7 @@
   supported_by:
     - "04-knowledge/units/terms/thule-igloo.md"
   attachment: topic
-  topic_ref: "c3-6-asia-africa-americas.md"
+  topic_ref: "topics/c3-6-asia-africa-americas.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3893,7 +3893,7 @@
   supported_by:
     - "04-knowledge/units/terms/disegno.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3908,7 +3908,7 @@
   supported_by:
     - "04-knowledge/units/terms/venetian-arsenal.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3923,7 +3923,7 @@
   supported_by:
     - "04-knowledge/units/terms/colbert-manufacture.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3938,7 +3938,7 @@
   supported_by:
     - "04-knowledge/units/terms/tallboy-chest.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3953,7 +3953,7 @@
   supported_by:
     - "04-knowledge/units/terms/gutenberg-system.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3968,7 +3968,7 @@
   supported_by:
     - "04-knowledge/units/terms/roman-type-jenson.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3983,7 +3983,7 @@
   supported_by:
     - "04-knowledge/units/terms/italic-griffo.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -3998,7 +3998,7 @@
   supported_by:
     - "04-knowledge/units/terms/romain-du-roi.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4013,7 +4013,7 @@
   supported_by:
     - "04-knowledge/units/terms/iznik-tiles.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4028,7 +4028,7 @@
   supported_by:
     - "04-knowledge/units/terms/diwani-tughra.md"
   attachment: topic
-  topic_ref: "c3-7-renaissance-and-ottoman.md"
+  topic_ref: "topics/c3-7-renaissance-and-ottoman.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4043,7 +4043,7 @@
   supported_by:
     - "04-knowledge/units/terms/benin-guilds.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4058,7 +4058,7 @@
   supported_by:
     - "04-knowledge/units/terms/asipim-chair.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4073,7 +4073,7 @@
   supported_by:
     - "04-knowledge/units/terms/quipu.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4088,7 +4088,7 @@
   supported_by:
     - "04-knowledge/units/terms/cromberger-press.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4103,7 +4103,7 @@
   supported_by:
     - "04-knowledge/units/terms/birchbark-canoe.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4118,7 +4118,7 @@
   supported_by:
     - "04-knowledge/units/terms/axe-improvement.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4133,7 +4133,7 @@
   supported_by:
     - "04-knowledge/units/terms/indo-european-furniture.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4148,7 +4148,7 @@
   supported_by:
     - "04-knowledge/units/terms/guanmaoyi-chair.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4163,7 +4163,7 @@
   supported_by:
     - "04-knowledge/units/terms/sen-no-rikyu-tea-room.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4178,7 +4178,7 @@
   supported_by:
     - "04-knowledge/units/terms/hangul.md"
   attachment: topic
-  topic_ref: "c3-8-cross-cultural-encounters.md"
+  topic_ref: "topics/c3-8-cross-cultural-encounters.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4193,7 +4193,7 @@
   supported_by:
     - "04-knowledge/units/terms/coke-smelting.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4208,7 +4208,7 @@
   supported_by:
     - "04-knowledge/units/terms/jenny-spinning.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4223,7 +4223,7 @@
   supported_by:
     - "04-knowledge/units/terms/five-designer-types.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4238,7 +4238,7 @@
   supported_by:
     - "04-knowledge/units/terms/boulton-ormolu.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4253,7 +4253,7 @@
   supported_by:
     - "04-knowledge/units/terms/wedgwood-machine-workers.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4268,7 +4268,7 @@
   supported_by:
     - "04-knowledge/units/terms/caslon-type.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4283,7 +4283,7 @@
   supported_by:
     - "04-knowledge/units/terms/egyptian-type.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4298,7 +4298,7 @@
   supported_by:
     - "04-knowledge/units/terms/playfair-bar-chart.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4313,7 +4313,7 @@
   supported_by:
     - "04-knowledge/units/terms/biedermeier.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4328,7 +4328,7 @@
   supported_by:
     - "04-knowledge/units/terms/american-system.md"
   attachment: topic
-  topic_ref: "c3-9-industrial-revolution.md"
+  topic_ref: "topics/c3-9-industrial-revolution.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4343,7 +4343,7 @@
   supported_by:
     - "04-knowledge/units/terms/design-school-system.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4358,7 +4358,7 @@
   supported_by:
     - "04-knowledge/units/terms/summerly-art-manufactures.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4373,7 +4373,7 @@
   supported_by:
     - "04-knowledge/units/terms/pugin-gothic-revival.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4388,7 +4388,7 @@
   supported_by:
     - "04-knowledge/units/terms/crystal-palace.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4403,7 +4403,7 @@
   supported_by:
     - "04-knowledge/units/terms/semper-science-industry-art.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4418,7 +4418,7 @@
   supported_by:
     - "04-knowledge/units/terms/jones-grammar-of-ornament.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4433,7 +4433,7 @@
   supported_by:
     - "04-knowledge/units/terms/dresser-art-botanist.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4448,7 +4448,7 @@
   supported_by:
     - "04-knowledge/units/terms/rover-safety-bicycle.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4463,7 +4463,7 @@
   supported_by:
     - "04-knowledge/units/terms/illustrated-london-news.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4478,7 +4478,7 @@
   supported_by:
     - "04-knowledge/units/terms/art-director.md"
   attachment: topic
-  topic_ref: "c3-10-exhibition-age-britain.md"
+  topic_ref: "topics/c3-10-exhibition-age-britain.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4493,7 +4493,7 @@
   supported_by:
     - "04-knowledge/units/terms/ruskin-gothic-labour.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4508,7 +4508,7 @@
   supported_by:
     - "04-knowledge/units/terms/red-house.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4523,7 +4523,7 @@
   supported_by:
     - "04-knowledge/units/terms/sussex-chair.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4538,7 +4538,7 @@
   supported_by:
     - "04-knowledge/units/terms/ashbee-guild.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4553,7 +4553,7 @@
   supported_by:
     - "04-knowledge/units/terms/heal-machine.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4568,7 +4568,7 @@
   supported_by:
     - "04-knowledge/units/terms/liberty-cymric.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4583,7 +4583,7 @@
   supported_by:
     - "04-knowledge/units/terms/kelmscott-golden.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4598,7 +4598,7 @@
   supported_by:
     - "04-knowledge/units/terms/beardsley-salome.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4613,7 +4613,7 @@
   supported_by:
     - "04-knowledge/units/terms/central-school-lethaby.md"
   attachment: topic
-  topic_ref: "c3-11-arts-and-crafts.md"
+  topic_ref: "topics/c3-11-arts-and-crafts.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4628,7 +4628,7 @@
   supported_by:
     - "04-knowledge/units/terms/haussmann-paris.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4643,7 +4643,7 @@
   supported_by:
     - "04-knowledge/units/terms/bon-marche.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4658,7 +4658,7 @@
   supported_by:
     - "04-knowledge/units/terms/eiffel-tower.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4673,7 +4673,7 @@
   supported_by:
     - "04-knowledge/units/terms/cheret-poster.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4688,7 +4688,7 @@
   supported_by:
     - "04-knowledge/units/terms/krupp-cannon.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4703,7 +4703,7 @@
   supported_by:
     - "04-knowledge/units/terms/lobmeyr-glass.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4718,7 +4718,7 @@
   supported_by:
     - "04-knowledge/units/terms/write-ball.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4733,7 +4733,7 @@
   supported_by:
     - "04-knowledge/units/terms/ericsson-telephone.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4748,7 +4748,7 @@
   supported_by:
     - "04-knowledge/units/terms/didot-greek-type.md"
   attachment: topic
-  topic_ref: "c3-12-exhibition-age-continental-europe.md"
+  topic_ref: "topics/c3-12-exhibition-age-continental-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4763,7 +4763,7 @@
   supported_by:
     - "04-knowledge/units/terms/art-nouveau-as-modernity.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4778,7 +4778,7 @@
   supported_by:
     - "04-knowledge/units/terms/tassel-house.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4793,7 +4793,7 @@
   supported_by:
     - "04-knowledge/units/terms/van-de-velde-line.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4808,7 +4808,7 @@
   supported_by:
     - "04-knowledge/units/terms/guimard-metro.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4823,7 +4823,7 @@
   supported_by:
     - "04-knowledge/units/terms/mucha-poster.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4838,7 +4838,7 @@
   supported_by:
     - "04-knowledge/units/terms/glasgow-four.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4853,7 +4853,7 @@
   supported_by:
     - "04-knowledge/units/terms/jugendstil-magazine.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4868,7 +4868,7 @@
   supported_by:
     - "04-knowledge/units/terms/werkstatten-munich.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4883,7 +4883,7 @@
   supported_by:
     - "04-knowledge/units/terms/wiener-werkstatte.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4898,7 +4898,7 @@
   supported_by:
     - "04-knowledge/units/terms/tiffany-favrile.md"
   attachment: topic
-  topic_ref: "c3-13-art-nouveau.md"
+  topic_ref: "topics/c3-13-art-nouveau.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4913,7 +4913,7 @@
   supported_by:
     - "04-knowledge/units/terms/vertical-integration.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4928,7 +4928,7 @@
   supported_by:
     - "04-knowledge/units/terms/beecher-stove.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4943,7 +4943,7 @@
   supported_by:
     - "04-knowledge/units/terms/singer-sewing-machine.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4958,7 +4958,7 @@
   supported_by:
     - "04-knowledge/units/terms/sholes-remington-qwerty.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4973,7 +4973,7 @@
   supported_by:
     - "04-knowledge/units/terms/kodak-brownie.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -4988,7 +4988,7 @@
   supported_by:
     - "04-knowledge/units/terms/stickley-craftsman.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5003,7 +5003,7 @@
   supported_by:
     - "04-knowledge/units/terms/wright-machine-arts-crafts.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5018,7 +5018,7 @@
   supported_by:
     - "04-knowledge/units/terms/mergenthaler-linotype.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5033,7 +5033,7 @@
   supported_by:
     - "04-knowledge/units/terms/rogers-centaur.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5048,7 +5048,7 @@
   supported_by:
     - "04-knowledge/units/terms/bradley-poster.md"
   attachment: topic
-  topic_ref: "c3-14-american-industry.md"
+  topic_ref: "topics/c3-14-american-industry.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5063,7 +5063,7 @@
   supported_by:
     - "04-knowledge/units/terms/settler-colony.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5078,7 +5078,7 @@
   supported_by:
     - "04-knowledge/units/terms/cpr-tourism.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5093,7 +5093,7 @@
   supported_by:
     - "04-knowledge/units/terms/massey-harris.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5108,7 +5108,7 @@
   supported_by:
     - "04-knowledge/units/terms/stripper-harvester.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5123,7 +5123,7 @@
   supported_by:
     - "04-knowledge/units/terms/coolgardie-safe.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5138,7 +5138,7 @@
   supported_by:
     - "04-knowledge/units/terms/wolseley-shears.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5153,7 +5153,7 @@
   supported_by:
     - "04-knowledge/units/terms/lucien-henry.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5168,7 +5168,7 @@
   supported_by:
     - "04-knowledge/units/terms/bulletin.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5183,7 +5183,7 @@
   supported_by:
     - "04-knowledge/units/terms/nz-design-schools.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5198,7 +5198,7 @@
   supported_by:
     - "04-knowledge/units/terms/maori-craft.md"
   attachment: topic
-  topic_ref: "c3-15-settler-colonies.md"
+  topic_ref: "topics/c3-15-settler-colonies.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5213,7 +5213,7 @@
   supported_by:
     - "04-knowledge/units/terms/posada-calavera.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5228,7 +5228,7 @@
   supported_by:
     - "04-knowledge/units/terms/semana-ilustrada.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5243,7 +5243,7 @@
   supported_by:
     - "04-knowledge/units/terms/cigar-label.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5258,7 +5258,7 @@
   supported_by:
     - "04-knowledge/units/terms/jinrikisha.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5273,7 +5273,7 @@
   supported_by:
     - "04-knowledge/units/terms/kawaraban.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5288,7 +5288,7 @@
   supported_by:
     - "04-knowledge/units/terms/notomi-kaijiro.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5303,7 +5303,7 @@
   supported_by:
     - "04-knowledge/units/terms/kanban-kamon.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5318,7 +5318,7 @@
   supported_by:
     - "04-knowledge/units/terms/shenbao-dianshizhai.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5333,7 +5333,7 @@
   supported_by:
     - "04-knowledge/units/terms/yuefenpai.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5348,7 +5348,7 @@
   supported_by:
     - "04-knowledge/units/terms/ottoman-carpet.md"
   attachment: topic
-  topic_ref: "c3-16-early-industrialization-elsewhere.md"
+  topic_ref: "topics/c3-16-early-industrialization-elsewhere.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5363,7 +5363,7 @@
   supported_by:
     - "04-knowledge/units/terms/imperial-railways-india.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5378,7 +5378,7 @@
   supported_by:
     - "04-knowledge/units/terms/indian-double-deck-carriage.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5393,7 +5393,7 @@
   supported_by:
     - "04-knowledge/units/terms/colonial-art-schools-india.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5408,7 +5408,7 @@
   supported_by:
     - "04-knowledge/units/terms/birdwood-industrial-arts.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5423,7 +5423,7 @@
   supported_by:
     - "04-knowledge/units/terms/swadeshi.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5438,7 +5438,7 @@
   supported_by:
     - "04-knowledge/units/terms/ravi-varma.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5453,7 +5453,7 @@
   supported_by:
     - "04-knowledge/units/terms/pear-soap-colonial-ad.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5468,7 +5468,7 @@
   supported_by:
     - "04-knowledge/units/terms/hanoi-exposition.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5483,7 +5483,7 @@
   supported_by:
     - "04-knowledge/units/terms/cultivation-system.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5498,7 +5498,7 @@
   supported_by:
     - "04-knowledge/units/terms/bangkok-recorder.md"
   attachment: topic
-  topic_ref: "c3-17-asia-africa-preindustrial.md"
+  topic_ref: "topics/c3-17-asia-africa-preindustrial.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5513,7 +5513,7 @@
   supported_by:
     - "04-knowledge/units/terms/model-t-assembly-line.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5528,7 +5528,7 @@
   supported_by:
     - "04-knowledge/units/terms/scientific-management.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5543,7 +5543,7 @@
   supported_by:
     - "04-knowledge/units/terms/deutscher-werkbund.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5558,7 +5558,7 @@
   supported_by:
     - "04-knowledge/units/terms/aeg-behrens.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5573,7 +5573,7 @@
   supported_by:
     - "04-knowledge/units/terms/sachplakat.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5588,7 +5588,7 @@
   supported_by:
     - "04-knowledge/units/terms/poiret-martine-pattern.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5603,7 +5603,7 @@
   supported_by:
     - "04-knowledge/units/terms/london-underground-identity.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5618,7 +5618,7 @@
   supported_by:
     - "04-knowledge/units/terms/montessori-material.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5633,7 +5633,7 @@
   supported_by:
     - "04-knowledge/units/terms/olivetti-mi.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5648,7 +5648,7 @@
   supported_by:
     - "04-knowledge/units/terms/self-service-store.md"
   attachment: topic
-  topic_ref: "c3-18-modern-design-1900-1917.md"
+  topic_ref: "topics/c3-18-modern-design-1900-1917.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5663,7 +5663,7 @@
   supported_by:
     - "04-knowledge/units/terms/mallarme-un-coup-de-des.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5678,7 +5678,7 @@
   supported_by:
     - "04-knowledge/units/terms/kirchner-bruecke-manifesto.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5693,7 +5693,7 @@
   supported_by:
     - "04-knowledge/units/terms/picasso-collage.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5708,7 +5708,7 @@
   supported_by:
     - "04-knowledge/units/terms/sonia-delaunay-transsiberien.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5723,7 +5723,7 @@
   supported_by:
     - "04-knowledge/units/terms/apollinaire-calligramme.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5738,7 +5738,7 @@
   supported_by:
     - "04-knowledge/units/terms/czech-cubism-pud.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5753,7 +5753,7 @@
   supported_by:
     - "04-knowledge/units/terms/marinetti-free-words.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5768,7 +5768,7 @@
   supported_by:
     - "04-knowledge/units/terms/russian-futurist-book.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5783,7 +5783,7 @@
   supported_by:
     - "04-knowledge/units/terms/lewis-blast.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5798,7 +5798,7 @@
   supported_by:
     - "04-knowledge/units/terms/duchamp-readymade.md"
   attachment: topic
-  topic_ref: "c3-19-avant-garde-art-literature.md"
+  topic_ref: "topics/c3-19-avant-garde-art-literature.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5813,7 +5813,7 @@
   supported_by:
     - "04-knowledge/units/terms/vickers-maxim-gun.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5828,7 +5828,7 @@
   supported_by:
     - "04-knowledge/units/terms/big-bertha-long-max.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5843,7 +5843,7 @@
   supported_by:
     - "04-knowledge/units/terms/mark-i-tank.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5858,7 +5858,7 @@
   supported_by:
     - "04-knowledge/units/terms/u-boat-campaign.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5873,7 +5873,7 @@
   supported_by:
     - "04-knowledge/units/terms/fokker-interrupter-gear.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5888,7 +5888,7 @@
   supported_by:
     - "04-knowledge/units/terms/junkers-j1.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5903,7 +5903,7 @@
   supported_by:
     - "04-knowledge/units/terms/zeppelin-r80.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5918,7 +5918,7 @@
   supported_by:
     - "04-knowledge/units/terms/kitchener-recruitment-poster.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5933,7 +5933,7 @@
   supported_by:
     - "04-knowledge/units/terms/creel-committee-pictorial-publicity.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5948,7 +5948,7 @@
   supported_by:
     - "04-knowledge/units/terms/german-war-posters.md"
   attachment: topic
-  topic_ref: "c3-20-first-world-war.md"
+  topic_ref: "topics/c3-20-first-world-war.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5963,7 +5963,7 @@
   supported_by:
     - "04-knowledge/units/terms/bolshevik-satirical-journals.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5978,7 +5978,7 @@
   supported_by:
     - "04-knowledge/units/terms/hammer-and-sickle-emblem.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -5993,7 +5993,7 @@
   supported_by:
     - "04-knowledge/units/terms/rosta-windows.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6008,7 +6008,7 @@
   supported_by:
     - "04-knowledge/units/terms/agit-train.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6023,7 +6023,7 @@
   supported_by:
     - "04-knowledge/units/terms/lissitzky-about-two-squares.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6038,7 +6038,7 @@
   supported_by:
     - "04-knowledge/units/terms/tatlin-monument.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6053,7 +6053,7 @@
   supported_by:
     - "04-knowledge/units/terms/vkhutemas.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6068,7 +6068,7 @@
   supported_by:
     - "04-knowledge/units/terms/rodchenko-workers-club.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6083,7 +6083,7 @@
   supported_by:
     - "04-knowledge/units/terms/stepanova-production-clothing.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6098,7 +6098,7 @@
   supported_by:
     - "04-knowledge/units/terms/mosselprom-trademark.md"
   attachment: topic
-  topic_ref: "c3-21-soviet-union.md"
+  topic_ref: "topics/c3-21-soviet-union.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6113,7 +6113,7 @@
   supported_by:
     - "04-knowledge/units/terms/lissitzky-veesch-objet.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6128,7 +6128,7 @@
   supported_by:
     - "04-knowledge/units/terms/bauhaus-manifesto-feininger.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6143,7 +6143,7 @@
   supported_by:
     - "04-knowledge/units/terms/bauhaus-table-lamp.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6158,7 +6158,7 @@
   supported_by:
     - "04-knowledge/units/terms/din-standards.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6173,7 +6173,7 @@
   supported_by:
     - "04-knowledge/units/terms/opel-tree-frog.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6188,7 +6188,7 @@
   supported_by:
     - "04-knowledge/units/terms/breuer-wassily-chair.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6203,7 +6203,7 @@
   supported_by:
     - "04-knowledge/units/terms/bayer-universal-alphabet.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6218,7 +6218,7 @@
   supported_by:
     - "04-knowledge/units/terms/frankfurt-kitchen.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6233,7 +6233,7 @@
   supported_by:
     - "04-knowledge/units/terms/tschichold-new-typography.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6248,7 +6248,7 @@
   supported_by:
     - "04-knowledge/units/terms/heartfield-adolf-superman.md"
   attachment: topic
-  topic_ref: "c3-22-weimar-germany.md"
+  topic_ref: "topics/c3-22-weimar-germany.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6263,7 +6263,7 @@
   supported_by:
     - "04-knowledge/units/terms/sad-1925-exposition.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6278,7 +6278,7 @@
   supported_by:
     - "04-knowledge/units/terms/art-deco-style.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6293,7 +6293,7 @@
   supported_by:
     - "04-knowledge/units/terms/ruhlmann-furniture.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6308,7 +6308,7 @@
   supported_by:
     - "04-knowledge/units/terms/le-corbusier-esprit-nouveau.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6323,7 +6323,7 @@
   supported_by:
     - "04-knowledge/units/terms/eileen-gray-steel-furniture.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6338,7 +6338,7 @@
   supported_by:
     - "04-knowledge/units/terms/salon-des-arts-menagers.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6353,7 +6353,7 @@
   supported_by:
     - "04-knowledge/units/terms/peugeot-401-eclipse.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6368,7 +6368,7 @@
   supported_by:
     - "04-knowledge/units/terms/citroen-traction-avant.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6383,7 +6383,7 @@
   supported_by:
     - "04-knowledge/units/terms/cassandre-poster.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6398,7 +6398,7 @@
   supported_by:
     - "04-knowledge/units/terms/peignot-bifur.md"
   attachment: topic
-  topic_ref: "c3-23-france-interwar.md"
+  topic_ref: "topics/c3-23-france-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6413,7 +6413,7 @@
   supported_by:
     - "04-knowledge/units/terms/empire-marketing-board.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6428,7 +6428,7 @@
   supported_by:
     - "04-knowledge/units/terms/pevsner-enquiry-1937.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6443,7 +6443,7 @@
   supported_by:
     - "04-knowledge/units/terms/sia-industrial-design-partnership.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6458,7 +6458,7 @@
   supported_by:
     - "04-knowledge/units/terms/gordon-russell-murphy-radio.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6473,7 +6473,7 @@
   supported_by:
     - "04-knowledge/units/terms/london-passenger-transport-board.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6488,7 +6488,7 @@
   supported_by:
     - "04-knowledge/units/terms/henry-beck-tube-map.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6503,7 +6503,7 @@
   supported_by:
     - "04-knowledge/units/terms/bbc-broadcasting-house.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6518,7 +6518,7 @@
   supported_by:
     - "04-knowledge/units/terms/gorrell-report-1933.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6533,7 +6533,7 @@
   supported_by:
     - "04-knowledge/units/terms/isokon-lawn-road.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6548,7 +6548,7 @@
   supported_by:
     - "04-knowledge/units/terms/morison-gill-sans-times.md"
   attachment: topic
-  topic_ref: "c3-24-britain-interwar.md"
+  topic_ref: "topics/c3-24-britain-interwar.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6563,7 +6563,7 @@
   supported_by:
     - "04-knowledge/units/terms/vank-dutch-design-reform.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6578,7 +6578,7 @@
   supported_by:
     - "04-knowledge/units/terms/amsterdam-school-scheepvaarthuis.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6593,7 +6593,7 @@
   supported_by:
     - "04-knowledge/units/terms/de-stijl-rietveld-red-blue-chair.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6608,7 +6608,7 @@
   supported_by:
     - "04-knowledge/units/terms/dutch-functionalism-gispen.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6623,7 +6623,7 @@
   supported_by:
     - "04-knowledge/units/terms/philips-design-organisation.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6638,7 +6638,7 @@
   supported_by:
     - "04-knowledge/units/terms/ptt-van-royen.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6653,7 +6653,7 @@
   supported_by:
     - "04-knowledge/units/terms/van-de-velde-isad.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6668,7 +6668,7 @@
   supported_by:
     - "04-knowledge/units/terms/seven-arts-belgium.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6683,7 +6683,7 @@
   supported_by:
     - "04-knowledge/units/terms/wohnbedarf-giedion.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6698,7 +6698,7 @@
   supported_by:
     - "04-knowledge/units/terms/swiss-constructivist-graphic.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6713,7 +6713,7 @@
   supported_by:
     - "04-knowledge/units/terms/gatcpac-midva-barcelona.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
@@ -6728,7 +6728,277 @@
   supported_by:
     - "04-knowledge/units/terms/spanish-civil-war-posters.md"
   attachment: topic
-  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  topic_ref: "topics/c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-east-central-europe-nation-states
+  claim_type: interpretive_claim
+  statement_zh: "中东欧新国家把民族认同放在现代性之前，现代主义只存于飞地。"
+  statement_en: "Nation-building outranked modernity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p244"
+  supported_by:
+    - "04-knowledge/units/terms/east-central-europe-nation-states.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-czech-applied-arts-kotera-arteil
+  claim_type: interpretive_claim
+  statement_zh: "捷克先学维也纳拒绝历史主义，再由科特拉把功能性推到装饰之前。"
+  statement_en: "Prague learned anti-historicism, then function."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p245"
+  supported_by:
+    - "04-knowledge/units/terms/czech-applied-arts-kotera-arteil.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-czech-cubism-rondo-cubism
+  claim_type: interpretive_claim
+  statement_zh: "回旋立体主义想把民族色装进现代形式，很快被功能主义取代。"
+  statement_en: "Rondo-Cubism nationalised form and was displaced."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p246"
+  supported_by:
+    - "04-knowledge/units/terms/czech-cubism-rondo-cubism.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-plecnik-prague-castle-ljubljana
+  claim_type: interpretive_claim
+  statement_zh: "普尔克尼克造出既非先锋也非复古的第三种民族风格。"
+  statement_en: "Plecnik built a third national idiom."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p247"
+  supported_by:
+    - "04-knowledge/units/terms/plecnik-prague-castle-ljubljana.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-teige-devetsil-poetism-typofoto
+  claim_type: interpretive_claim
+  statement_zh: "泰格把图片诗、诗学主义与版饰图像串成一条线，让版面成为理论。"
+  statement_en: "Teige made the page itself the manifesto."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p248"
+  supported_by:
+    - "04-knowledge/units/terms/teige-devetsil-poetism-typofoto.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-czech-functionalism-furniture-vanek
+  claim_type: interpretive_claim
+  statement_zh: "捷克功能主义家具靠托内特量产传统与瓦涅克的标准化单元。"
+  statement_en: "Czech furniture matured on Thonet plus Vanek."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p250"
+  supported_by:
+    - "04-knowledge/units/terms/czech-functionalism-furniture-vanek.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sutnar-krasna-jizba
+  claim_type: interpretive_claim
+  statement_zh: "美丽家装把商店变成功能主义的分发装置。"
+  statement_en: "Krasna jizba was a distribution device."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p251"
+  supported_by:
+    - "04-knowledge/units/terms/sutnar-krasna-jizba.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bata-zlin-corporate-town
+  claim_type: interpretive_claim
+  statement_zh: "巴塔把设计当成公司治理，产品到城镇同一套标准。"
+  statement_en: "Bata governed design as corporate management."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p252"
+  supported_by:
+    - "04-knowledge/units/terms/bata-zlin-corporate-town.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bratislava-applied-arts-school
+  claim_type: interpretive_claim
+  statement_zh: "布拉迪斯拉发学院把包豪斯分系逻辑搬到斯洛伐克。"
+  statement_en: "Bratislava transplanted the Bauhaus structure."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p253"
+  supported_by:
+    - "04-knowledge/units/terms/bratislava-applied-arts-school.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-czech-automobiles-skoda-tatra
+  claim_type: interpretive_claim
+  statement_zh: "捷克已做出流线型后置风冷，却因政治被甲壳虫吸收。"
+  statement_en: "Czech streamliner engineering was absorbed by politics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p254"
+  supported_by:
+    - "04-knowledge/units/terms/czech-automobiles-skoda-tatra.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-poland-national-style-krakow-lad
+  claim_type: interpretive_claim
+  statement_zh: "波兰把民族风格做成手工艺外交，未转成工业能力。"
+  statement_en: "Poland turned national style into craft diplomacy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p266"
+  supported_by:
+    - "04-knowledge/units/terms/poland-national-style-krakow-lad.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-poland-constructivism-blok-praesens
+  claim_type: interpretive_claim
+  statement_zh: "波兰构成主义写进宣言，却只在杂志与一次住宅展落地。"
+  statement_en: "Constructivism landed in a magazine and one show."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p269"
+  supported_by:
+    - "04-knowledge/units/terms/poland-constructivism-blok-praesens.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-poland-poster-gronowski
+  claim_type: interpretive_claim
+  statement_zh: "波兰海报现代性来自建筑制图加卡桑德尔式概念化。"
+  statement_en: "Poster modernity came from drawing plus Cassandre."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p273"
+  supported_by:
+    - "04-knowledge/units/terms/poland-poster-gronowski.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-red-vienna-social-housing
+  claim_type: interpretive_claim
+  statement_zh: "红色维也纳把住宅、家具与统计图表当作工人文化基础设施。"
+  statement_en: "Red Vienna built working-class infrastructure."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p280"
+  supported_by:
+    - "04-knowledge/units/terms/red-vienna-social-housing.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vienna-workshop-frank-thonet
+  claim_type: interpretive_claim
+  statement_zh: "维也纳把奢侈品工坊与温柔现代主义并置，始终给工艺留位置。"
+  statement_en: "Vienna kept a place for craft."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p283"
+  supported_by:
+    - "04-knowledge/units/terms/vienna-workshop-frank-thonet.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-hungary-avant-garde-and-industry
+  claim_type: interpretive_claim
+  statement_zh: "匈牙利前卫办学校杂志，工业靠工程师与标志，两条线分立。"
+  statement_en: "Hungary's avant-garde and industry ran apart."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p290"
+  supported_by:
+    - "04-knowledge/units/terms/hungary-avant-garde-and-industry.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-yugoslavia-zagreb-zenit-tank
+  claim_type: interpretive_claim
+  statement_zh: "南斯拉夫现代设计分裂为商业平面与先锋杂志两条线。"
+  statement_en: "Yugoslav design split into two lines."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p295"
+  supported_by:
+    - "04-knowledge/units/terms/yugoslavia-zagreb-zenit-tank.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-romania-baltic-avant-garde-craft
+  claim_type: interpretive_claim
+  statement_zh: "罗马尼亚与波罗的海停留杂志作坊，爱沙尼亚胶合板厂进入量产。"
+  statement_en: "Avant-garde stayed small; plywood reached mass production."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p302"
+  supported_by:
+    - "04-knowledge/units/terms/romania-baltic-avant-garde-craft.md"
+  attachment: topic
+  topic_ref: "c3-26-central-eastern-europe.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

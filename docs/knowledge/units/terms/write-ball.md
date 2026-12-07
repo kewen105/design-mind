@@ -36,13 +36,6 @@ topic_memberships:
 hierarchy_scope_note: "只覆盖本书已读部分，不外推。"
 tags: [打字机, 办公, 无障碍]
 relations:
-  - target: terms/braille.md
-    target_type: term
-    relation_type: related_to
-    claim_id: c-write-ball
-    note: "为无障碍而设计的读写装置"
-    confidence: medium
-    relation_source: explicit
 ---
 
 ## 描述

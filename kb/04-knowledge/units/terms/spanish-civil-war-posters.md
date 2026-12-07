@@ -38,7 +38,7 @@ tags: [西班牙, 海报, 政治宣传]
 relations:
   - target: terms/sachplakat.md
     target_type: term
-    relation_type: contrasts_with
+    relation_type: related_to
     claim_id: c-spanish-civil-war-posters
     note: "实物海报转为政治蒙太奇"
     confidence: medium

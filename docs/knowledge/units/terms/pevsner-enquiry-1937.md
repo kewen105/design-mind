@@ -38,7 +38,7 @@ tags: [设计批评, 佩夫斯纳, 英国工业]
 relations:
   - target: terms/deutscher-werkbund.md
     target_type: term
-    relation_type: contrasts_with
+    relation_type: related_to
     claim_id: c-pevsner-enquiry-1937
     note: "德国有联盟标准，英国缺设计职能"
     confidence: medium

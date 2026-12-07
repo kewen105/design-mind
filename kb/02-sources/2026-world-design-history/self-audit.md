@@ -103,24 +103,6 @@
 | thule-igloo | p111 | None | — | CHECK |
 
 一致 9/10。
-
-## 第5章 亚洲、非洲和美洲 自审（书内 = PDF + 94）
-
-| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
-|---|---|---|---|---|
-| terracotta-army-modules | p096 | 96 | 2 | PASS |
-| song-paper-money | p099 | 99 | 5 | PASS |
-| movable-type-bisheng | p101 | 101 | 7 | PASS |
-| wang-zhen-rotary-typeset | p101 | 101 | 7 | PASS |
-| kana-syllabaries | p104 | 104 | 10 | PASS |
-| viswakarma-crafts | p105 | 105 | 11 | PASS |
-| brahmi-script | p106 | 106 | 12 | PASS |
-| igbo-ukwu-bronze | p107 | 107 | 13 | PASS |
-| teotihuacan-molds | p109 | 109 | 15 | PASS |
-| thule-igloo | p111 | 111 | 17 | PASS |
-
-一致 10/10。
-
 ## 第6章 欧洲文艺复兴与奥斯曼帝国 自审（书内 = PDF + 114）
 
 | 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
@@ -445,3 +427,28 @@
 | spanish-civil-war-posters | p227 | 227 | 57 | PASS |
 
 一致 12/12。
+
+## 第25章 中欧和东欧（1900—1939） 自审（书内 = PDF + 242）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| east-central-europe-nation-states | p244 | 244 | 2 | PASS |
+| czech-applied-arts-kotera-arteil | p245 | 245 | 3 | PASS |
+| czech-cubism-rondo-cubism | p246 | 246 | 4 | PASS |
+| plecnik-prague-castle-ljubljana | p247 | 247 | 5 | PASS |
+| teige-devetsil-poetism-typofoto | p248 | 248 | 6 | PASS |
+| czech-functionalism-furniture-vanek | p250 | 250 | 8 | PASS |
+| sutnar-krasna-jizba | p251 | 251 | 9 | PASS |
+| bata-zlin-corporate-town | p252 | 252 | 10 | PASS |
+| bratislava-applied-arts-school | p253 | 253 | 11 | PASS |
+| czech-automobiles-skoda-tatra | p254 | 254 | 12 | PASS |
+| poland-national-style-krakow-lad | p266 | 266 | 24 | PASS |
+| poland-constructivism-blok-praesens | p269 | 269 | 27 | PASS |
+| poland-poster-gronowski | p273 | 273 | 31 | PASS |
+| red-vienna-social-housing | p280 | 280 | 38 | PASS |
+| vienna-workshop-frank-thonet | p283 | 283 | 41 | PASS |
+| hungary-avant-garde-and-industry | p290 | 290 | 48 | PASS |
+| yugoslavia-zagreb-zenit-tank | p295 | 295 | 53 | PASS |
+| romania-baltic-avant-garde-craft | p302 | 302 | 60 | PASS |
+
+一致 18/18。

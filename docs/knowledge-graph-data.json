@@ -9456,6 +9456,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:bata-zlin-corporate-town",
+      "title": "巴塔鞋业与兹林：把设计纳入公司治理",
+      "name_en": "Bata and the company town of Zlin",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "企业设计",
+        "巴塔"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "苏特纳尔在美丽家装使用的综合设计方法，在更大的企业巴塔鞋业（Bata Shoe Works）那里也得到显著应用。公司始建于 1895 年、由托马斯·巴塔（Tomas Bata）管理，得益于第一次世界大战期间大量军用鞋订单，30 年内从一个小规模本土制造商发展成国际大企业。",
+      "path": "terms/bata-zlin-corporate-town.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:bauhaus-manifesto-feininger",
       "title": "包豪斯宣言：大教堂作为总纲",
       "name_en": "the Bauhaus manifesto and Feininger's woodcut",
@@ -10111,6 +10144,39 @@
       "topic_memberships": [
         {
           "topic": "c3-6-asia-africa-americas.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bratislava-applied-arts-school",
+      "title": "布拉迪斯拉发应用艺术学院：斯洛伐克的包豪斯",
+      "name_en": "the School of Applied Arts in Bratislava",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斯洛伐克",
+        "设计教育",
+        "包豪斯"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "在捷克设计学院中，功能主义在布拉迪斯拉发的应用艺术学院拥有最雄厚的势力。布拉迪斯拉发是斯洛伐克人的中心，也是工业化程度远低于波希米亚或摩拉维亚的区域；画家与艺术史学家约瑟夫·维德拉（Josef Vydra, 1884—1959）创办了这所被一名记者称为「布拉迪斯拉发的包豪斯」的学校。",
+      "path": "terms/bratislava-applied-arts-school.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -11355,6 +11421,72 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:czech-applied-arts-kotera-arteil",
+      "title": "捷克应用艺术：从慕夏到科特拉与艾泰尔",
+      "name_en": "Czech applied arts from Mucha to Kotera and Artel",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "应用艺术",
+        "科特拉"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "19 世纪 90 年代捷克仍属奥匈帝国，新艺术运动影响其建筑与装饰艺术，且很容易受国外影响。艾尔冯斯·慕夏（Alfonse Mucha）以富有感染力的海报与装饰设计在巴黎赢得声誉，同时是热忱的爱国者，作品也在布拉格展出；1897 年一场展览呈现建筑师与设计师的新风格，应用艺术学院师生受慕夏与其他新艺术作品影响，参与 1900 年巴黎世博会奥地利馆的捷克展品。",
+      "path": "terms/czech-applied-arts-kotera-arteil.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:czech-automobiles-skoda-tatra",
+      "title": "斯柯达与塔特拉：流线型与后置风冷",
+      "name_en": "Skoda and Tatra automobiles",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "汽车设计",
+        "流线型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两次世界大战间期，捷克斯洛伐克生产了两种重要汽车：斯柯达（Skoda）与塔特拉（Tatra）。斯柯达公司最初制造武器，1924 年收购成立于 1895 年、制造自行车的劳林与克里门特公司（Laurin & Klement），于是分支出生产摩托车的子公司，不久又成立生产汽车的子公司。",
+      "path": "terms/czech-automobiles-skoda-tatra.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:czech-cubism-pud",
       "title": "布拉格立体主义：把切面做成家具",
       "name_en": "Czech Cubism and the Prague Art Workshops",
@@ -11382,6 +11514,72 @@
       "topic_memberships": [
         {
           "topic": "c3-19-avant-garde-art-literature.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:czech-cubism-rondo-cubism",
+      "title": "捷克立体主义与回旋立体主义：把民族色装进现代形式",
+      "name_en": "Czech Cubism and Rondo-Cubism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "立体主义",
+        "民族风格"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "艾泰尔成员帕维·亚那科（Pavel Janak, 1882—1956）是捷克立体主义（Czech Cubism）的创始人与主要参与者；他与戈恰尔、柯克尔、霍夫曼相信，有动量的物体——不管是陶瓷咖啡具还是建筑物——都能由水平与垂直线条切割形成的多平面构成。亚那科是团体理论家，为结晶理论做了大量描述，也设计家具与建筑，但最出名的仍是陶瓷盒、茶具与花瓶之类小物件。",
+      "path": "terms/czech-cubism-rondo-cubism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:czech-functionalism-furniture-vanek",
+      "title": "捷克功能主义家具：瓦涅克的标准化单元",
+      "name_en": "Czech functionalist furniture and Vanek's UP",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "功能主义",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "功能主义作为建筑与设计的基础，在捷克斯洛伐克很大程度上受国外尤其是法国与德国潮流推动：勒·柯布西耶的建筑、德国白院聚落那样的新型社会住宅、包豪斯等地对家具与家用物品的简单设计方法，都强烈刺激捷克建筑师与设计师。到 1930 年代初，功能主义作为全新运动被呼吁，又被受过良好教育、具国际思想的捷克中产阶级采纳为独特风格。",
+      "path": "terms/czech-functionalism-furniture-vanek.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -12143,6 +12341,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:east-central-europe-nation-states",
+      "title": "中东欧的新国家：民族认同先于现代性",
+      "name_en": "new nation-states of East-Central Europe",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "中欧",
+        "民族国家",
+        "两次大战间期"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "第一次世界大战结束瓦解了奥匈帝国、德意志帝国与俄罗斯帝国：波希米亚、摩拉维亚、斯洛伐克、罗塞尼亚与西里西亚的一部合为捷克斯洛伐克；匈牙利 1920 年恢复君主制、由摄政统治；奥地利成为独立共和国；波兰在分裂一个多世纪后复国；1929 年出现由塞尔维亚、黑山、克罗地亚、波斯尼亚、黑塞哥维那与斯洛文尼亚拼成的南斯拉夫王国；罗马尼亚疆域扩大，保加利亚大部分时间处于专制之下，波罗的海三国因布尔什维克革命短",
+      "path": "terms/east-central-europe-nation-states.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:eco-community",
@@ -14321,6 +14552,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:hungary-avant-garde-and-industry",
+      "title": "匈牙利：卡萨克的前卫与 Orion、Ganz 的工业",
+      "name_en": "Hungary: Kassak's avant-garde and Orion, Ganz",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "匈牙利",
+        "先锋",
+        "工业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "匈牙利在一战结束时君主制被打破，1918 年卡罗伊任总理，短暂共产党共和国后恢复王国，霍尔蒂任摄政并独裁到二战；1920 年特里亚农条约让它失去大量领土、人口与工业，也未参加 1925 年巴黎国际装饰艺术博览会。但在个别公司的强愿景与管理下，某些工业领域仍有积极成就。",
+      "path": "terms/hungary-avant-garde-and-industry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:hybrid-electric-vehicle",
@@ -18004,6 +18268,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:plecnik-prague-castle-ljubljana",
+      "title": "普尔克尼克：布拉格城堡与卢布尔雅那",
+      "name_en": "Plecnik at Prague Castle and Ljubljana",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "斯洛文尼亚",
+        "普尔克尼克",
+        "民族风格"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "另一种可能存在民族风格的作品来自斯洛文尼亚建筑师乔泽·普尔克尼克（Joze Plecnik, 1872—1957）。捷克斯洛伐克独立后不久，新任总统马萨里克任命他为修复布拉格城堡的总建筑师，希望把这一国家遗迹从以往君主的住所转成民主总统的住所。",
+      "path": "terms/plecnik-prague-castle-ljubljana.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:poiret-martine-pattern",
       "title": "波烈与马丁工作室：时尚作为装饰艺术",
       "name_en": "Paul Poiret and Atelier Martine",
@@ -18031,6 +18328,105 @@
       "topic_memberships": [
         {
           "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:poland-constructivism-blok-praesens",
+      "title": "波兰构成主义：从《方块》到《现在》",
+      "name_en": "Polish Constructivism: Blok and Praesens",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "波兰",
+        "构成主义",
+        "先锋"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1923 年在拉脱维亚维尔纽斯举行的新艺术展览上出现一组波兰艺术家的作品，第二年他们在华沙组建协会并推出名叫《方块》（Blok）的杂志，以在波兰推广构成主义。展览的两个联合组织者之一瓦德斯拉夫·歇米斯基（Wladyslaw Strzeminski, 1893—1952）在俄罗斯出生并学习工程与艺术，曾在俄罗斯政府美术部 IZO 任职，还是马列维奇在斯摩棱斯克 UNOVIS 集团的代表。",
+      "path": "terms/poland-constructivism-blok-praesens.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:poland-national-style-krakow-lad",
+      "title": "波兰民族风格：扎科帕内、克拉科夫工作坊与 Ład",
+      "name_en": "Polish national style: Zakopane, Krakow Workshops, Lad",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "波兰",
+        "民族风格",
+        "手工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "波兰在 1918 年重新合并为新波兰共和国，由议会统治至 1926 年毕苏斯基接管政权，他建立独裁直到 1935 年去世，之后到 1939 年德国入侵前是脆弱的民主。分割时期「波兰性」靠艺术作品与包括应用艺术在内的文化活动维持：19 世纪末 20 世纪初克拉科夫属奥匈加利西亚，因当局未规范或压制少数民族文化表达，成为波兰人艺术活动的主要中心。",
+      "path": "terms/poland-national-style-krakow-lad.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:poland-poster-gronowski",
+      "title": "波兰海报：格诺夫斯基与概念化转向",
+      "name_en": "Polish posters and Tadeusz Gronowski",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "波兰",
+        "海报",
+        "广告"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战后波兰图形艺术的中心转移到华沙。波兰第一批现代海报艺术家的工作可与欧洲任何其他地方相比：卡米斯基（1888—1969）与巴特洛米切克（1885—1950）曾在华沙理工学院建筑系教书，两者都具有波兰应用艺术学会提高日常生活物品艺术水平的野心。",
+      "path": "terms/poland-poster-gronowski.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -18643,6 +19039,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:red-vienna-social-housing",
+      "title": "红色维也纳：住宅、家具与纽拉特的图形统计",
+      "name_en": "Red Vienna: housing, furniture and Neurath's ISOTYPE",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奥地利",
+        "社会住宅",
+        "ISOTYPE"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "随着奥匈帝国崩溃，新的独立共和国 1919 年成立，但这是喜忧参半的事件；在普遍社会贫困与混乱中，新政府必须稳定并重建经济。国家立法机关由稳健政党统治，社会主义者却控制维也纳市政府，这座奥地利最大的城市因此被称为「红色维也纳」；社会民主党（SDAP）的公益住房计划在 1919 到 1934 年间建造近 70000 新住所，几乎 59000 人住在里面。",
+      "path": "terms/red-vienna-social-housing.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:response-feel",
       "title": "应答感",
       "name_en": "Response Feel",
@@ -18936,6 +19365,39 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-4-classical-and-byzantine.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:romania-baltic-avant-garde-craft",
+      "title": "罗马尼亚前卫与波罗的海的胶合板工业",
+      "name_en": "Romanian avant-garde and Baltic craft industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "罗马尼亚",
+        "波罗的海",
+        "胶合板"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "前卫罗马尼亚诗人与艺术家的处境类似南斯拉夫：生活在一个保守文化中，试图通过出版新文学与展示新艺术来改变它。这个运动的中心人物是马塞尔·詹科（Marcel Janco），他 1916 年就是最早加入苏黎世新达达运动的人物，在西欧经过几年后 1921 年回到罗马尼亚。",
+      "path": "terms/romania-baltic-avant-garde-craft.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -20447,6 +20909,39 @@
       "hierarchy_scope_note": "与「绿色建筑」「生态设计」构成同一族概念，但书强调它不只是物理目标。"
     },
     {
+      "id": "terms:sutnar-krasna-jizba",
+      "title": "苏特纳尔与美丽家装：把商店做成分发装置",
+      "name_en": "Sutnar and Krasna jizba",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "零售",
+        "平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "应用艺术中的功能主义最突出地体现在「美丽家装」（Krasna jizba）上——一家隶属布拉格出版社合作工坊（Druzstevni prace）、专注于品质设计的零售商店。1929 到 1939 年间，商店的艺术总监是曾就读于布拉格应用艺术学院的平面设计师拉迪斯拉夫·苏特纳尔（Ladislav Sutnar, 1897—1976）。",
+      "path": "terms/sutnar-krasna-jizba.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:swadeshi",
       "title": "斯瓦黛西：买本土货作为工业政策",
       "name_en": "swadeshi",
@@ -20674,6 +21169,39 @@
       "topic_memberships": [
         {
           "topic": "c3-21-soviet-union.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:teige-devetsil-poetism-typofoto",
+      "title": "泰格与德夫采勒：诗学主义与版饰图像",
+      "name_en": "Teige, Devetsil, Poetism and typofoto",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "捷克",
+        "先锋",
+        "版面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "战时捷克最有影响的先锋运动由德夫采勒（Devetsil）协会引领，其创建人之一是艺术家、排版家与理论家卡雷尔·泰格（Karel Teige, 1900—1951）。多年以来德夫采勒没有统一的理论基础，但在泰格促进下成员开始发展美学理论并以宣言形式传播；第一个宣言鼓励艺术家更深入地观察普通物件中的诗性，一部分人用图片诗（obrazove basne）形式，其中一些又发展成对电影的兴趣。",
+      "path": "terms/teige-devetsil-poetism-typofoto.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -21544,6 +22072,39 @@
       "hierarchy_scope_note": "只覆盖 1897 年成立的分离派及其建筑与平面。"
     },
     {
+      "id": "terms:vienna-workshop-frank-thonet",
+      "title": "维也纳工坊、弗兰克与索耐特：给工艺留位置",
+      "name_en": "Wiener Werkstatte, Josef Frank and Thonet",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "奥地利",
+        "维也纳工坊",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "面对中产阶级的设计仍在延续：1925 年巴黎博览会时，奥地利中央政府选择忽略维也纳的中产阶级房地产项目，决定重回维也纳的奢侈品生产并赢得声誉；维也纳工坊创始人约瑟夫·霍夫曼以古典风格设计主馆，展品奢华却不符合法国公众消费观，国内也被批评为巨大失败。",
+      "path": "terms/vienna-workshop-frank-thonet.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:villard-sketchbook",
       "title": "维拉尔·德·奥内库尔的画册",
       "name_en": "Villard de Honnecourt's portfolio",
@@ -22266,6 +22827,39 @@
       "topic_memberships": [
         {
           "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:yugoslavia-zagreb-zenit-tank",
+      "title": "南斯拉夫：萨格勒布的商业平面与《顶点》《坦克》",
+      "name_en": "Yugoslavia: Zagreb graphics, Zenit and Tank",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "南斯拉夫",
+        "先锋",
+        "商业平面"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "第一次世界大战后，巴黎和平会议中胜利的国家在 1919 年把巴尔干地区分割重建为由塞尔维亚人、克罗地亚人与斯洛文尼亚人组成的新王国；十年奋斗后亚历山大一世停止议会、实行皇家专政，把国名改成南斯拉夫王国，承诺团结各种族却未做到，也未改善疲软经济；1934 年他被克罗地亚民族主义者暗杀，斯托嘉迪诺维奇任总理并放松审查，1939 年被摄政王取代。",
+      "path": "terms/yugoslavia-zagreb-zenit-tank.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-26-central-eastern-europe.md",
           "role": "term_anchor"
         }
       ],
@@ -29230,6 +29824,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:bata-zlin-corporate-town",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:bauhaus-manifesto-feininger",
       "target": "terms:deutscher-werkbund",
       "relation_type": "related_to",
@@ -29412,6 +30015,15 @@
     {
       "source": "terms:brahmi-script",
       "target": "terms:phoenician-alphabet",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bratislava-applied-arts-school",
+      "target": "terms:design-school-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29815,8 +30427,44 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:czech-applied-arts-kotera-arteil",
+      "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:czech-automobiles-skoda-tatra",
+      "target": "terms:streamlined-design",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:czech-cubism-pud",
       "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:czech-cubism-rondo-cubism",
+      "target": "terms:czech-cubism-pud",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:czech-functionalism-furniture-vanek",
+      "target": "terms:breuer-wassily-chair",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30042,6 +30690,15 @@
     {
       "source": "terms:dynamic-model",
       "target": "terms:human-machine-function-allocation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:east-central-europe-nation-states",
+      "target": "terms:machine-aesthetics",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30384,7 +31041,7 @@
     {
       "source": "terms:gorrell-report-1933",
       "target": "terms:deutscher-werkbund",
-      "relation_type": "contrasts_with",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -30861,6 +31518,15 @@
     {
       "source": "terms:human-reliability",
       "target": "terms:work-environment",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:hungary-avant-garde-and-industry",
+      "target": "terms:sachplakat",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32004,7 +32670,7 @@
     {
       "source": "terms:pevsner-enquiry-1937",
       "target": "terms:deutscher-werkbund",
-      "relation_type": "contrasts_with",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -32101,8 +32767,44 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:plecnik-prague-castle-ljubljana",
+      "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:poiret-martine-pattern",
       "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:poland-constructivism-blok-praesens",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:poland-national-style-krakow-lad",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:poland-poster-gronowski",
+      "target": "terms:cassandre-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32434,6 +33136,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:red-vienna-social-housing",
+      "target": "terms:frankfurt-kitchen",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:response-feel",
       "target": "terms:material-tactility",
       "relation_type": "related_to",
@@ -32524,6 +33235,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:romania-baltic-avant-garde-craft",
+      "target": "terms:thonet-no14",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:rosta-windows",
       "target": "terms:bradley-poster",
       "relation_type": "related_to",
@@ -32589,7 +33309,7 @@
     {
       "source": "terms:sad-1925-exposition",
       "target": "terms:deutscher-werkbund",
-      "relation_type": "contrasts_with",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -32841,7 +33561,7 @@
     {
       "source": "terms:spanish-civil-war-posters",
       "target": "terms:sachplakat",
-      "relation_type": "contrasts_with",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -33010,6 +33730,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sutnar-krasna-jizba",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:swadeshi",
       "target": "terms:viswakarma-crafts",
       "relation_type": "related_to",
@@ -33093,6 +33822,15 @@
     {
       "source": "terms:tatlin-monument",
       "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:teige-devetsil-poetism-typofoto",
+      "target": "terms:constructivism",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -33415,6 +34153,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:vienna-workshop-frank-thonet",
+      "target": "terms:wiener-werkstatte",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:virtual-human-model",
       "target": "terms:anthropometry",
       "relation_type": "related_to",
@@ -33596,6 +34343,15 @@
     },
     {
       "source": "terms:yuefenpai",
+      "target": "terms:mucha-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:yugoslavia-zagreb-zenit-tank",
       "target": "terms:mucha-poster",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -35832,6 +36588,19 @@
         "path": "topics/c3-25-low-countries-alps-iberia.md"
       },
       {
+        "id": "c3-26-central-eastern-europe",
+        "code": "c3-26-central-eastern-europe",
+        "title": "中欧和东欧：民族国家、协会路线与先锋平面",
+        "name_en": "Central and Eastern Europe: Nation-States, Association Routes and Avant-Garde Graphics",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-26-central-eastern-europe.md"
+      },
+      {
         "id": "c3-3-early-civilizations-craft-and-institutions",
         "code": "c3-3-early-civilizations-craft-and-institutions",
         "title": "早期文明：制度化的造物",
@@ -36083,31 +36852,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 738,
-    "total_links": 1126,
-    "relation_index_total": 3768,
-    "skipped_non_unit_relations": 2642,
+    "total_nodes": 756,
+    "total_links": 1144,
+    "relation_index_total": 3839,
+    "skipped_non_unit_relations": 2695,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 416,
+      "term": 434,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 738,
-      "dimension_assigned": 738,
-      "theme_assigned": 738,
-      "topic_assigned": 738
+      "domain_assigned": 756,
+      "dimension_assigned": 756,
+      "theme_assigned": 756,
+      "topic_assigned": 756
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 61
+      "topics": 62
     }
   }
 }

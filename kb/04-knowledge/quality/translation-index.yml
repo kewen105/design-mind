@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 712
+total: 730
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1087,6 +1087,12 @@ index:
   title: 曼谷的印刷所：无工业的现代性
   name_original: ''
   language_original: ''
+- slug: terms/bata-zlin-corporate-town
+  type: terms
+  name_en: '"Bata and the company town of Zlin"'
+  title: 巴塔鞋业与兹林：把设计纳入公司治理
+  name_original: ''
+  language_original: ''
 - slug: terms/bauhaus-manifesto-feininger
   type: terms
   name_en: '"the Bauhaus manifesto and Feininger''s woodcut"'
@@ -1205,6 +1211,12 @@ index:
   type: terms
   name_en: '"Brahmi script"'
   title: 婆罗米文
+  name_original: ''
+  language_original: ''
+- slug: terms/bratislava-applied-arts-school
+  type: terms
+  name_en: '"the School of Applied Arts in Bratislava"'
+  title: 布拉迪斯拉发应用艺术学院：斯洛伐克的包豪斯
   name_original: ''
   language_original: ''
 - slug: terms/breuer-wassily-chair
@@ -1429,10 +1441,34 @@ index:
   title: 圆柱印章
   name_original: ''
   language_original: ''
+- slug: terms/czech-applied-arts-kotera-arteil
+  type: terms
+  name_en: '"Czech applied arts from Mucha to Kotera and Artel"'
+  title: 捷克应用艺术：从慕夏到科特拉与艾泰尔
+  name_original: ''
+  language_original: ''
+- slug: terms/czech-automobiles-skoda-tatra
+  type: terms
+  name_en: '"Skoda and Tatra automobiles"'
+  title: 斯柯达与塔特拉：流线型与后置风冷
+  name_original: ''
+  language_original: ''
 - slug: terms/czech-cubism-pud
   type: terms
   name_en: '"Czech Cubism and the Prague Art Workshops"'
   title: 布拉格立体主义：把切面做成家具
+  name_original: ''
+  language_original: ''
+- slug: terms/czech-cubism-rondo-cubism
+  type: terms
+  name_en: '"Czech Cubism and Rondo-Cubism"'
+  title: 捷克立体主义与回旋立体主义：把民族色装进现代形式
+  name_original: ''
+  language_original: ''
+- slug: terms/czech-functionalism-furniture-vanek
+  type: terms
+  name_en: '"Czech functionalist furniture and Vanek''s UP"'
+  title: 捷克功能主义家具：瓦涅克的标准化单元
   name_original: ''
   language_original: ''
 - slug: terms/danish-modern
@@ -1571,6 +1607,12 @@ index:
   type: terms
   name_en: '"Dynamic Model"'
   title: 动态模型
+  name_original: ''
+  language_original: ''
+- slug: terms/east-central-europe-nation-states
+  type: terms
+  name_en: '"new nation-states of East-Central Europe"'
+  title: 中东欧的新国家：民族认同先于现代性
   name_original: ''
   language_original: ''
 - slug: terms/eco-community
@@ -1961,6 +2003,12 @@ index:
   type: terms
   name_en: '"Human Reliability"'
   title: 人的可靠性
+  name_original: ''
+  language_original: ''
+- slug: terms/hungary-avant-garde-and-industry
+  type: terms
+  name_en: '"Hungary: Kassak''s avant-garde and Orion, Ganz"'
+  title: 匈牙利：卡萨克的前卫与 Orion、Ganz 的工业
   name_original: ''
   language_original: ''
 - slug: terms/hybrid-electric-vehicle
@@ -2623,10 +2671,34 @@ index:
   title: 普莱费尔的统计图表
   name_original: ''
   language_original: ''
+- slug: terms/plecnik-prague-castle-ljubljana
+  type: terms
+  name_en: '"Plecnik at Prague Castle and Ljubljana"'
+  title: 普尔克尼克：布拉格城堡与卢布尔雅那
+  name_original: ''
+  language_original: ''
 - slug: terms/poiret-martine-pattern
   type: terms
   name_en: '"Paul Poiret and Atelier Martine"'
   title: 波烈与马丁工作室：时尚作为装饰艺术
+  name_original: ''
+  language_original: ''
+- slug: terms/poland-constructivism-blok-praesens
+  type: terms
+  name_en: '"Polish Constructivism: Blok and Praesens"'
+  title: 波兰构成主义：从《方块》到《现在》
+  name_original: ''
+  language_original: ''
+- slug: terms/poland-national-style-krakow-lad
+  type: terms
+  name_en: '"Polish national style: Zakopane, Krakow Workshops, Lad"'
+  title: 波兰民族风格：扎科帕内、克拉科夫工作坊与 Ład
+  name_original: ''
+  language_original: ''
+- slug: terms/poland-poster-gronowski
+  type: terms
+  name_en: '"Polish posters and Tadeusz Gronowski"'
+  title: 波兰海报：格诺夫斯基与概念化转向
   name_original: ''
   language_original: ''
 - slug: terms/pop-design
@@ -2737,6 +2809,12 @@ index:
   title: 红屋
   name_original: ''
   language_original: ''
+- slug: terms/red-vienna-social-housing
+  type: terms
+  name_en: '"Red Vienna: housing, furniture and Neurath''s ISOTYPE"'
+  title: 红色维也纳：住宅、家具与纽拉特的图形统计
+  name_original: ''
+  language_original: ''
 - slug: terms/response-feel
   type: terms
   name_en: '"Response Feel"'
@@ -2789,6 +2867,12 @@ index:
   type: terms
   name_en: '"Roman water mill"'
   title: 罗马直轮水磨
+  name_original: ''
+  language_original: ''
+- slug: terms/romania-baltic-avant-garde-craft
+  type: terms
+  name_en: '"Romanian avant-garde and Baltic craft industry"'
+  title: 罗马尼亚前卫与波罗的海的胶合板工业
   name_original: ''
   language_original: ''
 - slug: terms/rosta-windows
@@ -3061,6 +3145,12 @@ index:
   title: 可持续设计
   name_original: ''
   language_original: ''
+- slug: terms/sutnar-krasna-jizba
+  type: terms
+  name_en: '"Sutnar and Krasna jizba"'
+  title: 苏特纳尔与美丽家装：把商店做成分发装置
+  name_original: ''
+  language_original: ''
 - slug: terms/swadeshi
   type: terms
   name_en: '"swadeshi"'
@@ -3101,6 +3191,12 @@ index:
   type: terms
   name_en: '"the Monument to the Third International"'
   title: 《第三国际纪念塔》：造不出来的纪念碑
+  name_original: ''
+  language_original: ''
+- slug: terms/teige-devetsil-poetism-typofoto
+  type: terms
+  name_en: '"Teige, Devetsil, Poetism and typofoto"'
+  title: 泰格与德夫采勒：诗学主义与版饰图像
   name_original: ''
   language_original: ''
 - slug: terms/teotihuacan-molds
@@ -3259,6 +3355,12 @@ index:
   title: 维也纳分离派
   name_original: ''
   language_original: ''
+- slug: terms/vienna-workshop-frank-thonet
+  type: terms
+  name_en: '"Wiener Werkstatte, Josef Frank and Thonet"'
+  title: 维也纳工坊、弗兰克与索耐特：给工艺留位置
+  name_original: ''
+  language_original: ''
 - slug: terms/villard-sketchbook
   type: terms
   name_en: '"Villard de Honnecourt''s portfolio"'
@@ -3389,6 +3491,12 @@ index:
   type: terms
   name_en: '"the yuefenpai calendar poster"'
   title: 月份牌：从灶君到广告
+  name_original: ''
+  language_original: ''
+- slug: terms/yugoslavia-zagreb-zenit-tank
+  type: terms
+  name_en: '"Yugoslavia: Zagreb graphics, Zenit and Tank"'
+  title: 南斯拉夫：萨格勒布的商业平面与《顶点》《坦克》
   name_original: ''
   language_original: ''
 - slug: terms/zeppelin-r80
