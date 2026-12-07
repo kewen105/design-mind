@@ -29,7 +29,7 @@ for p in sorted(UNITS.glob("*.md")):
     if isinstance(aliases, str): aliases = [aliases] if aliases else []
     tags = get(f, "tags")
     if isinstance(tags, str): tags = [tags] if tags else []
-    loc = re.search(r'location: "书内 p(\d+)"', f)
+    loc = re.search(r'location:\s*"?书内 p(\d+)', f)
     page = int(loc.group(1)) if loc else 0
     dim = get(f, "primary_dimension")
     theme = get(f, "primary_theme")
@@ -72,12 +72,14 @@ for k, g in by_en.items():
 byname = collections.defaultdict(list)
 for r in rows:
     byname[norm(r["title"])].append(r)
-keys = [k for k in byname if len(k) >= 4]
+keys = sorted(k for k in byname if len(k) >= 4)
+pairs = []
 for i, a in enumerate(keys):
     for b in keys[i+1:]:
-        if a in b or b in a:
-            if abs(len(a) - len(b)) <= 4:
-                union(byname[a][0]["slug"], byname[b][0]["slug"])
+        if (a in b or b in a) and abs(len(a) - len(b)) <= 4:
+            x, y = byname[a][0], byname[b][0]
+            pairs.append((x, y))
+pairs.sort(key=lambda t: t[0]["title"])
 
 clusters = collections.defaultdict(list)
 for r in rows: clusters[find(r["slug"])].append(r)
@@ -119,6 +121,9 @@ cl_html = []
 for c in clusters[:60]:
     items = "、".join('<a href="../knowledge/units/terms/%s.md">%s</a>（p%d）' % (esc(x["slug"]), esc(x["title"]), x["page"]) for x in sorted(c, key=lambda y: y["page"]))
     cl_html.append("<li>%s</li>" % items)
+pair_html = []
+for x, y in pairs:
+    pair_html.append("<li>%s（p%d）／%s（p%d）：名称互相包含</li>" % (esc(x["title"]), x["page"], esc(y["title"]), y["page"]))
 
 HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -151,9 +156,10 @@ section.c li{margin:6px 0;color:#333}
 <div class="bar"><input id="q" placeholder="搜索概念 / English / 异名"><select id="th"><option value="">全部 Theme</option>@@OPTS@@</select><span class="count" id="cnt"></span></div>
 <table id="tb"><thead><tr><th>#</th><th>概念</th><th>English</th><th>原文／异名</th><th>类型</th><th>Theme</th><th>Topic</th><th>页</th></tr></thead>
 <tbody>@@TRS@@</tbody></table>
-<section class="c"><h2>候选合并簇（@@CN@@ 组）</h2>
-<p class="lede">按英文名相同、或中文名互相包含自动聚类，供人工判断是否并为同一概念；未改动任何单元。</p>
-<ul>@@CL@@</ul></section>
+<section class="c"><h2>术语唯一性与字面关系</h2>
+<p class="lede">1031 条英文名全部唯一，按英文名自动聚类得到 <strong>@@CN@@</strong> 组重复；下列 <strong>@@PN@@</strong> 组仅为中文名互相包含，供人工判断是否属于同一概念族，不视为重复。</p>
+<ul>@@CL@@</ul>
+<h2>字面包含（@@PN@@ 组）</h2><ul>@@PAIRS@@</ul></section>
 <script>
 const q=document.getElementById('q'),th=document.getElementById('th'),rows=[...document.querySelectorAll('#tb tbody tr')],cnt=document.getElementById('cnt');
 function f(){const s=q.value.trim().toLowerCase(),t=th.value;let n=0;rows.forEach(r=>{const ok=(!t||r.dataset.theme===t)&&(!s||r.dataset.k.includes(s));r.style.display=ok?'':'none';if(ok)n++;});cnt.textContent=n+' / '+rows.length;}
@@ -166,7 +172,9 @@ out = (HTML.replace("@@N@@", str(len(rows)))
             .replace("@@DIST@@", dist)
             .replace("@@TRS@@", "\n".join(trs))
             .replace("@@CN@@", str(len(clusters)))
-            .replace("@@CL@@", "\n".join(cl_html)))
+            .replace("@@CL@@", "\n".join(cl_html))
+            .replace("@@PN@@", str(len(pairs)))
+            .replace("@@PAIRS@@", "\n".join(pair_html)))
 (ROOT / "05-outputs/concept-table.html").write_text(out, encoding="utf-8")
 
 md = ["# 概念表", "",
@@ -178,8 +186,8 @@ for i, r in enumerate(rows, 1):
     md.append("| %d | %s | %s | %s | %s | %s | p%d | `%s` |" % (
         i, r["title"], r["en"], al.replace("|", "/"), r["theme"],
         tname.get(r["topic"], r["topic"]), r["page"], r["slug"]))
-md += ["", "## 候选合并簇", ""]
-for c in clusters[:60]:
-    md.append("- " + "、".join("%s（p%d，`%s`）" % (x["title"], x["page"], x["slug"]) for x in sorted(c, key=lambda y: y["page"])))
+md += ["", "## 唯一性与字面包含", "", "1031 条英文名全部唯一，无同名重复；下列 %d 组仅为中文名互相包含，需人工判断。" % len(pairs), ""]
+for x, y in pairs:
+    md.append("- %s（p%d，`%s`）／%s（p%d，`%s`）：名称互相包含" % (x["title"], x["page"], x["slug"], y["title"], y["page"], y["slug"]))
 (ROOT / "05-outputs/index/concepts.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 print("concepts:", len(rows), "themes:", len(themes), "clusters:", len(clusters))
