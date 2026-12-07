@@ -48,6 +48,13 @@ topic_memberships:
 hierarchy_scope_note: "只取 AEG 与德国工业同盟两条线。"
 tags: [贝伦斯, AEG, 企业识别, 德国工业同盟]
 relations:
+  - target: terms/aeg-behrens.md
+    target_type: term
+    relation_type: introducer_of
+    claim_id: c-behrens-aeg
+    note: "1907 年任 AEG 艺术顾问，统一产品、建筑、商标与广告，被视为最早的企业识别系统"
+    confidence: medium
+    relation_source: explicit
   - target: institutions/deutscher-werkbund.md
     target_type: institution
     relation_type: associated_institution

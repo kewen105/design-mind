@@ -59,6 +59,20 @@ topic_memberships:
 hierarchy_scope_note: "只在第一章的概念论证中使用，不作生平考据。"
 tags: [工业设计, 好设计, 德国]
 relations:
+  - target: terms/planned-obsolescence.md
+    target_type: term
+    relation_type: commentator_on
+    claim_id: c-rams-ten-principles-braun
+    note: "1970 年代指「有计划废止制」是「设计的罪恶」，提倡可持续设计"
+    confidence: medium
+    relation_source: explicit
+  - target: terms/good-design-ten-principles.md
+    target_type: term
+    relation_type: introducer_of
+    claim_id: c-rams-ten-principles
+    note: "在布劳恩与乌尔姆实践中提出「少，就是好」与好设计十原则"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

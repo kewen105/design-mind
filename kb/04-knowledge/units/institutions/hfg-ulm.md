@@ -58,6 +58,14 @@ topic_memberships:
     scope_note: "第十章补「乌尔姆模式」的产业扩散与 1972 奥运的视觉系统。"
 hierarchy_scope_note: "主导航 A.2；其课程与「布朗」产品的产业线索可另归 C.1。"
 tags: [乌尔姆, 设计教育, 德国]
+relations:
+  - target: institutions/braun.md
+    target_type: institution
+    relation_type: influenced
+    claim_id: c-ulm-braun-model
+    note: "1954 年起与布劳恩合作，把系统设计、模数化与人机工程学变成可批量生产的产品线"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

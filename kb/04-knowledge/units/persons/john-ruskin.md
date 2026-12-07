@@ -49,6 +49,13 @@ topic_memberships:
 hierarchy_scope_note: "只在「概念起源」脉络中使用；本书未讨论其著作细节。"
 tags: [现代设计起源, 工艺美术运动, 英国]
 relations:
+  - target: terms/ruskin-gothic-labour.md
+    target_type: term
+    relation_type: introducer_of
+    claim_id: c-ruskin-gothic-labour
+    note: "把风格问题转为劳动问题，提出三条手工艺规则"
+    confidence: medium
+    relation_source: explicit
   - target: persons/william-morris.md
     target_type: person
     relation_type: influenced

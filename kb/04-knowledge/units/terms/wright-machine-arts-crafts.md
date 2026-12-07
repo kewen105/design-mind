@@ -36,6 +36,13 @@ topic_memberships:
 hierarchy_scope_note: "只覆盖本书已读部分，不外推。"
 tags: [赖特, 机器, 现代美学]
 relations:
+  - target: terms/arts-and-crafts-movement.md
+    target_type: term
+    relation_type: commentator_on
+    claim_id: c-wright-machine-arts-crafts
+    note: "赖特把机器改写为新美学的条件，倒转拉斯金—莫里斯路线"
+    confidence: medium
+    relation_source: explicit
   - target: terms/ruskin-gothic-labour.md
     target_type: term
     relation_type: related_to

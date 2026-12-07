@@ -35,6 +35,14 @@ topic_memberships:
     scope_note: "第4章 中世纪欧洲和伊斯兰世界：书内 p083"
 hierarchy_scope_note: "只覆盖本书已读部分，不外推。"
 tags: [大教堂, 哥特式, 项目组织]
+relations:
+  - target: institutions/bauhaus.md
+    target_type: institution
+    relation_type: influenced
+    claim_id: c-cathedral-building-team
+    note: "格罗皮乌斯把大教堂建造团队当作匠人合作典范"
+    confidence: medium
+    relation_source: explicit
 ---
 
 ## 描述

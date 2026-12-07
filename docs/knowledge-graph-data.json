@@ -45187,6 +45187,15 @@
     },
     {
       "source": "persons:alfred-sloan",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:alfred-sloan",
       "target": "institutions:general-motors",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
@@ -45360,6 +45369,24 @@
       "source": "persons:david-kelley",
       "target": "terms:experience-design",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:dieter-rams",
+      "target": "terms:planned-obsolescence",
+      "relation_type": "commentator_on",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:dieter-rams",
+      "target": "terms:good-design-ten-principles",
+      "relation_type": "introducer_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -45952,6 +45979,15 @@
     },
     {
       "source": "persons:john-ruskin",
+      "target": "terms:ruskin-gothic-labour",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:john-ruskin",
       "target": "persons:william-morris",
       "relation_type": "influenced",
       "relation_source": "explicit",
@@ -46341,6 +46377,15 @@
       "source": "persons:paul-rand",
       "target": "terms:corporate-identity",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:peter-behrens",
+      "target": "terms:aeg-behrens",
+      "relation_type": "introducer_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -46799,6 +46844,15 @@
     {
       "source": "persons:victor-papanek",
       "target": "terms:critical-design-theory",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:victor-papanek",
+      "target": "terms:critical-design-theory",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -46953,6 +47007,15 @@
       "source": "institutions:bang-olufsen",
       "target": "institutions:ikea",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bauhaus",
+      "target": "terms:ch36-bauhaus-reception",
+      "relation_type": "influenced",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -47340,6 +47403,15 @@
       "source": "institutions:herman-miller",
       "target": "persons:gilbert-rohde",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:hfg-ulm",
+      "target": "institutions:braun",
+      "relation_type": "influenced",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -50580,6 +50652,15 @@
       "source": "terms:cassandre-poster",
       "target": "terms:sachplakat",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cathedral-building-team",
+      "target": "institutions:bauhaus",
+      "relation_type": "influenced",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -55330,6 +55411,15 @@
     },
     {
       "source": "terms:international-style",
+      "target": "terms:postmodernism",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:international-style",
       "target": "terms:modernism",
       "relation_type": "part_of",
       "relation_source": "explicit",
@@ -57258,6 +57348,15 @@
       "source": "terms:postmodern-design",
       "target": "persons:robert-venturi",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodernism",
+      "target": "terms:modernism",
+      "relation_type": "derived_from",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -59371,6 +59470,15 @@
     },
     {
       "source": "terms:wright-machine-arts-crafts",
+      "target": "terms:arts-and-crafts-movement",
+      "relation_type": "commentator_on",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wright-machine-arts-crafts",
       "target": "terms:ruskin-gothic-labour",
       "relation_type": "related_to",
       "relation_source": "explicit",
@@ -59820,6 +59928,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:planned-obsolescence",
+      "target": "persons:dieter-rams",
+      "relation_type": "commentary_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:memphis-group",
       "target": "persons:ettore-sottsass",
       "relation_type": "created_by",
@@ -59850,6 +59967,15 @@
       "source": "persons:konstantin-grcic",
       "target": "persons:jasper-morrison",
       "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ruskin-gothic-labour",
+      "target": "persons:john-ruskin",
+      "relation_type": "introduced_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -59910,6 +60036,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:aeg-behrens",
+      "target": "persons:peter-behrens",
+      "relation_type": "introduced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:deutscher-werkbund",
       "target": "persons:richard-riemerschmid",
       "relation_type": "contains",
@@ -59946,6 +60081,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:critical-design-theory",
+      "target": "persons:victor-papanek",
+      "relation_type": "introduced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:jonathan-ive",
       "target": "institutions:apple-inc",
       "relation_type": "contains",
@@ -59955,9 +60099,27 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ch36-bauhaus-reception",
+      "target": "institutions:bauhaus",
+      "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:symbol-signs-1974",
       "target": "institutions:bcg",
       "relation_type": "host_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:braun",
+      "target": "institutions:hfg-ulm",
+      "relation_type": "influenced_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -60378,6 +60540,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:bauhaus",
+      "target": "terms:cathedral-building-team",
+      "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:smart-fortwo",
       "target": "terms:city-car",
       "relation_type": "instantiates",
@@ -60450,15 +60621,6 @@
       "evidence_ref": {}
     },
     {
-      "source": "persons:dieter-rams",
-      "target": "terms:good-design-ten-principles",
-      "relation_type": "introducer_of",
-      "relation_source": "inferred_by_rule",
-      "review_status": "auto_validated",
-      "confidence": "high",
-      "evidence_ref": {}
-    },
-    {
       "source": "persons:kenya-hara",
       "target": "terms:guidance-of-consumption-desire",
       "relation_type": "introducer_of",
@@ -60480,6 +60642,15 @@
       "source": "works:toyota-prius",
       "target": "terms:hybrid-electric-vehicle",
       "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:postmodernism",
+      "target": "terms:international-style",
+      "relation_type": "successor_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -60576,18 +60747,18 @@
       "evidence_ref": {}
     },
     {
-      "source": "persons:alfred-sloan",
-      "target": "terms:planned-obsolescence",
-      "relation_type": "introducer_of",
-      "relation_source": "inferred_by_rule",
-      "review_status": "auto_validated",
-      "confidence": "high",
-      "evidence_ref": {}
-    },
-    {
       "source": "terms:international-style",
       "target": "terms:postmodern-design",
       "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:modernism",
+      "target": "terms:postmodernism",
+      "relation_type": "source_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -60741,6 +60912,15 @@
       "source": "works:cuisinart-food-processor",
       "target": "terms:universal-design",
       "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:arts-and-crafts-movement",
+      "target": "terms:wright-machine-arts-crafts",
+      "relation_type": "commentary_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -62064,8 +62244,8 @@
   },
   "stats": {
     "total_nodes": 1353,
-    "total_links": 1740,
-    "relation_index_total": 6226,
+    "total_links": 1760,
+    "relation_index_total": 6246,
     "skipped_non_unit_relations": 4486,
     "by_type": {
       "person": 150,

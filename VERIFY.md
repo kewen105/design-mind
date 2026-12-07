@@ -17,19 +17,19 @@ Get-ChildItem kb/04-knowledge/units -Directory |
 (Select-String kb/04-knowledge/quality/claim-registry.yml -Pattern '^- claim_id:').Count
 #    bash: grep -c '^- claim_id:' kb/04-knowledge/quality/claim-registry.yml
 
-# 4) 知识关系：6226
+# 4) 知识关系：6246
 (Select-String kb/04-knowledge/quality/relation-index.yml -Pattern '^- source:').Count
 #    bash: grep -c '^- source:' kb/04-knowledge/quality/relation-index.yml
 
-# 5) 图谱可视化连线：1740（JSON 里 links 的长度）
+# 5) 图谱可视化连线：1760（JSON 里 links 的长度）
 python -c "import json;d=json.load(open('docs/knowledge-graph-data.json',encoding='utf8'));print(len(d['nodes']),len(d['links']))"
 ```
 
-两个 yml 的表头也自报总量，可与上面数出的条目数对照：`claim-registry.yml` 首行 `# total: 1063`，`relation-index.yml` 第三行 `# total: 6226`。
+两个 yml 的表头也自报总量，可与上面数出的条目数对照：`claim-registry.yml` 首行 `# total: 1063`，`relation-index.yml` 第三行 `# total: 6246`。
 
 ## 数字对不上的地方，先看这里
 
-- **6226 与 1740 不是矛盾**。6226 是关系总量（`member_of`、`supports_claim`、`related_to` 等全部类型），1740 是图谱页实际渲染的连线数，属可视化取舍。报告里同时写了这两个数，正是为了不把渲染子集当总量。
+- **6246 与 1760 不是矛盾**。6246 是关系总量（`member_of`、`supports_claim`、`related_to` 等全部类型），1760 是图谱页实际渲染的连线数，属可视化取舍。报告里同时写了这两个数，正是为了不把渲染子集当总量。
 - **关系来源分两类**：`explicit` 4329 条来自原文显式表述，`inferred_by_rule` 1897 条由规则推断（如层级挂载）。`relation-index.yml` 每条都写了 `evidence` 字段说明依据，可逐条查。
 - **图谱节点 1353 = 知识元总数**，节点即单元，不存在额外实体。
 

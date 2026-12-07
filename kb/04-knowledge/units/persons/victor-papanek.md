@@ -39,6 +39,13 @@ tags: [帕帕纳克, 为真实世界的设计, 设计伦理, 第三世界, 残�
 relations:
   - target: terms/critical-design-theory.md
     target_type: term
+    relation_type: introducer_of
+    claim_id: c-papanek-design-ethics
+    note: "《为真实世界的设计》为批判设计理论奠基，提出三条原则"
+    confidence: medium
+    relation_source: explicit
+  - target: terms/critical-design-theory.md
+    target_type: term
     relation_type: related_to
     claim_id: c-papanek-design-ethics
     note: "理论奠基者"

@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-07
-# total: 6226
-# sources: {'inferred_by_rule': 1897, 'explicit': 4329}
+# total: 6246
+# sources: {'inferred_by_rule': 1905, 'explicit': 4341}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -182,6 +182,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: persons/alfred-sloan.md
+  source_type: person
+  target: terms/planned-obsolescence.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 1927 年提出并以逐年改型企业化；另有伯纳德·伦敦 1932 年提出之说，见 c-planned-obsolescence-four-forms
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-sloan-planned-obsolescence
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: persons/alfred-sloan.md
   source_type: person
@@ -781,6 +795,34 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: persons/dieter-rams.md
+  source_type: person
+  target: terms/planned-obsolescence.md
+  target_type: term
+  relation_type: commentator_on
+  inverse_relation_type: null
+  note: 1970 年代指「有计划废止制」是「设计的罪恶」，提倡可持续设计
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rams-ten-principles-braun
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/dieter-rams.md
+  source_type: person
+  target: terms/good-design-ten-principles.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 在布劳恩与乌尔姆实践中提出「少，就是好」与好设计十原则
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rams-ten-principles
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: persons/dieter-rams.md
   source_type: person
@@ -2673,6 +2715,20 @@
   review_status: auto_validated
 - source: persons/john-ruskin.md
   source_type: person
+  target: terms/ruskin-gothic-labour.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 把风格问题转为劳动问题，提出三条手工艺规则
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ruskin-gothic-labour
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/john-ruskin.md
+  source_type: person
   target: persons/william-morris.md
   target_type: person
   relation_type: influenced
@@ -4199,6 +4255,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: persons/peter-behrens.md
+  source_type: person
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 1907 年任 AEG 艺术顾问，统一产品、建筑、商标与广告，被视为最早的企业识别系统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-behrens-aeg
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: persons/peter-behrens.md
   source_type: person
@@ -5795,6 +5865,20 @@
   source_type: person
   target: terms/critical-design-theory.md
   target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 《为真实世界的设计》为批判设计理论奠基，提出三条原则
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-papanek-design-ethics
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/victor-papanek.md
+  source_type: person
+  target: terms/critical-design-theory.md
+  target_type: term
   relation_type: related_to
   inverse_relation_type: null
   note: 理论奠基者
@@ -6361,6 +6445,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/bauhaus.md
+  source_type: institution
+  target: terms/ch36-bauhaus-reception.md
+  target_type: term
+  relation_type: influenced
+  inverse_relation_type: null
+  note: 经杂志—留学生—私立夜校三条入口进入日本，走的不是建筑
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-bauhaus-reception
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: institutions/bauhaus.md
   source_type: institution
@@ -7491,6 +7589,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/hfg-ulm.md
+  source_type: institution
+  target: institutions/braun.md
+  target_type: institution
+  relation_type: influenced
+  inverse_relation_type: null
+  note: 1954 年起与布劳恩合作，把系统设计、模数化与人机工程学变成可批量生产的产品线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ulm-braun-model
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: institutions/hfg-ulm.md
   source_type: institution
@@ -16601,6 +16713,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cathedral-building-team.md
+  source_type: term
+  target: institutions/bauhaus.md
+  target_type: institution
+  relation_type: influenced
+  inverse_relation_type: null
+  note: 格罗皮乌斯把大教堂建造团队当作匠人合作典范
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cathedral-building-team
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/cathedral-building-team.md
   source_type: term
@@ -29933,6 +30059,20 @@
   review_status: auto_validated
 - source: terms/international-style.md
   source_type: term
+  target: terms/postmodernism.md
+  target_type: term
+  relation_type: predecessor_of
+  inverse_relation_type: null
+  note: 后现代以反国际主义为起点，1980 年代成为主流
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-vs-international
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/international-style.md
+  source_type: term
   target: terms/modernism.md
   target_type: term
   relation_type: part_of
@@ -35294,6 +35434,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/postmodernism.md
+  source_type: term
+  target: terms/modernism.md
+  target_type: term
+  relation_type: derived_from
+  inverse_relation_type: null
+  note: 反叛的是国际主义的形式垄断，不是现代主义的建造方式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-theory-of-meaning
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/postmodernism.md
   source_type: term
@@ -41133,6 +41287,20 @@
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
+  review_status: auto_validated
+- source: terms/wright-machine-arts-crafts.md
+  source_type: term
+  target: terms/arts-and-crafts-movement.md
+  target_type: term
+  relation_type: commentator_on
+  inverse_relation_type: null
+  note: 赖特把机器改写为新美学的条件，倒转拉斯金—莫里斯路线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wright-machine-arts-crafts
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
   review_status: auto_validated
 - source: terms/wright-machine-arts-crafts.md
   source_type: term
@@ -77009,6 +77177,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: terms/planned-obsolescence.md
+  source_type: term
+  target: persons/dieter-rams.md
+  target_type: person
+  relation_type: commentary_by
+  inverse_relation_type: commentator_on
+  note: auto-inverse of commentator_on
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-rams-ten-principles-braun
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: institutions/memphis-group.md
   source_type: institution
   target: persons/ettore-sottsass.md
@@ -77061,6 +77243,20 @@
   evidence: ''
   evidence_ref: null
   claim_id: c10-german-functionalist-dna
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/ruskin-gothic-labour.md
+  source_type: term
+  target: persons/john-ruskin.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: introducer_of
+  note: auto-inverse of introducer_of
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ruskin-gothic-labour
   confidence: medium
   relation_source: inferred_by_rule
   bidirectional_required: true
@@ -77149,6 +77345,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: terms/aeg-behrens.md
+  source_type: term
+  target: persons/peter-behrens.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: introducer_of
+  note: auto-inverse of introducer_of
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-behrens-aeg
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: institutions/deutscher-werkbund.md
   source_type: institution
   target: persons/richard-riemerschmid.md
@@ -77205,6 +77415,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: terms/critical-design-theory.md
+  source_type: term
+  target: persons/victor-papanek.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: introducer_of
+  note: auto-inverse of introducer_of
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-papanek-design-ethics
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: persons/jonathan-ive.md
   source_type: person
   target: institutions/apple-inc.md
@@ -77219,6 +77443,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: terms/ch36-bauhaus-reception.md
+  source_type: term
+  target: institutions/bauhaus.md
+  target_type: institution
+  relation_type: influenced_by
+  inverse_relation_type: influenced
+  note: auto-inverse of influenced
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ch36-bauhaus-reception
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: events/symbol-signs-1974.md
   source_type: event
   target: institutions/bcg.md
@@ -77229,6 +77467,20 @@
   evidence: ''
   evidence_ref: null
   claim_id: c-us-graphic-design-factors
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: institutions/braun.md
+  source_type: institution
+  target: institutions/hfg-ulm.md
+  target_type: institution
+  relation_type: influenced_by
+  inverse_relation_type: influenced
+  note: auto-inverse of influenced
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-ulm-braun-model
   confidence: medium
   relation_source: inferred_by_rule
   bidirectional_required: true
@@ -77877,6 +78129,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: institutions/bauhaus.md
+  source_type: institution
+  target: terms/cathedral-building-team.md
+  target_type: term
+  relation_type: influenced_by
+  inverse_relation_type: influenced
+  note: auto-inverse of influenced
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cathedral-building-team
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: works/smart-fortwo.md
   source_type: work
   target: terms/city-car.md
@@ -77989,20 +78255,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
-- source: persons/dieter-rams.md
-  source_type: person
-  target: terms/good-design-ten-principles.md
-  target_type: term
-  relation_type: introducer_of
-  inverse_relation_type: introduced_by
-  note: auto-inverse of introduced_by
-  evidence: ''
-  evidence_ref: null
-  claim_id: c-rams-ten-principles
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: true
-  review_status: auto_validated
 - source: persons/kenya-hara.md
   source_type: person
   target: terms/guidance-of-consumption-desire.md
@@ -78041,6 +78293,20 @@
   evidence: ''
   evidence_ref: null
   claim_id: c9-hev-cost-bottleneck
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/postmodernism.md
+  source_type: term
+  target: terms/international-style.md
+  target_type: term
+  relation_type: successor_of
+  inverse_relation_type: predecessor_of
+  note: auto-inverse of predecessor_of
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-vs-international
   confidence: medium
   relation_source: inferred_by_rule
   bidirectional_required: true
@@ -78185,20 +78451,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
-- source: persons/alfred-sloan.md
-  source_type: person
-  target: terms/planned-obsolescence.md
-  target_type: term
-  relation_type: introducer_of
-  inverse_relation_type: introduced_by
-  note: auto-inverse of introduced_by
-  evidence: ''
-  evidence_ref: null
-  claim_id: c-sloan-planned-obsolescence
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: true
-  review_status: auto_validated
 - source: terms/international-style.md
   source_type: term
   target: terms/postmodern-design.md
@@ -78209,6 +78461,20 @@
   evidence: ''
   evidence_ref: null
   claim_id: c-postmodern-vs-international
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/modernism.md
+  source_type: term
+  target: terms/postmodernism.md
+  target_type: term
+  relation_type: source_of
+  inverse_relation_type: derived_from
+  note: auto-inverse of derived_from
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-postmodern-theory-of-meaning
   confidence: medium
   relation_source: inferred_by_rule
   bidirectional_required: true
@@ -78447,6 +78713,20 @@
   evidence: ''
   evidence_ref: null
   claim_id: c10-universal-design-definition
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/arts-and-crafts-movement.md
+  source_type: term
+  target: terms/wright-machine-arts-crafts.md
+  target_type: term
+  relation_type: commentary_by
+  inverse_relation_type: commentator_on
+  note: auto-inverse of commentator_on
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-wright-machine-arts-crafts
   confidence: medium
   relation_source: inferred_by_rule
   bidirectional_required: true

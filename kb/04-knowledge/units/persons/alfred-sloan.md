@@ -48,6 +48,13 @@ topic_memberships:
 hierarchy_scope_note: "既是第一章概念论证的案例，也是第六章美国汽车设计制度的组织者；不作生平考据。"
 tags: [汽车, 通用汽车, 消费主义]
 relations:
+  - target: terms/planned-obsolescence.md
+    target_type: term
+    relation_type: introducer_of
+    claim_id: c-sloan-planned-obsolescence
+    note: "1927 年提出并以逐年改型企业化；另有伯纳德·伦敦 1932 年提出之说，见 c-planned-obsolescence-four-forms"
+    confidence: medium
+    relation_source: explicit
   - target: institutions/general-motors.md
     target_type: institution
     relation_type: associated_institution

@@ -47,6 +47,13 @@ topic_memberships:
 hierarchy_scope_note: "本书判断属作者立场，非史学定论，需在冲突裁决中单列。"
 tags: [后现代主义, 流派谱系, 争议]
 relations:
+  - target: terms/modernism.md
+    target_type: term
+    relation_type: derived_from
+    claim_id: c-postmodern-theory-of-meaning
+    note: "反叛的是国际主义的形式垄断，不是现代主义的建造方式"
+    confidence: medium
+    relation_source: explicit
   - target: terms/postmodern-design.md
     target_type: term
     relation_type: contains

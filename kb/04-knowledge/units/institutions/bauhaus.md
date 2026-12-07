@@ -47,6 +47,14 @@ topic_memberships:
     scope_note: "本章补齐三阶段、课程与关闭经过。"
 hierarchy_scope_note: "主导航 A.2；其在日本、美国的传播线索归入 C.1。"
 tags: [包豪斯, 现代主义, 设计教育]
+relations:
+  - target: terms/ch36-bauhaus-reception.md
+    target_type: term
+    relation_type: influenced
+    claim_id: c-ch36-bauhaus-reception
+    note: "经杂志—留学生—私立夜校三条入口进入日本，走的不是建筑"
+    confidence: medium
+    relation_source: explicit
 ---
 ## 描述
 

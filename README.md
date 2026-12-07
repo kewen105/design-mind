@@ -24,9 +24,9 @@ https://kewen105.github.io/design-mind/knowledge/units/terms/ch37-standardisatio
 |---|---|
 | 知识元 | **1353**（术语 1031 / 人物 150 / 作品 75 / 机构 55 / 事件 24 / 出版物 16 / 程序 2） |
 | 带出处断言（claim） | **1063** |
-| 知识关系（relation） | **6226**（显式 4329 / 规则推断 1897） |
+| 知识关系（relation） | **6246**（显式 4329 / 规则推断 1897） |
 | 主题层级 | Theme 12、Topic 74 |
-| 图谱可视化连线 | 1740（渲染子集，全量见 `kb/04-knowledge/quality/relation-index.yml`） |
+| 图谱可视化连线 | 1760（渲染子集，全量见 `kb/04-knowledge/quality/relation-index.yml`） |
 | 译文对照条目 | 1327 |
 
 以上数字不是估计值：README 里的每个数都能用文件数或表头 `total` 复算，方法见 [VERIFY.md](VERIFY.md)。
@@ -47,9 +47,9 @@ kb/                知识蒸馏工作流与落盘数据
 
 ## 核验
 
-想核这 1353、1063、6226 三个数，看 [VERIFY.md](VERIFY.md)：里面给了具体文件路径与命令，一分钟能跑完。
+想核这 1353、1063、6246 三个数，看 [VERIFY.md](VERIFY.md)：里面给了具体文件路径与命令，一分钟能跑完。
 
-- 关系全量：`kb/04-knowledge/quality/relation-index.yml`（表头 `# total: 6226`）
+- 关系全量：`kb/04-knowledge/quality/relation-index.yml`（表头 `# total: 6246`）
 - 断言全量：`kb/04-knowledge/quality/claim-registry.yml`（表头 `# total: 1063`）
 - 逐条核验记录：`kb/02-sources/2026-world-design-history/self-audit.md`（第 37 章 131 条，末行「一致 131/131」）
 
@@ -73,7 +73,7 @@ kb/                知识蒸馏工作流与落盘数据
 ## 边界
 
 - 全部为二手著作，无档案、手稿、专利或厂商样本；单源条目在 `confidence` 与 `limits` 字段中如实标注，未做外部交叉核对。
-- 图谱页只渲染 1740 条连线，是可视化取舍，不代表关系总量；总量以 `relation-index.yml` 为准。
+- 图谱页只渲染 1760 条连线，是可视化取舍，不代表关系总量；总量以 `relation-index.yml` 为准。
 - 图像与纯视觉文化资料不著录，泛设计现象不收；边界依据写在报告「文献来源与数量」一节。
 
 ## 引用

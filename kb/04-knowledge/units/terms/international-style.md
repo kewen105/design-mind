@@ -47,6 +47,13 @@ topic_memberships:
 hierarchy_scope_note: "与「现代主义」是谱系关系：形式同源，社会目的被形式目的取代。"
 tags: [国际主义风格, 密斯, 玻璃幕墙, 形式主义]
 relations:
+  - target: terms/postmodernism.md
+    target_type: term
+    relation_type: predecessor_of
+    claim_id: c-postmodern-vs-international
+    note: "后现代以反国际主义为起点，1980 年代成为主流"
+    confidence: medium
+    relation_source: explicit
   - target: terms/modernism.md
     target_type: term
     relation_type: part_of
