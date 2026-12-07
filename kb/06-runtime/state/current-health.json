@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T18:48:17",
+  "timestamp": "2026-12-07T22:10:27",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -348,14 +348,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 6226,
-    "explicit_relation_count": 4329,
-    "inferred_relation_count": 1897,
+    "relation_index_total": 6246,
+    "explicit_relation_count": 4341,
+    "inferred_relation_count": 1905,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 504,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "31/67"
+    "relation_type_coverage": "33/67"
   },
   "output_file_back": {
     "total_outputs": 4,
