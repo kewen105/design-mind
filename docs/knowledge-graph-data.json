@@ -8752,6 +8752,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:amsterdam-school-scheepvaarthuis",
+      "title": "阿姆斯特丹学派：把工艺美术盖成工人住宅",
+      "name_en": "the Amsterdam School",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "荷兰",
+        "表现主义",
+        "住宅"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工艺美术传统对阿姆斯特丹学派的建筑师与设计师影响强大，他们反对贝尔拉格在 20 世纪初提出的理性主义，更多使用表现主义与更主观的装饰风格。主要建筑师是米歇尔·德·克勒克（1884—1923）与皮特·克雷莫（1881—1961）；格拉塔 1916 年把这一学派的哲学概括为两条与工艺美术运动紧密相关的原则：相信建筑与雕塑可与铁制品、彩色玻璃结合；反对大批量生产。",
+      "path": "terms/amsterdam-school-scheepvaarthuis.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:analysis-method",
       "title": "分析法",
       "name_en": "Analysis Method",
@@ -9015,6 +9048,38 @@
       "topic_memberships": [
         {
           "topic": "topics/c3-3-early-civilizations-craft-and-institutions.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:art-deco-style",
+      "title": "装饰艺术风格：一个 60 年代才被命名的词",
+      "name_en": "the Art Deco style",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "装饰艺术风格",
+        "风格界定"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1925 年博览会后来与「装饰艺术风格」联系在一起，但这个名称直到 1960 年代才出现。这种风格难以界定：一面来自历史主义与新艺术的华丽装饰，一面受风格派与构成主义的极简与几何化影响，1920 年代在法国被广泛应用，别国也有回响。",
+      "path": "terms/art-deco-style.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -9484,6 +9549,39 @@
       "topic_memberships": [
         {
           "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:bbc-broadcasting-house",
+      "title": "广播大厦：把标准化构件做成企业形象",
+      "name_en": "BBC Broadcasting House",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "室内设计",
+        "BBC",
+        "钢管家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "PEL 早期最重要的订单来自 BBC 新总部广播大厦，由乔治·瓦尔·迈尔（1883—1959）设计，1932 年完工。BBC 雇用这位已从澳大利亚移民英国的年轻建筑师作「装饰顾问」，负责包括广播工作室装备在内的全部室内设计；他找来希玛耶夫与建筑师威尔斯·科茨（1895—1958）协助，三人 1930 年成立「二十世纪团体」。",
+      "path": "terms/bbc-broadcasting-house.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -10185,6 +10283,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:cassandre-poster",
+      "title": "卡桑德拉：用片段构造海报语言",
+      "name_en": "Cassandre's posters",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "海报",
+        "卡桑德拉",
+        "立体主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "卡皮耶罗以单人动作表现产品或事件、省略背景，影响了后一代法国海报设计师。卡桑德拉、卡吕、柯林、卢波则明显偏离：立体主义影响更深，以物品碎片构成、用线条表达原本被描绘为体量的事物；勒·柯布西耶与奥泽方的纯粹主义构成也是重要来源。",
+      "path": "terms/cassandre-poster.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:cathedral-building-team",
       "title": "大教堂建造团队",
       "name_en": "cathedral building team",
@@ -10311,6 +10442,39 @@
       "topic_memberships": [
         {
           "topic": "c3-16-early-industrialization-elsewhere.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:citroen-traction-avant",
+      "title": "雪铁龙 7 型：全钢车身与一体化",
+      "name_en": "the Citroën Traction Avant",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "汽车",
+        "全钢车身",
+        "量产"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "三大厂中雪铁龙最接近福特的大批量模式：安德烈·雪铁龙 1912 年参观福特工厂，1919 年推出 A 型车（名字模仿福特 A 型），可能是欧洲第一辆流水线制造的汽车；1925 年成为欧洲第一家推出全钢车身的公司，取代木架上钉金属板的做法。",
+      "path": "terms/citroen-traction-avant.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -11258,6 +11422,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:de-stijl-rietveld-red-blue-chair",
+      "title": "风格派与里特维德：把椅子拆成板与杆",
+      "name_en": "De Stijl and Rietveld's Red and Blue Chair",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "风格派",
+        "家具",
+        "里特维德"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "风格派由特奥·凡·杜斯伯格 1917 年创立，1918 年宣言的签署者相信一种全球通用的形式语言可以克服战争破坏，预示新的精神意识。签者除凡·杜斯伯格，还有蒙德里安、哈查尔、范特霍夫与扬·维尔斯；《风格》创刊号登载蒙德里安关于「新造型主义」的长篇理论。蒙德里安受哲学家舍恩马克尔斯影响——水平线、垂直线与三原色具有精神意义。",
+      "path": "terms/de-stijl-rietveld-red-blue-chair.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:de-stijl",
       "title": "风格派",
       "name_en": "De Stijl",
@@ -11881,6 +12078,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:dutch-functionalism-gispen",
+      "title": "荷兰功能主义：Giso 灯与钢管家具",
+      "name_en": "Dutch functionalism and Gispen",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "荷兰",
+        "功能主义",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "荷兰功能主义反对阿姆斯特丹学派的个人表现与反机械化，同时以比风格派理论家更灵活的方式阐述大规模生产的潜力。这些想法促成 1920 年建筑俱乐部「基建」（De Opbouw）成立，成员包括奥德、凡·德·弗卢赫特、吉斯本与马特·斯坦。吉斯本 1916 年创立由铁匠制作定制金属品的工坊，1919 年转向铜铸灯批量生产。",
+      "path": "terms/dutch-functionalism-gispen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:dynamic-model",
       "title": "动态模型",
       "name_en": "Dynamic Model",
@@ -12047,6 +12277,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:eileen-gray-steel-furniture",
+      "title": "艾琳·格雷：从漆艺到钢管",
+      "name_en": "Eileen Gray's steel furniture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家具",
+        "钢管",
+        "艾琳·格雷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "格雷先随菅原精造学漆艺，为杜塞设计漆艺屏风，又为塔尔博特夫人做整间公寓（约四年）：门厅覆漆艺面板，沙龙里有一张漆艺与镶嵌龟壳的独木舟沙发，人称「床船」，人可斜倚其中。1926 年前后她停止漆艺家具，转向钢管与玻璃原型。",
+      "path": "terms/eileen-gray-steel-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:electric-vehicle",
       "title": "电动车",
       "name_en": "Electric Vehicle",
@@ -12080,6 +12343,39 @@
         }
       ],
       "hierarchy_scope_note": "书中判断：技术会改变 21 世纪汽车设计方向，但成本与氢储运仍未解。"
+    },
+    {
+      "id": "terms:empire-marketing-board",
+      "title": "帝国营销管理局：把殖民地做成海报",
+      "name_en": "the Empire Marketing Board",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "帝国宣传",
+        "海报",
+        "殖民地"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "帝国营销管理局的持续年份是 1926 年至 1933 年，参加提升食品、原材料与商品消费的活动，而这些商品都来自殖民地。它动用报纸广告、商业橱窗展示材料、收音机广播、展览、电影、论坛，以及大量专为户外展示牌设计的海报；局长史蒂芬·塔伦茨（1884—1958）被看作英国公共关系创始人，除监管广告活动（最后统计多于 600 幅海报）外，还成立影视部，由约翰·格里尔逊负责。",
+      "path": "terms/empire-marketing-board.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:empire-style",
@@ -12618,6 +12914,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:gatcpac-midva-barcelona",
+      "title": "GATCPAC 与 MIDVA：西班牙的现代主义管道",
+      "name_en": "GATCPAC, MIDVA and Spanish modernism",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "西班牙",
+        "现代主义",
+        "家具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "西班牙自 18 世纪起国力下降，作为殖民强国更多依赖进口销售原材料而非国内工业，到一战结束仍是农业国；加泰罗尼亚是唯一强大工业区。1923—1930 年普里莫·德·里维拉独裁，1931 年第二共和国成立。1929 年巴塞罗那国际展与塞维利亚伊比利亚美洲展同年举办，前者的国家宫由普格·卡特费茨设计，整体基于「新百年主义」——奥尔斯主张回归古典秩序，拒绝现代建筑的简约形式。",
+      "path": "terms/gatcpac-midva-barcelona.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:genius-loci",
       "title": "场所精神",
       "name_en": "Genius Loci",
@@ -12790,6 +13119,72 @@
         }
       ],
       "hierarchy_scope_note": "第一章的概念界定；不作设计学一般理论的定论。"
+    },
+    {
+      "id": "terms:gordon-russell-murphy-radio",
+      "title": "戈登·拉塞尔：从科兹沃尔德到墨菲收音机",
+      "name_en": "Gordon Russell and the Murphy radio cabinet",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家具",
+        "收音机",
+        "DIA"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "工业设计协会（DIA）通过经常性展览与出版物提升设计水平，出版物中有几本短命杂志却影响很大。最成功的成员是戈登·拉塞尔（1892—1980）：1923 年左右开始设计家具，1929 年成立戈登·拉塞尔有限责任公司。他最初灵感来自乡村工艺美术，崇拜科兹沃尔德与恩斯特·吉姆森（1864—1919），但渐渐简化产品形式以适应机器产品的有限设计形式。",
+      "path": "terms/gordon-russell-murphy-radio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:gorrell-report-1933",
+      "title": "戈雷尔报告：把优秀设计变成政府议程",
+      "name_en": "the Gorrell Report and the Council for Art and Industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计政策",
+        "戈雷尔报告",
+        "展览"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1933 年 BBC 开办「设计与现代生活」系列收音机谈话，主题从家具、时尚到厨房设计、建筑与城市规划。工业设计协会主张提升设计品质而非某种特别形式，因而在节目中占绝对传播优势；主席皮克在总结中反复提「功能适用性」，这一主题随后成为英国政府推广优秀设计的基础。",
+      "path": "terms/gorrell-report-1933.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:graphic-design",
@@ -13488,6 +13883,39 @@
       "topic_memberships": [
         {
           "topic": "c3-22-weimar-germany.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:henry-beck-tube-map",
+      "title": "贝克示意图：用几何替代地理",
+      "name_en": "Henry Beck's tube map",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "信息设计",
+        "示意图",
+        "伦敦地铁"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "地铁管理系统最富成就的标志性事件，是亨利·贝克（1903—1974）设计的全新理念地铁示意图。直到 1930 年代早期，旧图仍是一条条弯曲纷乱的曲线，站名看不清。1931 年贝克开始设计新版本，当时他只是受雇于地铁系统的工程测绘人员。",
+      "path": "terms/henry-beck-tube-map.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -14366,6 +14794,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:isokon-lawn-road",
+      "title": "Isokon 与朗街公寓：标准化房间的原型",
+      "name_en": "Isokon and the Lawn Road Flats",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "住宅",
+        "标准化",
+        "Isokon"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "科茨对现代建筑与室内设计的主要支持来自杰克·普里查德（1899—1992）。他在 Venesta 胶合板厂任市场经理时就开始提升现代设计水平，还办过勒·柯布西耶、让纳雷与贝里安参与的展览。1933 年普里查德与科茨成立建筑公司，很快改名 Isokon 股份有限公司，目标是设计标准化房间的原型。",
+      "path": "terms/isokon-lawn-road.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:italian-neo-rationalism",
       "title": "意大利新理性主义",
       "name_en": "Italian Neo-Rationalism",
@@ -15126,6 +15587,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:le-corbusier-esprit-nouveau",
+      "title": "新精神馆：把住宅当机器",
+      "name_en": "the Pavillon de l'Esprit Nouveau",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "勒·柯布西耶",
+        "纯粹主义",
+        "住宅机器"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920 年勒·柯布西耶、奥泽方与诗人德尔梅创办《新精神》，赞颂立方体、圆锥、球体、圆柱与棱锥等纯粹形式之美，认为飞机与汽车代表时代风格。第四期发表《纯粹主义》，主张一种「代表感觉与思想普遍属性」的艺术。",
+      "path": "terms/le-corbusier-esprit-nouveau.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:lewis-blast",
       "title": "《爆炸》：旋涡主义的版面宣言",
       "name_en": "Wyndham Lewis's Blast",
@@ -15353,6 +15847,39 @@
       "topic_memberships": [
         {
           "topic": "c3-12-exhibition-age-continental-europe.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:london-passenger-transport-board",
+      "title": "伦敦旅客委员会：把整座系统设计进去",
+      "name_en": "the London Passenger Transport Board",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "公共交通",
+        "弗兰克·皮克",
+        "企业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两次大战之间对英国设计最有影响的 DIA 成员是弗兰克·皮克。他 1909 年起在伦敦地铁系统供职（见第 17 章），1920 年代仍是公职人员，后成为伦敦旅客委员会常务总经理；该委员会 1933 年成立，负责联接铁路、电轨与公交集团。作为招贴艺术家的赞助人，皮克对地铁海报保持高标准。",
+      "path": "terms/london-passenger-transport-board.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -16128,6 +16655,39 @@
       "topic_memberships": [
         {
           "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:morison-gill-sans-times",
+      "title": "蒙纳的双轨：吉尔体与新罗马体",
+      "name_en": "Monotype, Gill Sans and Times New Roman",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "字体",
+        "蒙纳",
+        "莫里森"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1922 年斯坦利·莫里森（1889—1967）被任命为蒙纳公司的版式设计顾问，此后 40 年对英国排版印刷影响极大，也帮助蒙纳成为英国机器活字印刷的主要供应商。他与推进德国「新印刷术」的奇肖尔德不同，此前并不是印刷工人：加入蒙纳前是曼彻斯特 Cloister 出版社的设计主任。",
+      "path": "terms/morison-gill-sans-times.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -17033,6 +17593,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:peignot-bifur",
+      "title": "毕弗体：把字体做成广告装置",
+      "name_en": "Peignot's Bifur",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "字体",
+        "佩尼奥",
+        "装饰艺术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1923 年两家字厂合并为「德贝尔尼和佩尼奥」，成为二三十年代最重要的造字公司。查尔斯·佩尼奥感到字厂应创造现代字体而非依赖过去，先做「斯芬克斯」（罗马粗黑体加花体），转折点是 1925 年参观装饰艺术博览会。",
+      "path": "terms/peignot-bifur.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:percentile",
       "title": "百分位",
       "name_en": "Percentile",
@@ -17065,6 +17658,105 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:peugeot-401-eclipse",
+      "title": "标致「日食 401」：硬顶的收放",
+      "name_en": "the Peugeot 401 Eclipse",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "汽车",
+        "车身",
+        "可伸缩硬顶"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国是早期汽车设计的领袖，领先持续到二三十年代，主要厂商是标致、雷诺与雪铁龙。标致 1934 年推出「日食 401」，车身由定制车厂普尔图公司首席设计师马塞尔·普尔图设计，具有世界第一款可伸缩硬质顶棚，可收入车厢，从而从轿车变为跑车。",
+      "path": "terms/peugeot-401-eclipse.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:pevsner-enquiry-1937",
+      "title": "佩夫斯纳调查：设计在工厂里缺席",
+      "name_en": "Pevsner's Enquiry into Industrial Art",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计批评",
+        "佩夫斯纳",
+        "英国工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1937 年，德国艺术史学家尼古拉·佩夫斯纳（1902—1983，1934 年移民英国）出版《英格兰工业设计探索》，总结他关于英国设计与制造业两年的研究，给出颇激进的结论：90% 的英国工业产业在艺术品位上有异议。他是纯粹的现代主义者，对德国建筑与设计的现代运动有特别感觉，标准自然偏高。",
+      "path": "terms/pevsner-enquiry-1937.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:philips-design-organisation",
+      "title": "飞利浦：把设计院装进大公司",
+      "name_en": "Philips and its design organisation",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "荷兰",
+        "企业设计",
+        "飞利浦"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与德美不同，荷兰工业生产大部分依靠中小公司，专注国内消费而非出口，飞利浦是例外：1914 年已是几乎专做电灯泡的大公司，因荷兰中立而在英德对手参战时扩大国际市场；1922 年安东·飞利浦接任董事长，推动公司从重型机器转向消费品，1918 年研发出无线阀门，1926 年扩音器，1927 年无线电接收器。",
+      "path": "terms/philips-design-organisation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:philon-automaton",
@@ -17682,6 +18374,39 @@
         }
       ],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:ptt-van-royen",
+      "title": "荷兰邮局：凡·罗延的公共设计",
+      "name_en": "the PTT under Jean François van Royen",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "荷兰",
+        "公共设计",
+        "邮政"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国人弗兰克·皮克为伦敦运输局造出统一设计形象（海报、建筑设施、轨道车辆），与他一样，让·弗郎索瓦·凡·罗延（1878—1942）在荷兰邮局（PTT）发挥了可相提并论的作用。他 1904 年入 PTT，1920 年升任董事会秘书长；早年受拉斯金与莫里斯影响，希望借机器生产把美感带给人们，但并不像莫里斯那样怀疑机械化。",
+      "path": "terms/ptt-van-royen.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:pugin-gothic-revival",
@@ -18317,6 +19042,39 @@
       "hierarchy_scope_note": "只在第二章历史叙述中使用，不作一般设计制度理论。"
     },
     {
+      "id": "terms:ruhlmann-furniture",
+      "title": "鲁尔曼：把 18 世纪装进乌木与象牙",
+      "name_en": "Ruhlmann's furniture",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家具",
+        "鲁尔曼",
+        "奢侈工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "鲁尔曼一般被认为是法国最伟大的装饰艺术风格家具工艺家。他比其他任何人都坚持 18 世纪古典主义风格，作品以优雅造型闻名：体量精心平衡在纤细的锥形腿上，工艺非凡、品位优雅。",
+      "path": "terms/ruhlmann-furniture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:ruskin-gothic-labour",
       "title": "拉斯金：哥特的天性与劳动分工批判",
       "name_en": "Ruskin on the nature of Gothic and the division of labour",
@@ -18410,6 +19168,72 @@
       "topic_memberships": [
         {
           "topic": "c3-18-modern-design-1900-1917.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:sad-1925-exposition",
+      "title": "SAD 与 1925 年装饰艺术博览会",
+      "name_en": "the SAD and the 1925 Exposition",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "装饰艺术",
+        "博览会",
+        "法国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战结束时法国想从德国索取巨额赔款，英国却把殖民地资源当作增长基础；法国强行推出《凡尔赛条约》，也抗议德国赔款迟延。在工业战略上，法国政府长期支持奢侈品制造的国家至上地位，不鼓励为国内外市场大批量生产低价产品，这使它在「以机器与新型管理方式为基础的现代经济」竞赛中落后一步。",
+      "path": "terms/sad-1925-exposition.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:salon-des-arts-menagers",
+      "title": "家居艺术沙龙：家务的理性化",
+      "name_en": "the Salon des Arts Ménagers",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "家务",
+        "批量生产",
+        "沙龙"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1923 年「家居艺术沙龙」成立，完全独立于 SAD，标志两次大战之间法国设计理念的分裂：SAD 关注工艺师限量制作的奢侈家具与装饰品，沙龙则试图展示各种大批量制造的家居用品。",
+      "path": "terms/salon-des-arts-menagers.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-23-france-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -18884,6 +19708,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:seven-arts-belgium",
+      "title": "「7艺术」：纲领上的标准化",
+      "name_en": "the 7 Arts movement",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "比利时",
+        "先锋运动",
+        "标准化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "比利时建筑设计界主流是保守主义，与之相反的是 1922—1929 年间前卫的「7艺术」运动。成员有画家、雕塑家、建筑师、规划师、设计师与相信艺术统一性的作家，运动及同名法语期刊因此得名；代表人物包括巴格涅特、布尔热瓦兄弟、何斯德、梅斯、佩特斯与塞尔夫朗克。",
+      "path": "terms/seven-arts-belgium.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:shenbao-dianshizhai",
       "title": "《申报》与《点石斋画报》",
       "name_en": "Shenbao and the Dianshizhai Pictorial",
@@ -18978,6 +19835,39 @@
       "topic_memberships": [
         {
           "topic": "c3-14-american-industry.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:sia-industrial-design-partnership",
+      "title": "SIA 与工业设计公司：把调查做成职业",
+      "name_en": "the SIA and the Industrial Design Partnership",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计组织",
+        "顾问设计",
+        "米尔纳·格雷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1930 年，八位设计师组建工业艺术协会（SIA），目标是以设计理念与设计职业化反对制造商对设计的漠不关心。发起人之一是米尔纳·格雷（1899—1997），他也是伦敦第一个多功能设计工作室「巴西特-格雷」的合伙创立人——该室 1921 年成立，最初做书籍装帧、画图与广告，后扩到包装工程与陶瓷工业；1935 年以「工业设计公司」名义改革，米沙·布莱克（1910—1977）此时加盟。",
+      "path": "terms/sia-industrial-design-partnership.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-24-britain-interwar.md",
           "role": "term_anchor"
         }
       ],
@@ -19110,6 +20000,39 @@
       "topic_memberships": [
         {
           "topic": "c3-19-avant-garde-art-literature.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:spanish-civil-war-posters",
+      "title": "内战海报：把商业技术转成政治宣传",
+      "name_en": "Spanish Civil War posters",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "西班牙",
+        "海报",
+        "政治宣传"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936 年 7 月军事政变引发内战，佛朗哥的国民军最终于 1939 年 4 月击败共和党。共和党政府由拉戈·卡瓦列罗领导，虽缺物资，却在政治宣传中占优势：海报是宣传活动的核心，他们组织各种工作室与平版印刷车间制作海报，主题从维护军事团结到生产更多食物。",
+      "path": "terms/spanish-civil-war-posters.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
           "role": "term_anchor"
         }
       ],
@@ -19551,6 +20474,39 @@
       "topic_memberships": [
         {
           "topic": "c3-17-asia-africa-preindustrial.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:swiss-constructivist-graphic",
+      "title": "瑞士构成主义平面：从达兰到比尔",
+      "name_en": "Swiss constructivist graphics",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞士",
+        "平面设计",
+        "构成主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞士印刷业强大，苏黎世与巴塞尔的应用艺术学校特别强调平面艺术。麦克斯·达兰 1916 年创立艺术广告局，赴美学习泰勒科学管理、福特工厂与汤普森的理念，又对闵斯特伯格「广告策划」理论着迷，回国后把工作室改成基于分工与战略计划的广告代理机构。",
+      "path": "terms/swiss-constructivist-graphic.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
           "role": "term_anchor"
         }
       ],
@@ -20322,6 +21278,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:van-de-velde-isad",
+      "title": "凡·德·威尔德与 ISAD：把魏玛搬回比利时",
+      "name_en": "Van de Velde and the ISAD",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "比利时",
+        "设计教育",
+        "凡·德·威尔德"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1926 年，亨利·凡·德·威尔德在国外多年后回到比利时。作为 19 世纪末比利时最主要的新艺术派设计师，他 1901 年赴德并待到 1917 年；在德国他是魏玛工艺美术学校的创始院长——一战后该校变成包豪斯——也是德意志制造同盟的重要人物，在 1914 年那场著名辩论中捍卫艺术家在工业中的地位。",
+      "path": "terms/van-de-velde-isad.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:van-de-velde-line",
       "title": "凡·德·维尔德：「线是一种力量」",
       "name_en": "Henry van de Velde: line as force",
@@ -20349,6 +21338,39 @@
       "topic_memberships": [
         {
           "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:vank-dutch-design-reform",
+      "title": "VANK 与荷兰的设计促进",
+      "name_en": "VANK and Dutch design reform",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "荷兰",
+        "设计组织",
+        "VANK"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一战中立的荷兰努力增强经济实力，以便战后与更强大、工业更发达的国家抗衡。工艺和工业艺术协会（VANK）1904 年成立，旨在促进艺术与工业更紧密的联系；它支持艺术家与工匠寻找自己与产品的关系，而不是一直受制于设计委托。像英国工艺美术学会一样，VANK 每年办展览、赞助各类实用美术竞赛，并发布年刊。",
+      "path": "terms/vank-dutch-design-reform.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
           "role": "term_anchor"
         }
       ],
@@ -20913,6 +21935,39 @@
       "topic_memberships": [
         {
           "topic": "c3-13-art-nouveau.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:wohnbedarf-giedion",
+      "title": "wohnbedarf：把 CIAM 纲领摆上货架",
+      "name_en": "wohnbedarf and Sigfried Giedion",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "瑞士",
+        "家具",
+        "吉迪翁"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "瑞士没有出现德奥那样的家具设计师大众住宅运动，但对现代家居兴趣浓厚，巴塞尔与苏黎世的应用艺术博物馆通过一系列展览推动现代设计。真正的生产推动者是西格弗里德·吉迪翁（1888—1968）：机械工程师出身，在德国随沃尔夫林学艺术史，活跃于德国现代运动，并成为 1928 年在拉萨拉兹成立的 CIAM 秘书长。",
+      "path": "terms/wohnbedarf-giedion.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-25-low-countries-alps-iberia.md",
           "role": "term_anchor"
         }
       ],
@@ -27896,6 +28951,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:amsterdam-school-scheepvaarthuis",
+      "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:analysis-method",
       "target": "terms:motion-economy",
       "relation_type": "related_to",
@@ -28024,6 +29088,15 @@
     {
       "source": "terms:ard-plough",
       "target": "terms:ubaid-culture",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:art-deco-style",
+      "target": "terms:poiret-martine-pattern",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28177,6 +29250,15 @@
     {
       "source": "terms:bayer-universal-alphabet",
       "target": "terms:london-underground-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:bbc-broadcasting-house",
+      "target": "terms:breuer-wassily-chair",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28391,6 +29473,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:cassandre-poster",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:central-school-lethaby",
       "target": "terms:design-school-system",
       "relation_type": "related_to",
@@ -28411,6 +29502,15 @@
     {
       "source": "terms:cigar-label",
       "target": "terms:caslon-type",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:citroen-traction-avant",
+      "target": "terms:opel-tree-frog",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -28751,6 +29851,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:de-stijl-rietveld-red-blue-chair",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:de-stijl",
       "target": "persons:theo-van-doesburg",
       "relation_type": "associated_institution",
@@ -28913,6 +30022,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:dutch-functionalism-gispen",
+      "target": "terms:frankfurt-kitchen",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:dynamic-model",
       "target": "terms:mock-up-model",
       "relation_type": "related_to",
@@ -28958,6 +30076,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:eileen-gray-steel-furniture",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:electric-vehicle",
       "target": "terms:hybrid-electric-vehicle",
       "relation_type": "related_to",
@@ -28969,6 +30096,15 @@
     {
       "source": "terms:electric-vehicle",
       "target": "events:oil-crisis-1973",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:empire-marketing-board",
+      "target": "terms:imperial-railways-india",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29183,6 +30319,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:gatcpac-midva-barcelona",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:genius-loci",
       "target": "terms:critical-regionalism",
       "relation_type": "related_to",
@@ -29225,6 +30370,24 @@
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:gordon-russell-murphy-radio",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:gorrell-report-1933",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "contrasts_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -29464,6 +30627,15 @@
     {
       "source": "terms:heartfield-adolf-superman",
       "target": "terms:kitchener-recruitment-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:henry-beck-tube-map",
+      "target": "terms:london-underground-identity",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -29831,6 +31003,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:isokon-lawn-road",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:italian-neo-rationalism",
       "target": "persons:franco-albini",
       "relation_type": "associated_person",
@@ -30083,6 +31264,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:le-corbusier-esprit-nouveau",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lewis-blast",
       "target": "terms:london-underground-identity",
       "relation_type": "related_to",
@@ -30157,6 +31347,15 @@
     {
       "source": "terms:lobmeyr-glass",
       "target": "terms:biedermeier",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:london-passenger-transport-board",
+      "target": "terms:london-underground-identity",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30400,6 +31599,15 @@
     {
       "source": "terms:montessori-material",
       "target": "terms:five-designer-types",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:morison-gill-sans-times",
+      "target": "terms:bayer-universal-alphabet",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -30758,6 +31966,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:peignot-bifur",
+      "target": "terms:bayer-universal-alphabet",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:percentile",
       "target": "terms:accommodation-range",
       "relation_type": "related_to",
@@ -30769,6 +31986,33 @@
     {
       "source": "terms:percentile",
       "target": "terms:standard-deviation",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:peugeot-401-eclipse",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:pevsner-enquiry-1937",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "contrasts_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:philips-design-organisation",
+      "target": "terms:aeg-behrens",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31021,6 +32265,15 @@
     {
       "source": "terms:psychological-test",
       "target": "terms:survey-method",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:ptt-van-royen",
+      "target": "terms:london-underground-identity",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31298,6 +32551,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:ruhlmann-furniture",
+      "target": "terms:vienna-secession",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:ruskin-gothic-labour",
       "target": "terms:design-school-system",
       "relation_type": "related_to",
@@ -31318,6 +32580,24 @@
     {
       "source": "terms:sachplakat",
       "target": "terms:cheret-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sad-1925-exposition",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "contrasts_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:salon-des-arts-menagers",
+      "target": "terms:frankfurt-kitchen",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -31478,6 +32758,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:seven-arts-belgium",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:shenbao-dianshizhai",
       "target": "terms:wang-zhen-rotary-typeset",
       "relation_type": "related_to",
@@ -31514,6 +32803,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sia-industrial-design-partnership",
+      "target": "terms:aeg-behrens",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:singer-sewing-machine",
       "target": "terms:sussex-chair",
       "relation_type": "related_to",
@@ -31535,6 +32833,15 @@
       "source": "terms:sonia-delaunay-transsiberien",
       "target": "terms:cheret-poster",
       "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:spanish-civil-war-posters",
+      "target": "terms:sachplakat",
+      "relation_type": "contrasts_with",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -31705,6 +33012,15 @@
     {
       "source": "terms:swadeshi",
       "target": "terms:viswakarma-crafts",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:swiss-constructivist-graphic",
+      "target": "terms:bayer-universal-alphabet",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32036,8 +33352,26 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:van-de-velde-isad",
+      "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:van-de-velde-line",
       "target": "terms:morris-company",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:vank-dutch-design-reform",
+      "target": "terms:deutscher-werkbund",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32164,6 +33498,15 @@
     {
       "source": "terms:wiener-werkstatte",
       "target": "terms:liberty-cymric",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:wohnbedarf-giedion",
+      "target": "terms:breuer-wassily-chair",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -34450,6 +35793,45 @@
         "path": "topics/c3-22-weimar-germany.md"
       },
       {
+        "id": "c3-23-france-interwar",
+        "code": "c3-23-france-interwar",
+        "title": "法国：奢侈品路线与装饰艺术风格",
+        "name_en": "France: The Luxury Route and Art Deco",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-23-france-interwar.md"
+      },
+      {
+        "id": "c3-24-britain-interwar",
+        "code": "c3-24-britain-interwar",
+        "title": "英国：帝国宣传、设计促进与「英国式折中」",
+        "name_en": "Britain: Imperial Propaganda, Design Promotion and the English Compromise",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-24-britain-interwar.md"
+      },
+      {
+        "id": "c3-25-low-countries-alps-iberia",
+        "code": "c3-25-low-countries-alps-iberia",
+        "title": "西欧与南欧：协会路线、标准化与摄影平面",
+        "name_en": "Western and Southern Europe: Associations, Standardisation and Photographic Graphics",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-25-low-countries-alps-iberia.md"
+      },
+      {
         "id": "c3-3-early-civilizations-craft-and-institutions",
         "code": "c3-3-early-civilizations-craft-and-institutions",
         "title": "早期文明：制度化的造物",
@@ -34701,31 +36083,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 706,
-    "total_links": 1094,
-    "relation_index_total": 3640,
-    "skipped_non_unit_relations": 2546,
+    "total_nodes": 738,
+    "total_links": 1126,
+    "relation_index_total": 3768,
+    "skipped_non_unit_relations": 2642,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 384,
+      "term": 416,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 706,
-      "dimension_assigned": 706,
-      "theme_assigned": 706,
-      "topic_assigned": 706
+      "domain_assigned": 738,
+      "dimension_assigned": 738,
+      "theme_assigned": 738,
+      "topic_assigned": 738
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 58
+      "topics": 61
     }
   }
 }

@@ -392,3 +392,56 @@
 | heartfield-adolf-superman | p090 | 90 | 38 | PASS |
 
 一致 10/10。
+
+## 第22章 法国（1918—1939） 自审（书内 = PDF + 96）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| sad-1925-exposition | p098 | 98 | 2 | PASS |
+| art-deco-style | p100 | 100 | 4 | PASS |
+| ruhlmann-furniture | p102 | 102 | 6 | PASS |
+| le-corbusier-esprit-nouveau | p105 | 105 | 9 | PASS |
+| eileen-gray-steel-furniture | p108 | 108 | 12 | PASS |
+| salon-des-arts-menagers | p110 | 110 | 14 | PASS |
+| peugeot-401-eclipse | p112 | 112 | 16 | PASS |
+| citroen-traction-avant | p114 | 114 | 18 | PASS |
+| cassandre-poster | p121 | 121 | 25 | PASS |
+| peignot-bifur | p125 | 125 | 29 | PASS |
+
+一致 10/10。
+
+## 第23章 英国（1918—1939） 自审（书内 = PDF + 132）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| empire-marketing-board | p134 | 134 | 2 | PASS |
+| pevsner-enquiry-1937 | p135 | 135 | 3 | PASS |
+| sia-industrial-design-partnership | p135 | 135 | 3 | PASS |
+| gordon-russell-murphy-radio | p136 | 136 | 4 | PASS |
+| london-passenger-transport-board | p136 | 136 | 4 | PASS |
+| henry-beck-tube-map | p139 | 139 | 7 | PASS |
+| bbc-broadcasting-house | p141 | 141 | 9 | PASS |
+| gorrell-report-1933 | p141 | 141 | 9 | PASS |
+| isokon-lawn-road | p143 | 143 | 11 | PASS |
+| morison-gill-sans-times | p159 | 159 | 27 | PASS |
+
+一致 10/10。
+
+## 第24章 西欧与南欧（1900—1939） 自审（书内 = PDF + 170）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| vank-dutch-design-reform | p172 | 172 | 2 | PASS |
+| amsterdam-school-scheepvaarthuis | p174 | 174 | 4 | PASS |
+| de-stijl-rietveld-red-blue-chair | p178 | 178 | 8 | PASS |
+| dutch-functionalism-gispen | p179 | 179 | 9 | PASS |
+| philips-design-organisation | p183 | 183 | 13 | PASS |
+| ptt-van-royen | p194 | 194 | 24 | PASS |
+| van-de-velde-isad | p197 | 197 | 27 | PASS |
+| seven-arts-belgium | p198 | 198 | 28 | PASS |
+| wohnbedarf-giedion | p203 | 203 | 33 | PASS |
+| swiss-constructivist-graphic | p212 | 212 | 42 | PASS |
+| gatcpac-midva-barcelona | p221 | 221 | 51 | PASS |
+| spanish-civil-war-posters | p227 | 227 | 57 | PASS |
+
+一致 12/12。

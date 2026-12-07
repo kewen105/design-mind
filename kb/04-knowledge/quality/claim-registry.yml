@@ -1,4 +1,4 @@
-# total: 416
+# total: 448
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -6249,6 +6249,486 @@
     - "04-knowledge/units/terms/heartfield-adolf-superman.md"
   attachment: topic
   topic_ref: "c3-22-weimar-germany.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sad-1925-exposition
+  claim_type: interpretive_claim
+  statement_zh: "法国以国家力量押注奢侈品，1925 年博览会自我表彰。"
+  statement_en: "France staked design on luxury."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p098"
+  supported_by:
+    - "04-knowledge/units/terms/sad-1925-exposition.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-art-deco-style
+  claim_type: interpretive_claim
+  statement_zh: "装饰艺术借现代主义几何外观而剥离其社会纲领。"
+  statement_en: "Art Deco borrowed geometry without programme."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p100"
+  supported_by:
+    - "04-knowledge/units/terms/art-deco-style.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ruhlmann-furniture
+  claim_type: interpretive_claim
+  statement_zh: "鲁尔曼以工艺时间与稀缺材料定义价值。"
+  statement_en: "Ruhlmann's value was craft time."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p102"
+  supported_by:
+    - "04-knowledge/units/terms/ruhlmann-furniture.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-le-corbusier-esprit-nouveau
+  claim_type: interpretive_claim
+  statement_zh: "勒·柯布西耶以「住宅是机器」推动标准化住宅。"
+  statement_en: "Le Corbusier made the dwelling a machine."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p105"
+  supported_by:
+    - "04-knowledge/units/terms/le-corbusier-esprit-nouveau.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-eileen-gray-steel-furniture
+  claim_type: interpretive_claim
+  statement_zh: "格雷把家具做成可调可折的灵活系统。"
+  statement_en: "Gray made furniture flexible."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p108"
+  supported_by:
+    - "04-knowledge/units/terms/eileen-gray-steel-furniture.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-salon-des-arts-menagers
+  claim_type: interpretive_claim
+  statement_zh: "家居艺术沙龙把美国式家务工程引入法国厨房。"
+  statement_en: "The salon imported household engineering."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p110"
+  supported_by:
+    - "04-knowledge/units/terms/salon-des-arts-menagers.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-peugeot-401-eclipse
+  claim_type: interpretive_claim
+  statement_zh: "可伸缩硬顶让车身成为可变几何机构。"
+  statement_en: "The Eclipse made the body variable geometry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p112"
+  supported_by:
+    - "04-knowledge/units/terms/peugeot-401-eclipse.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-citroen-traction-avant
+  claim_type: interpretive_claim
+  statement_zh: "全钢车身把汽车从木架钣金改为冲压焊接整件。"
+  statement_en: "All-steel body changed construction."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p114"
+  supported_by:
+    - "04-knowledge/units/terms/citroen-traction-avant.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cassandre-poster
+  claim_type: interpretive_claim
+  statement_zh: "卡桑德拉以片段与消失点构造速度语法。"
+  statement_en: "Cassandre built a grammar of speed."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p121"
+  supported_by:
+    - "04-knowledge/units/terms/cassandre-poster.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-peignot-bifur
+  claim_type: interpretive_claim
+  statement_zh: "毕弗体把字体做成广告装置与字体品牌。"
+  statement_en: "Bifur made type an advertising device."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p125"
+  supported_by:
+    - "04-knowledge/units/terms/peignot-bifur.md"
+  attachment: topic
+  topic_ref: "c3-23-france-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-empire-marketing-board
+  claim_type: interpretive_claim
+  statement_zh: "帝国营销管理局把「互补经济」做成覆盖 500 小镇的视觉叙事，并固化殖民地种族套话。"
+  statement_en: "The EMB turned complementary economy into a poster network."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p134"
+  supported_by:
+    - "04-knowledge/units/terms/empire-marketing-board.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-pevsner-enquiry-1937
+  claim_type: interpretive_claim
+  statement_zh: "佩夫斯纳诊断英国问题是设计职能在工厂里缺席。"
+  statement_en: "Pevsner diagnosed an absent design function."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p135"
+  supported_by:
+    - "04-knowledge/units/terms/pevsner-enquiry-1937.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-sia-industrial-design-partnership
+  claim_type: interpretive_claim
+  statement_zh: "SIA 与工业设计公司把调查研究写进设计师职业装备。"
+  statement_en: "The SIA made research professional equipment."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p135"
+  supported_by:
+    - "04-knowledge/units/terms/sia-industrial-design-partnership.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gordon-russell-murphy-radio
+  claim_type: interpretive_claim
+  statement_zh: "戈登·拉塞尔把工艺美术简化译成机器生产语汇。"
+  statement_en: "Russell translated simplification into machine production."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p136"
+  supported_by:
+    - "04-knowledge/units/terms/gordon-russell-murphy-radio.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-london-passenger-transport-board
+  claim_type: interpretive_claim
+  statement_zh: "皮克把「每个细节都要设计」变成交通系统的组织原则。"
+  statement_en: "Pick made designing every detail organisational."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p136"
+  supported_by:
+    - "04-knowledge/units/terms/london-passenger-transport-board.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-henry-beck-tube-map
+  claim_type: interpretive_claim
+  statement_zh: "贝克用几何方位替代真实距离，改写了地铁图语法。"
+  statement_en: "Beck replaced geography with topology."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p139"
+  supported_by:
+    - "04-knowledge/units/terms/henry-beck-tube-map.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-bbc-broadcasting-house
+  claim_type: interpretive_claim
+  statement_zh: "广播大厦把标准化室内构件当企业形象。"
+  statement_en: "Broadcasting House made standardised interiors an image."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p141"
+  supported_by:
+    - "04-knowledge/units/terms/bbc-broadcasting-house.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gorrell-report-1933
+  claim_type: interpretive_claim
+  statement_zh: "戈雷尔报告把优秀设计抬成政府议程但无年度资助。"
+  statement_en: "The Gorrell Report reached government without funding."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p141"
+  supported_by:
+    - "04-knowledge/units/terms/gorrell-report-1933.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-isokon-lawn-road
+  claim_type: interpretive_claim
+  statement_zh: "朗街公寓把标准化房间原型落成可住的建筑。"
+  statement_en: "Lawn Road realised the standardised room prototype."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p143"
+  supported_by:
+    - "04-knowledge/units/terms/isokon-lawn-road.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-morison-gill-sans-times
+  claim_type: interpretive_claim
+  statement_zh: "蒙纳以古典复兴加现代无衬线双轨推进英国印刷。"
+  statement_en: "Monotype modernised printing on two tracks."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p159"
+  supported_by:
+    - "04-knowledge/units/terms/morison-gill-sans-times.md"
+  attachment: topic
+  topic_ref: "c3-24-britain-interwar.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vank-dutch-design-reform
+  claim_type: interpretive_claim
+  statement_zh: "荷兰设计促进走协会与博览会路线，未建立机器生产美学。"
+  statement_en: "Dutch reform ran on associations and fairs."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p172"
+  supported_by:
+    - "04-knowledge/units/terms/vank-dutch-design-reform.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-amsterdam-school-scheepvaarthuis
+  claim_type: interpretive_claim
+  statement_zh: "阿姆斯特丹学派证明工艺理想可靠市政补贴进入工人住宅，但无法量产。"
+  statement_en: "The School proved subsidised craft housing."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p174"
+  supported_by:
+    - "04-knowledge/units/terms/amsterdam-school-scheepvaarthuis.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-de-stijl-rietveld-red-blue-chair
+  claim_type: interpretive_claim
+  statement_zh: "风格派把家具拆成板与杆的组件系统。"
+  statement_en: "De Stijl turned furniture into planes and rods."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p178"
+  supported_by:
+    - "04-knowledge/units/terms/de-stijl-rietveld-red-blue-chair.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-dutch-functionalism-gispen
+  claim_type: interpretive_claim
+  statement_zh: "荷兰功能主义把标准化推进到厨房与取暖器。"
+  statement_en: "Dutch functionalism standardised kitchens and heaters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p179"
+  supported_by:
+    - "04-knowledge/units/terms/dutch-functionalism-gispen.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-philips-design-organisation
+  claim_type: interpretive_claim
+  statement_zh: "飞利浦用设计院与跨部门会议把造型决策制度化。"
+  statement_en: "Philips institutionalised styling."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p183"
+  supported_by:
+    - "04-knowledge/units/terms/philips-design-organisation.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-ptt-van-royen
+  claim_type: interpretive_claim
+  statement_zh: "凡·罗延把邮票、表格、电话亭与建筑当成一套设计治理。"
+  statement_en: "Van Royen governed one design system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p194"
+  supported_by:
+    - "04-knowledge/units/terms/ptt-van-royen.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-van-de-velde-isad
+  claim_type: interpretive_claim
+  statement_zh: "凡·德·威尔德把魏玛经验搬回比利时，ISAD 缺工业支撑。"
+  statement_en: "Van de Velde imported Weimar pedagogy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p197"
+  supported_by:
+    - "04-knowledge/units/terms/van-de-velde-isad.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-seven-arts-belgium
+  claim_type: interpretive_claim
+  statement_zh: "7艺术纲领上拥护标准化，实践上停在单件。"
+  statement_en: "7 Arts advocated but did not standardise."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p198"
+  supported_by:
+    - "04-knowledge/units/terms/seven-arts-belgium.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-wohnbedarf-giedion
+  claim_type: interpretive_claim
+  statement_zh: "吉迪翁把 CIAM 纲领变成家具零售公司。"
+  statement_en: "Giedion turned CIAM into retail."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p203"
+  supported_by:
+    - "04-knowledge/units/terms/wohnbedarf-giedion.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-swiss-constructivist-graphic
+  claim_type: interpretive_claim
+  statement_zh: "瑞士把客观性做成可教学的平面方法。"
+  statement_en: "Switzerland made objectivity teachable."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p212"
+  supported_by:
+    - "04-knowledge/units/terms/swiss-constructivist-graphic.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-gatcpac-midva-barcelona
+  claim_type: interpretive_claim
+  statement_zh: "西班牙现代主义靠建筑师团体、商店与钢管厂落地。"
+  statement_en: "Spanish modernism ran through three intermediaries."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p221"
+  supported_by:
+    - "04-knowledge/units/terms/gatcpac-midva-barcelona.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-spanish-civil-war-posters
+  claim_type: interpretive_claim
+  statement_zh: "内战把商业海报技术整体转成政治宣传。"
+  statement_en: "The war converted poster craft into propaganda."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p227"
+  supported_by:
+    - "04-knowledge/units/terms/spanish-civil-war-posters.md"
+  attachment: topic
+  topic_ref: "c3-25-low-countries-alps-iberia.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06
