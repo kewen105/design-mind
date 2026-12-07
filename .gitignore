@@ -9,3 +9,9 @@ __pycache__/
 *.pyc
 .venv/
 *.log
+
+# 其他电子书格式同理
+*.epub
+*.mobi
+*.azw3
+*.djvu
