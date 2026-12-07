@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-07
-# total: 5066
-# sources: {'inferred_by_rule': 1607, 'explicit': 3459}
+# total: 5290
+# sources: {'inferred_by_rule': 1663, 'explicit': 3627}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -17038,6 +17038,1156 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/china-ad-agencies-crow.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告代理制度
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-ad-agencies-crow
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-ad-agencies-crow.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-cai-yuanpei-aesthetic.md
+  source_type: term
+  target: terms/us-design-education-cranbrook-bauhaus.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 美育与设计教育
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-cai-yuanpei-aesthetic
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-cai-yuanpei-aesthetic.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-calendar-poster-bat.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告艺术部与分工
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-calendar-poster-bat
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-calendar-poster-bat.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-chen-zhifo.md
+  source_type: term
+  target: terms/art-deco.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 图案学与教材
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-chen-zhifo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-chen-zhifo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-commercial-press-calendar.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 印刷资本与通用月份牌
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-commercial-press-calendar
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-commercial-press-calendar.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-constructivist-pictorials.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 构成主义版式移植
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-constructivist-pictorials
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-constructivist-pictorials.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-consumer-goods-three-pieces.md
+  source_type: term
+  target: terms/singer-sewing-machine.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 仿制缝纫机与三大件
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-consumer-goods-three-pieces
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-consumer-goods-three-pieces.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-dalong-machinery.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 维修工坊到机器制造
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-dalong-machinery
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-dalong-machinery.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-dongfang-zazhi.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 期刊版式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-dongfang-zazhi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-dongfang-zazhi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-fangzhou.md
+  source_type: term
+  target: terms/swiss-constructivist-graphic.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 瑞士与苏联排版
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-fangzhou
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-fangzhou.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-feng-zikai.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 水墨漫画
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-feng-zikai
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-feng-zikai.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-four-department-stores.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 百货公司与零售设计
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-four-department-stores
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-four-department-stores.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-gao-jianfu-guangdong.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工业美术学校
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-gao-jianfu-guangdong
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-gao-jianfu-guangdong.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-guohuo-movement-1911.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国货运动与手工艺
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-guohuo-movement-1911
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-guohuo-movement-1911.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-guohuo-standards-1928.md
+  source_type: term
+  target: terms/deutscher-werkbund.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 标准与展览
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-guohuo-standards-1928
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-guohuo-standards-1928.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-handicraft-70pct.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 手工业与工艺复兴
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-handicraft-70pct
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-handicraft-70pct.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-hang-zhiying-studio.md
+  source_type: term
+  target: terms/us-advertising-art-directors.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业美术工作室
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-hang-zhiying-studio
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-hang-zhiying-studio.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-hangzhou-academy.md
+  source_type: term
+  target: terms/bauhaus-manifesto-feininger.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国立美院与现代课程
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-hangzhou-academy
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-hangzhou-academy.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-huang-chujiu-ren-dan.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 改名与商标政治
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-huang-chujiu-ren-dan
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-huang-chujiu-ren-dan.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-liangyou-pictorial.md
+  source_type: term
+  target: terms/soviet-posters-ussr-in-construction.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 画报蒙太奇
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-liangyou-pictorial
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-liangyou-pictorial.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-literary-societies.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 比亚兹莱与新艺术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-literary-societies
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-literary-societies.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-lu-xun-covers.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 鲁迅的封面实验
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-lu-xun-covers
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-lu-xun-covers.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-lu-xun-woodcut.md
+  source_type: term
+  target: terms/soviet-posters-ussr-in-construction.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 复制性与宣传
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-lu-xun-woodcut
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-lu-xun-woodcut.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-machine-shops-1933.md
+  source_type: term
+  target: terms/aeg-behrens.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 机器工业与设计
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-machine-shops-1933
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-machine-shops-1933.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-meishu-shenghuo.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 期刊与装饰艺术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-meishu-shenghuo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-meishu-shenghuo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-modern-shanghai-deco.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 摩登上海的装饰艺术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-modern-shanghai-deco
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-modern-shanghai-deco.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-nanyang-brothers.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国货烟草的品牌形象
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-nanyang-brothers
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-nanyang-brothers.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-new-life-movement.md
+  source_type: term
+  target: terms/fap-posters-government-design.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家宣传与消费纪律
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-new-life-movement
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-new-life-movement.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-new-youth.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 新文化期刊
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-new-youth
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-new-youth.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-publishing-houses.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 出版与排版
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-publishing-houses
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-publishing-houses.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-qian-juntao.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 汉字与几何构成
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-qian-juntao
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-qian-juntao.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-qipao.md
+  source_type: term
+  target: terms/art-deco.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 旗袍与装饰几何
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-qipao
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-qipao.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-rickshaw.md
+  source_type: term
+  target: terms/thonet-no14.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 轻质材料与结构改良
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-rickshaw
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-rickshaw.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-sanyou-peach-blossom.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 陈列室与样板间
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-sanyou-peach-blossom
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-sanyou-peach-blossom.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shanghai-academy-liu-haisu.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业美术教育
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-shanghai-academy-liu-haisu
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shanghai-academy-liu-haisu.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shanghai-manhua.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 讽刺周刊
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-shanghai-manhua
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shanghai-manhua.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shidai-manhua.md
+  source_type: term
+  target: terms/german-war-posters.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 政治漫画与抗战
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-shidai-manhua
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shidai-manhua.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-tao-yuanqing.md
+  source_type: term
+  target: terms/art-nouveau.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 石刻纹样与封面
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-tao-yuanqing
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-tao-yuanqing.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-treaty-ports-industry.md
+  source_type: term
+  target: terms/imperial-railways-india.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 通商口岸与殖民市场
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-treaty-ports-industry
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-treaty-ports-industry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-typefaces.md
+  source_type: term
+  target: terms/wang-zhen-rotary-typeset.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 汉字字体与排印
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-typefaces
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-typefaces.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-warlord-arsenals.md
+  source_type: term
+  target: terms/fiat-streamlining-italy.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 军工制造与重工业
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-warlord-arsenals
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-warlord-arsenals.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-woodcut-society.md
+  source_type: term
+  target: terms/spanish-civil-war-posters.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 木刻与战时宣传
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-woodcut-society
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-woodcut-society.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-xie-zhiguang.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 产品主导的广告图形
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-xie-zhiguang
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-xie-zhiguang.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zheng-mantuo.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 擦笔水彩与半身像
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-zheng-mantuo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zheng-mantuo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zhenxiang-pictorial.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 画报与照片叙事
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-zhenxiang-pictorial
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zhenxiang-pictorial.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zhou-muqiao.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 石印月份牌
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-china-zhou-muqiao
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zhou-muqiao.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/chrysler-airflow-independent-makers.md
   source_type: term
   target: terms/streamlined-design.md
@@ -30255,6 +31405,256 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/sia-industrial-design-partnership.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-1932-constitution-school.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 政体变更与课程
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-1932-constitution-school
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-1932-constitution-school.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-beer-calendar-ads.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告与月份牌
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-beer-calendar-ads
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-beer-calendar-ads.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-craft-exhibitions.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工艺展与国货
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-craft-exhibitions
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-craft-exhibitions.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-fiction-covers.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 彩色书籍封面
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-fiction-covers
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-fiction-covers.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-international-expositions.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 展馆与形象
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-international-expositions
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-international-expositions.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-kingdom-exhibition-1925.md
+  source_type: term
+  target: terms/bayer-dorland-exhibitions.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家展览会
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-kingdom-exhibition-1925
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-kingdom-exhibition-1925.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-naris-garuda.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 纹章简化为标志
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-naris-garuda
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-naris-garuda.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-rama6-arts-department.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工艺教育与国家
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-rama6-arts-department
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-rama6-arts-department.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-stamps-ephemera.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 邮票与国家识别
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-stamps-ephemera
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-stamps-ephemera.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-womens-magazines.md
+  source_type: term
+  target: terms/mucha-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 封面女郎
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-siam-womens-magazines
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-womens-magazines.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -62187,6 +63587,1462 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-hk-medicine-packaging -> terms/hk-medicine-packaging.md'
   evidence_ref: *id773
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-treaty-ports-industry.md
+  source_type: term
+  target: claim/c-china-treaty-ports-industry
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-treaty-ports-industry -> terms/china-treaty-ports-industry.md'
+  evidence_ref: &id774
+    doc_id: 2026-world-design-history
+    source_span: 书内 p850
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-treaty-ports-industry
+  source_type: claim
+  target: terms/china-treaty-ports-industry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-treaty-ports-industry -> terms/china-treaty-ports-industry.md'
+  evidence_ref: *id774
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-handicraft-70pct.md
+  source_type: term
+  target: claim/c-china-handicraft-70pct
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-handicraft-70pct -> terms/china-handicraft-70pct.md'
+  evidence_ref: &id775
+    doc_id: 2026-world-design-history
+    source_span: 书内 p851
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-handicraft-70pct
+  source_type: claim
+  target: terms/china-handicraft-70pct.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-handicraft-70pct -> terms/china-handicraft-70pct.md'
+  evidence_ref: *id775
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-dalong-machinery.md
+  source_type: term
+  target: claim/c-china-dalong-machinery
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-dalong-machinery -> terms/china-dalong-machinery.md'
+  evidence_ref: &id776
+    doc_id: 2026-world-design-history
+    source_span: 书内 p851
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-dalong-machinery
+  source_type: claim
+  target: terms/china-dalong-machinery.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-dalong-machinery -> terms/china-dalong-machinery.md'
+  evidence_ref: *id776
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-machine-shops-1933.md
+  source_type: term
+  target: claim/c-china-machine-shops-1933
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-machine-shops-1933 -> terms/china-machine-shops-1933.md'
+  evidence_ref: &id777
+    doc_id: 2026-world-design-history
+    source_span: 书内 p852
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-machine-shops-1933
+  source_type: claim
+  target: terms/china-machine-shops-1933.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-machine-shops-1933 -> terms/china-machine-shops-1933.md'
+  evidence_ref: *id777
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-consumer-goods-three-pieces.md
+  source_type: term
+  target: claim/c-china-consumer-goods-three-pieces
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-consumer-goods-three-pieces -> terms/china-consumer-goods-three-pieces.md'
+  evidence_ref: &id778
+    doc_id: 2026-world-design-history
+    source_span: 书内 p852
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-consumer-goods-three-pieces
+  source_type: claim
+  target: terms/china-consumer-goods-three-pieces.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-consumer-goods-three-pieces -> terms/china-consumer-goods-three-pieces.md'
+  evidence_ref: *id778
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-warlord-arsenals.md
+  source_type: term
+  target: claim/c-china-warlord-arsenals
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-warlord-arsenals -> terms/china-warlord-arsenals.md'
+  evidence_ref: &id779
+    doc_id: 2026-world-design-history
+    source_span: 书内 p852
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-warlord-arsenals
+  source_type: claim
+  target: terms/china-warlord-arsenals.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-warlord-arsenals -> terms/china-warlord-arsenals.md'
+  evidence_ref: *id779
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-rickshaw.md
+  source_type: term
+  target: claim/c-china-rickshaw
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-rickshaw -> terms/china-rickshaw.md'
+  evidence_ref: &id780
+    doc_id: 2026-world-design-history
+    source_span: 书内 p852
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-rickshaw
+  source_type: claim
+  target: terms/china-rickshaw.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-rickshaw -> terms/china-rickshaw.md'
+  evidence_ref: *id780
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-cai-yuanpei-aesthetic.md
+  source_type: term
+  target: claim/c-china-cai-yuanpei-aesthetic
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-cai-yuanpei-aesthetic -> terms/china-cai-yuanpei-aesthetic.md'
+  evidence_ref: &id781
+    doc_id: 2026-world-design-history
+    source_span: 书内 p854
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-cai-yuanpei-aesthetic
+  source_type: claim
+  target: terms/china-cai-yuanpei-aesthetic.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-cai-yuanpei-aesthetic -> terms/china-cai-yuanpei-aesthetic.md'
+  evidence_ref: *id781
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-hangzhou-academy.md
+  source_type: term
+  target: claim/c-china-hangzhou-academy
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-hangzhou-academy -> terms/china-hangzhou-academy.md'
+  evidence_ref: &id782
+    doc_id: 2026-world-design-history
+    source_span: 书内 p854
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-hangzhou-academy
+  source_type: claim
+  target: terms/china-hangzhou-academy.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-hangzhou-academy -> terms/china-hangzhou-academy.md'
+  evidence_ref: *id782
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shanghai-academy-liu-haisu.md
+  source_type: term
+  target: claim/c-china-shanghai-academy-liu-haisu
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-shanghai-academy-liu-haisu -> terms/china-shanghai-academy-liu-haisu.md'
+  evidence_ref: &id783
+    doc_id: 2026-world-design-history
+    source_span: 书内 p854
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-shanghai-academy-liu-haisu
+  source_type: claim
+  target: terms/china-shanghai-academy-liu-haisu.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-shanghai-academy-liu-haisu -> terms/china-shanghai-academy-liu-haisu.md'
+  evidence_ref: *id783
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-gao-jianfu-guangdong.md
+  source_type: term
+  target: claim/c-china-gao-jianfu-guangdong
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-gao-jianfu-guangdong -> terms/china-gao-jianfu-guangdong.md'
+  evidence_ref: &id784
+    doc_id: 2026-world-design-history
+    source_span: 书内 p855
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-gao-jianfu-guangdong
+  source_type: claim
+  target: terms/china-gao-jianfu-guangdong.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-gao-jianfu-guangdong -> terms/china-gao-jianfu-guangdong.md'
+  evidence_ref: *id784
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-modern-shanghai-deco.md
+  source_type: term
+  target: claim/c-china-modern-shanghai-deco
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-modern-shanghai-deco -> terms/china-modern-shanghai-deco.md'
+  evidence_ref: &id785
+    doc_id: 2026-world-design-history
+    source_span: 书内 p855
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-modern-shanghai-deco
+  source_type: claim
+  target: terms/china-modern-shanghai-deco.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-modern-shanghai-deco -> terms/china-modern-shanghai-deco.md'
+  evidence_ref: *id785
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-four-department-stores.md
+  source_type: term
+  target: claim/c-china-four-department-stores
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-four-department-stores -> terms/china-four-department-stores.md'
+  evidence_ref: &id786
+    doc_id: 2026-world-design-history
+    source_span: 书内 p855
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-four-department-stores
+  source_type: claim
+  target: terms/china-four-department-stores.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-four-department-stores -> terms/china-four-department-stores.md'
+  evidence_ref: *id786
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-sanyou-peach-blossom.md
+  source_type: term
+  target: claim/c-china-sanyou-peach-blossom
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-sanyou-peach-blossom -> terms/china-sanyou-peach-blossom.md'
+  evidence_ref: &id787
+    doc_id: 2026-world-design-history
+    source_span: 书内 p856
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-sanyou-peach-blossom
+  source_type: claim
+  target: terms/china-sanyou-peach-blossom.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-sanyou-peach-blossom -> terms/china-sanyou-peach-blossom.md'
+  evidence_ref: *id787
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-qipao.md
+  source_type: term
+  target: claim/c-china-qipao
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-qipao -> terms/china-qipao.md'
+  evidence_ref: &id788
+    doc_id: 2026-world-design-history
+    source_span: 书内 p856
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-qipao
+  source_type: claim
+  target: terms/china-qipao.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-qipao -> terms/china-qipao.md'
+  evidence_ref: *id788
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-guohuo-movement-1911.md
+  source_type: term
+  target: claim/c-china-guohuo-movement-1911
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-guohuo-movement-1911 -> terms/china-guohuo-movement-1911.md'
+  evidence_ref: &id789
+    doc_id: 2026-world-design-history
+    source_span: 书内 p856
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-guohuo-movement-1911
+  source_type: claim
+  target: terms/china-guohuo-movement-1911.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-guohuo-movement-1911 -> terms/china-guohuo-movement-1911.md'
+  evidence_ref: *id789
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-guohuo-standards-1928.md
+  source_type: term
+  target: claim/c-china-guohuo-standards-1928
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-guohuo-standards-1928 -> terms/china-guohuo-standards-1928.md'
+  evidence_ref: &id790
+    doc_id: 2026-world-design-history
+    source_span: 书内 p857
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-guohuo-standards-1928
+  source_type: claim
+  target: terms/china-guohuo-standards-1928.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-guohuo-standards-1928 -> terms/china-guohuo-standards-1928.md'
+  evidence_ref: *id790
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-new-life-movement.md
+  source_type: term
+  target: claim/c-china-new-life-movement
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-new-life-movement -> terms/china-new-life-movement.md'
+  evidence_ref: &id791
+    doc_id: 2026-world-design-history
+    source_span: 书内 p857
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-new-life-movement
+  source_type: claim
+  target: terms/china-new-life-movement.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-new-life-movement -> terms/china-new-life-movement.md'
+  evidence_ref: *id791
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-calendar-poster-bat.md
+  source_type: term
+  target: claim/c-china-calendar-poster-bat
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-calendar-poster-bat -> terms/china-calendar-poster-bat.md'
+  evidence_ref: &id792
+    doc_id: 2026-world-design-history
+    source_span: 书内 p857
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-calendar-poster-bat
+  source_type: claim
+  target: terms/china-calendar-poster-bat.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-calendar-poster-bat -> terms/china-calendar-poster-bat.md'
+  evidence_ref: *id792
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zhou-muqiao.md
+  source_type: term
+  target: claim/c-china-zhou-muqiao
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-zhou-muqiao -> terms/china-zhou-muqiao.md'
+  evidence_ref: &id793
+    doc_id: 2026-world-design-history
+    source_span: 书内 p858
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-zhou-muqiao
+  source_type: claim
+  target: terms/china-zhou-muqiao.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-zhou-muqiao -> terms/china-zhou-muqiao.md'
+  evidence_ref: *id793
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-nanyang-brothers.md
+  source_type: term
+  target: claim/c-china-nanyang-brothers
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-nanyang-brothers -> terms/china-nanyang-brothers.md'
+  evidence_ref: &id794
+    doc_id: 2026-world-design-history
+    source_span: 书内 p858
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-nanyang-brothers
+  source_type: claim
+  target: terms/china-nanyang-brothers.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-nanyang-brothers -> terms/china-nanyang-brothers.md'
+  evidence_ref: *id794
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zheng-mantuo.md
+  source_type: term
+  target: claim/c-china-zheng-mantuo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-zheng-mantuo -> terms/china-zheng-mantuo.md'
+  evidence_ref: &id795
+    doc_id: 2026-world-design-history
+    source_span: 书内 p858
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-zheng-mantuo
+  source_type: claim
+  target: terms/china-zheng-mantuo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-zheng-mantuo -> terms/china-zheng-mantuo.md'
+  evidence_ref: *id795
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-commercial-press-calendar.md
+  source_type: term
+  target: claim/c-china-commercial-press-calendar
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-commercial-press-calendar -> terms/china-commercial-press-calendar.md'
+  evidence_ref: &id796
+    doc_id: 2026-world-design-history
+    source_span: 书内 p859
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-commercial-press-calendar
+  source_type: claim
+  target: terms/china-commercial-press-calendar.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-commercial-press-calendar -> terms/china-commercial-press-calendar.md'
+  evidence_ref: *id796
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-hang-zhiying-studio.md
+  source_type: term
+  target: claim/c-china-hang-zhiying-studio
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-hang-zhiying-studio -> terms/china-hang-zhiying-studio.md'
+  evidence_ref: &id797
+    doc_id: 2026-world-design-history
+    source_span: 书内 p860
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-hang-zhiying-studio
+  source_type: claim
+  target: terms/china-hang-zhiying-studio.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-hang-zhiying-studio -> terms/china-hang-zhiying-studio.md'
+  evidence_ref: *id797
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-huang-chujiu-ren-dan.md
+  source_type: term
+  target: claim/c-china-huang-chujiu-ren-dan
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-huang-chujiu-ren-dan -> terms/china-huang-chujiu-ren-dan.md'
+  evidence_ref: &id798
+    doc_id: 2026-world-design-history
+    source_span: 书内 p861
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-huang-chujiu-ren-dan
+  source_type: claim
+  target: terms/china-huang-chujiu-ren-dan.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-huang-chujiu-ren-dan -> terms/china-huang-chujiu-ren-dan.md'
+  evidence_ref: *id798
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-ad-agencies-crow.md
+  source_type: term
+  target: claim/c-china-ad-agencies-crow
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-ad-agencies-crow -> terms/china-ad-agencies-crow.md'
+  evidence_ref: &id799
+    doc_id: 2026-world-design-history
+    source_span: 书内 p861
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-ad-agencies-crow
+  source_type: claim
+  target: terms/china-ad-agencies-crow.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-ad-agencies-crow -> terms/china-ad-agencies-crow.md'
+  evidence_ref: *id799
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-xie-zhiguang.md
+  source_type: term
+  target: claim/c-china-xie-zhiguang
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-xie-zhiguang -> terms/china-xie-zhiguang.md'
+  evidence_ref: &id800
+    doc_id: 2026-world-design-history
+    source_span: 书内 p861
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-xie-zhiguang
+  source_type: claim
+  target: terms/china-xie-zhiguang.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-xie-zhiguang -> terms/china-xie-zhiguang.md'
+  evidence_ref: *id800
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-publishing-houses.md
+  source_type: term
+  target: claim/c-china-publishing-houses
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-publishing-houses -> terms/china-publishing-houses.md'
+  evidence_ref: &id801
+    doc_id: 2026-world-design-history
+    source_span: 书内 p862
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-publishing-houses
+  source_type: claim
+  target: terms/china-publishing-houses.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-publishing-houses -> terms/china-publishing-houses.md'
+  evidence_ref: *id801
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-dongfang-zazhi.md
+  source_type: term
+  target: claim/c-china-dongfang-zazhi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-dongfang-zazhi -> terms/china-dongfang-zazhi.md'
+  evidence_ref: &id802
+    doc_id: 2026-world-design-history
+    source_span: 书内 p862
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-dongfang-zazhi
+  source_type: claim
+  target: terms/china-dongfang-zazhi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-dongfang-zazhi -> terms/china-dongfang-zazhi.md'
+  evidence_ref: *id802
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-zhenxiang-pictorial.md
+  source_type: term
+  target: claim/c-china-zhenxiang-pictorial
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-zhenxiang-pictorial -> terms/china-zhenxiang-pictorial.md'
+  evidence_ref: &id803
+    doc_id: 2026-world-design-history
+    source_span: 书内 p862
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-zhenxiang-pictorial
+  source_type: claim
+  target: terms/china-zhenxiang-pictorial.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-zhenxiang-pictorial -> terms/china-zhenxiang-pictorial.md'
+  evidence_ref: *id803
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-liangyou-pictorial.md
+  source_type: term
+  target: claim/c-china-liangyou-pictorial
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-liangyou-pictorial -> terms/china-liangyou-pictorial.md'
+  evidence_ref: &id804
+    doc_id: 2026-world-design-history
+    source_span: 书内 p863
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-liangyou-pictorial
+  source_type: claim
+  target: terms/china-liangyou-pictorial.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-liangyou-pictorial -> terms/china-liangyou-pictorial.md'
+  evidence_ref: *id804
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-meishu-shenghuo.md
+  source_type: term
+  target: claim/c-china-meishu-shenghuo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-meishu-shenghuo -> terms/china-meishu-shenghuo.md'
+  evidence_ref: &id805
+    doc_id: 2026-world-design-history
+    source_span: 书内 p864
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-meishu-shenghuo
+  source_type: claim
+  target: terms/china-meishu-shenghuo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-meishu-shenghuo -> terms/china-meishu-shenghuo.md'
+  evidence_ref: *id805
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-constructivist-pictorials.md
+  source_type: term
+  target: claim/c-china-constructivist-pictorials
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-constructivist-pictorials -> terms/china-constructivist-pictorials.md'
+  evidence_ref: &id806
+    doc_id: 2026-world-design-history
+    source_span: 书内 p864
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-constructivist-pictorials
+  source_type: claim
+  target: terms/china-constructivist-pictorials.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-constructivist-pictorials -> terms/china-constructivist-pictorials.md'
+  evidence_ref: *id806
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-fangzhou.md
+  source_type: term
+  target: claim/c-china-fangzhou
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-fangzhou -> terms/china-fangzhou.md'
+  evidence_ref: &id807
+    doc_id: 2026-world-design-history
+    source_span: 书内 p864
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-fangzhou
+  source_type: claim
+  target: terms/china-fangzhou.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-fangzhou -> terms/china-fangzhou.md'
+  evidence_ref: *id807
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-new-youth.md
+  source_type: term
+  target: claim/c-china-new-youth
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-new-youth -> terms/china-new-youth.md'
+  evidence_ref: &id808
+    doc_id: 2026-world-design-history
+    source_span: 书内 p864
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-new-youth
+  source_type: claim
+  target: terms/china-new-youth.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-new-youth -> terms/china-new-youth.md'
+  evidence_ref: *id808
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-literary-societies.md
+  source_type: term
+  target: claim/c-china-literary-societies
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-literary-societies -> terms/china-literary-societies.md'
+  evidence_ref: &id809
+    doc_id: 2026-world-design-history
+    source_span: 书内 p865
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-literary-societies
+  source_type: claim
+  target: terms/china-literary-societies.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-literary-societies -> terms/china-literary-societies.md'
+  evidence_ref: *id809
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-lu-xun-covers.md
+  source_type: term
+  target: claim/c-china-lu-xun-covers
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-lu-xun-covers -> terms/china-lu-xun-covers.md'
+  evidence_ref: &id810
+    doc_id: 2026-world-design-history
+    source_span: 书内 p865
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-lu-xun-covers
+  source_type: claim
+  target: terms/china-lu-xun-covers.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-lu-xun-covers -> terms/china-lu-xun-covers.md'
+  evidence_ref: *id810
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-tao-yuanqing.md
+  source_type: term
+  target: claim/c-china-tao-yuanqing
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-tao-yuanqing -> terms/china-tao-yuanqing.md'
+  evidence_ref: &id811
+    doc_id: 2026-world-design-history
+    source_span: 书内 p865
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-tao-yuanqing
+  source_type: claim
+  target: terms/china-tao-yuanqing.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-tao-yuanqing -> terms/china-tao-yuanqing.md'
+  evidence_ref: *id811
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-chen-zhifo.md
+  source_type: term
+  target: claim/c-china-chen-zhifo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-chen-zhifo -> terms/china-chen-zhifo.md'
+  evidence_ref: &id812
+    doc_id: 2026-world-design-history
+    source_span: 书内 p866
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-chen-zhifo
+  source_type: claim
+  target: terms/china-chen-zhifo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-chen-zhifo -> terms/china-chen-zhifo.md'
+  evidence_ref: *id812
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-qian-juntao.md
+  source_type: term
+  target: claim/c-china-qian-juntao
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-qian-juntao -> terms/china-qian-juntao.md'
+  evidence_ref: &id813
+    doc_id: 2026-world-design-history
+    source_span: 书内 p866
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-qian-juntao
+  source_type: claim
+  target: terms/china-qian-juntao.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-qian-juntao -> terms/china-qian-juntao.md'
+  evidence_ref: *id813
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-typefaces.md
+  source_type: term
+  target: claim/c-china-typefaces
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-typefaces -> terms/china-typefaces.md'
+  evidence_ref: &id814
+    doc_id: 2026-world-design-history
+    source_span: 书内 p867
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-typefaces
+  source_type: claim
+  target: terms/china-typefaces.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-typefaces -> terms/china-typefaces.md'
+  evidence_ref: *id814
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-feng-zikai.md
+  source_type: term
+  target: claim/c-china-feng-zikai
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-feng-zikai -> terms/china-feng-zikai.md'
+  evidence_ref: &id815
+    doc_id: 2026-world-design-history
+    source_span: 书内 p868
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-feng-zikai
+  source_type: claim
+  target: terms/china-feng-zikai.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-feng-zikai -> terms/china-feng-zikai.md'
+  evidence_ref: *id815
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shanghai-manhua.md
+  source_type: term
+  target: claim/c-china-shanghai-manhua
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-shanghai-manhua -> terms/china-shanghai-manhua.md'
+  evidence_ref: &id816
+    doc_id: 2026-world-design-history
+    source_span: 书内 p868
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-shanghai-manhua
+  source_type: claim
+  target: terms/china-shanghai-manhua.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-shanghai-manhua -> terms/china-shanghai-manhua.md'
+  evidence_ref: *id816
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-shidai-manhua.md
+  source_type: term
+  target: claim/c-china-shidai-manhua
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-shidai-manhua -> terms/china-shidai-manhua.md'
+  evidence_ref: &id817
+    doc_id: 2026-world-design-history
+    source_span: 书内 p869
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-shidai-manhua
+  source_type: claim
+  target: terms/china-shidai-manhua.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-shidai-manhua -> terms/china-shidai-manhua.md'
+  evidence_ref: *id817
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-lu-xun-woodcut.md
+  source_type: term
+  target: claim/c-china-lu-xun-woodcut
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-lu-xun-woodcut -> terms/china-lu-xun-woodcut.md'
+  evidence_ref: &id818
+    doc_id: 2026-world-design-history
+    source_span: 书内 p869
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-lu-xun-woodcut
+  source_type: claim
+  target: terms/china-lu-xun-woodcut.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-lu-xun-woodcut -> terms/china-lu-xun-woodcut.md'
+  evidence_ref: *id818
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/china-woodcut-society.md
+  source_type: term
+  target: claim/c-china-woodcut-society
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-china-woodcut-society -> terms/china-woodcut-society.md'
+  evidence_ref: &id819
+    doc_id: 2026-world-design-history
+    source_span: 书内 p870
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-china-woodcut-society
+  source_type: claim
+  target: terms/china-woodcut-society.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-china-woodcut-society -> terms/china-woodcut-society.md'
+  evidence_ref: *id819
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-rama6-arts-department.md
+  source_type: term
+  target: claim/c-siam-rama6-arts-department
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-rama6-arts-department -> terms/siam-rama6-arts-department.md'
+  evidence_ref: &id820
+    doc_id: 2026-world-design-history
+    source_span: 书内 p870
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-rama6-arts-department
+  source_type: claim
+  target: terms/siam-rama6-arts-department.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-rama6-arts-department -> terms/siam-rama6-arts-department.md'
+  evidence_ref: *id820
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-craft-exhibitions.md
+  source_type: term
+  target: claim/c-siam-craft-exhibitions
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-craft-exhibitions -> terms/siam-craft-exhibitions.md'
+  evidence_ref: &id821
+    doc_id: 2026-world-design-history
+    source_span: 书内 p870
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-craft-exhibitions
+  source_type: claim
+  target: terms/siam-craft-exhibitions.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-craft-exhibitions -> terms/siam-craft-exhibitions.md'
+  evidence_ref: *id821
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-international-expositions.md
+  source_type: term
+  target: claim/c-siam-international-expositions
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-international-expositions -> terms/siam-international-expositions.md'
+  evidence_ref: &id822
+    doc_id: 2026-world-design-history
+    source_span: 书内 p872
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-international-expositions
+  source_type: claim
+  target: terms/siam-international-expositions.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-international-expositions -> terms/siam-international-expositions.md'
+  evidence_ref: *id822
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-kingdom-exhibition-1925.md
+  source_type: term
+  target: claim/c-siam-kingdom-exhibition-1925
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-kingdom-exhibition-1925 -> terms/siam-kingdom-exhibition-1925.md'
+  evidence_ref: &id823
+    doc_id: 2026-world-design-history
+    source_span: 书内 p872
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-kingdom-exhibition-1925
+  source_type: claim
+  target: terms/siam-kingdom-exhibition-1925.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-kingdom-exhibition-1925 -> terms/siam-kingdom-exhibition-1925.md'
+  evidence_ref: *id823
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-1932-constitution-school.md
+  source_type: term
+  target: claim/c-siam-1932-constitution-school
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-1932-constitution-school -> terms/siam-1932-constitution-school.md'
+  evidence_ref: &id824
+    doc_id: 2026-world-design-history
+    source_span: 书内 p872
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-1932-constitution-school
+  source_type: claim
+  target: terms/siam-1932-constitution-school.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-1932-constitution-school -> terms/siam-1932-constitution-school.md'
+  evidence_ref: *id824
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-stamps-ephemera.md
+  source_type: term
+  target: claim/c-siam-stamps-ephemera
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-stamps-ephemera -> terms/siam-stamps-ephemera.md'
+  evidence_ref: &id825
+    doc_id: 2026-world-design-history
+    source_span: 书内 p872
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-stamps-ephemera
+  source_type: claim
+  target: terms/siam-stamps-ephemera.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-stamps-ephemera -> terms/siam-stamps-ephemera.md'
+  evidence_ref: *id825
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-naris-garuda.md
+  source_type: term
+  target: claim/c-siam-naris-garuda
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-naris-garuda -> terms/siam-naris-garuda.md'
+  evidence_ref: &id826
+    doc_id: 2026-world-design-history
+    source_span: 书内 p872
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-naris-garuda
+  source_type: claim
+  target: terms/siam-naris-garuda.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-naris-garuda -> terms/siam-naris-garuda.md'
+  evidence_ref: *id826
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-fiction-covers.md
+  source_type: term
+  target: claim/c-siam-fiction-covers
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-fiction-covers -> terms/siam-fiction-covers.md'
+  evidence_ref: &id827
+    doc_id: 2026-world-design-history
+    source_span: 书内 p873
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-fiction-covers
+  source_type: claim
+  target: terms/siam-fiction-covers.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-fiction-covers -> terms/siam-fiction-covers.md'
+  evidence_ref: *id827
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-womens-magazines.md
+  source_type: term
+  target: claim/c-siam-womens-magazines
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-womens-magazines -> terms/siam-womens-magazines.md'
+  evidence_ref: &id828
+    doc_id: 2026-world-design-history
+    source_span: 书内 p873
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-womens-magazines
+  source_type: claim
+  target: terms/siam-womens-magazines.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-womens-magazines -> terms/siam-womens-magazines.md'
+  evidence_ref: *id828
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/siam-beer-calendar-ads.md
+  source_type: term
+  target: claim/c-siam-beer-calendar-ads
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-siam-beer-calendar-ads -> terms/siam-beer-calendar-ads.md'
+  evidence_ref: &id829
+    doc_id: 2026-world-design-history
+    source_span: 书内 p873
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-siam-beer-calendar-ads
+  source_type: claim
+  target: terms/siam-beer-calendar-ads.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-siam-beer-calendar-ads -> terms/siam-beer-calendar-ads.md'
+  evidence_ref: *id829
   confidence: high
   relation_source: explicit
   bidirectional_required: false

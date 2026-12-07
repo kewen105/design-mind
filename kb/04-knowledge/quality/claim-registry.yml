@@ -1,4 +1,4 @@
-# total: 773
+# total: 829
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -11604,6 +11604,846 @@
     - "04-knowledge/units/terms/hk-medicine-packaging.md"
   attachment: topic
   topic_ref: "c3-35-asia-india-burma-hongkong.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-treaty-ports-industry
+  claim_type: interpretive_claim
+  statement_zh: "中国的现代设计问题从一开始就是「口岸 vs 农村」的空间问题，而不是风格问题。"
+  statement_en: "Ports versus countryside, not style."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p850"
+  supported_by:
+    - "04-knowledge/units/terms/china-treaty-ports-industry.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-handicraft-70pct
+  claim_type: factual_claim
+  statement_zh: "1933 年的中国工业里，七成产出仍出自手工——机器只是一个薄层。"
+  statement_en: "70% of 1933 industrial output was still handmade."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p851"
+  supported_by:
+    - "04-knowledge/units/terms/china-handicraft-70pct.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-dalong-machinery
+  claim_type: interpretive_claim
+  statement_zh: "先修船、再修纺织机、最后造纺织机——中国工业设计的能力是按维修顺序长出来的。"
+  statement_en: "Capability grew in repair order."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p851"
+  supported_by:
+    - "04-knowledge/units/terms/china-dalong-machinery.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-machine-shops-1933
+  claim_type: interpretive_claim
+  statement_zh: "「质量差但便宜」不是缺陷描述，而是当时唯一可行的市场入口。"
+  statement_en: "Cheap-but-worse was the only entry point."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p852"
+  supported_by:
+    - "04-knowledge/units/terms/china-machine-shops-1933.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-consumer-goods-three-pieces
+  claim_type: interpretive_claim
+  statement_zh: "「三大件」把工业品写进了彩礼清单——耐用品在中国先是礼物，再是商品。"
+  statement_en: "Durables entered the bride-price list before the market."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p852"
+  supported_by:
+    - "04-knowledge/units/terms/china-consumer-goods-three-pieces.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-warlord-arsenals
+  claim_type: interpretive_claim
+  statement_zh: "中国最早的重型制造能力属于军阀，而不是市场。"
+  statement_en: "Heavy manufacturing belonged to warlords, not markets."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p852"
+  supported_by:
+    - "04-knowledge/units/terms/china-warlord-arsenals.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-rickshaw
+  claim_type: interpretive_claim
+  statement_zh: "人力车是「轻量化改造」的教科书案例：结构改一点，城市就业形态全变。"
+  statement_en: "A light-frame redesign that created a job category."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p852"
+  supported_by:
+    - "04-knowledge/units/terms/china-rickshaw.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-cai-yuanpei-aesthetic
+  claim_type: interpretive_claim
+  statement_zh: "「美育代宗教」把设计教育合法化了：艺术不再是装饰，而是国民精神的基础设施。"
+  statement_en: "Aesthetic education as national infrastructure."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p854"
+  supported_by:
+    - "04-knowledge/units/terms/china-cai-yuanpei-aesthetic.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-hangzhou-academy
+  claim_type: interpretive_claim
+  statement_zh: "国立美院把「设计」写进了国家艺术教育：这是制度性的起点，而不是个人趣味。"
+  statement_en: "Design entered the national art curriculum."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p854"
+  supported_by:
+    - "04-knowledge/units/terms/china-hangzhou-academy.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-shanghai-academy-liu-haisu
+  claim_type: interpretive_claim
+  statement_zh: "上海美专的课程表证明：中国的平面设计职业是从「商业美术」这个科目里长出来的。"
+  statement_en: "Graphic design grew out of a commercial-art curriculum."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p854"
+  supported_by:
+    - "04-knowledge/units/terms/china-shanghai-academy-liu-haisu.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-gao-jianfu-guangdong
+  claim_type: interpretive_claim
+  statement_zh: "广东的工业美术是党务工程，不是学院工程。"
+  statement_en: "Industrial art as a party project in Guangdong."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p855"
+  supported_by:
+    - "04-knowledge/units/terms/china-gao-jianfu-guangdong.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-modern-shanghai-deco
+  claim_type: interpretive_claim
+  statement_zh: "上海的装饰艺术不是殖民趣味，而是民族工业的视觉语言——它被用来证明「我们也能现代」。"
+  statement_en: "Deco as a claim to national modernity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p855"
+  supported_by:
+    - "04-knowledge/units/terms/china-modern-shanghai-deco.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-four-department-stores
+  claim_type: interpretive_claim
+  statement_zh: "百货公司是中国第一套完整的「零售设计系统」：建筑、橱窗、电梯、电台一起卖货。"
+  statement_en: "The store as a total design system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p855"
+  supported_by:
+    - "04-knowledge/units/terms/china-four-department-stores.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-sanyou-peach-blossom
+  claim_type: interpretive_claim
+  statement_zh: "「桃花源」是中国最早的样板间：它卖的不是家具，是一种可以住进去的身份。"
+  statement_en: "A walk-in样板间 for a new Chinese identity."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p856"
+  supported_by:
+    - "04-knowledge/units/terms/china-sanyou-peach-blossom.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-qipao
+  claim_type: interpretive_claim
+  statement_zh: "旗袍是三个媒体系统共同设计的产物：电影给动作，画报给场景，月份牌给脸。"
+  statement_en: "Cinema, pictorials and calendars co-designed the qipao."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p856"
+  supported_by:
+    - "04-knowledge/units/terms/china-qipao.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-guohuo-movement-1911
+  claim_type: interpretive_claim
+  statement_zh: "国货运动最先撞上的不是外国货，而是「国货」的定义权。"
+  statement_en: "The first battle was over the definition, not the goods."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p856"
+  supported_by:
+    - "04-knowledge/units/terms/china-guohuo-movement-1911.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-guohuo-standards-1928
+  claim_type: interpretive_claim
+  statement_zh: "「标准」是这场运动真正的设计工具：它把民族主义变成了可检验的规格。"
+  statement_en: "Standards turned nationalism into specifications."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p857"
+  supported_by:
+    - "04-knowledge/units/terms/china-guohuo-standards-1928.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-new-life-movement
+  claim_type: interpretive_claim
+  statement_zh: "「购买洋货可耻」把消费变成纪律问题：设计在这里是治理术。"
+  statement_en: "Consumption reframed as discipline."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p857"
+  supported_by:
+    - "04-knowledge/units/terms/china-new-life-movement.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-calendar-poster-bat
+  claim_type: interpretive_claim
+  statement_zh: "月份牌不是「画家作品」，而是中国第一套分工明确的广告生产线。"
+  statement_en: "An assembly line of specialized painters."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p857"
+  supported_by:
+    - "04-knowledge/units/terms/china-calendar-poster-bat.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-zhou-muqiao
+  claim_type: interpretive_claim
+  statement_zh: "「新衣服＋旧风景」——周慕桥定下的构图公式，被月份牌沿用了三十年。"
+  statement_en: "New dress, old landscape: a formula for thirty years."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p858"
+  supported_by:
+    - "04-knowledge/units/terms/china-zhou-muqiao.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-nanyang-brothers
+  claim_type: interpretive_claim
+  statement_zh: "南洋兄弟的艺术部是「国货运动的美术部」：画海报同时是政治工作。"
+  statement_en: "The art department doubled as a political cell."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p858"
+  supported_by:
+    - "04-knowledge/units/terms/china-nanyang-brothers.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-zheng-mantuo
+  claim_type: interpretive_claim
+  statement_zh: "擦笔水彩带来的是「脸的自由」：有了明暗，月份牌才画得出欲望。"
+  statement_en: "Shading made desire paintable."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p858"
+  supported_by:
+    - "04-knowledge/units/terms/china-zheng-mantuo.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-commercial-press-calendar
+  claim_type: interpretive_claim
+  statement_zh: "「通用月份牌＋印上公司名」是广告媒介的标准化：它让任何小厂都买得起全国性形象。"
+  statement_en: "A generic poster with a nameplate: advertising standardized."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p859"
+  supported_by:
+    - "04-knowledge/units/terms/china-commercial-press-calendar.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-hang-zhiying-studio
+  claim_type: interpretive_claim
+  statement_zh: "从「画家」到「工作室」，月份牌在杭樨英手里完成了工业化：产能就是风格。"
+  statement_en: "The studio replaced the painter."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p860"
+  supported_by:
+    - "04-knowledge/units/terms/china-hang-zhiying-studio.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-huang-chujiu-ren-dan
+  claim_type: interpretive_claim
+  statement_zh: "改一个字、换一个商标，就把日本货变成国货——这是中国最早的一次品牌「再归属」。"
+  statement_en: "One character swapped, a national brand created."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p861"
+  supported_by:
+    - "04-knowledge/units/terms/china-huang-chujiu-ren-dan.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-ad-agencies-crow
+  claim_type: interpretive_claim
+  statement_zh: "克劳的贡献不是「带来美国广告」，而是证明美国方法必须被中国画法翻译一次才有效。"
+  statement_en: "American method, translated by Chinese hands."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p861"
+  supported_by:
+    - "04-knowledge/units/terms/china-ad-agencies-crow.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-xie-zhiguang
+  claim_type: interpretive_claim
+  statement_zh: "谢之光的白底广告是中国平面设计的分水岭：产品第一次成为主角，而不是人像的附件。"
+  statement_en: "The product became the subject."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p861"
+  supported_by:
+    - "04-knowledge/units/terms/china-xie-zhiguang.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-publishing-houses
+  claim_type: interpretive_claim
+  statement_zh: "中国的平面设计职业是在印刷厂里成形的，不是在广告公司里。"
+  statement_en: "The trade formed inside printing houses."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p862"
+  supported_by:
+    - "04-knowledge/units/terms/china-publishing-houses.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-dongfang-zazhi
+  claim_type: interpretive_claim
+  statement_zh: "《东方杂志》证明：版式自觉在中国是逐步获得的，不是随杂志一起诞生的。"
+  statement_en: "Layout consciousness arrived late."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p862"
+  supported_by:
+    - "04-knowledge/units/terms/china-dongfang-zazhi.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-zhenxiang-pictorial
+  claim_type: interpretive_claim
+  statement_zh: "「真相」这个刊名本身就是设计纲领：字要手写，图要照片，观点要漫画。"
+  statement_en: "The title was the design brief."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p862"
+  supported_by:
+    - "04-knowledge/units/terms/china-zhenxiang-pictorial.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-liangyou-pictorial
+  claim_type: interpretive_claim
+  statement_zh: "《良友》的封面是「可复制的现代女性」，它的内页是「可批判的现代城市」——一本杂志同时贩卖与怀疑现代性。"
+  statement_en: "Selling modernity while doubting it."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p863"
+  supported_by:
+    - "04-knowledge/units/terms/china-liangyou-pictorial.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-meishu-shenghuo
+  claim_type: interpretive_claim
+  statement_zh: "同一本杂志里，裸体摄影与「女性回厨房」并存——现代性与保守主义并不互斥。"
+  statement_en: "Nudes and domesticity in one issue."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p864"
+  supported_by:
+    - "04-knowledge/units/terms/china-meishu-shenghuo.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-constructivist-pictorials
+  claim_type: interpretive_claim
+  statement_zh: "构成主义在中国是「技术包」，不是「政治纲领」。"
+  statement_en: "Imported as technique, not as ideology."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p864"
+  supported_by:
+    - "04-knowledge/units/terms/china-constructivist-pictorials.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-fangzhou
+  claim_type: interpretive_claim
+  statement_zh: "《方舟》三年换了三种视觉语言——中国平面设计对国际潮流的响应速度，比想象中快。"
+  statement_en: "Three visual languages in three years."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p864"
+  supported_by:
+    - "04-knowledge/units/terms/china-fangzhou.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-new-youth
+  claim_type: interpretive_claim
+  statement_zh: "《新青年》的版面史就是中国现代思想的换挡史。"
+  statement_en: "Its layout history tracks China's intellectual gearshifts."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p864"
+  supported_by:
+    - "04-knowledge/units/terms/china-new-youth.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-literary-societies
+  claim_type: interpretive_claim
+  statement_zh: "中国现代文学的封面之争，本质是「谁的西洋」之争：比亚兹莱 vs 构成主义。"
+  statement_en: "Whose West: Beardsley or Constructivism."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p865"
+  supported_by:
+    - "04-knowledge/units/terms/china-literary-societies.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-lu-xun-covers
+  claim_type: interpretive_claim
+  statement_zh: "鲁迅把封面当作批评文本：选谁画、用哪种纹样，都是立场。"
+  statement_en: "Covers as critical statements."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p865"
+  supported_by:
+    - "04-knowledge/units/terms/china-lu-xun-covers.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-tao-yuanqing
+  claim_type: interpretive_claim
+  statement_zh: "陶元庆证明中国书籍设计可以不靠西洋图案也现代：把石刻拓本当图形用。"
+  statement_en: "Rubbings used as graphic language."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p865"
+  supported_by:
+    - "04-knowledge/units/terms/china-tao-yuanqing.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-chen-zhifo
+  claim_type: interpretive_claim
+  statement_zh: "《图案过程》的意义超过任何一张封面：中国第一次有了可复制的设计教学法。"
+  statement_en: "A reproducible design pedagogy, at last."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p866"
+  supported_by:
+    - "04-knowledge/units/terms/china-chen-zhifo.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-qian-juntao
+  claim_type: interpretive_claim
+  statement_zh: "汉字没法变成几何字母，所以中国的构成主义只能是「几何＋书法」的杂交。"
+  statement_en: "Chinese Constructivism had to hybridize with calligraphy."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p866"
+  supported_by:
+    - "04-knowledge/units/terms/china-qian-juntao.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-typefaces
+  claim_type: interpretive_claim
+  statement_zh: "汉字字体的稀缺，决定了中国现代设计的「图形自由」集中在封面上，而不是正文里。"
+  statement_en: "Few typefaces, so freedom moved to the cover."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p867"
+  supported_by:
+    - "04-knowledge/units/terms/china-typefaces.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-feng-zikai
+  claim_type: interpretive_claim
+  statement_zh: "「漫画」是借来的词，但丰子恺给了它中国的笔法：毛笔比钢笔更适合讽刺日常。"
+  statement_en: "A borrowed word with a Chinese brush."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p868"
+  supported_by:
+    - "04-knowledge/units/terms/china-feng-zikai.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-shanghai-manhua
+  claim_type: interpretive_claim
+  statement_zh: "《上海漫画》把「连环漫画」和「政治讽刺」同时装进小报：中国漫画的两种基因在这里合流。"
+  statement_en: "Comic strip and political cartoon fused."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p868"
+  supported_by:
+    - "04-knowledge/units/terms/china-shanghai-manhua.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-shidai-manhua
+  claim_type: interpretive_claim
+  statement_zh: "「墨水瓶骑士」是中国设计史上最准确的一幅自画像：笔、纸、橡皮都是武器。"
+  statement_en: "Pen, paper, eraser as weapons."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p869"
+  supported_by:
+    - "04-knowledge/units/terms/china-shidai-manhua.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-lu-xun-woodcut
+  claim_type: interpretive_claim
+  statement_zh: "鲁迅用「复制性」做政治：木刻能印一千张，所以它能进村庄。"
+  statement_en: "Reproducibility as politics."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p869"
+  supported_by:
+    - "04-knowledge/units/terms/china-lu-xun-woodcut.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-china-woodcut-society
+  claim_type: interpretive_claim
+  statement_zh: "从广州的会刊到延安的移动版画队，木刻完成了从「艺术运动」到「宣传系统」的转型。"
+  statement_en: "From art society to propaganda system."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p870"
+  supported_by:
+    - "04-knowledge/units/terms/china-woodcut-society.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-rama6-arts-department
+  claim_type: interpretive_claim
+  statement_zh: "暹罗把「工艺」当国策：艺术部是殖民压力下的文化主权机构。"
+  statement_en: "Craft policy as cultural sovereignty."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p870"
+  supported_by:
+    - "04-knowledge/units/terms/siam-rama6-arts-department.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-craft-exhibitions
+  claim_type: interpretive_claim
+  statement_zh: "年度工艺展是暹罗版的「国货运动」，只是它由国王而不是商人发动。"
+  statement_en: "A royal version of the national-goods campaign."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p870"
+  supported_by:
+    - "04-knowledge/units/terms/siam-craft-exhibitions.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-international-expositions
+  claim_type: interpretive_claim
+  statement_zh: "暹罗在博览会上卖的不是商品，是「唯一没被殖民的东南亚」这件事。"
+  statement_en: "Selling sovereignty at the fair."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p872"
+  supported_by:
+    - "04-knowledge/units/terms/siam-international-expositions.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-kingdom-exhibition-1925
+  claim_type: interpretive_claim
+  statement_zh: "一个国王去世，一个国家的设计政策就停了——制度没建成，只有项目。"
+  statement_en: "A project, never an institution."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p872"
+  supported_by:
+    - "04-knowledge/units/terms/siam-kingdom-exhibition-1925.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-1932-constitution-school
+  claim_type: interpretive_claim
+  statement_zh: "1933 年的课程改革是暹罗设计史的分水岭：从「手艺的保存」转为「商业美术的就业」。"
+  statement_en: "From preserving craft to employable commercial art."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p872"
+  supported_by:
+    - "04-knowledge/units/terms/siam-1932-constitution-school.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-stamps-ephemera
+  claim_type: interpretive_claim
+  statement_zh: "邮票是暹罗最纯粹的「国家设计」：它同时是主权声明、肖像政治与印刷技术展示。"
+  statement_en: "The stamp as sovereignty."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p872"
+  supported_by:
+    - "04-knowledge/units/terms/siam-stamps-ephemera.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-naris-garuda
+  claim_type: interpretive_claim
+  statement_zh: "从三神并置到只留金翅鸟，就是暹罗国家形象从「宇宙论」走向「商标」的过程。"
+  statement_en: "From cosmology to logo."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p872"
+  supported_by:
+    - "04-knowledge/units/terms/siam-naris-garuda.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-fiction-covers
+  claim_type: interpretive_claim
+  statement_zh: "暹罗的现代图像教育不是学校给的，是言情小说的封面给的。"
+  statement_en: "Pulp covers taught the modern image."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p873"
+  supported_by:
+    - "04-knowledge/units/terms/siam-fiction-covers.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-womens-magazines
+  claim_type: interpretive_claim
+  statement_zh: "曼谷的封面女郎与上海的月份牌仕女是同一种发明的两个版本。"
+  statement_en: "One invention, two versions."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p873"
+  supported_by:
+    - "04-knowledge/units/terms/siam-womens-magazines.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-siam-beer-calendar-ads
+  claim_type: interpretive_claim
+  statement_zh: "曼谷的广告业有两个老师：西方代理商与上海月份牌。"
+  statement_en: "Two teachers: Western agencies and Shanghai calendars."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p873"
+  supported_by:
+    - "04-knowledge/units/terms/siam-beer-calendar-ads.md"
+  attachment: topic
+  topic_ref: "c3-36-asia-china-siam.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 1037
+total: 1093
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -1901,6 +1901,282 @@ index:
   type: terms
   name_en: '"US subsidiaries and the Curtiss-Wright aircraft plant"'
   title: 美国子公司与柯蒂斯-莱特飞机厂
+  name_original: ''
+  language_original: ''
+- slug: terms/china-ad-agencies-crow
+  type: terms
+  name_en: '"Weiluo and Carl Crow"'
+  title: 维罗与克劳：两家广告代理的方法
+  name_original: ''
+  language_original: ''
+- slug: terms/china-cai-yuanpei-aesthetic
+  type: terms
+  name_en: '"Cai Yuanpei and aesthetic education"'
+  title: 蔡元培：以美育代宗教
+  name_original: ''
+  language_original: ''
+- slug: terms/china-calendar-poster-bat
+  type: terms
+  name_en: '"BAT''s art department"'
+  title: 英美烟草艺术部：月份牌的专业化
+  name_original: ''
+  language_original: ''
+- slug: terms/china-chen-zhifo
+  type: terms
+  name_en: '"Chen Zhifo, pattern theorist"'
+  title: 陈之佛：图案学家与《图案过程》
+  name_original: ''
+  language_original: ''
+- slug: terms/china-commercial-press-calendar
+  type: terms
+  name_en: '"the Commercial Press calendar service"'
+  title: 商务印书馆：通用月份牌与广告代理
+  name_original: ''
+  language_original: ''
+- slug: terms/china-constructivist-pictorials
+  type: terms
+  name_en: '"Constructivism enters Chinese pictorials"'
+  title: 构成主义进入中国画报
+  name_original: ''
+  language_original: ''
+- slug: terms/china-consumer-goods-three-pieces
+  type: terms
+  name_en: '"the three big items and Wada enamel"'
+  title: 三大件、田搪瓷与国产缝纫机
+  name_original: ''
+  language_original: ''
+- slug: terms/china-dalong-machinery
+  type: terms
+  name_en: '"Dalong: from ship repair to textile machinery"'
+  title: 大隆铁工厂：从修船到自造纺织机
+  name_original: ''
+  language_original: ''
+- slug: terms/china-dongfang-zazhi
+  type: terms
+  name_en: '"Dongfang zazhi, 1904"'
+  title: 《东方杂志》1904：中产读物与版式自觉
+  name_original: ''
+  language_original: ''
+- slug: terms/china-fangzhou
+  type: terms
+  name_en: '"Fangzhou (Ark), 1934-37"'
+  title: 《方舟》1934：从法国时装到苏联拼贴
+  name_original: ''
+  language_original: ''
+- slug: terms/china-feng-zikai
+  type: terms
+  name_en: '"Feng Zikai and the word manhua"'
+  title: 丰子恺：水墨漫画与「漫画」一词
+  name_original: ''
+  language_original: ''
+- slug: terms/china-four-department-stores
+  type: terms
+  name_en: '"the four department stores"'
+  title: 四大百货：先施、永安、新新、大新
+  name_original: ''
+  language_original: ''
+- slug: terms/china-gao-jianfu-guangdong
+  type: terms
+  name_en: '"Gao Jianfu and Guangdong''s industrial art"'
+  title: 高剑父与广东工业美术学校
+  name_original: ''
+  language_original: ''
+- slug: terms/china-guohuo-movement-1911
+  type: terms
+  name_en: '"the National Goods movement"'
+  title: 国货运动：从抵制美日货到「什么是国货」
+  name_original: ''
+  language_original: ''
+- slug: terms/china-guohuo-standards-1928
+  type: terms
+  name_en: '"the 1928 National Products Standards"'
+  title: 1928 年国货标准与「国货之镜」
+  name_original: ''
+  language_original: ''
+- slug: terms/china-handicraft-70pct
+  type: terms
+  name_en: '"handicraft still 70% of output in 1933"'
+  title: 1933 年手工业仍占七成工业产出
+  name_original: ''
+  language_original: ''
+- slug: terms/china-hang-zhiying-studio
+  type: terms
+  name_en: '"the Hang Zhiying studio"'
+  title: 杭樨英工作室：每年八十余幅与「只画头」
+  name_original: ''
+  language_original: ''
+- slug: terms/china-hangzhou-academy
+  type: terms
+  name_en: '"the Hangzhou National Academy"'
+  title: 杭州国立艺术院与林风眠
+  name_original: ''
+  language_original: ''
+- slug: terms/china-huang-chujiu-ren-dan
+  type: terms
+  name_en: '"Huang Chujiu''s ren-dan"'
+  title: 黄楚九：从「仁丹」到「人丹」
+  name_original: ''
+  language_original: ''
+- slug: terms/china-liangyou-pictorial
+  type: terms
+  name_en: '"Liangyou and the montage of Shanghai"'
+  title: 《良友》1925：封面女郎与「醉上海」蒙太奇
+  name_original: ''
+  language_original: ''
+- slug: terms/china-literary-societies
+  type: terms
+  name_en: '"Literary societies and Beardsley"'
+  title: 文学社与创造社：封面上的比亚兹莱
+  name_original: ''
+  language_original: ''
+- slug: terms/china-lu-xun-covers
+  type: terms
+  name_en: '"Lu Xun as book designer"'
+  title: 鲁迅：把封面当成一种批评
+  name_original: ''
+  language_original: ''
+- slug: terms/china-lu-xun-woodcut
+  type: terms
+  name_en: '"Lu Xun and the woodcut movement"'
+  title: 鲁迅与新兴木刻：把版画当政治媒介
+  name_original: ''
+  language_original: ''
+- slug: terms/china-machine-shops-1933
+  type: terms
+  name_en: '"300 machine shops and the price advantage"'
+  title: 1933 年上海三百家机械厂与「价格优势」
+  name_original: ''
+  language_original: ''
+- slug: terms/china-meishu-shenghuo
+  type: terms
+  name_en: '"Meishu Shenghuo"'
+  title: 《美术生活》：裸体、技术与新生活运动
+  name_original: ''
+  language_original: ''
+- slug: terms/china-modern-shanghai-deco
+  type: terms
+  name_en: '"Modern Shanghai and Art Deco"'
+  title: 摩登上海：装饰艺术与《美术生活》
+  name_original: ''
+  language_original: ''
+- slug: terms/china-nanyang-brothers
+  type: terms
+  name_en: '"Nanyang Brothers and Pan Dawei"'
+  title: 南洋兄弟：把香烟画成本土产品
+  name_original: ''
+  language_original: ''
+- slug: terms/china-new-life-movement
+  type: terms
+  name_en: '"the New Life Movement"'
+  title: 新生活运动：「购买洋货可耻」
+  name_original: ''
+  language_original: ''
+- slug: terms/china-new-youth
+  type: terms
+  name_en: '"New Youth"'
+  title: 《新青年》：从反袁到马克思主义
+  name_original: ''
+  language_original: ''
+- slug: terms/china-publishing-houses
+  type: terms
+  name_en: '"publishing as design infrastructure"'
+  title: 商务印书馆与三大书局：出版即设计
+  name_original: ''
+  language_original: ''
+- slug: terms/china-qian-juntao
+  type: terms
+  name_en: '"Qian Juntao at Kaiming"'
+  title: 钱君匋：从开明书店到构成派
+  name_original: ''
+  language_original: ''
+- slug: terms/china-qipao
+  type: terms
+  name_en: '"the qipao as designed garment"'
+  title: 旗袍：被电影与月份牌共同设计的国服
+  name_original: ''
+  language_original: ''
+- slug: terms/china-rickshaw
+  type: terms
+  name_en: '"the rickshaw, re-engineered"'
+  title: 人力车：辐条轮与两万个北京车夫
+  name_original: ''
+  language_original: ''
+- slug: terms/china-sanyou-peach-blossom
+  type: terms
+  name_en: '"Sanyou''s Peach Blossom Stream"'
+  title: 二友实业社「桃花源」：把乌托邦做成样板间
+  name_original: ''
+  language_original: ''
+- slug: terms/china-shanghai-academy-liu-haisu
+  type: terms
+  name_en: '"Shanghai Academy of Art"'
+  title: 上海美专：商业美术的培训基地
+  name_original: ''
+  language_original: ''
+- slug: terms/china-shanghai-manhua
+  type: terms
+  name_en: '"the Shanghai Manhua Society"'
+  title: 上海漫画会 1927：叶浅予、张光宇、鲁少飞
+  name_original: ''
+  language_original: ''
+- slug: terms/china-shidai-manhua
+  type: terms
+  name_en: '"Modern Sketch and its charging knight"'
+  title: 《时代漫画》：墨水瓶骑士与百位作者
+  name_original: ''
+  language_original: ''
+- slug: terms/china-tao-yuanqing
+  type: terms
+  name_en: '"Tao Yuanqing''s covers"'
+  title: 陶元庆：《苦闷的象征》与《彷徨》
+  name_original: ''
+  language_original: ''
+- slug: terms/china-treaty-ports-industry
+  type: terms
+  name_en: '"Treaty ports as the starting point"'
+  title: 通商口岸：中国工业化的起点与限度
+  name_original: ''
+  language_original: ''
+- slug: terms/china-typefaces
+  type: terms
+  name_en: '"Song type, Meihua and Fangsong"'
+  title: 宋体、美华体与 1916 年仿宋
+  name_original: ''
+  language_original: ''
+- slug: terms/china-warlord-arsenals
+  type: terms
+  name_en: '"warlord arsenals"'
+  title: 军阀兵工厂：武器、装甲车与飞机
+  name_original: ''
+  language_original: ''
+- slug: terms/china-woodcut-society
+  type: terms
+  name_en: '"the Modern Woodcut Society"'
+  title: 现代版画会与《木刻界》，再到延安鲁艺
+  name_original: ''
+  language_original: ''
+- slug: terms/china-xie-zhiguang
+  type: terms
+  name_en: '"T. K. Zia and the white-space ad"'
+  title: 谢之光：把背景删掉的报纸广告
+  name_original: ''
+  language_original: ''
+- slug: terms/china-zheng-mantuo
+  type: terms
+  name_en: '"Zheng Mantuo''s rub-and-paint"'
+  title: 郑曼陀：擦笔水彩与半身像革命
+  name_original: ''
+  language_original: ''
+- slug: terms/china-zhenxiang-pictorial
+  type: terms
+  name_en: '"The True Record, 1912"'
+  title: 《真相画报》1912：照片叙事与政治漫画
+  name_original: ''
+  language_original: ''
+- slug: terms/china-zhou-muqiao
+  type: terms
+  name_en: '"Zhou Muqiao''s line-and-colour"'
+  title: 周慕桥：线绘勾边与手工填彩
   name_original: ''
   language_original: ''
 - slug: terms/chrysler-airflow-independent-makers
@@ -4547,6 +4823,66 @@ index:
   type: terms
   name_en: '"the SIA and the Industrial Design Partnership"'
   title: SIA 与工业设计公司：把调查做成职业
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-1932-constitution-school
+  type: terms
+  name_en: '"the 1932 coup and the 1933 art school"'
+  title: 1932 年政变与 1933 年新艺术学校
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-beer-calendar-ads
+  type: terms
+  name_en: '"Singha''s red lion and Chinese calendars"'
+  title: 山嘎啤酒的红狮与中文月份牌
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-craft-exhibitions
+  type: terms
+  name_en: '"the annual arts and crafts exhibitions"'
+  title: 1913 年起：年度工艺展与「国产艺术品」
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-fiction-covers
+  type: terms
+  name_en: '"Hem Wetchakon''s pulp covers"'
+  title: 亨·维察孔：通俗小说的彩色封面
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-international-expositions
+  type: terms
+  name_en: '"Siam at Turin, Leipzig, San Francisco"'
+  title: 都灵、莱比锡与旧金山：独立国的展馆政治
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-kingdom-exhibition-1925
+  type: terms
+  name_en: '"the 1925 Siamese Kingdom Exhibition"'
+  title: 1925 年暹罗王国展览会与它的中止
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-naris-garuda
+  type: terms
+  name_en: '"Prince Naris and the Garuda"'
+  title: 拉利斯王子与金翅鸟标志
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-rama6-arts-department
+  type: terms
+  name_en: '"Rama VI''s arts department"'
+  title: 拉玛六世：1912 年艺术部与工艺学校
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-stamps-ephemera
+  type: terms
+  name_en: '"stamps and official ephemera"'
+  title: 1883 年首枚邮票与皇室印刷品
+  name_original: ''
+  language_original: ''
+- slug: terms/siam-womens-magazines
+  type: terms
+  name_en: '"women''s magazines in Siam"'
+  title: 女性杂志：卷发、时装与「西化的身体」
   name_original: ''
   language_original: ''
 - slug: terms/singer-sewing-machine

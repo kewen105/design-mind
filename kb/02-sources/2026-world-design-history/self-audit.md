@@ -823,3 +823,66 @@
 | hk-medicine-packaging | p841 | 841 | 23 | PASS |
 
 一致 33/33。
+
+## 第35章 亚洲：中国和暹罗（1900—1939） 自审（书内 = PDF + 848）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| china-treaty-ports-industry | p850 | 850 | 2 | PASS |
+| china-handicraft-70pct | p851 | 851 | 3 | PASS |
+| china-dalong-machinery | p851 | 851 | 3 | PASS |
+| china-machine-shops-1933 | p852 | 852 | 4 | PASS |
+| china-consumer-goods-three-pieces | p852 | 852 | 4 | PASS |
+| china-warlord-arsenals | p852 | 852 | 4 | PASS |
+| china-rickshaw | p852 | 852 | 4 | PASS |
+| china-cai-yuanpei-aesthetic | p854 | 854 | 6 | PASS |
+| china-hangzhou-academy | p854 | 854 | 6 | PASS |
+| china-shanghai-academy-liu-haisu | p854 | 854 | 6 | PASS |
+| china-gao-jianfu-guangdong | p854 | 854 | 6 | PASS |
+| china-modern-shanghai-deco | p855 | 855 | 7 | PASS |
+| china-four-department-stores | p855 | 855 | 7 | PASS |
+| china-sanyou-peach-blossom | p856 | 856 | 8 | PASS |
+| china-qipao | p856 | 856 | 8 | PASS |
+| china-guohuo-movement-1911 | p856 | 856 | 8 | PASS |
+| china-guohuo-standards-1928 | p857 | 857 | 9 | PASS |
+| china-new-life-movement | p857 | 857 | 9 | PASS |
+| china-calendar-poster-bat | p857 | 857 | 9 | PASS |
+| china-zhou-muqiao | p858 | 858 | 10 | PASS |
+| china-nanyang-brothers | p858 | 858 | 10 | PASS |
+| china-zheng-mantuo | p858 | 858 | 10 | PASS |
+| china-commercial-press-calendar | p859 | 859 | 11 | PASS |
+| china-hang-zhiying-studio | p860 | 860 | 12 | PASS |
+| china-huang-chujiu-ren-dan | p861 | 861 | 13 | PASS |
+| china-ad-agencies-crow | p861 | 861 | 13 | PASS |
+| china-xie-zhiguang | p861 | 861 | 13 | PASS |
+| china-publishing-houses | p862 | 862 | 14 | PASS |
+| china-dongfang-zazhi | p862 | 862 | 14 | PASS |
+| china-zhenxiang-pictorial | p862 | 862 | 14 | PASS |
+| china-liangyou-pictorial | p863 | 863 | 15 | PASS |
+| china-meishu-shenghuo | p864 | 864 | 16 | PASS |
+| china-constructivist-pictorials | p864 | 864 | 16 | PASS |
+| china-fangzhou | p864 | 864 | 16 | PASS |
+| china-new-youth | p864 | 864 | 16 | PASS |
+| china-literary-societies | p865 | 865 | 17 | PASS |
+| china-lu-xun-covers | p865 | 865 | 17 | PASS |
+| china-tao-yuanqing | p865 | 865 | 17 | PASS |
+| china-chen-zhifo | p866 | 866 | 18 | PASS |
+| china-qian-juntao | p866 | 866 | 18 | PASS |
+| china-typefaces | p867 | 867 | 19 | PASS |
+| china-feng-zikai | p868 | 868 | 20 | PASS |
+| china-shanghai-manhua | p868 | 868 | 20 | PASS |
+| china-shidai-manhua | p869 | 869 | 21 | PASS |
+| china-lu-xun-woodcut | p869 | 869 | 21 | PASS |
+| china-woodcut-society | p870 | 870 | 22 | PASS |
+| siam-rama6-arts-department | p870 | 870 | 22 | PASS |
+| siam-craft-exhibitions | p870 | 870 | 22 | PASS |
+| siam-international-expositions | p872 | 872 | 24 | PASS |
+| siam-kingdom-exhibition-1925 | p872 | 872 | 24 | PASS |
+| siam-1932-constitution-school | p872 | 872 | 24 | PASS |
+| siam-stamps-ephemera | p872 | 872 | 24 | PASS |
+| siam-naris-garuda | p872 | 872 | 24 | PASS |
+| siam-fiction-covers | p873 | 873 | 25 | PASS |
+| siam-womens-magazines | p873 | 873 | 25 | PASS |
+| siam-beer-calendar-ads | p873 | 873 | 25 | PASS |
+
+一致 56/56。
