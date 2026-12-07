@@ -1,4 +1,4 @@
-# total: 534
+# total: 566
 # 第二章三条 + 第三至八章六条；均为单源 source_backed，未外部验证。
 # 2026-12-06 新增第四本书（马格林 世界设计史 第1卷）序＋总论＋第1章十条。
 # 2026-12-05 新增第三本书（胡海权 人机工程学）第1章六条、第2章十条、第3章十二条、第4章十二条、第5章十五条、第6章十七条、第7章八条。
@@ -8019,6 +8019,486 @@
     - "04-knowledge/units/terms/fap-posters-government-design.md"
   attachment: topic
   topic_ref: "c3-29-usa-1917-1941.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-latam-export-economy-us-sphere
+  claim_type: interpretive_claim
+  statement_zh: "拉美缺的是需要设计师的制造商。"
+  statement_en: "It lacked manufacturers needing designers."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p514"
+  supported_by:
+    - "04-knowledge/units/terms/latam-export-economy-us-sphere.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-moma-latin-american-competition
+  claim_type: interpretive_claim
+  statement_zh: "拉美现代设计的首次亮相由纽约策展。"
+  statement_en: "First showing curated from New York."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p516"
+  supported_by:
+    - "04-knowledge/units/terms/moma-latin-american-competition.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cuba-us-market-tourism
+  claim_type: interpretive_claim
+  statement_zh: "古巴设计首先是旅游形象工程。"
+  statement_en: "Design as tourism image-making."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p518"
+  supported_by:
+    - "04-knowledge/units/terms/cuba-us-market-tourism.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cuba-deco-education-architecture
+  claim_type: interpretive_claim
+  statement_zh: "古巴装饰艺术是工艺学校的产物。"
+  statement_en: "Art Deco as a trade-school product."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p519"
+  supported_by:
+    - "04-knowledge/units/terms/cuba-deco-education-architecture.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-porset-interior-design
+  claim_type: interpretive_claim
+  statement_zh: "波塞特把装饰改写成组织空间。"
+  statement_en: "Decoration rewritten as organisation of space."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p520"
+  supported_by:
+    - "04-knowledge/units/terms/porset-interior-design.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cuba-press-advertising
+  claim_type: interpretive_claim
+  statement_zh: "古巴是拉美广告技术的飞地。"
+  statement_en: "An advertising enclave."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p521"
+  supported_by:
+    - "04-knowledge/units/terms/cuba-press-advertising.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cuba-magazine-artists
+  claim_type: interpretive_claim
+  statement_zh: "商业艺术家把黑人主题变成国家形象资源。"
+  statement_en: "Commercial artists turned Afro-Cuban themes into national imagery."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p522"
+  supported_by:
+    - "04-knowledge/units/terms/cuba-magazine-artists.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cuba-film-tourism-graphics
+  claim_type: interpretive_claim
+  statement_zh: "丝网海报与旅游宣传分属两种想象。"
+  statement_en: "Two graphics, two imaginaries."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p526"
+  supported_by:
+    - "04-knowledge/units/terms/cuba-film-tourism-graphics.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-porfiriato-modernization
+  claim_type: interpretive_claim
+  statement_zh: "现代形象是展馆与铁路，不是产品。"
+  statement_en: "Pavilions and railways, not products."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p527"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-porfiriato-modernization.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-vasconcelos-education-muralism
+  claim_type: interpretive_claim
+  statement_zh: "墨西哥把设计放进教育部。"
+  statement_en: "Design placed inside the ministry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p528"
+  supported_by:
+    - "04-knowledge/units/terms/vasconcelos-education-muralism.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-cardenas-ejido-oil-meyer
+  claim_type: interpretive_claim
+  statement_zh: "现代性走公共工程与规范路线。"
+  statement_en: "Modernity via public works and standards."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p529"
+  supported_by:
+    - "04-knowledge/units/terms/cardenas-ejido-oil-meyer.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-deco-preespanish-agriculture
+  claim_type: interpretive_claim
+  statement_zh: "民族图案贴得住容器、贴不住结构。"
+  statement_en: "Motifs adhered to vessels, not structures."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p530"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-deco-preespanish-agriculture.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-aviation-tnca
+  claim_type: interpretive_claim
+  statement_zh: "设计能力可建，难越政权更替。"
+  statement_en: "Capability could be built, not sustained."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p531"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-aviation-tnca.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-illustrated-press-photo
+  claim_type: interpretive_claim
+  statement_zh: "三个部门的分工就是早期图像工业。"
+  statement_en: "A three-department image industry."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p532"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-illustrated-press-photo.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-advertising-calendar
+  claim_type: interpretive_claim
+  statement_zh: "日历是墨西哥最大众的设计媒介。"
+  statement_en: "The calendar as mass medium."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p537"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-advertising-calendar.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-film-posters-vargas
+  claim_type: interpretive_claim
+  statement_zh: "电影海报是唯一产业化的平面门类。"
+  statement_en: "The only industrialised graphic field."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p539"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-film-posters-vargas.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-book-design-diaz-de-leon
+  claim_type: interpretive_claim
+  statement_zh: "书籍现代主义走木刻路线。"
+  statement_en: "Book modernism via woodcut."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p540"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-book-design-diaz-de-leon.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-estridentistas
+  claim_type: interpretive_claim
+  statement_zh: "先锋版面被接到政治木刻上。"
+  statement_en: "Avant-garde layout wired to political woodcut."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p541"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-estridentistas.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-government-printing-schools
+  claim_type: interpretive_claim
+  statement_zh: "职业由国库印刷预算养出。"
+  statement_en: "Profession raised by state printing budgets."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p543"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-government-printing-schools.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-mexico-left-graphics-tgp
+  claim_type: interpretive_claim
+  statement_zh: "木刻成为可复制的动员技术。"
+  statement_en: "Woodcut as reproducible mobilisation."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p547"
+  supported_by:
+    - "04-knowledge/units/terms/mexico-left-graphics-tgp.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-republic-coffee-education
+  claim_type: interpretive_claim
+  statement_zh: "设计能力从工艺学校长出来。"
+  statement_en: "Capability grew from a craft school."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p550"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-republic-coffee-education.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-ceramics-marajoara
+  claim_type: interpretive_claim
+  statement_zh: "民族形式是考古学的。"
+  statement_en: "National form was archaeological."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p551"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-ceramics-marajoara.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-modern-furniture-industry
+  claim_type: interpretive_claim
+  statement_zh: "单件作品与弯木工业双轨并行。"
+  statement_en: "Samples and bentwood in parallel."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p552"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-modern-furniture-industry.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-industry-grassi
+  claim_type: interpretive_claim
+  statement_zh: "本地车身、进口底盘。"
+  statement_en: "Local body, imported chassis."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p554"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-industry-grassi.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-vargas-industry-aviation
+  claim_type: interpretive_claim
+  statement_zh: "工业化是重工业加军需的组合。"
+  statement_en: "Heavy industry plus military supply."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p555"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-vargas-industry-aviation.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-worlds-fairs-pavilions
+  claim_type: interpretive_claim
+  statement_zh: "同一政权两套国家形象。"
+  statement_en: "One regime, two national images."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p556"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-worlds-fairs-pavilions.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-modern-art-week-klaxon
+  claim_type: interpretive_claim
+  statement_zh: "纲领是「吃掉」欧洲语法。"
+  statement_en: "Cannibalise European grammar."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p557"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-modern-art-week-klaxon.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-printers-book-design
+  claim_type: interpretive_claim
+  statement_zh: "书籍现代化由出版商推动，字体靠进口。"
+  statement_en: "Publisher-driven on imported type."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p560"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-printers-book-design.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-santa-rosa-olympio
+  claim_type: interpretive_claim
+  statement_zh: "系列识别让书属于品牌而非作者。"
+  statement_en: "Series identity over authorship."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p561"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-santa-rosa-olympio.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-globo-zeuner
+  claim_type: interpretive_claim
+  statement_zh: "一人加一个部门重建国家标准。"
+  statement_en: "One designer plus one department."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p562"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-globo-zeuner.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-magazines
+  claim_type: interpretive_claim
+  statement_zh: "视觉识字在漫画周刊里完成。"
+  statement_en: "Literacy learned in comic weeklies."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p563"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-magazines.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
+  confidence: medium
+  consensus: tentative
+  created: 2026-12-06
+  updated: 2026-12-06
+- claim_id: c-brazil-packaging-advertising
+  claim_type: interpretive_claim
+  statement_zh: "同一套平版技术服务商品与政权。"
+  statement_en: "One lithographic base, two persuasions."
+  source:
+    doc_id: "2026-world-design-history"
+    source_span: "书内 p566"
+  supported_by:
+    - "04-knowledge/units/terms/brazil-packaging-advertising.md"
+  attachment: topic
+  topic_ref: "c3-30-latin-america-cuba-mexico-brazil.md"
   confidence: medium
   consensus: tentative
   created: 2026-12-06

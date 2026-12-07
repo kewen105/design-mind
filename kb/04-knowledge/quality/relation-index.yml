@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-07
-# total: 4111
-# sources: {'inferred_by_rule': 1368, 'explicit': 2743}
+# total: 4239
+# sources: {'inferred_by_rule': 1400, 'explicit': 2839}
 
 - source: persons/a-m-cassandre.md
   source_type: person
@@ -14438,6 +14438,306 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/brazil-ceramics-marajoara.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工艺复兴与民族纹样
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-ceramics-marajoara
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-ceramics-marajoara.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-globo-zeuner.md
+  source_type: term
+  target: terms/tschichold-new-typography.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 莱比锡学派与新版式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-globo-zeuner
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-globo-zeuner.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-industry-grassi.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 进口底盘与本地车身
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-industry-grassi
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-industry-grassi.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-magazines.md
+  source_type: term
+  target: terms/bradley-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业插画与杂志封面
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-magazines
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-magazines.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-modern-art-week-klaxon.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 《号角》的构成主义版式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-modern-art-week-klaxon
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-modern-art-week-klaxon.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-modern-furniture-industry.md
+  source_type: term
+  target: terms/breuer-wassily-chair.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 钢管与几何家具
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-modern-furniture-industry
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-modern-furniture-industry.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-packaging-advertising.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 包装与海报的劝说传统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-packaging-advertising
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-packaging-advertising.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-printers-book-design.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 进口字体与排印
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-printers-book-design
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-printers-book-design.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-republic-coffee-education.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 工艺学校作为设计教育的先例
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-republic-coffee-education
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-republic-coffee-education.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-santa-rosa-olympio.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 书籍排版的统一设计
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-santa-rosa-olympio
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-santa-rosa-olympio.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-vargas-industry-aviation.md
+  source_type: term
+  target: terms/fiat-streamlining-italy.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家工业化的航空与汽车路线
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-vargas-industry-aviation
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-vargas-industry-aviation.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-worlds-fairs-pavilions.md
+  source_type: term
+  target: terms/corporate-identity.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 世博展馆作为国家识别
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-brazil-worlds-fairs-pavilions
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-worlds-fairs-pavilions.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/breuer-wassily-chair.md
   source_type: term
   target: terms/deutscher-werkbund.md
@@ -14528,6 +14828,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/calkins-industrial-design-origins.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cardenas-ejido-oil-meyer.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 莫里斯式的小工业共同体想象
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cardenas-ejido-oil-meyer
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cardenas-ejido-oil-meyer.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -15570,6 +15895,131 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/crystal-palace.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-deco-education-architecture.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 装饰艺术在古巴建筑与工艺中的落地
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cuba-deco-education-architecture
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-deco-education-architecture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-film-tourism-graphics.md
+  source_type: term
+  target: terms/cassandre-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 电影海报的平面语言
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cuba-film-tourism-graphics
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-film-tourism-graphics.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-magazine-artists.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 商业艺术的图像劝说传统
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cuba-magazine-artists
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-magazine-artists.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-press-advertising.md
+  source_type: term
+  target: terms/cassandre-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 广告代理与海报技术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cuba-press-advertising
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-press-advertising.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-us-market-tourism.md
+  source_type: term
+  target: terms/self-service-store.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 零售与旅游消费的陈列体系
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-cuba-us-market-tourism
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-us-market-tourism.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -20303,6 +20753,31 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/latam-export-economy-us-sphere.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 进口耐用品替代本地产品开发
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-latam-export-economy-us-sphere
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/latam-export-economy-us-sphere.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/le-corbusier-esprit-nouveau.md
   source_type: term
   target: terms/breuer-wassily-chair.md
@@ -21092,6 +21567,256 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/mexico-advertising-calendar.md
+  source_type: term
+  target: terms/cheret-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 彩色石版与大众图像
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-advertising-calendar
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-advertising-calendar.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-aviation-tnca.md
+  source_type: term
+  target: terms/model-t-assembly-line.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国有军械库式的批量制造
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-aviation-tnca
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-aviation-tnca.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-book-design-diaz-de-leon.md
+  source_type: term
+  target: terms/red-house.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 凯尔姆斯科特式书籍整体设计
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-book-design-diaz-de-leon
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-book-design-diaz-de-leon.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-deco-preespanish-agriculture.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 前西班牙母题与装饰艺术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-deco-preespanish-agriculture
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-deco-preespanish-agriculture.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-estridentistas.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 构成主义封面与版式
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-estridentistas
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-estridentistas.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-film-posters-vargas.md
+  source_type: term
+  target: terms/cassandre-poster.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 电影海报的产业分工
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-film-posters-vargas
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-film-posters-vargas.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-government-printing-schools.md
+  source_type: term
+  target: terms/mergenthaler-linotype.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家印刷与排字技术
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-government-printing-schools
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-government-printing-schools.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-illustrated-press-photo.md
+  source_type: term
+  target: terms/sachplakat.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 画报的图像生产
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-illustrated-press-photo
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-illustrated-press-photo.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-left-graphics-tgp.md
+  source_type: term
+  target: terms/constructivism.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 政治木刻与先锋版面的合流
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-left-graphics-tgp
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-left-graphics-tgp.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-porfiriato-modernization.md
+  source_type: term
+  target: terms/art-deco-style.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 世博展馆的形象政治
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-mexico-porfiriato-modernization
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-porfiriato-modernization.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/mingei-movement.md
   source_type: term
   target: structure/themes/c1-movements-lineage.md
@@ -21282,6 +22007,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/moma-latin-american-competition.md
+  source_type: term
+  target: terms/machine-aesthetics.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: MoMA 的有机设计话语扩展到拉美
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-moma-latin-american-competition
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/moma-latin-american-competition.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -23124,6 +23874,31 @@
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
   evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/porset-interior-design.md
+  source_type: term
+  target: terms/breuer-wassily-chair.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 钢管家具与功能主义室内
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-porset-interior-design
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/porset-interior-design.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -27217,6 +27992,31 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/vank-dutch-design-reform.md
+  source_type: term
+  target: structure/themes/c3-world-design-history.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vasconcelos-education-muralism.md
+  source_type: term
+  target: terms/design-school-system.md
+  target_type: term
+  relation_type: related_to
+  inverse_relation_type: null
+  note: 国家教育体系中的审美训练
+  evidence: ''
+  evidence_ref: null
+  claim_id: c-vasconcelos-education-muralism
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vasconcelos-education-muralism.md
   source_type: term
   target: structure/themes/c3-world-design-history.md
   target_type: theme
@@ -50012,6 +50812,838 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: c-fap-posters-government-design -> terms/fap-posters-government-design.md'
   evidence_ref: *id534
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/latam-export-economy-us-sphere.md
+  source_type: term
+  target: claim/c-latam-export-economy-us-sphere
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-latam-export-economy-us-sphere -> terms/latam-export-economy-us-sphere.md'
+  evidence_ref: &id535
+    doc_id: 2026-world-design-history
+    source_span: 书内 p514
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-latam-export-economy-us-sphere
+  source_type: claim
+  target: terms/latam-export-economy-us-sphere.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-latam-export-economy-us-sphere -> terms/latam-export-economy-us-sphere.md'
+  evidence_ref: *id535
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/moma-latin-american-competition.md
+  source_type: term
+  target: claim/c-moma-latin-american-competition
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-moma-latin-american-competition -> terms/moma-latin-american-competition.md'
+  evidence_ref: &id536
+    doc_id: 2026-world-design-history
+    source_span: 书内 p516
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-moma-latin-american-competition
+  source_type: claim
+  target: terms/moma-latin-american-competition.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-moma-latin-american-competition -> terms/moma-latin-american-competition.md'
+  evidence_ref: *id536
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-us-market-tourism.md
+  source_type: term
+  target: claim/c-cuba-us-market-tourism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cuba-us-market-tourism -> terms/cuba-us-market-tourism.md'
+  evidence_ref: &id537
+    doc_id: 2026-world-design-history
+    source_span: 书内 p518
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cuba-us-market-tourism
+  source_type: claim
+  target: terms/cuba-us-market-tourism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cuba-us-market-tourism -> terms/cuba-us-market-tourism.md'
+  evidence_ref: *id537
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-deco-education-architecture.md
+  source_type: term
+  target: claim/c-cuba-deco-education-architecture
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cuba-deco-education-architecture -> terms/cuba-deco-education-architecture.md'
+  evidence_ref: &id538
+    doc_id: 2026-world-design-history
+    source_span: 书内 p519
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cuba-deco-education-architecture
+  source_type: claim
+  target: terms/cuba-deco-education-architecture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cuba-deco-education-architecture -> terms/cuba-deco-education-architecture.md'
+  evidence_ref: *id538
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/porset-interior-design.md
+  source_type: term
+  target: claim/c-porset-interior-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-porset-interior-design -> terms/porset-interior-design.md'
+  evidence_ref: &id539
+    doc_id: 2026-world-design-history
+    source_span: 书内 p520
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-porset-interior-design
+  source_type: claim
+  target: terms/porset-interior-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-porset-interior-design -> terms/porset-interior-design.md'
+  evidence_ref: *id539
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-press-advertising.md
+  source_type: term
+  target: claim/c-cuba-press-advertising
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cuba-press-advertising -> terms/cuba-press-advertising.md'
+  evidence_ref: &id540
+    doc_id: 2026-world-design-history
+    source_span: 书内 p521
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cuba-press-advertising
+  source_type: claim
+  target: terms/cuba-press-advertising.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cuba-press-advertising -> terms/cuba-press-advertising.md'
+  evidence_ref: *id540
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-magazine-artists.md
+  source_type: term
+  target: claim/c-cuba-magazine-artists
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cuba-magazine-artists -> terms/cuba-magazine-artists.md'
+  evidence_ref: &id541
+    doc_id: 2026-world-design-history
+    source_span: 书内 p522
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cuba-magazine-artists
+  source_type: claim
+  target: terms/cuba-magazine-artists.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cuba-magazine-artists -> terms/cuba-magazine-artists.md'
+  evidence_ref: *id541
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cuba-film-tourism-graphics.md
+  source_type: term
+  target: claim/c-cuba-film-tourism-graphics
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cuba-film-tourism-graphics -> terms/cuba-film-tourism-graphics.md'
+  evidence_ref: &id542
+    doc_id: 2026-world-design-history
+    source_span: 书内 p526
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cuba-film-tourism-graphics
+  source_type: claim
+  target: terms/cuba-film-tourism-graphics.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cuba-film-tourism-graphics -> terms/cuba-film-tourism-graphics.md'
+  evidence_ref: *id542
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-porfiriato-modernization.md
+  source_type: term
+  target: claim/c-mexico-porfiriato-modernization
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-porfiriato-modernization -> terms/mexico-porfiriato-modernization.md'
+  evidence_ref: &id543
+    doc_id: 2026-world-design-history
+    source_span: 书内 p527
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-porfiriato-modernization
+  source_type: claim
+  target: terms/mexico-porfiriato-modernization.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-porfiriato-modernization -> terms/mexico-porfiriato-modernization.md'
+  evidence_ref: *id543
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vasconcelos-education-muralism.md
+  source_type: term
+  target: claim/c-vasconcelos-education-muralism
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-vasconcelos-education-muralism -> terms/vasconcelos-education-muralism.md'
+  evidence_ref: &id544
+    doc_id: 2026-world-design-history
+    source_span: 书内 p528
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-vasconcelos-education-muralism
+  source_type: claim
+  target: terms/vasconcelos-education-muralism.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-vasconcelos-education-muralism -> terms/vasconcelos-education-muralism.md'
+  evidence_ref: *id544
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cardenas-ejido-oil-meyer.md
+  source_type: term
+  target: claim/c-cardenas-ejido-oil-meyer
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-cardenas-ejido-oil-meyer -> terms/cardenas-ejido-oil-meyer.md'
+  evidence_ref: &id545
+    doc_id: 2026-world-design-history
+    source_span: 书内 p529
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-cardenas-ejido-oil-meyer
+  source_type: claim
+  target: terms/cardenas-ejido-oil-meyer.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-cardenas-ejido-oil-meyer -> terms/cardenas-ejido-oil-meyer.md'
+  evidence_ref: *id545
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-deco-preespanish-agriculture.md
+  source_type: term
+  target: claim/c-mexico-deco-preespanish-agriculture
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-deco-preespanish-agriculture -> terms/mexico-deco-preespanish-agriculture.md'
+  evidence_ref: &id546
+    doc_id: 2026-world-design-history
+    source_span: 书内 p530
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-deco-preespanish-agriculture
+  source_type: claim
+  target: terms/mexico-deco-preespanish-agriculture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-deco-preespanish-agriculture -> terms/mexico-deco-preespanish-agriculture.md'
+  evidence_ref: *id546
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-aviation-tnca.md
+  source_type: term
+  target: claim/c-mexico-aviation-tnca
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-aviation-tnca -> terms/mexico-aviation-tnca.md'
+  evidence_ref: &id547
+    doc_id: 2026-world-design-history
+    source_span: 书内 p531
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-aviation-tnca
+  source_type: claim
+  target: terms/mexico-aviation-tnca.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-aviation-tnca -> terms/mexico-aviation-tnca.md'
+  evidence_ref: *id547
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-illustrated-press-photo.md
+  source_type: term
+  target: claim/c-mexico-illustrated-press-photo
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-illustrated-press-photo -> terms/mexico-illustrated-press-photo.md'
+  evidence_ref: &id548
+    doc_id: 2026-world-design-history
+    source_span: 书内 p532
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-illustrated-press-photo
+  source_type: claim
+  target: terms/mexico-illustrated-press-photo.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-illustrated-press-photo -> terms/mexico-illustrated-press-photo.md'
+  evidence_ref: *id548
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-advertising-calendar.md
+  source_type: term
+  target: claim/c-mexico-advertising-calendar
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-advertising-calendar -> terms/mexico-advertising-calendar.md'
+  evidence_ref: &id549
+    doc_id: 2026-world-design-history
+    source_span: 书内 p537
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-advertising-calendar
+  source_type: claim
+  target: terms/mexico-advertising-calendar.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-advertising-calendar -> terms/mexico-advertising-calendar.md'
+  evidence_ref: *id549
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-film-posters-vargas.md
+  source_type: term
+  target: claim/c-mexico-film-posters-vargas
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-film-posters-vargas -> terms/mexico-film-posters-vargas.md'
+  evidence_ref: &id550
+    doc_id: 2026-world-design-history
+    source_span: 书内 p539
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-film-posters-vargas
+  source_type: claim
+  target: terms/mexico-film-posters-vargas.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-film-posters-vargas -> terms/mexico-film-posters-vargas.md'
+  evidence_ref: *id550
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-book-design-diaz-de-leon.md
+  source_type: term
+  target: claim/c-mexico-book-design-diaz-de-leon
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-book-design-diaz-de-leon -> terms/mexico-book-design-diaz-de-leon.md'
+  evidence_ref: &id551
+    doc_id: 2026-world-design-history
+    source_span: 书内 p540
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-book-design-diaz-de-leon
+  source_type: claim
+  target: terms/mexico-book-design-diaz-de-leon.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-book-design-diaz-de-leon -> terms/mexico-book-design-diaz-de-leon.md'
+  evidence_ref: *id551
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-estridentistas.md
+  source_type: term
+  target: claim/c-mexico-estridentistas
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-estridentistas -> terms/mexico-estridentistas.md'
+  evidence_ref: &id552
+    doc_id: 2026-world-design-history
+    source_span: 书内 p541
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-estridentistas
+  source_type: claim
+  target: terms/mexico-estridentistas.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-estridentistas -> terms/mexico-estridentistas.md'
+  evidence_ref: *id552
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-government-printing-schools.md
+  source_type: term
+  target: claim/c-mexico-government-printing-schools
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-government-printing-schools -> terms/mexico-government-printing-schools.md'
+  evidence_ref: &id553
+    doc_id: 2026-world-design-history
+    source_span: 书内 p543
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-government-printing-schools
+  source_type: claim
+  target: terms/mexico-government-printing-schools.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-government-printing-schools -> terms/mexico-government-printing-schools.md'
+  evidence_ref: *id553
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/mexico-left-graphics-tgp.md
+  source_type: term
+  target: claim/c-mexico-left-graphics-tgp
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-mexico-left-graphics-tgp -> terms/mexico-left-graphics-tgp.md'
+  evidence_ref: &id554
+    doc_id: 2026-world-design-history
+    source_span: 书内 p547
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-mexico-left-graphics-tgp
+  source_type: claim
+  target: terms/mexico-left-graphics-tgp.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-mexico-left-graphics-tgp -> terms/mexico-left-graphics-tgp.md'
+  evidence_ref: *id554
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-republic-coffee-education.md
+  source_type: term
+  target: claim/c-brazil-republic-coffee-education
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-republic-coffee-education -> terms/brazil-republic-coffee-education.md'
+  evidence_ref: &id555
+    doc_id: 2026-world-design-history
+    source_span: 书内 p550
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-republic-coffee-education
+  source_type: claim
+  target: terms/brazil-republic-coffee-education.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-republic-coffee-education -> terms/brazil-republic-coffee-education.md'
+  evidence_ref: *id555
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-ceramics-marajoara.md
+  source_type: term
+  target: claim/c-brazil-ceramics-marajoara
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-ceramics-marajoara -> terms/brazil-ceramics-marajoara.md'
+  evidence_ref: &id556
+    doc_id: 2026-world-design-history
+    source_span: 书内 p551
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-ceramics-marajoara
+  source_type: claim
+  target: terms/brazil-ceramics-marajoara.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-ceramics-marajoara -> terms/brazil-ceramics-marajoara.md'
+  evidence_ref: *id556
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-modern-furniture-industry.md
+  source_type: term
+  target: claim/c-brazil-modern-furniture-industry
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-modern-furniture-industry -> terms/brazil-modern-furniture-industry.md'
+  evidence_ref: &id557
+    doc_id: 2026-world-design-history
+    source_span: 书内 p552
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-modern-furniture-industry
+  source_type: claim
+  target: terms/brazil-modern-furniture-industry.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-modern-furniture-industry -> terms/brazil-modern-furniture-industry.md'
+  evidence_ref: *id557
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-industry-grassi.md
+  source_type: term
+  target: claim/c-brazil-industry-grassi
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-industry-grassi -> terms/brazil-industry-grassi.md'
+  evidence_ref: &id558
+    doc_id: 2026-world-design-history
+    source_span: 书内 p554
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-industry-grassi
+  source_type: claim
+  target: terms/brazil-industry-grassi.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-industry-grassi -> terms/brazil-industry-grassi.md'
+  evidence_ref: *id558
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-vargas-industry-aviation.md
+  source_type: term
+  target: claim/c-brazil-vargas-industry-aviation
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-vargas-industry-aviation -> terms/brazil-vargas-industry-aviation.md'
+  evidence_ref: &id559
+    doc_id: 2026-world-design-history
+    source_span: 书内 p555
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-vargas-industry-aviation
+  source_type: claim
+  target: terms/brazil-vargas-industry-aviation.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-vargas-industry-aviation -> terms/brazil-vargas-industry-aviation.md'
+  evidence_ref: *id559
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-worlds-fairs-pavilions.md
+  source_type: term
+  target: claim/c-brazil-worlds-fairs-pavilions
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-worlds-fairs-pavilions -> terms/brazil-worlds-fairs-pavilions.md'
+  evidence_ref: &id560
+    doc_id: 2026-world-design-history
+    source_span: 书内 p556
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-worlds-fairs-pavilions
+  source_type: claim
+  target: terms/brazil-worlds-fairs-pavilions.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-worlds-fairs-pavilions -> terms/brazil-worlds-fairs-pavilions.md'
+  evidence_ref: *id560
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-modern-art-week-klaxon.md
+  source_type: term
+  target: claim/c-brazil-modern-art-week-klaxon
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-modern-art-week-klaxon -> terms/brazil-modern-art-week-klaxon.md'
+  evidence_ref: &id561
+    doc_id: 2026-world-design-history
+    source_span: 书内 p557
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-modern-art-week-klaxon
+  source_type: claim
+  target: terms/brazil-modern-art-week-klaxon.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-modern-art-week-klaxon -> terms/brazil-modern-art-week-klaxon.md'
+  evidence_ref: *id561
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-printers-book-design.md
+  source_type: term
+  target: claim/c-brazil-printers-book-design
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-printers-book-design -> terms/brazil-printers-book-design.md'
+  evidence_ref: &id562
+    doc_id: 2026-world-design-history
+    source_span: 书内 p560
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-printers-book-design
+  source_type: claim
+  target: terms/brazil-printers-book-design.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-printers-book-design -> terms/brazil-printers-book-design.md'
+  evidence_ref: *id562
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-santa-rosa-olympio.md
+  source_type: term
+  target: claim/c-brazil-santa-rosa-olympio
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-santa-rosa-olympio -> terms/brazil-santa-rosa-olympio.md'
+  evidence_ref: &id563
+    doc_id: 2026-world-design-history
+    source_span: 书内 p561
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-santa-rosa-olympio
+  source_type: claim
+  target: terms/brazil-santa-rosa-olympio.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-santa-rosa-olympio -> terms/brazil-santa-rosa-olympio.md'
+  evidence_ref: *id563
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-globo-zeuner.md
+  source_type: term
+  target: claim/c-brazil-globo-zeuner
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-globo-zeuner -> terms/brazil-globo-zeuner.md'
+  evidence_ref: &id564
+    doc_id: 2026-world-design-history
+    source_span: 书内 p562
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-globo-zeuner
+  source_type: claim
+  target: terms/brazil-globo-zeuner.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-globo-zeuner -> terms/brazil-globo-zeuner.md'
+  evidence_ref: *id564
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-magazines.md
+  source_type: term
+  target: claim/c-brazil-magazines
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-magazines -> terms/brazil-magazines.md'
+  evidence_ref: &id565
+    doc_id: 2026-world-design-history
+    source_span: 书内 p563
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-magazines
+  source_type: claim
+  target: terms/brazil-magazines.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-magazines -> terms/brazil-magazines.md'
+  evidence_ref: *id565
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/brazil-packaging-advertising.md
+  source_type: term
+  target: claim/c-brazil-packaging-advertising
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: c-brazil-packaging-advertising -> terms/brazil-packaging-advertising.md'
+  evidence_ref: &id566
+    doc_id: 2026-world-design-history
+    source_span: 书内 p566
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/c-brazil-packaging-advertising
+  source_type: claim
+  target: terms/brazil-packaging-advertising.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: c-brazil-packaging-advertising -> terms/brazil-packaging-advertising.md'
+  evidence_ref: *id566
   confidence: high
   relation_source: explicit
   bidirectional_required: false

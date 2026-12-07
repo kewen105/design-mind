@@ -10480,6 +10480,402 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:brazil-ceramics-marajoara",
+      "title": "马拉加拉陶器与「民族主义」装饰",
+      "name_en": "Marajoara ceramics and nationalist ornament",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "陶瓷",
+        "民族形式"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "新艺术在巴西建筑与装饰领域影响都不大；陶瓷领域的领军人物是布拉加（1872—1935）及其学生帕斯塔纳与科里亚·迪亚士，三人皆画家，也更关心源自巴西本土的文化创作，而非欧洲范式。",
+      "path": "terms/brazil-ceramics-marajoara.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-globo-zeuner",
+      "title": "环球书店与泽恩的莱比锡方法",
+      "name_en": "Livraria do Globo and Zeuner's Leipzig method",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "书籍设计",
+        "移民"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "南里奥格兰德州阿雷格里港的环球书店 1883 年成立，但直到 20 世纪 20 年代末才在出版业活跃；1929 年发行《环球评论》，以高品质平面设计著称，封面多由科姆创作，风格从装饰艺术到写实主义。",
+      "path": "terms/brazil-globo-zeuner.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-industry-grassi",
+      "title": "子公司工业与格拉西的流线型巴士",
+      "name_en": "subsidiary industry and Grassi's streamlined buses",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "工业",
+        "交通"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "直到 20 世纪二三十年代，巴西工厂才大量生产重型机械、运输设备与电器，这些工厂多是外国公司子公司，产品在国外设计、在巴西制造；一战后主要由美国公司所有。",
+      "path": "terms/brazil-industry-grassi.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-magazines",
+      "title": "画报杂志与 J. 卡洛斯的「黄金三重奏」",
+      "name_en": "picture magazines and J. Carlos's golden trio",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "杂志",
+        "漫画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "画报杂志在巴西历史很长，随都市化人群增长而与拉美其它地区联动；19 世纪后期主要有阿戈斯蒂尼 1879 年在里约创办的《画报评论》与弗洛伊斯的《画报周刊》，均深受法国排版与漫画风格影响。",
+      "path": "terms/brazil-magazines.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-modern-art-week-klaxon",
+      "title": "1922 现代艺术周与《号角》",
+      "name_en": "the 1922 Modern Art Week and Klaxon",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "先锋",
+        "版式"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "现代艺术通过 1922 年圣保罗现代艺术周引入巴西，该活动与纪念独立百年的国际展览会相呼应；组织者想将巴西现代主义与欧洲现代主义区分开，参与者多在欧美学习或旅行，目标不是怀旧的本土主义，而是用巴西特性定义现代主义（绘画、雕塑、建筑、文学与音乐）。",
+      "path": "terms/brazil-modern-art-week-klaxon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-modern-furniture-industry",
+      "title": "现代家具：沃彻维奇克、格拉茨与弯木工业",
+      "name_en": "modern furniture: Warchavchik, Graz and bentwood industry",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "家具",
+        "现代主义"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "欧洲现代设计第一次影响巴西靠格拉茨（1891—1980），这位瑞士艺术家 1920 年到圣保罗，先在日内瓦学装饰艺术与海报、在慕尼黑学广告并熟悉霍尔韦因，又在巴黎学立体主义与野兽派；他与巴西装饰艺术家戈米德结婚，长期合作室内项目。",
+      "path": "terms/brazil-modern-furniture-industry.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-packaging-advertising",
+      "title": "包装、甘蔗酒标签与广告代理",
+      "name_en": "packaging, cachaça labels and ad agencies",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "包装",
+        "广告"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国与美国广告最初都影响巴西：法国是新艺术富于表现力的线条与梦幻女性，美国是对产品本身的真实描绘；主阵地是画报杂志页面，多为带插画的黑白广告，偶尔加商家特聘艺术家绘制的字体（如德拉·拉塔为法利奇巧克力做的异国场景）。",
+      "path": "terms/brazil-packaging-advertising.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-printers-book-design",
+      "title": "印刷商、蒙泰罗·洛巴托与书籍设计",
+      "name_en": "printers, Monteiro Lobato and book design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "印刷",
+        "书籍"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "19 世纪至 20 世纪初里约与圣保罗是出版中心，绝大多数印刷机构（尤其圣保罗）由移民创办，常出版书籍、杂志与海报等临时印刷品，多为葡语与母语双语；历史最长的是格罗贝尔 1887 年创办的印刷商，印过 20 世纪 20 年代最有趣的画报《少女》。",
+      "path": "terms/brazil-printers-book-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-republic-coffee-education",
+      "title": "巴西：咖啡、移民与圣保罗艺术贸易学院",
+      "name_en": "Brazil: coffee, immigration and the Liceu de Artes e Ofícios",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "移民",
+        "工艺教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1889 年政变推翻君主制后巴西成为共和国，现代化加速；20 世纪初咖啡是主要出口，推动里约热内卢城市化，第一大城圣保罗地处咖啡产区。移民主要来自意大利、葡萄牙、西班牙与德国，许多建立自己的企业，里约与圣保罗印刷业便主要由意大利移民创办。",
+      "path": "terms/brazil-republic-coffee-education.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-santa-rosa-olympio",
+      "title": "圣罗沙与何塞·奥林匹亚出版社",
+      "name_en": "Santa Rosa and José Olympio",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "书籍设计",
+        "东北小说"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1930 年前后巴西书籍印刷与设计陷入低谷，唯一幸免的是蒙泰罗·洛巴托的国家出版公司；少数理解设计价值的出版商中有何塞·奥林匹亚，其出版社在 20 世纪三四十年代出版大量政治与文学书籍，以精美图书著称，功劳归于圣罗沙。",
+      "path": "terms/brazil-santa-rosa-olympio.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-vargas-industry-aviation",
+      "title": "新国家：钢铁、汽车厂与飞机工业",
+      "name_en": "the Estado Novo: steel, motors and aircraft",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "国家",
+        "航空"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1937 年瓦加斯取得独裁权力后，新宪法赋予国家干预经济的权利；政府与技术官僚期待巴西在生活消费品上自给自足，军方则希望基础工业能生产本国军需。「国有化」并不意味政府完全控制工业，而是尽量采用本地原料与半成品。",
+      "path": "terms/brazil-vargas-industry-aviation.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:brazil-worlds-fairs-pavilions",
+      "title": "1938 新国家展与纽约、里斯本两座展馆",
+      "name_en": "the 1938 Estado Novo exhibition and the New York and Lisbon pavilions",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "巴西",
+        "世博",
+        "国家形象"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1930 年瓦加斯上台时对展览不感兴趣，巴西既未参加 1933—1934 芝加哥世纪进展展，也未出席 1935 年布鲁塞尔世博会；但 1936 年他支持举办全国活动「新国家展览」，1938 年 12 月在里约开幕，目的是对抗上一时期的分裂政治文化、展示消除区域差异的统一国家形象。",
+      "path": "terms/brazil-worlds-fairs-pavilions.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:breuer-wassily-chair",
       "title": "瓦西里椅：钢管进入室内",
       "name_en": "Breuer's Wassily chair",
@@ -10606,6 +11002,39 @@
       "topic_memberships": [
         {
           "topic": "c3-29-usa-1917-1941.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cardenas-ejido-oil-meyer",
+      "title": "卡德纳斯：石油国有化、麦耶与医院规范",
+      "name_en": "Cárdenas: oil nationalisation, Meyer and hospital standards",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "国家",
+        "规划"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1938 年 3 月卡德纳斯没收全国石油资源、把美英荷石油公司国有化，数月后创立墨西哥石油公司（PEMEX），独家享有提取、精炼、销售权；继任者卡马乔放慢土改、开展扫盲，但任期被二战占据。",
+      "path": "terms/cardenas-ejido-oil-meyer.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
           "role": "term_anchor"
         }
       ],
@@ -11778,6 +12207,171 @@
       "topic_memberships": [
         {
           "topic": "c3-10-exhibition-age-britain.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cuba-deco-education-architecture",
+      "title": "古巴装饰艺术：职业学校、百加得大厦与金属工艺",
+      "name_en": "Cuban Art Deco: trade school, the Bacardi building and metalwork",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古巴",
+        "装饰艺术",
+        "建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1882 年阿瓜多创办艺术及贸易预科学校，目标是为年轻人提供木工、机械工作与工业化学训练，他设想的是机械培训学校而非应用艺术学校，课程源自他在欧美所见；面向 12 岁左右学生，提供免费日夜课程，培养能满足现有工业企业需求的毕业生。",
+      "path": "terms/cuba-deco-education-architecture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cuba-film-tourism-graphics",
+      "title": "电影海报的丝网革命与旅游图像的种族筛选",
+      "name_en": "silkscreen film posters and the racial filter of tourist graphics",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古巴",
+        "海报",
+        "旅游"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "20 世纪二三十年代古巴人是狂热影迷，美国分销商把该岛当作拓展市场的一部分；30 年代以装饰艺术风格建造的豪华剧院包括现代电影院、福斯托剧院与鲁特加蒂塔剧院，后者装饰灵感来自玛雅图案。",
+      "path": "terms/cuba-film-tourism-graphics.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cuba-magazine-artists",
+      "title": "马萨格尔、瓦尔斯与「图形宣传」",
+      "name_en": "Massaguer, Valls and graphic propaganda",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古巴",
+        "商业艺术",
+        "漫画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马萨格尔（1889—1965）是多面手：政治漫画、封面插画与广告皆精；1910 年与卡斯特合办墨丘利奥广告公司，1913 年与兄弟创办《图像》，1916 年办《社交》，并亲自绘制绝大多数封面、商标、标题、插图与讽刺漫画。",
+      "path": "terms/cuba-magazine-artists.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cuba-press-advertising",
+      "title": "古巴的广告代理与三大画报",
+      "name_en": "advertising agencies and Cuba's three picture magazines",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古巴",
+        "广告",
+        "杂志"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与美国商品在古巴的饱和程度相应，19 世纪末美国广告代理已在古巴经营；独立后艾耶、麦卡恩-埃里克森、沃特·汤普森等大牌涌入哈瓦那，另有西印度群岛广告、哈瓦那广告与专做广告牌的艾略特公司。",
+      "path": "terms/cuba-press-advertising.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:cuba-us-market-tourism",
+      "title": "古巴：美国市场、旅游天堂与独裁政治",
+      "name_en": "Cuba: the US market, the tourist paradise and dictatorship",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古巴",
+        "旅游",
+        "美国"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1898 年《巴黎条约》承认古巴自主，但美国占领至 1902 年，古巴同意把普拉特修正案写入宪法（至 1934 年有效），允许美国在其公民财产受威胁时随时军事干预；独立前美国已控制很大比例矿产出口与大部分糖、烟工厂。",
+      "path": "terms/cuba-us-market-tourism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
           "role": "term_anchor"
         }
       ],
@@ -16709,6 +17303,39 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:latam-export-economy-us-sphere",
+      "title": "出口经济、零散工业化与美国经济圈",
+      "name_en": "export economies, patchwork industrialisation, the US sphere",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "拉丁美洲",
+        "经济",
+        "工业化"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1902 年古巴独立，拉美最后一个脱离西班牙；但政治独立没有带来民主治理，多数地区仍由富裕精英或独裁者统治，意大利、德国、西班牙、葡萄牙的法西斯主义与苏联成为瓦加斯、卡德纳斯、胡斯托一类领袖的范本。",
+      "path": "terms/latam-export-economy-us-sphere.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:le-corbusier-esprit-nouveau",
       "title": "新精神馆：把住宅当机器",
       "name_en": "the Pavillon de l'Esprit Nouveau",
@@ -17637,6 +18264,336 @@
       "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
+      "id": "terms:mexico-advertising-calendar",
+      "title": "广告公司、凯武的几何风与「克罗姆」日历",
+      "name_en": "ad agencies, Cav's geometry and chromo calendars",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "广告",
+        "日历"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "迪亚斯时代广告受众主要是城市中产，规模相对小；与巴黎等大都市不同，墨西哥广告主要出现在周刊与日报而非售货亭与广告牌，多数商品依赖进口，广告常在法美设计后译成西班牙语刊出。",
+      "path": "terms/mexico-advertising-calendar.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-aviation-tnca",
+      "title": "TNCA：国家军械库式的飞机设计",
+      "name_en": "TNCA: aircraft design inside a state arsenal",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "航空",
+        "国有制造"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "墨西哥二战前未造过自己的汽车，但美国主要公司在当地设装配厂（别克 1922、福特 1925、克莱斯勒 1937 前后）；20 世纪 20 年代初曾有一款按阿兹特克文明中心命名的「阿纳瓦克」汽车，由美国公司制造，仅产四台。",
+      "path": "terms/mexico-aviation-tnca.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-book-design-diaz-de-leon",
+      "title": "书籍设计：编辑文化、木刻与迪亚斯·德莱昂",
+      "name_en": "book design: Editorial Cultura, woodcut and Díaz de León",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "书籍",
+        "木刻"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "波费里奥时代墨西哥出版物较少，严肃书籍出版到迪亚斯政权结束才开始；珀如阿专注工具书并以平装重印经典，博塔斯编辑出版墨西哥作家（雷耶斯、瓦斯康塞洛斯、古斯曼）与外国作家，尤以插图护封著称，插图常与粗大字体搭配。",
+      "path": "terms/mexico-book-design-diaz-de-leon.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-deco-preespanish-agriculture",
+      "title": "装饰艺术、前西班牙母题与单把犁",
+      "name_en": "Art Deco, pre-Hispanic motifs and the single-handled plough",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "装饰艺术",
+        "农业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "部分墨西哥工匠与装饰艺术家已关注装饰艺术，但它并未广泛用于家具或消费品；法国装饰艺术家常从非欧洲文化取母题并结合异国材料与现代形式，墨西哥同行则倾向民俗或前西班牙主题，试图把现代主义与民族主义结合。",
+      "path": "terms/mexico-deco-preespanish-agriculture.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-estridentistas",
+      "title": "Estridentistas：宣言、杂志与构成主义封面",
+      "name_en": "Estridentistas: manifestos, magazines and constructivist covers",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "先锋",
+        "出版"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Estridentistas 是梅普尔斯·阿瑟斯 1922—1927 年领导的先锋组织；1921 年末他在《环球画报》发表首个宣言，类似 1909 年马里内蒂的未来主义宣言，赞美现代机器、批判墨西哥过去的文化，提出新的前卫美学。",
+      "path": "terms/mexico-estridentistas.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-film-posters-vargas",
+      "title": "电影海报：瓦加斯广告与雷诺",
+      "name_en": "film posters: Vargas Publicidad and Renau",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "海报",
+        "电影"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1931 年有声电影引入后美国工作室的口音优势丧失，墨西哥电影业从 20 世纪 20 年代的停滞进入「黄金时代」，坎蒂纳弗拉斯、内格雷特、多洛雷斯·戴尔·里奥等明星主宰西语世界银幕。",
+      "path": "terms/mexico-film-posters-vargas.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-government-printing-schools",
+      "title": "公共教育部的印刷品与书籍艺术学校",
+      "name_en": "SEP printing and the school of book arts",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "国家印刷",
+        "设计教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920 年瓦斯康塞洛斯出任首任公共教育部长，启动涉及大量书籍、小册子、传单与宣传材料的出版计划，并聘艺术家与设计师协助，开政府重视设计之先河，继任者与其它部门纷纷效仿。",
+      "path": "terms/mexico-government-printing-schools.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-illustrated-press-photo",
+      "title": "《世界画报》《现代评论》与摄影画报",
+      "name_en": "El Mundo Ilustrado, Revista Moderna and the photographic press",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "杂志",
+        "摄影"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1910 年迪亚斯政权结束与革命开始，迪亚斯时代蓬勃的杂志报纸先后停刊或受影响；当时最受欢迎的画报是 1894 年创刊、1900 年改名的《世界画报》，涵盖经济、科学、文学与艺术，目标是表现迪亚斯时代的现代性进程而非批评。",
+      "path": "terms/mexico-illustrated-press-photo.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-left-graphics-tgp",
+      "title": "《开山刀》、LEAR 与大众图形工作室",
+      "name_en": "El Machete, LEAR and the Taller de Gráfica Popular",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "政治图形",
+        "木刻"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "墨西哥共产党 1919 年成立，工人总工会 1921 年成立，技工、画家及雕塑家联盟（SOTPE）1923 年成立，其领袖包括格雷罗、里弗拉、锡奎罗斯与奥罗兹科，都是壁画运动活跃分子。",
+      "path": "terms/mexico-left-graphics-tgp.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:mexico-porfiriato-modernization",
+      "title": "波费里奥时代：外资、铁路与世博形象",
+      "name_en": "the Porfiriato: foreign capital, railways and world's-fair imagery",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "现代化",
+        "世博"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "迪亚斯 1876 年夺权，统治至 1910 年（「波费里奥时代」），经济强劲增长，但小部分富有精英与大量贫困未受教育农民之间差距悬殊；他在「科学家」（científicos）理事会协助下执政。",
+      "path": "terms/mexico-porfiriato-modernization.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
       "id": "terms:mingei-movement",
       "title": "民艺运动（Mingei Movement）",
       "name_en": "Mingei Movement",
@@ -17813,6 +18770,39 @@
         }
       ],
       "hierarchy_scope_note": "本书的现代主义既指框架也指运动；两义并存，本 KU 以框架义为主。"
+    },
+    {
+      "id": "terms:moma-latin-american-competition",
+      "title": "MoMA 1940 年拉美竞赛与移民设计师",
+      "name_en": "MoMA's 1940 Latin American competition and émigré designers",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "拉丁美洲",
+        "博物馆",
+        "移民"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1940 年，为配合「家居装饰中的有机设计」展，纽约现代艺术博物馆举办拉丁美洲工业设计竞赛，收到 17 国作品；获奖者中不少是移居拉美的欧洲建筑师或设计师。",
+      "path": "terms/moma-latin-american-competition.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:moma-modernistic-critique",
@@ -19686,6 +20676,39 @@
         }
       ],
       "hierarchy_scope_note": "波普文化是知识分子的文化，借用了大众文化的形式，不等于大众文化。"
+    },
+    {
+      "id": "terms:porset-interior-design",
+      "title": "波塞特：从「室内装饰」到「室内设计」",
+      "name_en": "Porset: from interior decoration to interior design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "古巴",
+        "室内设计",
+        "性别"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "波塞特（1895—1981）是古巴女性中非典型的教育路径：纽约私立中学、哥伦比亚大学，随后到巴黎与家具设计师拉宾合作，并在波尔多国立美术学校与索邦攻读艺术史；返古巴后为俱乐部、学校与私人住宅设计定制家具。",
+      "path": "terms/porset-interior-design.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
     },
     {
       "id": "terms:portable-load-limits",
@@ -24110,6 +25133,39 @@
       "topic_memberships": [
         {
           "topic": "c3-25-low-countries-alps-iberia.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "只覆盖本书已读部分，不外推。"
+    },
+    {
+      "id": "terms:vasconcelos-education-muralism",
+      "title": "瓦斯康塞洛斯：人民之家、壁画与《宇宙种族》",
+      "name_en": "Vasconcelos: Casa del Pueblo, muralism and La Raza Cósmica",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "墨西哥",
+        "教育",
+        "壁画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "革命的核心诱因是失地大众的贫困：1910 年马德罗击败迪亚斯，随后韦尔塔夺权，卡兰萨联合叛军取胜并于 1917 年通过新宪法（重分土地、限制教会、给工人权利）；1919 年萨帕塔被杀，1920 年奥布里贡上台推行社会改革。",
+      "path": "terms/vasconcelos-education-muralism.md",
+      "primary_domain": "industrial-design-theory-and-practice",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.3",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "c3-30-latin-america-cuba-mexico-brazil.md",
           "role": "term_anchor"
         }
       ],
@@ -32356,6 +33412,114 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:brazil-ceramics-marajoara",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-globo-zeuner",
+      "target": "terms:tschichold-new-typography",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-industry-grassi",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-magazines",
+      "target": "terms:bradley-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-modern-art-week-klaxon",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-modern-furniture-industry",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-packaging-advertising",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-printers-book-design",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-republic-coffee-education",
+      "target": "terms:design-school-system",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-santa-rosa-olympio",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-vargas-industry-aviation",
+      "target": "terms:fiat-streamlining-italy",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:brazil-worlds-fairs-pavilions",
+      "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:breuer-wassily-chair",
       "target": "terms:deutscher-werkbund",
       "relation_type": "related_to",
@@ -32385,6 +33549,15 @@
     {
       "source": "terms:calkins-industrial-design-origins",
       "target": "terms:corporate-identity",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cardenas-ejido-oil-meyer",
+      "target": "terms:red-house",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -32772,6 +33945,51 @@
     {
       "source": "terms:crystal-palace",
       "target": "terms:venetian-arsenal",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cuba-deco-education-architecture",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cuba-film-tourism-graphics",
+      "target": "terms:cassandre-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cuba-magazine-artists",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cuba-press-advertising",
+      "target": "terms:cassandre-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cuba-us-market-tourism",
+      "target": "terms:self-service-store",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -34408,6 +35626,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:latam-export-economy-us-sphere",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:le-corbusier-esprit-nouveau",
       "target": "terms:breuer-wassily-chair",
       "relation_type": "related_to",
@@ -34696,6 +35923,96 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:mexico-advertising-calendar",
+      "target": "terms:cheret-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-aviation-tnca",
+      "target": "terms:model-t-assembly-line",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-book-design-diaz-de-leon",
+      "target": "terms:red-house",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-deco-preespanish-agriculture",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-estridentistas",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-film-posters-vargas",
+      "target": "terms:cassandre-poster",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-government-printing-schools",
+      "target": "terms:mergenthaler-linotype",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-illustrated-press-photo",
+      "target": "terms:sachplakat",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-left-graphics-tgp",
+      "target": "terms:constructivism",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mexico-porfiriato-modernization",
+      "target": "terms:art-deco-style",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:mock-up-model",
       "target": "terms:anthropometry",
       "relation_type": "related_to",
@@ -34747,6 +36064,15 @@
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "high",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:moma-latin-american-competition",
+      "target": "terms:machine-aesthetics",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
       "evidence_ref": {}
     },
     {
@@ -35419,6 +36745,15 @@
       "source": "terms:pop-design",
       "target": "institutions:habitat",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:porset-interior-design",
+      "target": "terms:breuer-wassily-chair",
+      "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -36957,6 +38292,15 @@
     {
       "source": "terms:vank-dutch-design-reform",
       "target": "terms:deutscher-werkbund",
+      "relation_type": "related_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:vasconcelos-education-muralism",
+      "target": "terms:design-school-system",
       "relation_type": "related_to",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -39509,6 +40853,19 @@
         "path": "topics/c3-3-early-civilizations-craft-and-institutions.md"
       },
       {
+        "id": "c3-30-latin-america-cuba-mexico-brazil",
+        "code": "c3-30-latin-america-cuba-mexico-brazil",
+        "title": "拉丁美洲I：出口经济、宣传国家与平面现代主义（古巴、墨西哥、巴西，1900—1939）",
+        "name_en": "Latin America I: Export Economies, Propaganda States and Graphic Modernism in Cuba, Mexico and Brazil, 1900-1939",
+        "core_question": "",
+        "primary_domain": "industrial-design-theory-and-practice",
+        "primary_dimension": "C",
+        "parent_theme": "C.3",
+        "secondary_themes": [],
+        "summary": "",
+        "path": "topics/c3-30-latin-america-cuba-mexico-brazil.md"
+      },
+      {
         "id": "c3-4-classical-and-byzantine",
         "code": "c3-4-classical-and-byzantine",
         "title": "古典与拜占庭：匠人、机械与符号",
@@ -39747,31 +41104,31 @@
     ]
   },
   "stats": {
-    "total_nodes": 824,
-    "total_links": 1212,
-    "relation_index_total": 4111,
-    "skipped_non_unit_relations": 2899,
+    "total_nodes": 856,
+    "total_links": 1244,
+    "relation_index_total": 4239,
+    "skipped_non_unit_relations": 2995,
     "by_type": {
       "person": 150,
       "institution": 55,
       "place": 0,
       "work": 75,
       "publication": 16,
-      "term": 502,
+      "term": 534,
       "procedure": 2,
       "event": 24
     },
     "hierarchy": {
-      "domain_assigned": 824,
-      "dimension_assigned": 824,
-      "theme_assigned": 824,
-      "topic_assigned": 824
+      "domain_assigned": 856,
+      "dimension_assigned": 856,
+      "theme_assigned": 856,
+      "topic_assigned": 856
     },
     "structure_nodes": {
       "domains": 1,
       "dimensions": 5,
       "themes": 12,
-      "topics": 65
+      "topics": 66
     }
   }
 }

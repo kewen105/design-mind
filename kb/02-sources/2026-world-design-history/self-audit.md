@@ -541,3 +541,42 @@
 | fap-posters-government-design | p500 | 500 | 86 | PASS |
 
 一致 31/31。
+
+## 第29章 拉丁美洲I：古巴、墨西哥和巴西（1900—1939） 自审（书内 = PDF + 512）
+
+| 单元 | 声明 | 推算印刷页 | 命中 PDF 页 | 结果 |
+|---|---|---|---|---|
+| latam-export-economy-us-sphere | p514 | 514 | 2 | PASS |
+| moma-latin-american-competition | p516 | 516 | 4 | PASS |
+| cuba-us-market-tourism | p518 | 518 | 6 | PASS |
+| cuba-deco-education-architecture | p519 | 519 | 7 | PASS |
+| porset-interior-design | p520 | 520 | 8 | PASS |
+| cuba-press-advertising | p520 | 520 | 8 | PASS |
+| cuba-magazine-artists | p522 | 522 | 10 | PASS |
+| cuba-film-tourism-graphics | p526 | 526 | 14 | PASS |
+| mexico-porfiriato-modernization | p527 | 527 | 15 | PASS |
+| vasconcelos-education-muralism | p528 | 528 | 16 | PASS |
+| cardenas-ejido-oil-meyer | p529 | 529 | 17 | PASS |
+| mexico-deco-preespanish-agriculture | p530 | 530 | 18 | PASS |
+| mexico-aviation-tnca | p531 | 531 | 19 | PASS |
+| mexico-illustrated-press-photo | p532 | 532 | 20 | PASS |
+| mexico-advertising-calendar | p537 | 537 | 25 | PASS |
+| mexico-film-posters-vargas | p539 | 539 | 27 | PASS |
+| mexico-book-design-diaz-de-leon | p540 | 540 | 28 | PASS |
+| mexico-estridentistas | p541 | 541 | 29 | PASS |
+| mexico-government-printing-schools | p543 | 543 | 31 | PASS |
+| mexico-left-graphics-tgp | p547 | 547 | 35 | PASS |
+| brazil-republic-coffee-education | p550 | 550 | 38 | PASS |
+| brazil-ceramics-marajoara | p551 | 551 | 39 | PASS |
+| brazil-modern-furniture-industry | p552 | 552 | 40 | PASS |
+| brazil-industry-grassi | p554 | 554 | 42 | PASS |
+| brazil-vargas-industry-aviation | p555 | 555 | 43 | PASS |
+| brazil-worlds-fairs-pavilions | p556 | 556 | 44 | PASS |
+| brazil-modern-art-week-klaxon | p557 | 557 | 45 | PASS |
+| brazil-printers-book-design | p560 | 560 | 48 | PASS |
+| brazil-santa-rosa-olympio | p561 | 561 | 49 | PASS |
+| brazil-globo-zeuner | p562 | 562 | 50 | PASS |
+| brazil-magazines | p563 | 563 | 51 | PASS |
+| brazil-packaging-advertising | p566 | 566 | 54 | PASS |
+
+一致 32/32。
